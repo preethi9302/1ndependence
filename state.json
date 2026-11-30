@@ -665,43 +665,49 @@
    "source": "polimernews",
    "createdUtc": 1796056699,
    "code": "DgX2dLxkvfi",
-   "rising": false,
-   "status": "unjudged"
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1yEbxfDf": {
    "source": "polimernews",
    "createdUtc": 1796056420,
    "code": "DgX1yEbxfDf",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX105ko9oO": {
    "source": "polimernews",
    "createdUtc": 1796056332,
    "code": "DgX105ko9oO",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX1npWFGt8": {
    "source": "polimernews",
    "createdUtc": 1796056278,
    "code": "DgX1npWFGt8",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1bQTkp84": {
    "source": "polimernews",
    "createdUtc": 1796056159,
    "code": "DgX1bQTkp84",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX0_QTlOPf": {
    "source": "polimernews",
    "createdUtc": 1796055930,
    "code": "DgX0_QTlOPf",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX0Rz8EiHO": {
    "source": "polimernews",
@@ -722,63 +728,92 @@
    "createdUtc": 1796056384,
    "code": "DgX11KWojyy",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1rWLo0tI": {
    "source": "sunnews",
    "createdUtc": 1796056302,
    "code": "DgX1rWLo0tI",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1j5SI0Au": {
    "source": "sunnews",
    "createdUtc": 1796056193,
    "code": "DgX1j5SI0Au",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX1MNhIeNw": {
    "source": "sunnews",
    "createdUtc": 1796056072,
    "code": "DgX1MNhIeNw",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX09uAAFYu": {
    "source": "sunnews",
    "createdUtc": 1796055879,
    "code": "DgX09uAAFYu",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgXz-w2ojRK": {
    "source": "sunnews",
    "createdUtc": 1796055436,
    "code": "DgXz-w2ojRK",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX0D7OzD3R": {
    "source": "sunnews",
    "createdUtc": 1796055433,
    "code": "DgX0D7OzD3R",
    "rising": true,
-   "status": "unjudged"
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-metro-siruvani-tunnel",
+   "scene": "chennai",
+   "head": [
+    "Chennai Metro",
+    "Tunnel Breakthrough"
+   ],
+   "sub": "Siruvani boring machine completes Royapettah work",
+   "caption": "The Siruvani tunnel boring machine has successfully completed its work on the Chennai Metro Phase 2 project between Royapettah and Thousand Lights. 🚇✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Chennai Metro",
+    "CMRL",
+    "Royapettah"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
   },
   "DgXzF9OoWZd": {
    "source": "sunnews",
    "createdUtc": 1796054944,
    "code": "DgXzF9OoWZd",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX0PzHiaJt": {
    "source": "the_hindu",
    "createdUtc": 1796055599,
    "code": "DgX0PzHiaJt",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "sensitive topics: elections (including results) or policy debates"
   },
   "DgXyoPrCvRy": {
    "source": "the_hindu",
@@ -827,28 +862,32 @@
    "createdUtc": 1796056438,
    "code": "DgX15NupJ1t",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1EVXEmk9": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796055933,
    "code": "DgX1EVXEmk9",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Promo"
   },
   "DgX0UOupd_J": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796055578,
    "code": "DgX0UOupd_J",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgX0B_jEkQt": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796055390,
    "code": "DgX0B_jEkQt",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine"
   },
   "DgXz6V0EsJx": {
    "source": "puthiyathalaimurai",
@@ -1574,6 +1613,179 @@
    "code": "DgXoFqUpJ4-",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgX3Td6u7PW": {
+   "source": "timesnow",
+   "createdUtc": 1796057107,
+   "code": "DgX3Td6u7PW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "krishnagiri-woman-kidnap"
+  },
+  "DgX3DeKpBmE": {
+   "source": "timesnow",
+   "createdUtc": 1796056996,
+   "code": "DgX3DeKpBmE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgX1xMdCkgF": {
+   "source": "timesnow",
+   "createdUtc": 1796056301,
+   "code": "DgX1xMdCkgF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgXyjVLvEhI": {
+   "source": "timesnow",
+   "createdUtc": 1796054637,
+   "code": "DgXyjVLvEhI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXyO6RSPGq": {
+   "source": "timesnow",
+   "createdUtc": 1796054501,
+   "code": "DgXyO6RSPGq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXxEbCBsSV": {
+   "source": "timesnow",
+   "createdUtc": 1796053837,
+   "code": "DgXxEbCBsSV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgXwzg8lPZi": {
+   "source": "timesnow",
+   "createdUtc": 1796053779,
+   "code": "DgXwzg8lPZi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXu3TdCKO5": {
+   "source": "timesnow",
+   "createdUtc": 1796052681,
+   "code": "DgXu3TdCKO5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgX4JUBEncj": {
+   "source": "cnnnews18",
+   "createdUtc": 1796057547,
+   "code": "DgX4JUBEncj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgX3pUujCcT": {
+   "source": "cnnnews18",
+   "createdUtc": 1796057285,
+   "code": "DgX3pUujCcT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgXyj95iGNE": {
+   "source": "cnnnews18",
+   "createdUtc": 1796054619,
+   "code": "DgXyj95iGNE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgXwVFVBQjs": {
+   "source": "cnnnews18",
+   "createdUtc": 1796053522,
+   "code": "DgXwVFVBQjs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXvw3Rh-bB": {
+   "source": "cnnnews18",
+   "createdUtc": 1796053193,
+   "code": "DgXvw3Rh-bB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXvQiuhXOH": {
+   "source": "cnnnews18",
+   "createdUtc": 1796052932,
+   "code": "DgXvQiuhXOH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXupkMiDw1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796052568,
+   "code": "DgXupkMiDw1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXuLsAhDUU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796052419,
+   "code": "DgXuLsAhDUU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgX39pnDvRf": {
+   "source": "polimernews",
+   "createdUtc": 1796057490,
+   "code": "DgX39pnDvRf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgX3zGZDHgh": {
+   "source": "polimernews",
+   "createdUtc": 1796057401,
+   "code": "DgX3zGZDHgh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine meeting or procedural update."
+  },
+  "DgX3l9yJb5m": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796057307,
+   "code": "DgX3l9yJb5m",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgX3KeDEiQK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796057032,
+   "code": "DgX3KeDEiQK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine meeting or procedural update."
+  },
+  "DgX28AXktBP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796056913,
+   "code": "DgX28AXktBP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
+  },
+  "DgX2ue0kuUX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796056803,
+   "code": "DgX2ue0kuUX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "politics",
+   "story": "delhi-sir-deadline"
   }
  },
  "published": [
@@ -1656,5 +1868,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 4
 }
