@@ -776,7 +776,7 @@
    "createdUtc": 1796055433,
    "code": "DgX0D7OzD3R",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "chennai-metro-siruvani-tunnel",
    "scene": "chennai",
@@ -785,7 +785,7 @@
     "Tunnel Breakthrough"
    ],
    "sub": "Siruvani boring machine completes Royapettah work",
-   "caption": "The Siruvani tunnel boring machine has successfully completed its work on the Chennai Metro Phase 2 project between Royapettah and Thousand Lights. 🚇✨",
+   "caption": "The Siruvani tunnel boring machine has successfully completed its work on the Chennai Metro Phase 2 project between Royapettah and Thousand Lights. 🚇✨\n\n[Chennai news today, Tamil Nadu updates, Chennai Metro, CMRL, Royapettah]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai news today",
     "Tamil Nadu updates",
@@ -797,7 +797,10 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgX0D7OzD3R.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796057937/k9gl0q9nnzsoktzari1l.jpg",
+   "publishingAt": 1796057920
   },
   "DgXzF9OoWZd": {
    "source": "sunnews",
@@ -922,63 +925,95 @@
    "createdUtc": 1796056301,
    "code": "DgX1xSlDx46",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1sODj3_L": {
    "source": "thanthitv",
    "createdUtc": 1796056260,
    "code": "DgX1sODj3_L",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1kCTDzIW": {
    "source": "thanthitv",
    "createdUtc": 1796056193,
    "code": "DgX1kCTDzIW",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "trichy-stalin-tvk-dmk"
   },
   "DgX1X2VhSGe": {
    "source": "thanthitv",
    "createdUtc": 1796056138,
    "code": "DgX1X2VhSGe",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1IMisoCK": {
    "source": "thanthitv",
    "createdUtc": 1796056021,
    "code": "DgX1IMisoCK",
    "rising": true,
-   "status": "unjudged"
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trichy-stalin-tvk-dmk",
+   "scene": "politics",
+   "head": [
+    "DMK & TVK",
+    "Slogans In Trichy"
+   ],
+   "sub": "Tension at Trichy airport over rival slogans",
+   "caption": "Tension prevailed at Trichy airport as DMK and TVK cadres raised rival slogans. ✈️⚡",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Trichy",
+    "DMK",
+    "TVK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   },
   "DgX1CNkBZc3": {
    "source": "thanthitv",
    "createdUtc": 1796055999,
    "code": "DgX1CNkBZc3",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine political comment by Kamal Haasan on delimitation.",
+   "story": "kamal-delimitation-comment"
   },
   "DgX00jDRAqu": {
    "source": "thanthitv",
    "createdUtc": 1796055884,
    "code": "DgX00jDRAqu",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine wildlife sighting of wild elephants in Valparai tea estate.",
+   "story": "valparai-wild-elephants"
   },
   "DgX0vMuBpZT": {
    "source": "thanthitv",
    "createdUtc": 1796055807,
    "code": "DgX0vMuBpZT",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine political war of words between DMK leaders TKS Elangovan and Mano Thangaraj.",
+   "story": "tks-elangovan-mano-thangaraj"
   },
   "DgX1aNjE-m6": {
    "source": "newindianexpress",
    "createdUtc": 1796056112,
    "code": "DgX1aNjE-m6",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgXyCrqky5u": {
    "source": "newindianexpress",
@@ -1026,78 +1061,115 @@
    "source": "newstamil24x7digital",
    "createdUtc": 1796056712,
    "code": "DgX2dnPhZNF",
-   "rising": false,
-   "status": "unjudged"
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "stalin-chennai-return",
+   "scene": "politics",
+   "head": [
+    "MK Stalin",
+    "Returns To Chennai"
+   ],
+   "sub": "Warm welcome by DMK cadres at airport",
+   "caption": "DMK President MK Stalin returned to Chennai and received a warm welcome from cadres at the airport. 🛬🤝",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "DMK",
+    "Chennai airport"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   },
   "DgX13Z-m2xA": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056360,
    "code": "DgX13Z-m2xA",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1qhBhbum": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056290,
    "code": "DgX1qhBhbum",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1lWrDWEL": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056276,
    "code": "DgX1lWrDWEL",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1aYkCG7O": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056142,
    "code": "DgX1aYkCG7O",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1FptPkp3": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056111,
    "code": "DgX1FptPkp3",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine statement by MP Jothimani on elections and Congress history.",
+   "story": "jothimani-election-statement"
   },
   "DgX1QomDy_w": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796056073,
    "code": "DgX1QomDy_w",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Hallucinated or incorrect premise in source caption regarding CM Vijay opening a hospital in Trichy.",
+   "story": "trichy-hospital-opening"
   },
   "DgX1ATbl-wq": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796055909,
    "code": "DgX1ATbl-wq",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine ministerial resignation of BL Verma due to end of Rajya Sabha term.",
+   "story": "bl-verma-resignation"
   },
   "DgX1VvNCcQI": {
    "source": "news18tamilnadu",
    "createdUtc": 1796056076,
    "code": "DgX1VvNCcQI",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine ministerial resignation of BL Verma.",
+   "story": "bl-verma-resignation"
   },
   "DgXz7nwhx0M": {
    "source": "news18tamilnadu",
    "createdUtc": 1796055379,
    "code": "DgXz7nwhx0M",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Clip or discussion from a TV debate show.",
+   "story": "news18-debate-stalin"
   },
   "DgXzjpqBE4R": {
    "source": "news18tamilnadu",
    "createdUtc": 1796055189,
    "code": "DgXzjpqBE4R",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Clip or discussion from a TV debate show on delimitation.",
+   "story": "news18-debate-delimitation"
   },
   "DgXyuiwhcUW": {
    "source": "news18tamilnadu",
@@ -1146,28 +1218,32 @@
    "createdUtc": 1796057021,
    "code": "DgX3I8IBLeC",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgX2f4yBZuY": {
    "source": "news7tamil",
    "createdUtc": 1796056684,
    "code": "DgX2f4yBZuY",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgX2S8ch6QR": {
    "source": "news7tamil",
    "createdUtc": 1796056578,
    "code": "DgX2S8ch6QR",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgX2CPlhhox": {
    "source": "news7tamil",
    "createdUtc": 1796056441,
    "code": "DgX2CPlhhox",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "DgX1sj6BmGr": {
    "source": "news7tamil",
@@ -1786,6 +1862,54 @@
    "status": "skipped",
    "reason": "politics",
    "story": "delhi-sir-deadline"
+  },
+  "DgX319ZCQgV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796057413,
+   "code": "DgX319ZCQgV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections (including results)"
+  },
+  "DgX4UlQj5IM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796057667,
+   "code": "DgX4UlQj5IM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensory topic or outside daily life scope"
+  },
+  "DgX4pj3Brn7": {
+   "source": "news7tamil",
+   "createdUtc": 1796057812,
+   "code": "DgX4pj3Brn7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgX4V8oBlEt": {
+   "source": "news7tamil",
+   "createdUtc": 1796057651,
+   "code": "DgX4V8oBlEt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgX30abh6vG": {
+   "source": "news7tamil",
+   "createdUtc": 1796057377,
+   "code": "DgX30abh6vG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Elections (including results)"
+  },
+  "DgX3XSaBI-y": {
+   "source": "news7tamil",
+   "createdUtc": 1796057138,
+   "code": "DgX3XSaBI-y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -1868,5 +1992,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 10
 }
