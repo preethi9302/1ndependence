@@ -1278,98 +1278,172 @@
    "createdUtc": 1796052894,
    "code": "DgXvAxdhx8E",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine news bulletin"
   },
   "DgXqoA_h6To": {
    "source": "sathiyamnews",
    "createdUtc": 1796050568,
    "code": "DgXqoA_h6To",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Talk show / debate"
   },
   "DgXqRnPhF1r": {
    "source": "sathiyamnews",
    "createdUtc": 1796050364,
    "code": "DgXqRnPhF1r",
    "rising": false,
-   "status": "unjudged"
+   "status": "waiting",
+   "appeal": 1,
+   "story": "tks-elangovan-mano-thangaraj",
+   "scene": "politics",
+   "head": [
+    "Mano Thangaraj",
+    "On DMK Stance"
+   ],
+   "sub": "DMK leader addresses political queries at press meet",
+   "caption": "DMK leader Mano Thangaraj responded to questions regarding party decisions and political alliances at a press meet. 🏛️📰",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Mano Thangaraj",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   },
   "DgXqP0DBR2O": {
    "source": "sathiyamnews",
    "createdUtc": 1796050358,
    "code": "DgXqP0DBR2O",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgXp-Vhh4GC": {
    "source": "sathiyamnews",
    "createdUtc": 1796050218,
    "code": "DgXp-Vhh4GC",
    "rising": false,
-   "status": "unjudged"
+   "status": "waiting",
+   "appeal": 1,
+   "story": "tks-elangovan-mano-thangaraj",
+   "scene": "politics",
+   "head": [
+    "Mano Thangaraj",
+    "Questions BJP"
+   ],
+   "sub": "Mano Thangaraj questions fairness in politics.",
+   "caption": "Mano Thangaraj questioned how fairness can be expected from an unfair political party. 🏛️",
+   "tags": [
+    "Mano Thangaraj",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   },
   "DgXp10hBYQU": {
    "source": "sathiyamnews",
    "createdUtc": 1796050200,
    "code": "DgXp10hBYQU",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgXphCZhp7t": {
    "source": "sathiyamnews",
    "createdUtc": 1796050051,
    "code": "DgXphCZhp7t",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgXpfYjhSjd": {
    "source": "sathiyamnews",
    "createdUtc": 1796049988,
    "code": "DgXpfYjhSjd",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgX2TIymAw2": {
    "source": "indiatoday",
    "createdUtc": 1796056579,
    "code": "DgX2TIymAw2",
    "rising": true,
-   "status": "unjudged"
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bl-verma-resignation",
+   "scene": "politics",
+   "head": [
+    "B.L. Verma",
+    "Resigns"
+   ],
+   "sub": "The President accepted B.L. Verma's resignation.",
+   "caption": "President Droupadi Murmu has accepted B.L. Verma's resignation from the Union Council of Ministers. 🏛️",
+   "tags": [
+    "BL Verma",
+    "Union Cabinet",
+    "Indian politics",
+    "Tamil Nadu politics",
+    "Chennai news updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   },
   "DgX1bI9tdA9": {
    "source": "indiatoday",
    "createdUtc": 1796056166,
    "code": "DgX1bI9tdA9",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Cultural event features and photo galleries do not meet local news criteria."
   },
   "DgXyEAVS6fn": {
    "source": "indiatoday",
    "createdUtc": 1796054513,
    "code": "DgXyEAVS6fn",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Routine statement without major local impact"
   },
   "DgXw_SQS1Mg": {
    "source": "indiatoday",
    "createdUtc": 1796053938,
    "code": "DgXw_SQS1Mg",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Interview / show clip"
   },
   "DgXvn2OyNj7": {
    "source": "indiatoday",
    "createdUtc": 1796053126,
    "code": "DgXvn2OyNj7",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Actor's personal statement"
   },
   "DgXuqG3DYm7": {
    "source": "indiatoday",
    "createdUtc": 1796052573,
    "code": "DgXuqG3DYm7",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kamal-delimitation-comment"
   },
   "DgXtpGZjRSY": {
    "source": "indiatoday",
@@ -1398,7 +1472,8 @@
    "createdUtc": 1796056598,
    "code": "DgX2OxIlAYZ",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Crime and jail escape incidents from other states are skipped."
   },
   "DgX2BSSGfUR": {
    "source": "abpnadu",
@@ -1413,7 +1488,8 @@
    "createdUtc": 1796056453,
    "code": "DgX2Dt0J_u7",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Covered by a higher appeal report on the same ministerial resignation."
   },
   "DgX1EOEDXqD": {
    "source": "abpnadu",
@@ -1468,7 +1544,8 @@
    "createdUtc": 1796056377,
    "code": "DgX1xGMToW4",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Covered by a higher appeal report on the same ministerial resignation."
   },
   "DgX04yyk0VH": {
    "source": "jayaplusnews",
@@ -1539,7 +1616,8 @@
    "createdUtc": 1796050197,
    "code": "DgXp_0kgv9J",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   },
   "DgX1c8eBglX": {
    "source": "ndtv",
@@ -1578,28 +1656,32 @@
    "createdUtc": 1796051278,
    "code": "DgXsMFTk72A",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Event snippet"
   },
   "DgXrZ0YBp5Q": {
    "source": "ndtv",
    "createdUtc": 1796050851,
    "code": "DgXrZ0YBp5Q",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Event snippet"
   },
   "DgXqkxlzFB5": {
    "source": "ndtv",
    "createdUtc": 1796050692,
    "code": "DgXqkxlzFB5",
    "rising": true,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / non-local"
   },
   "DgXo3UWBbC6": {
    "source": "ndtv",
    "createdUtc": 1796049603,
    "code": "DgXo3UWBbC6",
    "rising": false,
-   "status": "unjudged"
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   },
   "DgXP1oZn6rc": {
    "source": "hindustantimes",
@@ -1910,6 +1992,46 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgX5YzcI9pR": {
+   "source": "indiatoday",
+   "createdUtc": 1796058198,
+   "code": "DgX5YzcI9pR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, and personal interviews do not meet local news priorities."
+  },
+  "DgX3lwBNdKd": {
+   "source": "indiatoday",
+   "createdUtc": 1796057293,
+   "code": "DgX3lwBNdKd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General viral wildlife videos from other states fall outside our core regional focus."
+  },
+  "DgX31hep8nE": {
+   "source": "abpnadu",
+   "createdUtc": 1796057386,
+   "code": "DgX31hep8nE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, promos, or movie trailers do not meet the news appeal criteria for the page."
+  },
+  "DgX3mf4iWku": {
+   "source": "abpnadu",
+   "createdUtc": 1796057335,
+   "code": "DgX3mf4iWku",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National parliamentary debates without local Tamil Nadu impact are skipped."
+  },
+  "DgX39C2BNb5": {
+   "source": "timesofindia",
+   "createdUtc": 1796057405,
+   "code": "DgX39C2BNb5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political statements without direct impact on daily life in Tamil Nadu or Chennai are skipped."
   }
  },
  "published": [
@@ -2008,8 +2130,8 @@
    "sourceUrl": "https://www.instagram.com/p/DgX0D7OzD3R/",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796057937/k9gl0q9nnzsoktzari1l.jpg",
    "permalink": "https://www.instagram.com/p/DgX45Y0DibE/",
-   "synced": false
+   "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 16
 }
