@@ -197,7 +197,7 @@ async function choose(file) {
     const follow = lines[(state.log?.length || 0) % lines.length];
     writeFileSync(storyFile, JSON.stringify({ scene: p.scene, head: p.head, sub: p.sub, follow }, null, 1));
     // captions name no source channel; the source is kept only in the log
-    const body = p.caption.split("\n").filter(line => !/^\s*source\s*:|follow\s+@/i.test(line)).join("\n").trim();
+    const body = p.caption.split("\n").filter(line => !/^\s*source\s*:|follow\s+@|^\s*\[.*\]\s*$/i.test(line)).join("\n").trim();
     const caption = `${body}\n\n[${p.tags.join(", ")}]\n\n${FOLLOW[(state.log?.length || 0) % FOLLOW.length]}`;
     try {
       execFileSync("node", [join(here, "render.mjs"), storyFile, image], { stdio: "pipe" });

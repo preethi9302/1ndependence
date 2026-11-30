@@ -1072,28 +1072,7 @@
    "createdUtc": 1796054408,
    "code": "DgXyGsBk6pb",
    "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "nellai-expired-halwa-seized",
-   "scene": "general",
-   "head": [
-    "350 kg Halwa Seized",
-    "Without Expiry Date"
-   ],
-   "sub": "Food safety officials fine 4 shops Rs 22,000 in Nellai",
-   "caption": "Food safety officials in Nellai seized 350 kg of halwa sold without an expiry date and fined 4 shops Rs 22,000. 🍬⚠️\n\n[Nellai, Halwa, Tamil Nadu news, Food Safety, Tamil Nadu]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Nellai",
-    "Halwa",
-    "Tamil Nadu news",
-    "Food Safety",
-    "Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgXyGsBk6pb.jpg"
+   "status": "unjudged"
   },
   "DgXx0pnRJEC": {
    "source": "news18tamilnadu",
@@ -1304,25 +1283,7 @@
    "createdUtc": 1796056598,
    "code": "DgX2OxIlAYZ",
    "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "ballari-jail-escape",
-   "scene": "general",
-   "head": [
-    "Prisoner Escapes",
-    "From Jail"
-   ],
-   "sub": "A video of a prisoner escaping from jail goes viral.",
-   "caption": "A prisoner was captured on video easily escaping from a jail in Karnataka. 🏃‍♂️",
-   "tags": [
-    "Karnataka jail escape",
-    "prisoner",
-    "jailer",
-    "Karnataka news",
-    "jail breakout"
-   ],
-   "urgent": false,
-   "flags": []
+   "status": "unjudged"
   },
   "DgX2BSSGfUR": {
    "source": "abpnadu",
@@ -1337,27 +1298,7 @@
    "createdUtc": 1796056453,
    "code": "DgX2Dt0J_u7",
    "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "banvarlal-varma-resignation",
-   "scene": "politics",
-   "head": [
-    "Union Minister",
-    "Banvar Lal Varma"
-   ],
-   "sub": "Union Minister of State Banvar Lal Varma resigns.",
-   "caption": "Union Minister of State Banvar Lal Varma has resigned as his Rajya Sabha term ended. 📝",
-   "tags": [
-    "Banvar Lal Varma",
-    "resignation",
-    "Union Minister",
-    "Rajya Sabha",
-    "Central Government"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
+   "status": "unjudged"
   },
   "DgX1EOEDXqD": {
    "source": "abpnadu",
@@ -1412,27 +1353,7 @@
    "createdUtc": 1796056377,
    "code": "DgX1xGMToW4",
    "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "banvarlal-varma-resignation",
-   "scene": "politics",
-   "head": [
-    "Minister PL Verma",
-    "Resigns"
-   ],
-   "sub": "Union Minister PL Verma resigns from his post.",
-   "caption": "Union Minister PL Verma has submitted his resignation from the central government. 📉",
-   "tags": [
-    "PL Verma",
-    "Union Minister",
-    "resignation",
-    "Central Government",
-    "Indian politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
+   "status": "unjudged"
   },
   "DgX04yyk0VH": {
    "source": "jayaplusnews",
@@ -1578,29 +1499,7 @@
    "createdUtc": 1796054644,
    "code": "DgXym_Rn9HX",
    "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "bl-verma-resignation",
-   "scene": "politics",
-   "head": [
-    "Union Minister",
-    "BL Verma Resigns"
-   ],
-   "sub": "President Murmu accepts the resignation.",
-   "caption": "Minister of State BL Verma resigned from the Union Council of Ministers. President Droupadi Murmu accepted his resignation today. 🏛️\n\n[BL Verma, Union Minister, President Droupadi Murmu, Modi Government, Delhi news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "BL Verma",
-    "Union Minister",
-    "President Droupadi Murmu",
-    "Modi Government",
-    "Delhi news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgXym_Rn9HX.jpg"
+   "status": "unjudged"
   },
   "DgXtFCBH-Il": {
    "source": "hindustantimes",
@@ -1623,25 +1522,7 @@
    "createdUtc": 1796052606,
    "code": "DgXuzrkzZqN",
    "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "varun-chakravarthy-gingee-cycling",
-   "scene": "cricket",
-   "head": [
-    "Varun Chakravarthy",
-    "Cycles In Gingee"
-   ],
-   "sub": "Cricketer shares a cycling video with his son in TN",
-   "caption": "Cricketer Varun Chakravarthy enjoyed a cycling ride with his son Athaman in Gingee, Tamil Nadu. 🚴‍♂️🌳",
-   "tags": [
-    "Varun Chakravarthy",
-    "Tamil Nadu news",
-    "Gingee",
-    "Cricket news",
-    "Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": []
+   "status": "unjudged"
   },
   "DgXtBd6n--X": {
    "source": "hindustantimes",
