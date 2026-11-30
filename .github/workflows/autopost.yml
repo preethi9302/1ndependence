@@ -27,7 +27,8 @@ jobs:
       - name: Install video tool and fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          # fonts-noto-core holds Tamil letters, needed for the source post screenshot
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-noto-core
           mkdir -p ~/.fonts
           for w in Regular Medium SemiBold Bold ExtraBold; do
             curl -fsSL --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-$w.ttf" -o ~/.fonts/Poppins-$w.ttf
