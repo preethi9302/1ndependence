@@ -1290,6 +1290,409 @@
    "code": "DgXs09KINT1",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgX3b1dJHFA": {
+   "source": "abpnadu",
+   "createdUtc": 1796057175,
+   "code": "DgX3b1dJHFA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgX2OxIlAYZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796056598,
+   "code": "DgX2OxIlAYZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ballari-jail-escape",
+   "scene": "general",
+   "head": [
+    "Prisoner Escapes",
+    "From Jail"
+   ],
+   "sub": "A video of a prisoner escaping from jail goes viral.",
+   "caption": "A prisoner was captured on video easily escaping from a jail in Karnataka. 🏃‍♂️",
+   "tags": [
+    "Karnataka jail escape",
+    "prisoner",
+    "jailer",
+    "Karnataka news",
+    "jail breakout"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgX2BSSGfUR": {
+   "source": "abpnadu",
+   "createdUtc": 1796056461,
+   "code": "DgX2BSSGfUR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgX2Dt0J_u7": {
+   "source": "abpnadu",
+   "createdUtc": 1796056453,
+   "code": "DgX2Dt0J_u7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "banvarlal-varma-resignation",
+   "scene": "politics",
+   "head": [
+    "Union Minister",
+    "Banvar Lal Varma"
+   ],
+   "sub": "Union Minister of State Banvar Lal Varma resigns.",
+   "caption": "Union Minister of State Banvar Lal Varma has resigned as his Rajya Sabha term ended. 📝",
+   "tags": [
+    "Banvar Lal Varma",
+    "resignation",
+    "Union Minister",
+    "Rajya Sabha",
+    "Central Government"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgX1EOEDXqD": {
+   "source": "abpnadu",
+   "createdUtc": 1796055970,
+   "code": "DgX1EOEDXqD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine parliamentary session update with insufficient distinct local news value for Chennai."
+  },
+  "DgX05_0j6K6": {
+   "source": "abpnadu",
+   "createdUtc": 1796055887,
+   "code": "DgX05_0j6K6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXzsC1JGMR": {
+   "source": "abpnadu",
+   "createdUtc": 1796055211,
+   "code": "DgXzsC1JGMR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXvkcuJIuq": {
+   "source": "abpnadu",
+   "createdUtc": 1796053052,
+   "code": "DgXvkcuJIuq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements and reactions, low appeal"
+  },
+  "DgX20Pck4I_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796056850,
+   "code": "DgX20Pck4I_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics and sensitive policy debates require careful handling; skipping due to insufficient detail on the BJP plan claim."
+  },
+  "DgX2DCyk-q8": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796056447,
+   "code": "DgX2DCyk-q8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague caption quoting Prakash Raj without specifying the context or statement made."
+  },
+  "DgX1xGMToW4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796056377,
+   "code": "DgX1xGMToW4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "banvarlal-varma-resignation",
+   "scene": "politics",
+   "head": [
+    "Minister PL Verma",
+    "Resigns"
+   ],
+   "sub": "Union Minister PL Verma resigns from his post.",
+   "caption": "Union Minister PL Verma has submitted his resignation from the central government. 📉",
+   "tags": [
+    "PL Verma",
+    "Union Minister",
+    "resignation",
+    "Central Government",
+    "Indian politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgX04yyk0VH": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796055839,
+   "code": "DgX04yyk0VH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXzQlSz_rc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796055018,
+   "code": "DgXzQlSz_rc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXzN66k1lI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796054963,
+   "code": "DgXzN66k1lI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXyrNtk2iX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796054679,
+   "code": "DgXyrNtk2iX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXyF5hzaFt": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796054502,
+   "code": "DgXyF5hzaFt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine wildlife movement in estate, appeal too low"
+  },
+  "DgXn43cB-Ps": {
+   "source": "timesofindia",
+   "createdUtc": 1796055001,
+   "code": "DgXn43cB-Ps",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXx67DCmKW": {
+   "source": "timesofindia",
+   "createdUtc": 1796054360,
+   "code": "DgXx67DCmKW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements and meetings, low appeal"
+  },
+  "DgXut6IEhlB": {
+   "source": "timesofindia",
+   "createdUtc": 1796052604,
+   "code": "DgXut6IEhlB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements and reactions, low appeal"
+  },
+  "DgXp_0kgv9J": {
+   "source": "timesofindia",
+   "createdUtc": 1796050197,
+   "code": "DgXp_0kgv9J",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgX1c8eBglX": {
+   "source": "ndtv",
+   "createdUtc": 1796056263,
+   "code": "DgX1c8eBglX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgX0NIZNw4h": {
+   "source": "ndtv",
+   "createdUtc": 1796055677,
+   "code": "DgX0NIZNw4h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXxCkxB5c0": {
+   "source": "ndtv",
+   "createdUtc": 1796054021,
+   "code": "DgXxCkxB5c0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview and political discussion"
+  },
+  "DgXt_SChM5m": {
+   "source": "ndtv",
+   "createdUtc": 1796052346,
+   "code": "DgXt_SChM5m",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event anecdote, photo gallery or show clip"
+  },
+  "DgXsMFTk72A": {
+   "source": "ndtv",
+   "createdUtc": 1796051278,
+   "code": "DgXsMFTk72A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXrZ0YBp5Q": {
+   "source": "ndtv",
+   "createdUtc": 1796050851,
+   "code": "DgXrZ0YBp5Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXqkxlzFB5": {
+   "source": "ndtv",
+   "createdUtc": 1796050692,
+   "code": "DgXqkxlzFB5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgXo3UWBbC6": {
+   "source": "ndtv",
+   "createdUtc": 1796049603,
+   "code": "DgXo3UWBbC6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXP1oZn6rc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796056201,
+   "code": "DgXP1oZn6rc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgXym_Rn9HX": {
+   "source": "hindustantimes",
+   "createdUtc": 1796054644,
+   "code": "DgXym_Rn9HX",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bl-verma-resignation",
+   "scene": "politics",
+   "head": [
+    "Union Minister",
+    "BL Verma Resigns"
+   ],
+   "sub": "President Murmu accepts the resignation.",
+   "caption": "Minister of State BL Verma resigned from the Union Council of Ministers. President Droupadi Murmu accepted his resignation today. 🏛️\n\n[BL Verma, Union Minister, President Droupadi Murmu, Modi Government, Delhi news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "BL Verma",
+    "Union Minister",
+    "President Droupadi Murmu",
+    "Modi Government",
+    "Delhi news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgXym_Rn9HX.jpg"
+  },
+  "DgXtFCBH-Il": {
+   "source": "hindustantimes",
+   "createdUtc": 1796054401,
+   "code": "DgXtFCBH-Il",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery and actor update"
+  },
+  "DgXxbAriODL": {
+   "source": "hindustantimes",
+   "createdUtc": 1796054093,
+   "code": "DgXxbAriODL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event recap and interviews"
+  },
+  "DgXuzrkzZqN": {
+   "source": "hindustantimes",
+   "createdUtc": 1796052606,
+   "code": "DgXuzrkzZqN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "varun-chakravarthy-gingee-cycling",
+   "scene": "cricket",
+   "head": [
+    "Varun Chakravarthy",
+    "Cycles In Gingee"
+   ],
+   "sub": "Cricketer shares a cycling video with his son in TN",
+   "caption": "Cricketer Varun Chakravarthy enjoyed a cycling ride with his son Athaman in Gingee, Tamil Nadu. 🚴‍♂️🌳",
+   "tags": [
+    "Varun Chakravarthy",
+    "Tamil Nadu news",
+    "Gingee",
+    "Cricket news",
+    "Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgXtBd6n--X": {
+   "source": "hindustantimes",
+   "createdUtc": 1796051701,
+   "code": "DgXtBd6n--X",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXYgVsH4vw": {
+   "source": "hindustantimes",
+   "createdUtc": 1796050803,
+   "code": "DgXYgVsH4vw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXquSUEWI5": {
+   "source": "hindustantimes",
+   "createdUtc": 1796050533,
+   "code": "DgXquSUEWI5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXz9rBpxO2": {
+   "source": "indianexpress",
+   "createdUtc": 1796055304,
+   "code": "DgXz9rBpxO2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgXunKkCg14": {
+   "source": "indianexpress",
+   "createdUtc": 1796052737,
+   "code": "DgXunKkCg14",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements and political exchanges"
+  },
+  "DgXdnmXEQoq": {
+   "source": "indianexpress",
+   "createdUtc": 1796050802,
+   "code": "DgXdnmXEQoq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgXoFqUpJ4-": {
+   "source": "indianexpress",
+   "createdUtc": 1796049074,
+   "code": "DgXoFqUpJ4-",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -1353,5 +1756,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 18
 }
