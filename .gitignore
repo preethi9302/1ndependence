@@ -1,0 +1,5 @@
+queue/
+proof/
+out/
+state.json.lock
+state.json.tmp

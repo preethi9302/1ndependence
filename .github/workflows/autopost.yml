@@ -1,0 +1,58 @@
+name: autopost
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Post to Instagram?"
+        type: choice
+        options: ["no", "yes"]
+        default: "no"
+permissions:
+  contents: write
+# one run at a time, so a story can never be posted by two runs
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install video tool and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          mkdir -p ~/.fonts
+          for w in Regular Medium SemiBold Bold ExtraBold; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-$w.ttf" -o ~/.fonts/Poppins-$w.ttf
+          done
+          fc-cache -f
+      - name: Pick and post one story
+        run: node run.mjs
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME }}
+          CLOUDINARY_UPLOAD_PRESET: ${{ secrets.CLOUDINARY_UPLOAD_PRESET }}
+          SHEET_WEBHOOK_URL: ${{ secrets.SHEET_WEBHOOK_URL }}
+          SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
+          # scheduled runs post only once the repository variable PUBLISH is "true"
+          PUBLISH: ${{ (github.event_name == 'schedule' && vars.PUBLISH == 'true') || inputs.publish == 'yes' }}
+          CHROME_PATH: /usr/bin/google-chrome
+          CHROME_FLAGS: --no-sandbox
+          GIT_PERSIST: "1"
+      - name: Keep the chosen card
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: card
+          path: out/
+          if-no-files-found: ignore
+          retention-days: 7

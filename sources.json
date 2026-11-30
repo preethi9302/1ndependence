@@ -1,0 +1,82 @@
+[
+ {
+  "handle": "polimernews",
+  "name": "Polimer News"
+ },
+ {
+  "handle": "sunnews",
+  "name": "Sun News"
+ },
+ {
+  "handle": "the_hindu",
+  "name": "The Hindu"
+ },
+ {
+  "handle": "puthiyathalaimurai",
+  "name": "Puthiya Thalaimurai"
+ },
+ {
+  "handle": "thanthitv",
+  "name": "Thanthi TV"
+ },
+ {
+  "handle": "newindianexpress",
+  "name": "The New Indian Express"
+ },
+ {
+  "handle": "newstamil24x7digital",
+  "name": "News Tamil 24x7"
+ },
+ {
+  "handle": "news18tamilnadu",
+  "name": "News18 Tamil Nadu"
+ },
+ {
+  "handle": "thenewsminute",
+  "name": "The News Minute"
+ },
+ {
+  "handle": "news7tamil",
+  "name": "News7 Tamil"
+ },
+ {
+  "handle": "sathiyamnews",
+  "name": "Sathiyam TV"
+ },
+ {
+  "handle": "indiatoday",
+  "name": "India Today"
+ },
+ {
+  "handle": "abpnadu",
+  "name": "ABP Nadu"
+ },
+ {
+  "handle": "jayaplusnews",
+  "name": "Jaya Plus"
+ },
+ {
+  "handle": "timesofindia",
+  "name": "The Times of India"
+ },
+ {
+  "handle": "ndtv",
+  "name": "NDTV"
+ },
+ {
+  "handle": "hindustantimes",
+  "name": "Hindustan Times"
+ },
+ {
+  "handle": "indianexpress",
+  "name": "The Indian Express"
+ },
+ {
+  "handle": "timesnow",
+  "name": "Times Now"
+ },
+ {
+  "handle": "cnnnews18",
+  "name": "CNN-News18"
+ }
+]

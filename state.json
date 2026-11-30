@@ -1,0 +1,727 @@
+{
+ "posts": {
+  "4041746375905302911": {
+   "source": "sunnews",
+   "createdUtc": 1796033736,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041743779917713197": {
+   "source": "sunnews",
+   "createdUtc": 1796033469,
+   "rising": false,
+   "status": "skipped",
+   "reason": "no caption"
+  },
+  "4041736497237274403": {
+   "source": "sunnews",
+   "createdUtc": 1796032558,
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery"
+  },
+  "4041735626688436103": {
+   "source": "sunnews",
+   "createdUtc": 1796032484,
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime"
+  },
+  "4041732723990080167": {
+   "source": "sunnews",
+   "createdUtc": 1796032108,
+   "rising": true,
+   "status": "unjudged"
+  },
+  "4041731003838940979": {
+   "source": "sunnews",
+   "createdUtc": 1796031903,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041721982830534960": {
+   "source": "sunnews",
+   "createdUtc": 1796030827,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041720013471612554": {
+   "source": "sunnews",
+   "createdUtc": 1796030593,
+   "rising": false,
+   "status": "skipped",
+   "reason": "minor sports item"
+  },
+  "4041705469799176069": {
+   "source": "sunnews",
+   "createdUtc": 1796028904,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041744892916810169": {
+   "source": "polimernews",
+   "createdUtc": 1796033591,
+   "rising": false,
+   "status": "skipped",
+   "reason": "unclear what was said"
+  },
+  "4041742995483922911": {
+   "source": "polimernews",
+   "createdUtc": 1796033377,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041743275584485753": {
+   "source": "polimernews",
+   "createdUtc": 1796033366,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041737302938303715": {
+   "source": "polimernews",
+   "createdUtc": 1796032692,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041731229946465138": {
+   "source": "polimernews",
+   "createdUtc": 1796031957,
+   "rising": false,
+   "status": "skipped",
+   "reason": "answer not stated in caption"
+  },
+  "4041730094893133048": {
+   "source": "polimernews",
+   "createdUtc": 1796031821,
+   "rising": true,
+   "status": "skipped",
+   "reason": "ceremonial wedding visit"
+  },
+  "4041728962211686122": {
+   "source": "polimernews",
+   "createdUtc": 1796031659,
+   "rising": false,
+   "status": "published",
+   "story": "modi-women-mps",
+   "scene": "politics",
+   "head": [
+    "PM Modi Meets",
+    "Women MPs"
+   ],
+   "caption": "Prime Minister Narendra Modi met women MPs, including Kanimozhi and Harsimrat Badal, at the Parliament canteen.\n\nSource: Polimer News",
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "4041726041425914414": {
+   "source": "polimernews",
+   "createdUtc": 1796031312,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041725234683832124": {
+   "source": "polimernews",
+   "createdUtc": 1796031250,
+   "rising": false,
+   "status": "skipped",
+   "reason": "low-score human interest"
+  },
+  "4041723311603808471": {
+   "source": "polimernews",
+   "createdUtc": 1796031024,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041720490723770826": {
+   "source": "polimernews",
+   "createdUtc": 1796030680,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041718306733756788": {
+   "source": "polimernews",
+   "createdUtc": 1796030420,
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime"
+  },
+  "4041750035074900601": {
+   "source": "sunnews",
+   "createdUtc": 1796034171,
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: religion-linked restriction on women",
+   "story": "taliban-womens-names"
+  },
+  "4041749806292386253": {
+   "source": "sunnews",
+   "createdUtc": 1796034144,
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041748921160036157": {
+   "source": "sunnews",
+   "createdUtc": 1796034039,
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery"
+  },
+  "4041763170603222487": {
+   "source": "thanthitv",
+   "createdUtc": 1796035737,
+   "code": "DgXOjCCD8XX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "minor local food safety raid"
+  },
+  "4041762916361250931": {
+   "source": "thanthitv",
+   "createdUtc": 1796035707,
+   "code": "DgXOfVQDyhz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague"
+  },
+  "4041761476120466062": {
+   "source": "thanthitv",
+   "createdUtc": 1796035619,
+   "code": "DgXOKX7BNKO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "unclear what was said"
+  },
+  "4041762148224801562": {
+   "source": "thanthitv",
+   "createdUtc": 1796035615,
+   "code": "DgXOUJ3jxsa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "one-line caption, unclear who must refund"
+  },
+  "4041758747625759893": {
+   "source": "thanthitv",
+   "createdUtc": 1796035210,
+   "code": "DgXNiq0D6SV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "4041756788291485499": {
+   "source": "thanthitv",
+   "createdUtc": 1796034977,
+   "code": "DgXNGKCoz87",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show promo"
+  },
+  "4041752335650590647": {
+   "source": "thanthitv",
+   "createdUtc": 1796034446,
+   "code": "DgXMFXMjw-3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "personal temple visit"
+  },
+  "4041751077309069609": {
+   "source": "thanthitv",
+   "createdUtc": 1796034296,
+   "code": "DgXLzDRjzkp",
+   "rising": false,
+   "status": "published",
+   "story": "chennai-rain-forecast-dec1",
+   "scene": "weather",
+   "head": [
+    "Moderate Rain Likely",
+    "in Chennai Tomorrow"
+   ],
+   "caption": "Will it rain in Chennai tomorrow? ☔\n\nModerate rain is likely tomorrow, according to the Met Centre. The forecast covers 12 districts: Chennai, Tiruvallur, Chengalpattu, Nagapattinam, Villupuram, Cuddalore, Thanjavur, Tiruvarur, Mayiladuthurai, Pudukkottai, Ramanathapuram and Thoothukudi. 🌧️\n\nSource: Thanthi TV\n\n[Chennai weather tomorrow, Chennai rain news, Tamil Nadu rain update, Chengalpattu weather, Thoothukudi rain]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "tags": [
+    "Chennai weather tomorrow",
+    "Chennai rain news",
+    "Tamil Nadu rain update",
+    "Chengalpattu weather",
+    "Thoothukudi rain"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796036125/k19mix3t0kgjvwkyyzue.jpg"
+  },
+  "4041725502045788693": {
+   "source": "newindianexpress",
+   "createdUtc": 1796031247,
+   "code": "DgXF-4dE5oV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: death",
+   "story": "kishanganga-loc-drowning"
+  },
+  "4041710397517406881": {
+   "source": "newindianexpress",
+   "createdUtc": 1796029487,
+   "code": "DgXCjFRByKh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "minor foreign aviation item"
+  },
+  "4041708989472829753": {
+   "source": "newindianexpress",
+   "createdUtc": 1796029321,
+   "code": "DgXCOl7B_E5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive: crime",
+   "story": "ballari-jail-escape"
+  },
+  "4041757763576430319": {
+   "source": "abpnadu",
+   "createdUtc": 1796035094,
+   "code": "DgXNUWWJn7v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption is only a teaser and hashtags; too vague"
+  },
+  "4041752345617841670": {
+   "source": "abpnadu",
+   "createdUtc": 1796034449,
+   "code": "DgXMFgepz4G",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041751668864484734": {
+   "source": "abpnadu",
+   "createdUtc": 1796034401,
+   "code": "DgXL7qNAoV-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "viral clip"
+  },
+  "4041750675922732262": {
+   "source": "abpnadu",
+   "createdUtc": 1796034283,
+   "code": "DgXLtNdEcTm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "claim with no speaker; too vague"
+  },
+  "4041749614955760264": {
+   "source": "abpnadu",
+   "createdUtc": 1796034159,
+   "code": "DgXLdxWgoqI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague"
+  },
+  "4041740573338963945": {
+   "source": "abpnadu",
+   "createdUtc": 1796033045,
+   "code": "DgXJaMsJw_p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague"
+  },
+  "4041734064978634935": {
+   "source": "abpnadu",
+   "createdUtc": 1796032269,
+   "code": "DgXH7fTpai3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "quote with no clear speaker; too vague"
+  },
+  "4041728594423339342": {
+   "source": "abpnadu",
+   "createdUtc": 1796031616,
+   "code": "DgXGr4dJFlO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "story already posted"
+  },
+  "4041755992400036727": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796035002,
+   "code": "DgXM6kzz4N3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: crime",
+   "story": "krishnagiri-woman-kidnap"
+  },
+  "4041754001070116134": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796034704,
+   "code": "DgXMdmPTE0m",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "4041753699566886442": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796034607,
+   "code": "DgXMZNcTh4q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "awareness message, no news"
+  },
+  "4041751292652905839": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796034321,
+   "code": "DgXL2L1DWVv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "caption too vague"
+  },
+  "4041746418859218140": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796033803,
+   "code": "DgXKvQwT5Tc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: child death",
+   "story": "jolarpettai-child-drowning"
+  },
+  "4041744699009853298": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796033596,
+   "code": "DgXKWPBTOdy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "unconfirmed question only; too vague"
+  },
+  "4041743850464852812": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796033434,
+   "code": "DgXKJ4wE7tM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "headline-only caption; too vague"
+  },
+  "4041741359177927949": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796033187,
+   "code": "DgXJlojzg0N",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041753824284465990": {
+   "source": "timesofindia",
+   "createdUtc": 1796034641,
+   "code": "DgXMbBmDVtG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery"
+  },
+  "4041738527430810486": {
+   "source": "timesofindia",
+   "createdUtc": 1796032807,
+   "code": "DgXI8bShht2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "4041720852814257913": {
+   "source": "timesofindia",
+   "createdUtc": 1796030765,
+   "code": "DgXE7OhSF75",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041764936766153999": {
+   "source": "ndtv",
+   "createdUtc": 1796035948,
+   "code": "DgXO8u5k2UP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "4041761762927903192": {
+   "source": "ndtv",
+   "createdUtc": 1796035570,
+   "code": "DgXOOjCEwHY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "story already posted"
+  },
+  "4041738858537521199": {
+   "source": "ndtv",
+   "createdUtc": 1796032914,
+   "code": "DgXJBPqBZAv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "4041724510326767421": {
+   "source": "ndtv",
+   "createdUtc": 1796031208,
+   "code": "DgXFwc2BD89",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "4041711482030235062": {
+   "source": "ndtv",
+   "createdUtc": 1796029651,
+   "code": "DgXCy3TB522",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041705149850333843": {
+   "source": "ndtv",
+   "createdUtc": 1796028861,
+   "code": "DgXBWt_sjKT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: election allegation",
+   "story": "lok-sabha-vote-chori-ruckus"
+  },
+  "4041897203522858903": {
+   "source": "hindustantimes",
+   "createdUtc": 1796051701,
+   "code": "DgXtBd6n--X",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Delhi local air quality"
+  },
+  "4041806966016674800": {
+   "source": "hindustantimes",
+   "createdUtc": 1796050803,
+   "code": "DgXYgVsH4vw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery"
+  },
+  "4041887089301742137": {
+   "source": "hindustantimes",
+   "createdUtc": 1796050533,
+   "code": "DgXquSUEWI5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "paid partnership advert"
+  },
+  "4041874425410011472": {
+   "source": "hindustantimes",
+   "createdUtc": 1796049900,
+   "code": "DgXn2AJTMFQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague"
+  },
+  "4041869721000181668": {
+   "source": "hindustantimes",
+   "createdUtc": 1796048439,
+   "code": "DgXmxi0n3-k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "foreign item, low priority"
+  },
+  "4041867371283987830": {
+   "source": "hindustantimes",
+   "createdUtc": 1796048102,
+   "code": "DgXmPWen712",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041851830959846694": {
+   "source": "hindustantimes",
+   "createdUtc": 1796046300,
+   "code": "DgXitNbH7Um",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041829455185906218": {
+   "source": "indianexpress",
+   "createdUtc": 1796050802,
+   "code": "DgXdnmXEQoq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "news round-up promo"
+  },
+  "4041875501489626686": {
+   "source": "indianexpress",
+   "createdUtc": 1796049074,
+   "code": "DgXoFqUpJ4-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "speaker not identified"
+  },
+  "4041850603218529720": {
+   "source": "indianexpress",
+   "createdUtc": 1796046439,
+   "code": "DgXibWACe24",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "4041896396721781079": {
+   "source": "timesnow",
+   "createdUtc": 1796051619,
+   "code": "DgXs1uhiHlX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive: elections",
+   "story": "delhi-sir-deadline"
+  },
+  "4041893126607503987": {
+   "source": "timesnow",
+   "createdUtc": 1796051229,
+   "code": "DgXsGI_iIJz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Delhi local hygiene complaint"
+  },
+  "4041889308062832314": {
+   "source": "timesnow",
+   "createdUtc": 1796050774,
+   "code": "DgXrOksiNa6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi local air quality"
+  },
+  "4041884256715688679": {
+   "source": "timesnow",
+   "createdUtc": 1796050369,
+   "code": "DgXqFEQyErn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041878041987844787": {
+   "source": "timesnow",
+   "createdUtc": 1796049431,
+   "code": "DgXoqoWIwqz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: elections",
+   "story": "manipur-poll-review"
+  },
+  "4041859987331522108": {
+   "source": "timesnow",
+   "createdUtc": 1796047299,
+   "code": "DgXkj5owp48",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041871089502759063": {
+   "source": "cnnnews18",
+   "createdUtc": 1796048679,
+   "code": "DgXnFdVu6iX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "event promo"
+  },
+  "4041863596517938804": {
+   "source": "cnnnews18",
+   "createdUtc": 1796047709,
+   "code": "DgXlYa9CNZ0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041844990400853775": {
+   "source": "cnnnews18",
+   "createdUtc": 1796045491,
+   "code": "DgXhJqqCPcP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "4041844374660605743": {
+   "source": "cnnnews18",
+   "createdUtc": 1796045418,
+   "code": "DgXhAtNDmcv",
+   "rising": true,
+   "status": "published",
+   "story": "gdp-q2-79",
+   "scene": "business",
+   "head": [
+    "Priyanka Gandhi Raises",
+    "Doubts on 7.9% GDP"
+   ],
+   "caption": "7.9% growth, but how was it calculated? 🤔📈\n\nCongress MP Priyanka Gandhi Vadra questioned the government's figure for India's GDP growth in the second quarter of FY 2026-27. Speaking in Delhi, she said, \"Ask them how they calculated it.\" 🏛️\n\n[India GDP growth news, Chennai business news, Tamil Nadu economy update, Priyanka Gandhi GDP, Chennai news today]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "India GDP growth news",
+    "Chennai business news",
+    "Tamil Nadu economy update",
+    "Priyanka Gandhi GDP",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ],
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796052211/hg4xsmejjsudjafeau6s.jpg",
+   "publishingAt": 1796052201
+  },
+  "4041843075717794562": {
+   "source": "cnnnews18",
+   "createdUtc": 1796045263,
+   "code": "DgXgtzeCAsC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "foreign company item"
+  },
+  "4041841666087772208": {
+   "source": "cnnnews18",
+   "createdUtc": 1796045095,
+   "code": "DgXgZSpiOAw",
+   "rising": false,
+   "status": "unjudged"
+  }
+ },
+ "published": [
+  {
+   "id": "4041728962211686122",
+   "mediaId": "18111929654252545",
+   "story": "modi-women-mps",
+   "scene": "politics",
+   "at": 1796034448,
+   "source": "polimernews"
+  },
+  {
+   "id": "4041751077309069609",
+   "mediaId": "18001443477043935",
+   "story": "chennai-rain-forecast-dec1",
+   "source": "thanthitv",
+   "scene": "weather",
+   "at": 1796036169
+  },
+  {
+   "id": "4041844374660605743",
+   "mediaId": "18029957546930367",
+   "story": "gdp-q2-79",
+   "source": "cnnnews18",
+   "scene": "business",
+   "at": 1796052255
+  }
+ ],
+ "log": [
+  {
+   "number": 1,
+   "at": 1796034448,
+   "headline": "PM Modi Meets Women MPs",
+   "caption": "Prime Minister Narendra Modi met women MPs, including Kanimozhi and Harsimrat Badal, at the Parliament canteen.\n\nSource: Polimer News",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/DgXGxO_CSbq/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796035581/ggvzbn9vuwjwl3rwotkg.jpg",
+   "permalink": "https://www.instagram.com/p/DgXMDNWIYAO/",
+   "synced": true
+  },
+  {
+   "number": 2,
+   "at": 1796036169,
+   "headline": "Moderate Rain Likely in Chennai Tomorrow",
+   "caption": "Will it rain in Chennai tomorrow? ☔\n\nModerate rain is likely tomorrow, according to the Met Centre. The forecast covers 12 districts: Chennai, Tiruvallur, Chengalpattu, Nagapattinam, Villupuram, Cuddalore, Thanjavur, Tiruvarur, Mayiladuthurai, Pudukkottai, Ramanathapuram and Thoothukudi. 🌧️\n\nSource: Thanthi TV\n\n[Chennai weather tomorrow, Chennai rain news, Tamil Nadu rain update, Chengalpattu weather, Thoothukudi rain]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/DgXLzDRjzkp/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796036125/k19mix3t0kgjvwkyyzue.jpg",
+   "permalink": "https://www.instagram.com/p/DgXPX4JIc32/",
+   "synced": true
+  },
+  {
+   "number": 3,
+   "at": 1796052255,
+   "headline": "Priyanka Gandhi Raises Doubts on 7.9% GDP",
+   "caption": "7.9% growth, but how was it calculated? 🤔📈\n\nCongress MP Priyanka Gandhi Vadra questioned the government's figure for India's GDP growth in the second quarter of FY 2026-27. Speaking in Delhi, she said, \"Ask them how they calculated it.\" 🏛️\n\n[India GDP growth news, Chennai business news, Tamil Nadu economy update, Priyanka Gandhi GDP, Chennai news today]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "CNN-News18",
+   "sourceUrl": "https://www.instagram.com/p/DgXhAtNDmcv/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796052211/hg4xsmejjsudjafeau6s.jpg",
+   "permalink": "https://www.instagram.com/p/DgXuAdOFKVa/",
+   "synced": true
+  }
+ ],
+ "cursor": 0
+}

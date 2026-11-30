@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>around.chennai news card</title>
+<style>
+  :root{--violet:#3B146B;--title-pink:#F4368F}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px;overflow:hidden;color:#fff;font-family:Poppins,"Tamil Sangam MN",sans-serif}
+  body{background:linear-gradient(180deg,#230A42 0%,var(--violet) 55%,#4A1478 100%)}
+  .handle{position:absolute;top:54px;line-height:44px;font-size:30px}
+  .handle{right:56px;font-weight:700}
+  /* the title sits in the exact middle of the card */
+  .news{position:absolute;left:40px;right:40px;top:675px;transform:translateY(-50%);text-align:center}
+  h1{font-size:84px;font-weight:800;line-height:1.28}
+  .sub{display:table;margin:34px auto 0;white-space:nowrap;font-size:44px;font-weight:600;line-height:1.45;color:#FFE3F1;text-shadow:0 2px 14px rgba(15,3,32,.75)}
+  .sub:empty{display:none}
+  h1 span{display:table;margin:0 auto;padding:0 26px;white-space:nowrap}
+  h1 span.hi{background:var(--title-pink)}
+  /* the illustration is only a soft texture: faint, slightly blurred, fading in from the top */
+  .art{position:absolute;inset:0;opacity:.3;filter:blur(1.5px);-webkit-mask-image:linear-gradient(180deg,transparent 40%,#000 66%);mask-image:linear-gradient(180deg,transparent 40%,#000 66%)}
+  .follow{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff;font-size:30px;font-weight:500;line-height:1.4;text-shadow:0 2px 12px rgba(15,3,32,.85)}
+  .follow:empty{display:none}
+</style></head><body>
+<div class="art">
+<svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A0D4F"/><stop offset=".34" stop-color="#3B146B"/><stop offset=".48" stop-color="#7B208F"/>
+      <stop offset=".57" stop-color="#C9349B"/><stop offset=".65" stop-color="#F36A78"/><stop offset=".72" stop-color="#FF9B55"/><stop offset=".78" stop-color="#FFB458"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F87572"/><stop offset=".3" stop-color="#C9349B"/><stop offset=".65" stop-color="#5A1A7C"/><stop offset="1" stop-color="#230A42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#sky)"/>
+  <g id="scene"></g>
+</svg>
+</div>
+<div class="handle">@around.chennai</div>
+<div class="news"><h1 id="head"></h1><p class="sub" id="sub"></p></div>
+<div class="follow" id="follow"></div>
+<script src="scenes.js"></script>
+<script>
+  // Story data arrives as JSON in the URL fragment; render.mjs builds that URL.
+  const s = JSON.parse(decodeURIComponent(location.hash.slice(1)));
+  const $ = id => document.getElementById(id);
+  document.documentElement.lang = s.lang || "en";
+  $("scene").innerHTML = (window.SCENES[s.scene] || window.SCENES.general)();
+  s.head.forEach((text, i) => {
+    const el = document.createElement("span"); el.textContent = text;
+    if (i < s.highlight) el.className = "hi";
+    $("head").append(el);
+  });
+  $("follow").textContent = s.follow || "";
+  $("sub").textContent = s.sub || "";
+  document.fonts.ready.then(() => {
+    const p = $("sub");
+    let line = parseFloat(getComputedStyle(p).fontSize);
+    while (p.offsetWidth > 980 && line > 34) p.style.fontSize = (--line) + "px";
+    if (p.offsetWidth > 980) document.body.dataset.overflow = "1";
+    const f = $("follow");
+    let small = parseFloat(getComputedStyle(f).fontSize);
+    while (f.offsetWidth > 980 && small > 24) f.style.fontSize = (--small) + "px";
+    if (f.offsetWidth > 980) document.body.dataset.overflow = "1";
+    // Each headline line must stay on one line; shrink to a readable minimum, else flag it.
+    const h = $("head"), tooWide = () => [...h.children].some(c => c.offsetWidth > 980);
+    let size = parseFloat(getComputedStyle(h).fontSize);
+    while (tooWide() && size > 56) h.style.fontSize = (--size) + "px";
+    if (tooWide()) document.body.dataset.overflow = "1";
+  });
+</script>
+</body></html>
