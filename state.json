@@ -6228,7 +6228,7 @@
    "createdUtc": 1796121677,
    "code": "DgZydrBj838",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "trisha-politics-denial",
    "scene": "cinema",
@@ -7314,6 +7314,14 @@
    "source": "polimernews",
    "scene": "general",
    "at": 1796122022
+  },
+  {
+   "id": "DgZydrBj838",
+   "mediaId": "17920133904511917",
+   "story": "trisha-politics-denial",
+   "source": "thanthitv",
+   "scene": "cinema",
+   "at": 1796123692
   }
  ],
  "log": [
@@ -7459,6 +7467,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796122007/c3z8dyg7bvdvbdbf40ku.jpg",
    "permalink": "https://www.instagram.com/p/DgZzGgKiUB4/",
    "synced": true
+  },
+  {
+   "number": 14,
+   "at": 1796123692,
+   "headline": "Trisha Clarifies No Entry to Politics",
+   "caption": "Actor Trisha's camp has clarified that she has no plans to enter politics, dismissing ongoing rumors. 🎬\n\n[Trisha, Trisha Krishnan, Tamil Nadu cinema, Chennai news, Kollywood]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/DgZydrBj838/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796123683/cbg7pyxqsnt32lzmbiro.jpg",
+   "permalink": "https://www.instagram.com/p/DgZ2S47DxaF/",
+   "synced": false
   }
  ],
  "cursor": 16
