@@ -9546,7 +9546,7 @@
    "createdUtc": 1796130403,
    "code": "DgaDGutBXYD",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "lok-sabha-expansion-cost",
    "scene": "politics",
@@ -10663,6 +10663,14 @@
    "source": "news7tamil",
    "scene": "cinema",
    "at": 1796130900
+  },
+  {
+   "id": "DgaDGutBXYD",
+   "mediaId": "18104646407550108",
+   "story": "lok-sabha-expansion-cost",
+   "source": "timesnow",
+   "scene": "politics",
+   "at": 1796132699
   }
  ],
  "log": [
@@ -10852,6 +10860,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796130885/dxd444udxhfw7rxzfbow.jpg",
    "permalink": "https://www.instagram.com/p/DgaECP7kTV1/",
    "synced": true
+  },
+  {
+   "number": 18,
+   "at": 1796132699,
+   "headline": "Constitution Bill Secures 316 Votes",
+   "caption": "The Constitution Amendment Bill secured 316 votes in favour and 148 against in the Lok Sabha. 🗳️📈\n\n[Tamil Nadu politics, Chennai news today, Lok Sabha, Constitution Amendment, Parliament]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Times Now",
+   "sourceUrl": "https://www.instagram.com/p/DgaDGutBXYD/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796132686/pmfy62qebgf1p0iolulu.jpg",
+   "permalink": "https://www.instagram.com/p/DgaHeA0nFCe/",
+   "synced": false
   }
  ],
  "cursor": 6
