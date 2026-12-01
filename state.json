@@ -9546,7 +9546,7 @@
    "createdUtc": 1796130403,
    "code": "DgaDGutBXYD",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "lok-sabha-expansion-cost",
    "scene": "politics",
@@ -9555,7 +9555,7 @@
     "Secures 316 Votes"
    ],
    "sub": "NDA-backed legislation gets support in Lok Sabha.",
-   "caption": "The Constitution Amendment Bill secured 316 votes in favour and 148 against in the Lok Sabha. 🗳️📈",
+   "caption": "The Constitution Amendment Bill secured 316 votes in favour and 148 against in the Lok Sabha. 🗳️📈\n\n[Tamil Nadu politics, Chennai news today, Lok Sabha, Constitution Amendment, Parliament]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Tamil Nadu politics",
     "Chennai news today",
@@ -9567,7 +9567,10 @@
    "flags": [
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaDGutBXYD.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796132686/pmfy62qebgf1p0iolulu.jpg",
+   "publishingAt": 1796132673
   },
   "DgaBha9iJwo": {
    "source": "timesnow",
@@ -9850,6 +9853,678 @@
    "flags": [
     "politics"
    ]
+  },
+  "DgaHRy4lXR8": {
+   "source": "polimernews",
+   "createdUtc": 1796132613,
+   "code": "DgaHRy4lXR8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaGKYDE0nV": {
+   "source": "polimernews",
+   "createdUtc": 1796132041,
+   "code": "DgaGKYDE0nV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Passes",
+    "Delimitation Bill"
+   ],
+   "sub": "BJP celebrates as the bill passes in Parliament.",
+   "caption": "Lok Sabha passes the delimitation bill, sparking celebrations by BJP workers in North India! 🎉🗳️",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Amit Shah",
+    "Tamil Nadu politics",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaGA-TDj0U": {
+   "source": "polimernews",
+   "createdUtc": 1796132002,
+   "code": "DgaGA-TDj0U",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Lok Sabha"
+   ],
+   "sub": "The bill passed with more than a two-thirds majority.",
+   "caption": "The delimitation bill passed in the Lok Sabha with more than a two-thirds majority support. 📈",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaF2EWk0dR": {
+   "source": "polimernews",
+   "createdUtc": 1796131838,
+   "code": "DgaF2EWk0dR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Parliament"
+   ],
+   "sub": "Constitution amendment bill approved in Lok Sabha",
+   "caption": "The Constitution amendment bill regarding constituency delimitation was successfully passed in the Lok Sabha. 📝🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaFf0Tkhp7": {
+   "source": "polimernews",
+   "createdUtc": 1796131689,
+   "code": "DgaFf0Tkhp7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed by Lok Sabha"
+   ],
+   "sub": "363 votes in favor and 166 against",
+   "caption": "The Lok Sabha passed the delimitation bill with 363 members voting in favour and 166 opposing the legislation. 🗳️📉",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgaEwTymaiA": {
+   "source": "polimernews",
+   "createdUtc": 1796131306,
+   "code": "DgaEwTymaiA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaEyONiajg": {
+   "source": "polimernews",
+   "createdUtc": 1796131283,
+   "code": "DgaEyONiajg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "lok-sabha-expansion-cost",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Passes",
+    "Delimitation Bill"
+   ],
+   "sub": "MP count to be raised to 816 in Lok Sabha.",
+   "caption": "The Lok Sabha has passed the delimitation bill with a two-thirds majority, raising the MP count to 816. 🏛️📈",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Parliament news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgaDXBgHdxw": {
+   "source": "polimernews",
+   "createdUtc": 1796130536,
+   "code": "DgaDXBgHdxw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaHRvdDQFt": {
+   "source": "sunnews",
+   "createdUtc": 1796132590,
+   "code": "DgaHRvdDQFt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Lok Sabha"
+   ],
+   "sub": "AIADMK welcomed the passage of the delimitation bill.",
+   "caption": "The delimitation bill passed in the Lok Sabha, drawing a welcome from AIADMK. 🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "AIADMK",
+    "Parliament",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgaGEZbjw2a": {
+   "source": "sunnews",
+   "createdUtc": 1796131955,
+   "code": "DgaGEZbjw2a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational claim without enough local relevance for Chennai daily life."
+  },
+  "DgaF3_PBnWd": {
+   "source": "sunnews",
+   "createdUtc": 1796131909,
+   "code": "DgaF3_PBnWd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Aloor Shanavas",
+    "Slams BJP"
+   ],
+   "sub": "VCK leader comments on the delimitation bill",
+   "caption": "VCK leader Aloor Shanavas criticised the BJP over the ongoing delimitation bill discussions in parliament. 🏛️🗣️",
+   "tags": [
+    "Aloor Shanavas",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "VCK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaFgihibJI": {
+   "source": "sunnews",
+   "createdUtc": 1796131662,
+   "code": "DgaFgihibJI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Lok Sabha"
+   ],
+   "sub": "Passed with 363 votes exceeding the majority",
+   "caption": "The delimitation bill cleared the Lok Sabha after securing 8 more votes than the required two-thirds majority. 🏛️📈",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaEStnjfFT": {
+   "source": "sunnews",
+   "createdUtc": 1796131025,
+   "code": "DgaEStnjfFT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaDp0NDxO3": {
+   "source": "sunnews",
+   "createdUtc": 1796130689,
+   "code": "DgaDp0NDxO3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaCiZ_DxcH": {
+   "source": "sunnews",
+   "createdUtc": 1796130104,
+   "code": "DgaCiZ_DxcH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaBYh4j1SK": {
+   "source": "sunnews",
+   "createdUtc": 1796129499,
+   "code": "DgaBYh4j1SK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaDpcXiWoV": {
+   "source": "the_hindu",
+   "createdUtc": 1796130829,
+   "code": "DgaDpcXiWoV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaBoIqEvMx": {
+   "source": "the_hindu",
+   "createdUtc": 1796129627,
+   "code": "DgaBoIqEvMx",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaARMfiHnn": {
+   "source": "the_hindu",
+   "createdUtc": 1796128992,
+   "code": "DgaARMfiHnn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ_gpxCOyb": {
+   "source": "the_hindu",
+   "createdUtc": 1796128602,
+   "code": "DgZ_gpxCOyb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ9HYdixEq": {
+   "source": "the_hindu",
+   "createdUtc": 1796127418,
+   "code": "DgZ9HYdixEq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaG4CwEreN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796132378,
+   "code": "DgaG4CwEreN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "BJP Celebrates",
+    "Delimitation Bill"
+   ],
+   "sub": "BJP members distributed sweets and burst firecrackers.",
+   "caption": "BJP members celebrated the bill's passage by distributing sweets and bursting crackers. 🎉",
+   "tags": [
+    "BJP",
+    "Delimitation Bill",
+    "Delhi",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaGwEcEjpx": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796132313,
+   "code": "DgaGwEcEjpx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "132nd Amendment",
+    "Bill Passes"
+   ],
+   "sub": "The 132nd Constitutional Amendment Bill was passed.",
+   "caption": "The 132nd Constitutional Amendment Bill was successfully passed in Parliament. 📜",
+   "tags": [
+    "Delimitation Bill",
+    "PM Modi",
+    "Parliament",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaGZ9PJzrR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796132205,
+   "code": "DgaGZ9PJzrR",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed with 363"
+   ],
+   "sub": "The bill passed in the Lok Sabha with 363 votes.",
+   "caption": "The delimitation bill was passed in the Lok Sabha with 363 votes. 📊",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Congress",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaFqzOEuTl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796131746,
+   "code": "DgaFqzOEuTl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational statement without enough context for general readers."
+  },
+  "DgaFaTmh7lD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796131612,
+   "code": "DgaFaTmh7lD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaFH1HkmYP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796131459,
+   "code": "DgaFH1HkmYP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaE7xHEuvS": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796131360,
+   "code": "DgaE7xHEuvS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaExtnB_OF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796131279,
+   "code": "DgaExtnB_OF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaHBOrj1NH": {
+   "source": "thanthitv",
+   "createdUtc": 1796132562,
+   "code": "DgaHBOrj1NH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Parliament"
+   ],
+   "sub": "The Lok Sabha passed the crucial delimitation bill.",
+   "caption": "The awaited delimitation bill has been successfully passed in Parliament. 📋",
+   "tags": [
+    "Delimitation Bill",
+    "Parliament",
+    "Lok Sabha",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgaG5VND4Zl": {
+   "source": "thanthitv",
+   "createdUtc": 1796132389,
+   "code": "DgaG5VND4Zl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Passes",
+    "Delimitation Bill"
+   ],
+   "sub": "The delimitation bill secured victory in the Lok Sabha.",
+   "caption": "The delimitation bill has achieved victory in the Lok Sabha. 🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaGfZyj6jf": {
+   "source": "thanthitv",
+   "createdUtc": 1796132177,
+   "code": "DgaGfZyj6jf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Passed",
+    "BJP Celebrates"
+   ],
+   "sub": "BJP members celebrated the passage of the bill.",
+   "caption": "Following the delimitation bill's passage, BJP members celebrated the outcome. 🎆",
+   "tags": [
+    "BJP",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaF-O1jxWE": {
+   "source": "thanthitv",
+   "createdUtc": 1796131905,
+   "code": "DgaF-O1jxWE",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Wins in Lok Sabha"
+   ],
+   "sub": "Secures 363 votes against required majority",
+   "caption": "The delimitation bill cleared the Lok Sabha after securing 363 supporting votes, surpassing the required two-thirds majority. 📊✅",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaF7K_D1Ik": {
+   "source": "thanthitv",
+   "createdUtc": 1796131880,
+   "code": "DgaF7K_D1Ik",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Lok Sabha"
+   ],
+   "sub": "Major legislative development in parliament",
+   "caption": "The controversial delimitation bill successfully passed following a crucial voting session in the Lok Sabha. 🏛️📋",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaFxcwjUcA": {
+   "source": "thanthitv",
+   "createdUtc": 1796131838,
+   "code": "DgaFxcwjUcA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Parliament Session",
+    "Delimitation Vote"
+   ],
+   "sub": "High tension as parliament debates delimitation",
+   "caption": "Intense moments inside parliament as parties await the final outcome of the crucial delimitation bill voting. ⏱️🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "Parliament",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaFCFkGa2Y": {
+   "source": "thanthitv",
+   "createdUtc": 1796131486,
+   "code": "DgaFCFkGa2Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaEnkUjwPG": {
+   "source": "thanthitv",
+   "createdUtc": 1796131195,
+   "code": "DgaEnkUjwPG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgaGC7lE3VE": {
+   "source": "newindianexpress",
+   "createdUtc": 1796131943,
+   "code": "DgaGC7lE3VE",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Passes",
+    "Delimitation Bill"
+   ],
+   "sub": "Constitution 132nd Amendment Bill passes in Lok Sabha",
+   "caption": "The Lok Sabha passed the Constitution 132nd Amendment Bill with 363-166 votes during the parliament session. 🗳️🇮🇳",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament Session"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaB6KPn2kV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796129832,
+   "code": "DgaB6KPn2kV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ_HYjk0XV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796128310,
+   "code": "DgZ_HYjk0XV",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -10179,5 +10854,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 6
 }
