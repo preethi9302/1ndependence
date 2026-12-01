@@ -6654,7 +6654,7 @@
    "createdUtc": 1796123313,
    "code": "DgZ1lb_IJWZ",
    "rising": true,
-   "status": "publishing",
+   "status": "failed",
    "appeal": 3,
    "story": "ration-wheat-flour-tn",
    "scene": "general",
@@ -6679,7 +6679,8 @@
    ],
    "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZ1lb_IJWZ.jpg",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796125480/wcbzyejypfzstlslsaxm.jpg",
-   "publishingAt": 1796125466
+   "publishingAt": 1796125466,
+   "reason": "Instagram 17841437221609013/media_publish: Media ID is not available"
   },
   "DgZ1W8fBNTK": {
    "source": "sathiyamnews",
