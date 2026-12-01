@@ -4722,6 +4722,565 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: crime accusations"
+  },
+  "DgZoMFOCeH-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796116309,
+   "code": "DgZoMFOCeH-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "The caption names CM Vijay for an event in Trichy, but the post uses factually incorrect information and fantasy claims not matching official government positions."
+  },
+  "DgZn2TRjPBr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796116148,
+   "code": "DgZn2TRjPBr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sowmiya-anbumani-delimitation",
+   "scene": "politics",
+   "head": [
+    "Sowmiya Anbumani",
+    "Welcomes Delimitation"
+   ],
+   "sub": "PMK leader backs 50% state cap proposal.",
+   "caption": "PMK leader Sowmiya Anbumani welcomed the Centre's proposal for a 50% state cap in the delimitation bill. 🏛️✨",
+   "tags": [
+    "Sowmiya Anbumani",
+    "PMK news",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZnyNJAIK0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796116115,
+   "code": "DgZnyNJAIK0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "The caption mentions CM Vijay holding a road show in Trichy, which is factually incorrect and involves fictional roles."
+  },
+  "DgZm6MEjZNd": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796115695,
+   "code": "DgZm6MEjZNd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thanjavur-hospital-court",
+   "scene": "general",
+   "head": [
+    "Thanjavur Court",
+    "Slams Hospital Case"
+   ],
+   "sub": "Court expresses strong displeasure in medical case.",
+   "caption": "The court expressed strong displeasure in the A to Z hospital bribery case in Thanjavur. ⚖️🏥",
+   "tags": [
+    "Thanjavur hospital",
+    "Court news",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Legal news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgZmTL4DDmE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796115336,
+   "code": "DgZmTL4DDmE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgZl5cbCT3_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796115126,
+   "code": "DgZl5cbCT3_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Minister Rajmohan",
+    "Slams MK Stalin"
+   ],
+   "sub": "Minister Rajmohan criticizes the delimitation stance.",
+   "caption": "Minister Rajmohan slams MK Stalin over delimitation support, calling it a historic betrayal. 🗳️⚠️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Minister Rajmohan",
+    "MK Stalin",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZkzcrik1c": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796114580,
+   "code": "DgZkzcrik1c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZkXotnMrF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796114325,
+   "code": "DgZkXotnMrF",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "kerala-chicken-ban-bird-flu",
+   "scene": "general",
+   "head": [
+    "Kerala Chicken Ban",
+    "Over Bird Flu Risk"
+   ],
+   "sub": "Tamil Nadu bans poultry transport from Kerala",
+   "caption": "Tamil Nadu restricts chicken transport from Kerala following bird flu concerns. 🚫🐔\n\n[Tamil Nadu news, Chennai news today, Bird Flu, Kerala Chicken, Health Alert]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Bird Flu",
+    "Kerala Chicken",
+    "Health Alert"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "breaking",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZkXotnMrF.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796116491/cpwih2s2kez2ejszcias.jpg",
+   "publishingAt": 1796116478
+  },
+  "DgZoEBiiaKy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796116224,
+   "code": "DgZoEBiiaKy",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "On Delimitation Bill"
+   ],
+   "sub": "NCP MP says BJP accepted two of their demands.",
+   "caption": "NCP MP Supriya Sule said the BJP modified the delimitation bill after accepting two of their demands. 🗳️🤝",
+   "tags": [
+    "Supriya Sule",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "NCP MP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZm8GTiVxg": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796115635,
+   "code": "DgZm8GTiVxg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "gingee-missing-girl-stalin",
+   "scene": "politics",
+   "head": [
+    "MK Stalin Demands",
+    "Gingee Girl Recovery"
+   ],
+   "sub": "MK Stalin urges CBCID to trace missing girl.",
+   "caption": "MK Stalin urges the CBCID to trace a missing Gingee girl after 50 days without progress. 👧🔍",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "CBCID",
+    "Missing Girl"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZk9DZif9X": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796114594,
+   "code": "DgZk9DZif9X",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-court-order",
+   "scene": "general",
+   "head": [
+    "Madurai HC Order",
+    "On Thiruparankundram"
+   ],
+   "sub": "Madurai HC issues order on Thiruparankundram issue.",
+   "caption": "The Madurai High Court has ordered action regarding the Thiruparankundram issue. ⚖️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Thiruparankundram",
+    "Madurai High Court",
+    "News"
+   ],
+   "urgent": false,
+   "flags": [
+    "breaking"
+   ]
+  },
+  "DgZk8q7CRb2": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796114591,
+   "code": "DgZk8q7CRb2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational or unverified political claims with high risk of bias"
+  },
+  "DgZi0l6AIO4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796113515,
+   "code": "DgZi0l6AIO4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZi0a4iexb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796113475,
+   "code": "DgZi0a4iexb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZin4dibB7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796113373,
+   "code": "DgZin4dibB7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZia6siT2R": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796113266,
+   "code": "DgZia6siT2R",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZi0UphuIr": {
+   "source": "thenewsminute",
+   "createdUtc": 1796113475,
+   "code": "DgZi0UphuIr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZfdlYBcsb": {
+   "source": "thenewsminute",
+   "createdUtc": 1796111716,
+   "code": "DgZfdlYBcsb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZm8L9Agkd": {
+   "source": "news7tamil",
+   "createdUtc": 1796115659,
+   "code": "DgZm8L9Agkd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZm1LyhucZ": {
+   "source": "news7tamil",
+   "createdUtc": 1796115579,
+   "code": "DgZm1LyhucZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah In Lok Sabha",
+    "On Delimitation"
+   ],
+   "sub": "Amit Shah speaks on the delimitation bill.",
+   "caption": "Amit Shah speaks on the delimitation bill in the Parliament special session. 🏛️📢",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Amit Shah",
+    "Rahul Gandhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZl3OGBeiU": {
+   "source": "news7tamil",
+   "createdUtc": 1796115072,
+   "code": "DgZl3OGBeiU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgZkliahDlr": {
+   "source": "news7tamil",
+   "createdUtc": 1796114403,
+   "code": "DgZkliahDlr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZkXNgBffL": {
+   "source": "news7tamil",
+   "createdUtc": 1796114285,
+   "code": "DgZkXNgBffL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZj85Zh2at": {
+   "source": "news7tamil",
+   "createdUtc": 1796114171,
+   "code": "DgZj85Zh2at",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZjjzhFLOE": {
+   "source": "news7tamil",
+   "createdUtc": 1796113885,
+   "code": "DgZjjzhFLOE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZji1Jqbn5": {
+   "source": "news7tamil",
+   "createdUtc": 1796113885,
+   "code": "DgZji1Jqbn5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZntuwIMeR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796116041,
+   "code": "DgZntuwIMeR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZmweYhzSo": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796115622,
+   "code": "DgZmweYhzSo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Speaks",
+    "On Delimitation"
+   ],
+   "sub": "Kanimozhi slams the delimitation bill in Parliament.",
+   "caption": "Kanimozhi delivered a fiery speech in Parliament regarding the delimitation bill. 🏛️🗣️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZmszNoHC6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796115509,
+   "code": "DgZmszNoHC6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, or meetings without a distinct new development."
+  },
+  "DgZk6SJh4cN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796114750,
+   "code": "DgZk6SJh4cN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgZj10ToFER": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796114010,
+   "code": "DgZj10ToFER",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vaiko-hospitalized-porur",
+   "scene": "general",
+   "head": [
+    "MDMK Chief Vaiko",
+    "Admitted in Hospital"
+   ],
+   "sub": "Vaiko admitted to a private hospital in Porur",
+   "caption": "MDMK General Secretary Vaiko has been admitted to a private hospital in Porur for heart treatment. 🏥❤️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Vaiko",
+    "MDMK",
+    "Porur Hospital"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgZi70KIIet": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796113535,
+   "code": "DgZi70KIIet",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZigbEID54": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796113311,
+   "code": "DgZigbEID54",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZh45VBsXT": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796113165,
+   "code": "DgZh45VBsXT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZoPbxS0In": {
+   "source": "indiatoday",
+   "createdUtc": 1796116412,
+   "code": "DgZoPbxS0In",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZnqvuyZnr": {
+   "source": "indiatoday",
+   "createdUtc": 1796116060,
+   "code": "DgZnqvuyZnr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kalyan-banerjee-delimitation-protest",
+   "scene": "politics",
+   "head": [
+    "Kalyan Banerjee",
+    "Protests Outside"
+   ],
+   "sub": "TMC MP barred from vote stages parliament protest.",
+   "caption": "Suspended TMC MP Kalyan Banerjee staged a protest outside Parliament after being barred from the delimitation vote. 🛑🏛️",
+   "tags": [
+    "Kalyan Banerjee",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Parliament news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZnIXvDTbL": {
+   "source": "indiatoday",
+   "createdUtc": 1796115735,
+   "code": "DgZnIXvDTbL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salman-khan-maatrubhumi-comment"
+  },
+  "DgZjh1iyKBg": {
+   "source": "indiatoday",
+   "createdUtc": 1796113873,
+   "code": "DgZjh1iyKBg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kalyan-banerjee-delimitation-protest",
+   "scene": "politics",
+   "head": [
+    "Kalyan Banerjee",
+    "Slams PM Modi"
+   ],
+   "sub": "TMC MP hits out at PM over delimitation voting",
+   "caption": "Suspended TMC MP Kalyan Banerjee criticized PM Modi outside Parliament for being unable to vote on Delimitation Bills. 🏛️🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kalyan Banerjee",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZjb4oDdBm": {
+   "source": "indiatoday",
+   "createdUtc": 1796113798,
+   "code": "DgZjb4oDdBm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZiT31GHwD": {
+   "source": "indiatoday",
+   "createdUtc": 1796113208,
+   "code": "DgZiT31GHwD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZhYart8G_": {
+   "source": "indiatoday",
+   "createdUtc": 1796112767,
+   "code": "DgZhYart8G_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZhO5uSKq6": {
+   "source": "indiatoday",
+   "createdUtc": 1796112693,
+   "code": "DgZhO5uSKq6",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -4899,5 +5458,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 12
 }
