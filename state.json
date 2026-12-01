@@ -4839,7 +4839,7 @@
    "createdUtc": 1796114325,
    "code": "DgZkXotnMrF",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "kerala-chicken-ban-bird-flu",
    "scene": "general",
@@ -5355,6 +5355,14 @@
    "source": "sunnews",
    "scene": "traffic",
    "at": 1796114697
+  },
+  {
+   "id": "DgZkXotnMrF",
+   "mediaId": "18115543307233631",
+   "story": "kerala-chicken-ban-bird-flu",
+   "source": "newstamil24x7digital",
+   "scene": "general",
+   "at": 1796116503
   }
  ],
  "log": [
@@ -5456,6 +5464,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796114682/h1cf82bwwur4prdx90e2.jpg",
    "permalink": "https://www.instagram.com/p/DgZlIXKGrwL/",
    "synced": true
+  },
+  {
+   "number": 10,
+   "at": 1796116503,
+   "headline": "Kerala Chicken Ban Over Bird Flu Risk",
+   "caption": "Tamil Nadu restricts chicken transport from Kerala following bird flu concerns. 🚫🐔\n\n[Tamil Nadu news, Chennai news today, Bird Flu, Kerala Chicken, Health Alert]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/DgZkXotnMrF/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796116491/cpwih2s2kez2ejszcias.jpg",
+   "permalink": "https://www.instagram.com/p/DgZolQiDNGa/",
+   "synced": false
   }
  ],
  "cursor": 12
