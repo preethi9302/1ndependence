@@ -2685,6 +2685,509 @@
    "code": "DgZRcicjz6Q",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgZZYAPCYbm": {
+   "source": "the_hindu",
+   "createdUtc": 1796108836,
+   "code": "DgZZYAPCYbm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha to Vote",
+    "on Delimitation Bill"
+   ],
+   "sub": "Three major bills scheduled for a vote at 4 p.m.",
+   "caption": "The Lok Sabha prepares to vote on the Delimitation Bill and two other key bills following extensive debate. 🗳️📜",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Lok Sabha",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZYz3qCDnu": {
+   "source": "the_hindu",
+   "createdUtc": 1796108301,
+   "code": "DgZYz3qCDnu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZXgnYi5Y8": {
+   "source": "the_hindu",
+   "createdUtc": 1796107623,
+   "code": "DgZXgnYi5Y8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZQw-LDQWu": {
+   "source": "the_hindu",
+   "createdUtc": 1796104009,
+   "code": "DgZQw-LDQWu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZOSCrEm9g": {
+   "source": "the_hindu",
+   "createdUtc": 1796102707,
+   "code": "DgZOSCrEm9g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZaHFkgeqz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108928,
+   "code": "DgZaHFkgeqz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Reacts",
+    "in Parliament Session"
+   ],
+   "sub": "Amit Shah reacts during Parliament session discussions",
+   "caption": "Union Minister Amit Shah reacted strongly during discussions in the Parliament session. 🏛️⚡",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "BJP",
+    "ParliamentSession",
+    "DelimitationBill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZZ6Cjp30h": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108849,
+   "code": "DgZZ6Cjp30h",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Slams Critics",
+    "in Lok Sabha"
+   ],
+   "sub": "DMK MP defends stance during the delimitation debate.",
+   "caption": "DMK MP Kanimozhi delivered a fiery speech in the Lok Sabha, defending her party's position on the Delimitation Bill. 🗣️🇮🇳",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "Lok Sabha",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZZ9iyEmwJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108831,
+   "code": "DgZZ9iyEmwJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "delimation-bill-dmk-kanimozhi"
+  },
+  "DgZZwCop8Wv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108810,
+   "code": "DgZZwCop8Wv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "delimation-bill-dmk-kanimozhi"
+  },
+  "DgZZny_El5G": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108652,
+   "code": "DgZZny_El5G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZZKD6EuKh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108409,
+   "code": "DgZZKD6EuKh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZY-qhEoPR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108315,
+   "code": "DgZY-qhEoPR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZY3cYpdzI": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796108308,
+   "code": "DgZY3cYpdzI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZam8ihgJN": {
+   "source": "thanthitv",
+   "createdUtc": 1796109195,
+   "code": "DgZam8ihgJN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZakYYj14p": {
+   "source": "thanthitv",
+   "createdUtc": 1796109149,
+   "code": "DgZakYYj14p",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Slams",
+    "Congress on Federalism"
+   ],
+   "sub": "MP Kanimozhi speaks on delimitation in Lok Sabha",
+   "caption": "MP Kanimozhi stated in Lok Sabha that they stand for Tamil rights and Congress need not teach them about federalism. 🗣️🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DelimitationBill",
+    "Kanimozhi",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZaZnjjz0c": {
+   "source": "thanthitv",
+   "createdUtc": 1796109061,
+   "code": "DgZaZnjjz0c",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Speaks",
+    "On ED"
+   ],
+   "sub": "Kanimozhi speaks about the Enforcement Directorate.",
+   "caption": "Kanimozhi MP stated that she knows about the ED in Parliament. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "ED"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZaSm2B3sG": {
+   "source": "thanthitv",
+   "createdUtc": 1796109039,
+   "code": "DgZaSm2B3sG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZaQ0xgT53": {
+   "source": "thanthitv",
+   "createdUtc": 1796109026,
+   "code": "DgZaQ0xgT53",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZaKGiJE7b": {
+   "source": "thanthitv",
+   "createdUtc": 1796108974,
+   "code": "DgZaKGiJE7b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZZ-niDyEi": {
+   "source": "thanthitv",
+   "createdUtc": 1796108839,
+   "code": "DgZZ-niDyEi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZZ3IwBw0D": {
+   "source": "thanthitv",
+   "createdUtc": 1796108827,
+   "code": "DgZZ3IwBw0D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZZtMgE8e3": {
+   "source": "newindianexpress",
+   "createdUtc": 1796108697,
+   "code": "DgZZtMgE8e3",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rohit-pawar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rohit Pawar",
+    "Alleges Horse-Trading"
+   ],
+   "sub": "NCP MLA claims MPs were offered up to Rs 130 crore.",
+   "caption": "Rohit Pawar alleged horse-trading in Delhi over the delimitation bill with crores offered to MPs. 🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rohit Pawar",
+    "Delimitation",
+    "Delhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZXIB6htvV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796107368,
+   "code": "DgZXIB6htvV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZW3NIB2dV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796107238,
+   "code": "DgZW3NIB2dV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZUH9HDf91": {
+   "source": "newindianexpress",
+   "createdUtc": 1796105770,
+   "code": "DgZUH9HDf91",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZH4WZDXnO": {
+   "source": "newindianexpress",
+   "createdUtc": 1796099351,
+   "code": "DgZH4WZDXnO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZapldlBsJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796109220,
+   "code": "DgZapldlBsJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZaeZVIDYH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796109126,
+   "code": "DgZaeZVIDYH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgZaUFVjg7f": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796109024,
+   "code": "DgZaUFVjg7f",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Concerns Raised"
+   ],
+   "sub": "South Indian MPs face threat of seat reduction",
+   "caption": "Southern states like Tamil Nadu, Kerala, and Andhra face potential reductions in MP seats under delimitation. 📉🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DelimitationBill",
+    "Parliament",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics",
+    "major"
+   ]
+  },
+  "DgZZpmtABRY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796108698,
+   "code": "DgZZpmtABRY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "delimation-bill-dmk-kanimozhi"
+  },
+  "DgZZT0jgYld": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796108528,
+   "code": "DgZZT0jgYld",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZZGRblV4W": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796108485,
+   "code": "DgZZGRblV4W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZYrDwGOaT": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796108164,
+   "code": "DgZYrDwGOaT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZYZajhe-E": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796108117,
+   "code": "DgZYZajhe-E",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZaaAojZi8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796109092,
+   "code": "DgZaaAojZi8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi in",
+    "Lok Sabha Session"
+   ],
+   "sub": "MP Kanimozhi addresses Parliament on the nation",
+   "caption": "MP Kanimozhi stated in Lok Sabha that they have been hurt many times but always stood up for the country. 🇮🇳✊",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZaNLciWbp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108960,
+   "code": "DgZaNLciWbp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZZg28CXHZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108633,
+   "code": "DgZZg28CXHZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZZGZJCXJN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108379,
+   "code": "DgZZGZJCXJN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi",
+    "In Lok Sabha"
+   ],
+   "sub": "DMK MP Kanimozhi addresses the Lok Sabha.",
+   "caption": "Kanimozhi stated in Lok Sabha that the law has changed while they have not. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgZY6vXT2GA": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108328,
+   "code": "DgZY6vXT2GA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgZYzY6jAhM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108257,
+   "code": "DgZYzY6jAhM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZYqUWifn0": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796108149,
+   "code": "DgZYqUWifn0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZXyXmAbH-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796107729,
+   "code": "DgZXyXmAbH-",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -2805,5 +3308,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 8
 }
