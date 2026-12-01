@@ -11099,7 +11099,7 @@
    "createdUtc": 1796134859,
    "code": "DgaLmtEpGHv",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "gold-price-increase-dec",
    "scene": "business",
@@ -12240,6 +12240,14 @@
    "source": "indiatoday",
    "scene": "politics",
    "at": 1796136321
+  },
+  {
+   "id": "DgaLmtEpGHv",
+   "mediaId": "17922882579465905",
+   "story": "gold-price-increase-dec",
+   "source": "abpnadu",
+   "scene": "business",
+   "at": 1796138104
   }
  ],
  "log": [
@@ -12462,6 +12470,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796136311/fp5jfkisimgckhcndfbz.jpg",
    "permalink": "https://www.instagram.com/p/DgaOYYqDVQ1/",
    "synced": true
+  },
+  {
+   "number": 21,
+   "at": 1796138104,
+   "headline": "Gold Price Rises Again",
+   "caption": "Gold rates witnessed a fluctuation, decreasing in the morning and rising by evening in the market. 📉📈\n\n[Chennai news today, Tamil Nadu business, gold price, gold rate, Chennai gold]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgaLmtEpGHv/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796138089/pt8aam1e3oizzhfimasb.jpg",
+   "permalink": "https://www.instagram.com/p/DgaRxkgDN-Y/",
+   "synced": false
   }
  ],
  "cursor": 4
