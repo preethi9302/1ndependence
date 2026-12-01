@@ -3376,7 +3376,7 @@
    "createdUtc": 1796110605,
    "code": "DgZdWGzoENi",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "amit-shah-parliament-delimitation",
    "scene": "politics",
@@ -4273,6 +4273,14 @@
    "source": "polimernews",
    "scene": "politics",
    "at": 1796111137
+  },
+  {
+   "id": "DgZdWGzoENi",
+   "mediaId": "17897506773440074",
+   "story": "amit-shah-parliament-delimitation",
+   "source": "sathiyamnews",
+   "scene": "politics",
+   "at": 1796112906
   }
  ],
  "log": [
@@ -4352,6 +4360,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796111120/q1a42trzdny1384pkfij.jpg",
    "permalink": "https://www.instagram.com/p/DgZeVkIkhc9/",
    "synced": true
+  },
+  {
+   "number": 8,
+   "at": 1796112906,
+   "headline": "Parties Supporting Delimitation Bill",
+   "caption": "Reports outline the political parties extending support to the delimitation bill. 📊🏛️\n\n[Delimitation Bill, Parliament Special Session, Chennai news today, Tamil Nadu politics, BJP]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/DgZdWGzoENi/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796112890/izyfdfbqdckwtpbdkc3v.jpg",
+   "permalink": "https://www.instagram.com/p/DgZhtuWHexW/",
+   "synced": false
   }
  ],
  "cursor": 0
