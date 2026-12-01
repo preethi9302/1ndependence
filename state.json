@@ -8380,7 +8380,7 @@
    "createdUtc": 1796126911,
    "code": "DgZ8aBrj6bc",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "cm-vijay-senior-citizen-health-insurance",
    "scene": "politics",
@@ -8389,7 +8389,7 @@
     "Senior Health Scheme"
    ],
    "sub": "New medical insurance for those above 70 years",
-   "caption": "CM Vijay launched the Chief Minister's senior citizen health insurance scheme without income limits and distributed cards. 🩺📋",
+   "caption": "CM Vijay launched the Chief Minister's senior citizen health insurance scheme without income limits and distributed cards. 🩺📋\n\n[Tamil Nadu news today, CM Vijay, Chennai news, Health Insurance, Senior Citizen]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Tamil Nadu news today",
     "CM Vijay",
@@ -8403,7 +8403,10 @@
     "politics",
     "breaking",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZ8aBrj6bc.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796129081/wh7qqol8x7w6m5dvy35c.jpg",
+   "publishingAt": 1796129074
   },
   "DgZ8IKvjzuz": {
    "source": "newstamil24x7digital",
@@ -8602,6 +8605,621 @@
    "source": "news18tamilnadu",
    "createdUtc": 1796123852,
    "code": "DgZ2i-QiGFm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ_JabhjQX": {
+   "source": "thenewsminute",
+   "createdUtc": 1796128328,
+   "code": "DgZ_JabhjQX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ9eFZNI-U": {
+   "source": "thenewsminute",
+   "createdUtc": 1796127450,
+   "code": "DgZ9eFZNI-U",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-rahul-gandhi-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Warns",
+    "Congress Party"
+   ],
+   "sub": "Opposition to delimitation may cost women's votes.",
+   "caption": "Amit Shah warned Congress that opposing delimitation could cost them women's votes across southern states. 🗳️⚠️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Amit Shah",
+    "Delimitation Bill",
+    "Kanimozhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ8daCtHco": {
+   "source": "thenewsminute",
+   "createdUtc": 1796126920,
+   "code": "DgZ8daCtHco",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ_0dhhhEs": {
+   "source": "news7tamil",
+   "createdUtc": 1796128681,
+   "code": "DgZ_0dhhhEs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ_aQahBHm": {
+   "source": "news7tamil",
+   "createdUtc": 1796128466,
+   "code": "DgZ_aQahBHm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ_H31BhQq": {
+   "source": "news7tamil",
+   "createdUtc": 1796128315,
+   "code": "DgZ_H31BhQq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ-QGkB7jD": {
+   "source": "news7tamil",
+   "createdUtc": 1796127858,
+   "code": "DgZ-QGkB7jD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ-INJBMiI": {
+   "source": "news7tamil",
+   "createdUtc": 1796127794,
+   "code": "DgZ-INJBMiI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pocket-novel-first-song",
+   "scene": "cinema",
+   "head": [
+    "Pocket Novel Song",
+    "Released"
+   ],
+   "sub": "The first single Aasa Aththaan is out.",
+   "caption": "The first song Aasa Aththaan from Pocket Novel is out now! 🎶🎬",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Pocket Novel",
+    "Aasa Aththaan",
+    "Vijay Sethupathi"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgZ9nWwhrLA": {
+   "source": "news7tamil",
+   "createdUtc": 1796127524,
+   "code": "DgZ9nWwhrLA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Refutes Rahul"
+   ],
+   "sub": "NCP MP Supriya Sule responds to Rahul Gandhi.",
+   "caption": "NCP MP Supriya Sule refuted remarks made by Rahul Gandhi in Parliament. 🗣️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ9RKLh3wF": {
+   "source": "news7tamil",
+   "createdUtc": 1796127343,
+   "code": "DgZ9RKLh3wF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ8z8fB2sh": {
+   "source": "news7tamil",
+   "createdUtc": 1796127194,
+   "code": "DgZ8z8fB2sh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ_-GghGU5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796128928,
+   "code": "DgZ_-GghGU5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZ_kZchBvi": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796128689,
+   "code": "DgZ_kZchBvi",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "a-raja-parliament-debate",
+   "scene": "politics",
+   "head": [
+    "A Raja Warns BJP",
+    "In Parliament"
+   ],
+   "sub": "DMK will fight anti-Tamil moves.",
+   "caption": "A Raja declares in the Lok Sabha that DMK will fiercely oppose any anti-Tamil actions by the BJP. 🇮🇳🎙️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "A Raja",
+    "DMK",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ-82IBcsf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796128269,
+   "code": "DgZ-82IBcsf",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Interrupts Rahul"
+   ],
+   "sub": "Tension rises during Lok Sabha session.",
+   "caption": "Supriya Sule interrupts Rahul Gandhi during his speech in the Lok Sabha, calling claims unfair. 📢⚡",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ-SaqB6Sq": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796127930,
+   "code": "DgZ-SaqB6Sq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "a-raja-parliament-debate",
+   "scene": "politics",
+   "head": [
+    "A Raja Hits Out",
+    "In Lok Sabha"
+   ],
+   "sub": "DMK MP A Raja speaks during the Parliament session.",
+   "caption": "DMK MP A Raja spoke fiercely in the Lok Sabha during the special session debate. 🎤🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai politics",
+    "A Raja",
+    "DMK",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ-YA2IFDC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796127922,
+   "code": "DgZ-YA2IFDC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ9c1NBan_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796127498,
+   "code": "DgZ9c1NBan_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thirumavalavan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan On",
+    "Delimitation Bill"
+   ],
+   "sub": "VCK leader urges sending bill to joint committee.",
+   "caption": "VCK leader Thirumavalavan urged that the delimitation bill should not be rushed and sent to a JPC. 🏛️📜",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Thirumavalavan",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ9WIeoDK3": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796127382,
+   "code": "DgZ9WIeoDK3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Lok Sabha Vote"
+   ],
+   "sub": "Voting scheduled at 6 PM in Parliament.",
+   "caption": "Lok Sabha will hold a vote on the Delimitation Bill at 6 PM today. 🗳️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ8sdpBi1h": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796127198,
+   "code": "DgZ8sdpBi1h",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaALbLjc09": {
+   "source": "indiatoday",
+   "createdUtc": 1796128867,
+   "code": "DgaALbLjc09",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ_HI6SLPJ": {
+   "source": "indiatoday",
+   "createdUtc": 1796128365,
+   "code": "DgZ_HI6SLPJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZ-Kh3SA03": {
+   "source": "indiatoday",
+   "createdUtc": 1796127997,
+   "code": "DgZ-Kh3SA03",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-expansion-cost",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Expansion",
+    "May Raise Costs"
+   ],
+   "sub": "Expanding seats could increase government expenditure.",
+   "caption": "Expanding Lok Sabha seats from 543 to 815 could significantly increase government expenditure. 💰🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha seats",
+    "Delimitation Bill",
+    "Indian government"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8mSTSxWp": {
+   "source": "indiatoday",
+   "createdUtc": 1796127061,
+   "code": "DgZ8mSTSxWp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ5o2By2in": {
+   "source": "indiatoday",
+   "createdUtc": 1796125512,
+   "code": "DgZ5o2By2in",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ3SUNje1Q": {
+   "source": "indiatoday",
+   "createdUtc": 1796124205,
+   "code": "DgZ3SUNje1Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ2wBsNfQf": {
+   "source": "indiatoday",
+   "createdUtc": 1796123954,
+   "code": "DgZ2wBsNfQf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaAbQngveN": {
+   "source": "abpnadu",
+   "createdUtc": 1796129038,
+   "code": "DgaAbQngveN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Questions",
+    "Rahul Gandhi"
+   ],
+   "sub": "Clash in Lok Sabha over delimitation remarks.",
+   "caption": "Kanimozhi questions Rahul Gandhi in the Lok Sabha over remarks on Supriya Sule during the debate. 🗣️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "Rahul Gandhi",
+    "Supriya Sule"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgaAOfsHIRU": {
+   "source": "abpnadu",
+   "createdUtc": 1796128930,
+   "code": "DgaAOfsHIRU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZ__JtEwHG": {
+   "source": "abpnadu",
+   "createdUtc": 1796128767,
+   "code": "DgZ__JtEwHG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ_4OcpbIL": {
+   "source": "abpnadu",
+   "createdUtc": 1796128712,
+   "code": "DgZ_4OcpbIL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Sajdha Ahamad Admitted",
+    "To AIIMS in Delhi"
+   ],
+   "sub": "TMC MP Sajdha Ahamad hospitalized in Delhi.",
+   "caption": "TMC MP Sajdha Ahamad was admitted to AIIMS in Delhi during the Parliament session. 🏥📋",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Sajdha Ahamad",
+    "AIIMS Delhi",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ-Dd7JI9y": {
+   "source": "abpnadu",
+   "createdUtc": 1796127755,
+   "code": "DgZ-Dd7JI9y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Lok Sabha Vote"
+   ],
+   "sub": "Voting scheduled at 6 PM in Parliament.",
+   "caption": "Lok Sabha will hold a vote on the Delimitation Bill at 6 PM today. 🗳️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ8LxeJD63": {
+   "source": "abpnadu",
+   "createdUtc": 1796126775,
+   "code": "DgZ8LxeJD63",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ5d8JJwPR": {
+   "source": "abpnadu",
+   "createdUtc": 1796125350,
+   "code": "DgZ5d8JJwPR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ48bhjGyS": {
+   "source": "abpnadu",
+   "createdUtc": 1796125101,
+   "code": "DgZ48bhjGyS",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ__vSTNyk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796128889,
+   "code": "DgZ__vSTNyk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ_xLeE2G9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796128652,
+   "code": "DgZ_xLeE2G9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vaiko-hospitalized-porur",
+   "scene": "general",
+   "head": [
+    "MDMK Chief Vaiko",
+    "Hospitalized"
+   ],
+   "sub": "Admitted for heart treatment in Chennai.",
+   "caption": "MDMK founder Vaiko has been admitted to a private hospital in Porur for heart treatment. 🏥❤️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Vaiko",
+    "MDMK",
+    "Chennai hospital"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ_dsvkyDP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796128493,
+   "code": "DgZ_dsvkyDP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ_H6kTcF2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796128345,
+   "code": "DgZ_H6kTcF2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-phone-bike-theft"
+  },
+  "DgZ_AfZkztf": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796128253,
+   "code": "DgZ_AfZkztf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "dk-shivakumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "DK Shivakumar Slams",
+    "Delimitation Bill"
+   ],
+   "sub": "Karnataka CM calls it an attack on federalism.",
+   "caption": "Karnataka CM DK Shivakumar slammed the delimitation bill on X, calling it an attack on federalism. 📉🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai politics",
+    "DK Shivakumar",
+    "Delimitation Bill",
+    "Indian politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ9AytToLJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796127308,
+   "code": "DgZ9AytToLJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi Intercepts",
+    "Kiren Rijiju"
+   ],
+   "sub": "Asks if delimitation threatens Northeast states.",
+   "caption": "Rahul Gandhi interrupted Kiren Rijiju's media briefing to ask about risks to Northeast states. 🏛️🗣️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Rahul Gandhi",
+    "Kiren Rijiju",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8zQCzxSv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796127171,
+   "code": "DgZ8zQCzxSv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ8X4DE8lo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796126872,
+   "code": "DgZ8X4DE8lo",
    "rising": false,
    "status": "unjudged"
   }
@@ -8895,5 +9513,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 14
 }
