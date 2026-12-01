@@ -8768,7 +8768,7 @@
    "createdUtc": 1796128689,
    "code": "DgZ_kZchBvi",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "a-raja-parliament-debate",
    "scene": "politics",
@@ -11193,6 +11193,14 @@
    "source": "timesnow",
    "scene": "politics",
    "at": 1796132699
+  },
+  {
+   "id": "DgZ_kZchBvi",
+   "mediaId": "17923875138531507",
+   "story": "a-raja-parliament-debate",
+   "source": "sathiyamnews",
+   "scene": "politics",
+   "at": 1796134569
   }
  ],
  "log": [
@@ -11393,6 +11401,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796132686/pmfy62qebgf1p0iolulu.jpg",
    "permalink": "https://www.instagram.com/p/DgaHeA0nFCe/",
    "synced": true
+  },
+  {
+   "number": 19,
+   "at": 1796134569,
+   "headline": "A Raja Warns BJP In Parliament",
+   "caption": "A Raja declares in the Lok Sabha that DMK will fiercely oppose any anti-Tamil actions by the BJP. 🇮🇳🎙️\n\n[Chennai news today, Tamil Nadu politics, A Raja, DMK, Lok Sabha]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/DgZ_kZchBvi/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796134556/mnw2wcsnc2yponr9p37p.jpg",
+   "permalink": "https://www.instagram.com/p/DgaLCRQG3mE/",
+   "synced": false
   }
  ],
  "cursor": 12
