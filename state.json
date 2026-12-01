@@ -10989,7 +10989,7 @@
    "createdUtc": 1796133442,
    "code": "DgaIw_OSlQ4",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "kanimozhi-delimitation-speech",
    "scene": "politics",
@@ -10998,7 +10998,7 @@
     "At Congress In LS"
    ],
    "sub": "Kanimozhi rejected traitor labels for her party.",
-   "caption": "DMK MP Kanimozhi hit back at Congress in Lok Sabha, rejecting traitor labels and defending party rights. 🗣️🇮🇳",
+   "caption": "DMK MP Kanimozhi hit back at Congress in Lok Sabha, rejecting traitor labels and defending party rights. 🗣️🇮🇳\n\n[Tamil Nadu politics, Chennai news today, Kanimozhi, Lok Sabha, DMK]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Tamil Nadu politics",
     "Chennai news today",
@@ -11010,7 +11010,10 @@
    "flags": [
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaIw_OSlQ4.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796136311/fp5jfkisimgckhcndfbz.jpg",
+   "publishingAt": 1796136293
   },
   "DgaHT4OyYKn": {
    "source": "indiatoday",
@@ -11047,6 +11050,367 @@
    "code": "DgaCm6cjcTO",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgaM4n0Ji7y": {
+   "source": "abpnadu",
+   "createdUtc": 1796135530,
+   "code": "DgaM4n0Ji7y",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaMvobjjev": {
+   "source": "abpnadu",
+   "createdUtc": 1796135479,
+   "code": "DgaMvobjjev",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaMupUEypO": {
+   "source": "abpnadu",
+   "createdUtc": 1796135447,
+   "code": "DgaMupUEypO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "edappadi-palaniswami-delimitation-thanks",
+   "scene": "politics",
+   "head": [
+    "EPS Thanks Parties",
+    "For Delimitation Bill"
+   ],
+   "sub": "AIADMK leader expresses gratitude for support.",
+   "caption": "AIADMK leader Edappadi K. Palaniswami thanked all political parties that supported the Lok Sabha delimitation bill. 🙏📋",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Edappadi Palaniswami",
+    "Delimitation Bill",
+    "AIADMK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaLmtEpGHv": {
+   "source": "abpnadu",
+   "createdUtc": 1796134859,
+   "code": "DgaLmtEpGHv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-increase-dec",
+   "scene": "business",
+   "head": [
+    "Gold Price",
+    "Rises Again"
+   ],
+   "sub": "Gold rates dropped in the morning and rose by evening",
+   "caption": "Gold rates witnessed a fluctuation, decreasing in the morning and rising by evening in the market. 📉📈",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu business",
+    "gold price",
+    "gold rate",
+    "Chennai gold"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaJPUaJhFM": {
+   "source": "abpnadu",
+   "createdUtc": 1796133620,
+   "code": "DgaJPUaJhFM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgaIaDHJ0Hr": {
+   "source": "abpnadu",
+   "createdUtc": 1796133183,
+   "code": "DgaIaDHJ0Hr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational party dispute without major impact on Chennai or daily life."
+  },
+  "DgaH8EyjbND": {
+   "source": "abpnadu",
+   "createdUtc": 1796132956,
+   "code": "DgaH8EyjbND",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgaHZ6Qk6Mg": {
+   "source": "abpnadu",
+   "createdUtc": 1796132656,
+   "code": "DgaHZ6Qk6Mg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgaN6CyE0zI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796136065,
+   "code": "DgaN6CyE0zI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaNtZ3TCqR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796136046,
+   "code": "DgaNtZ3TCqR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruvannamalai-smart-glasses"
+  },
+  "DgaNgPWTpOc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796135937,
+   "code": "DgaNgPWTpOc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaIC5oTPJJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796133222,
+   "code": "DgaIC5oTPJJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgaH0u6TXDM": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796132951,
+   "code": "DgaH0u6TXDM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgaHKGJE3E3": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796132526,
+   "code": "DgaHKGJE3E3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaGxbnEwIM": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796132324,
+   "code": "DgaGxbnEwIM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaGkBzk8sf": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796132215,
+   "code": "DgaGkBzk8sf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaNPQ3kiMn": {
+   "source": "timesofindia",
+   "createdUtc": 1796135702,
+   "code": "DgaNPQ3kiMn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ0sCZki-E": {
+   "source": "timesofindia",
+   "createdUtc": 1796133603,
+   "code": "DgZ0sCZki-E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Communal conflict and police case outside Tamil Nadu."
+  },
+  "DgaErn8kgHs": {
+   "source": "timesofindia",
+   "createdUtc": 1796131228,
+   "code": "DgaErn8kgHs",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed By Lok Sabha"
+   ],
+   "sub": "363 members voted in favour and 166 against.",
+   "caption": "The Delimitation (Second) Bill, 2026, was passed by the Lok Sabha with 363 votes in favour and 166 against. 🏛️🗳️",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Parliament",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaMxp9NpNM": {
+   "source": "ndtv",
+   "createdUtc": 1796135527,
+   "code": "DgaMxp9NpNM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cm-vijay-senior-citizen-health-insurance",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Gifts",
+    "Gold Rings to Babies"
+   ],
+   "sub": "Gifts given at a government hospital maternity ward.",
+   "caption": "Tamil Nadu CM Joseph Vijay gifted gold rings to newborns at the Mahatma Gandhi Memorial Government Hospital. 👶✨",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Joseph Vijay",
+    "Government Hospital",
+    "Thaimaman Thanga Mothiram"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaJmfjz2gv": {
+   "source": "ndtv",
+   "createdUtc": 1796133897,
+   "code": "DgaJmfjz2gv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational party dispute without major impact on Chennai or daily life."
+  },
+  "DgaHOjbB3pZ": {
+   "source": "ndtv",
+   "createdUtc": 1796132632,
+   "code": "DgaHOjbB3pZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Clears Lok Sabha"
+   ],
+   "sub": "Bill raises seat ceiling and paves way for quota.",
+   "caption": "The Delimitation Bill cleared the Lok Sabha with a two-thirds majority, paving the way for the women’s quota from 2029. 🏛️📈",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Parliament",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaF0vVhEKy": {
+   "source": "ndtv",
+   "createdUtc": 1796131805,
+   "code": "DgaF0vVhEKy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaFeUsTlED": {
+   "source": "ndtv",
+   "createdUtc": 1796131668,
+   "code": "DgaFeUsTlED",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed In Lok Sabha"
+   ],
+   "sub": "Centre secures victory with 363 votes in favour.",
+   "caption": "The Delimitation Bill passed in the Lok Sabha with 363 votes in favour and 166 against, securing a decisive victory. 🗳️📜",
+   "tags": [
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Parliament session",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaTmW0H3FL": {
+   "source": "hindustantimes",
+   "createdUtc": 1796135402,
+   "code": "DgaTmW0H3FL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaHjaeHzps": {
+   "source": "hindustantimes",
+   "createdUtc": 1796132702,
+   "code": "DgaHjaeHzps",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Bollywood photo dump and pregnancy news."
+  },
+  "DgaHHV3n-4s": {
+   "source": "hindustantimes",
+   "createdUtc": 1796132504,
+   "code": "DgaHHV3n-4s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu"
+  },
+  "DgaFfCcH8Dc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796131649,
+   "code": "DgaFfCcH8Dc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu"
+  },
+  "DgaMsTrj5-_": {
+   "source": "indianexpress",
+   "createdUtc": 1796134940,
+   "code": "DgaMsTrj5-_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZ--7DEpoS": {
+   "source": "indianexpress",
+   "createdUtc": 1796131406,
+   "code": "DgZ--7DEpoS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -11414,5 +11778,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 18
 }
