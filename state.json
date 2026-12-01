@@ -8768,7 +8768,7 @@
    "createdUtc": 1796128689,
    "code": "DgZ_kZchBvi",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "a-raja-parliament-debate",
    "scene": "politics",
@@ -8777,7 +8777,7 @@
     "In Parliament"
    ],
    "sub": "DMK will fight anti-Tamil moves.",
-   "caption": "A Raja declares in the Lok Sabha that DMK will fiercely oppose any anti-Tamil actions by the BJP. 🇮🇳🎙️",
+   "caption": "A Raja declares in the Lok Sabha that DMK will fiercely oppose any anti-Tamil actions by the BJP. 🇮🇳🎙️\n\n[Chennai news today, Tamil Nadu politics, A Raja, DMK, Lok Sabha]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai news today",
     "Tamil Nadu politics",
@@ -8789,7 +8789,10 @@
    "flags": [
     "chennai",
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZ_kZchBvi.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796134556/mnw2wcsnc2yponr9p37p.jpg",
+   "publishingAt": 1796134540
   },
   "DgZ-82IBcsf": {
    "source": "sathiyamnews",
@@ -10525,6 +10528,525 @@
    "code": "DgZ_HYjk0XV",
    "rising": true,
    "status": "unjudged"
+  },
+  "DgaKOBSpZnS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796134153,
+   "code": "DgaKOBSpZnS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKH2wDrs8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796134107,
+   "code": "DgaKH2wDrs8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaJxyfkxa_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133926,
+   "code": "DgaJxyfkxa_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaJO87D6qm": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133624,
+   "code": "DgaJO87D6qm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Voting",
+    "Shifts To Ballots"
+   ],
+   "sub": "Voting switched to paper slips due to EVM glitches.",
+   "caption": "Lok Sabha shifted to paper ballots after electronic voting failed to register some votes. 🗳️⚠️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "DelimitationBill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgaJIB9kZDr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133614,
+   "code": "DgaJIB9kZDr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgaIYJlFBIl": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133203,
+   "code": "DgaIYJlFBIl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Protests",
+    "Over Delimitation"
+   ],
+   "sub": "RJD MPs tore copies of the delimitation bill.",
+   "caption": "RJD MPs tore the delimitation bill copies in Lok Sabha. 📜🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Delimitation",
+    "RJD MPs"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaIUBWjVcL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133153,
+   "code": "DgaIUBWjVcL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections (including results) and voting outcomes are skipped per editorial guidelines."
+  },
+  "DgaIFa6DJor": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796133021,
+   "code": "DgaIFa6DJor",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events, and routine association conferences are skipped."
+  },
+  "DgaKkGWCdF1": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796134313,
+   "code": "DgaKkGWCdF1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKXa2AWJo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796134244,
+   "code": "DgaKXa2AWJo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKCtBmaOh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796134077,
+   "code": "DgaKCtBmaOh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaGx5tkd__": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796132359,
+   "code": "DgaGx5tkd__",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaFtDjCRFq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796131765,
+   "code": "DgaFtDjCRFq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaFNa4iX_1": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796131506,
+   "code": "DgaFNa4iX_1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaE-eCCf78": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796131384,
+   "code": "DgaE-eCCf78",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaEfrvCXH9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796131132,
+   "code": "DgaEfrvCXH9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaHb6fg7Le": {
+   "source": "thenewsminute",
+   "createdUtc": 1796132712,
+   "code": "DgaHb6fg7Le",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Sasikanth Senthil",
+    "Questions DMK Stance"
+   ],
+   "sub": "Congress MP questions DMK supporting the bill.",
+   "caption": "Congress MP Sasikanth Senthil questioned DMK's support for the revised delimitation proposal. 🗳️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK",
+    "Sasikanth Senthil",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaGlnbiskm": {
+   "source": "thenewsminute",
+   "createdUtc": 1796132273,
+   "code": "DgaGlnbiskm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaF02qtYil": {
+   "source": "thenewsminute",
+   "createdUtc": 1796131831,
+   "code": "DgaF02qtYil",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaK9UzBD4r": {
+   "source": "news7tamil",
+   "createdUtc": 1796134520,
+   "code": "DgaK9UzBD4r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKzULBq92": {
+   "source": "news7tamil",
+   "createdUtc": 1796134438,
+   "code": "DgaKzULBq92",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKU2BBRCd": {
+   "source": "news7tamil",
+   "createdUtc": 1796134189,
+   "code": "DgaKU2BBRCd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-increase-dec",
+   "scene": "business",
+   "head": [
+    "Gold Price Rises",
+    "By Rs 960"
+   ],
+   "sub": "Gold price goes up by Rs 960 per sovereign.",
+   "caption": "Gold price increases by Rs 960 per sovereign in Chennai markets today. 🪙📈",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu gold rate",
+    "Gold price Chennai",
+    "Gold rate today",
+    "Chennai market"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaKDDLhOXx": {
+   "source": "news7tamil",
+   "createdUtc": 1796134043,
+   "code": "DgaKDDLhOXx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaJlnTBqhp": {
+   "source": "news7tamil",
+   "createdUtc": 1796133801,
+   "code": "DgaJlnTBqhp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaI0YYBMVS": {
+   "source": "news7tamil",
+   "createdUtc": 1796133398,
+   "code": "DgaI0YYBMVS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaIMOCBvdB": {
+   "source": "news7tamil",
+   "createdUtc": 1796133068,
+   "code": "DgaIMOCBvdB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaHXfIBDm8": {
+   "source": "news7tamil",
+   "createdUtc": 1796132636,
+   "code": "DgaHXfIBDm8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaK5C_IHBY": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796134484,
+   "code": "DgaK5C_IHBY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaKCJVhuFa": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796134197,
+   "code": "DgaKCJVhuFa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaJqACh9Jj": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133983,
+   "code": "DgaJqACh9Jj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Voting",
+    "Ruckus Leads To Pause"
+   ],
+   "sub": "Confusion during voting caused a temporary halt.",
+   "caption": "Sudden confusion during voting in Lok Sabha caused a temporary pause amid an uproar. 🗳️📉",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Parliament",
+    "Delhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaJt-SIEx9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133869,
+   "code": "DgaJt-SIEx9",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-increase-dec",
+   "scene": "business",
+   "head": [
+    "Gold Price Soars",
+    "In Chennai"
+   ],
+   "sub": "Gold rate increased by Rs 960 per sovereign.",
+   "caption": "Gold prices in Chennai jumped by ₹960 per sovereign today. 📈🪙",
+   "tags": [
+    "Chennai gold rate",
+    "Tamil Nadu business",
+    "Gold price today",
+    "Chennai news",
+    "Gold market"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaJNoohM3h": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133777,
+   "code": "DgaJNoohM3h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lok-sabha-vote-chori-ruckus"
+  },
+  "DgaIxAchtWO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133521,
+   "code": "DgaIxAchtWO",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed In Parliament"
+   ],
+   "sub": "The bill was passed, setting up next steps.",
+   "caption": "The delimitation bill was passed in Parliament, sparking discussions on its next steps. 🏛️📜",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DelimitationBill",
+    "Parliament",
+    "Amit Shah"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaIWjohC6v": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133310,
+   "code": "DgaIWjohC6v",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed In Lok Sabha"
+   ],
+   "sub": "The delimitation amendment bill passed in Lok Sabha.",
+   "caption": "The delimitation bill was passed in Lok Sabha with major political discussions. 🏛️📜",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament Session"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaIlz5oNSX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796133278,
+   "code": "DgaIlz5oNSX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed With Majority"
+   ],
+   "sub": "Passed with two-thirds majority in Lok Sabha.",
+   "caption": "The delimitation amendment bill has been passed in Lok Sabha with a two-thirds majority. 🏛️🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Parliament Special Session",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaIw_OSlQ4": {
+   "source": "indiatoday",
+   "createdUtc": 1796133442,
+   "code": "DgaIw_OSlQ4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Hits Back",
+    "At Congress In LS"
+   ],
+   "sub": "Kanimozhi rejected traitor labels for her party.",
+   "caption": "DMK MP Kanimozhi hit back at Congress in Lok Sabha, rejecting traitor labels and defending party rights. 🗣️🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Lok Sabha",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaHT4OyYKn": {
+   "source": "indiatoday",
+   "createdUtc": 1796132655,
+   "code": "DgaHT4OyYKn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened."
+  },
+  "DgaFZJQymTu": {
+   "source": "indiatoday",
+   "createdUtc": 1796131640,
+   "code": "DgaFZJQymTu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaEdt1mGU9": {
+   "source": "indiatoday",
+   "createdUtc": 1796131114,
+   "code": "DgaEdt1mGU9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaDWTKyIdu": {
+   "source": "indiatoday",
+   "createdUtc": 1796130602,
+   "code": "DgaDWTKyIdu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaCm6cjcTO": {
+   "source": "indiatoday",
+   "createdUtc": 1796130141,
+   "code": "DgaCm6cjcTO",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -10873,5 +11395,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 12
 }
