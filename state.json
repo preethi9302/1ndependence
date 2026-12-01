@@ -4215,6 +4215,513 @@
    "code": "DgZZGMLhget",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgZj2bKlSXE": {
+   "source": "polimernews",
+   "createdUtc": 1796114049,
+   "code": "DgZj2bKlSXE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trichy-hospital-opening",
+   "scene": "general",
+   "head": [
+    "New Hospital",
+    "Building in Trichy"
+   ],
+   "sub": "A Rs 134 crore general treatment block opens.",
+   "caption": "A new general treatment block built for Rs 134 crore opens at the Trichy Government Hospital. 🏥",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai health update",
+    "Trichy Hospital",
+    "Government Hospital",
+    "Trichy news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DgZjrGqnfa0": {
+   "source": "polimernews",
+   "createdUtc": 1796113923,
+   "code": "DgZjrGqnfa0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZjQV6Atz_": {
+   "source": "polimernews",
+   "createdUtc": 1796113767,
+   "code": "DgZjQV6Atz_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgZiyAJnacT": {
+   "source": "polimernews",
+   "createdUtc": 1796113455,
+   "code": "DgZiyAJnacT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZiigiDWPV": {
+   "source": "polimernews",
+   "createdUtc": 1796113357,
+   "code": "DgZiigiDWPV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgZiDGtlNmw": {
+   "source": "polimernews",
+   "createdUtc": 1796113095,
+   "code": "DgZiDGtlNmw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Supports Kanimozhi"
+   ],
+   "sub": "Supriya Sule supported Kanimozhi in Lok Sabha.",
+   "caption": "NCP MP Supriya Sule supported Kanimozhi in Lok Sabha during the delimitation bill discussion. 🗣️🤝",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Supriya Sule",
+    "Kanimozhi",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZhq2GElVD": {
+   "source": "polimernews",
+   "createdUtc": 1796112898,
+   "code": "DgZhq2GElVD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Replies",
+    "To Durai Vaiko"
+   ],
+   "sub": "Kanimozhi hits back at Durai Vaiko in Parliament.",
+   "caption": "Kanimozhi responded sharply to Durai Vaiko in Parliament, invoking Karunanidhi. 🗣️",
+   "tags": [
+    "Kanimozhi",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Durai Vaiko"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZhXuqici4": {
+   "source": "polimernews",
+   "createdUtc": 1796112716,
+   "code": "DgZhXuqici4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Explains",
+    "Bill Copy Burning"
+   ],
+   "sub": "DMK MP Kanimozhi explains the bill copy burning issue.",
+   "caption": "DMK MP Kanimozhi offered explanations regarding the burning of the bill copy. 📄",
+   "tags": [
+    "Kanimozhi",
+    "DMK",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZkCXFoSr9": {
+   "source": "sunnews",
+   "createdUtc": 1796114156,
+   "code": "DgZkCXFoSr9",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "chennai-thiruvottriyur-pothu",
+   "scene": "traffic",
+   "head": [
+    "5-Foot Pothole",
+    "On Thiruvottriyur Road"
+   ],
+   "sub": "Corporation workers are fixing the damaged road.",
+   "caption": "A sudden 5-foot sinkhole on Chennai's Thiruvottriyur High Road causes panic, with repair work underway. 🚧\n\n[Chennai news today, Tamil Nadu traffic, Chennai sinkhole, Thiruvottriyur, Chennai Corporation]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu traffic",
+    "Chennai sinkhole",
+    "Thiruvottriyur",
+    "Chennai Corporation"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZkCXFoSr9.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796114682/h1cf82bwwur4prdx90e2.jpg",
+   "publishingAt": 1796114670
+  },
+  "DgZjR-roz3B": {
+   "source": "sunnews",
+   "createdUtc": 1796113789,
+   "code": "DgZjR-roz3B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgZhhLBj7IM": {
+   "source": "sunnews",
+   "createdUtc": 1796112792,
+   "code": "DgZhhLBj7IM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZgpSAj53G": {
+   "source": "sunnews",
+   "createdUtc": 1796112335,
+   "code": "DgZgpSAj53G",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Slams",
+    "Rahul Gandhi in LS"
+   ],
+   "sub": "Home Minister Amit Shah targeted Rahul Gandhi.",
+   "caption": "Union Home Minister Amit Shah strongly criticized Rahul Gandhi in the Lok Sabha. 🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Amit Shah",
+    "Rahul Gandhi",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZfF_NgKHc": {
+   "source": "sunnews",
+   "createdUtc": 1796111521,
+   "code": "DgZfF_NgKHc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZetF7omeG": {
+   "source": "sunnews",
+   "createdUtc": 1796111365,
+   "code": "DgZetF7omeG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Loss",
+    "Warns Kanimozhi"
+   ],
+   "sub": "Kanimozhi points out the risk to Tamil Nadu.",
+   "caption": "Kanimozhi warned in Parliament that 2027 delimitation could cause massive losses for Tamil Nadu. 📊",
+   "tags": [
+    "Kanimozhi",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZecLYj6Up": {
+   "source": "sunnews",
+   "createdUtc": 1796111179,
+   "code": "DgZecLYj6Up",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZeMmNAJlY": {
+   "source": "sunnews",
+   "createdUtc": 1796111051,
+   "code": "DgZeMmNAJlY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZjoOxiScK": {
+   "source": "the_hindu",
+   "createdUtc": 1796113972,
+   "code": "DgZjoOxiScK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "karti-chidambaram-gyanesh-kumar"
+  },
+  "DgZiEwaklAW": {
+   "source": "the_hindu",
+   "createdUtc": 1796113084,
+   "code": "DgZiEwaklAW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZf99viKjH": {
+   "source": "the_hindu",
+   "createdUtc": 1796112063,
+   "code": "DgZf99viKjH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Why DMK Supported",
+    "Delimitation Bill"
+   ],
+   "sub": "Kanimozhi says the government addressed TN's needs.",
+   "caption": "Kanimozhi told the Lok Sabha that DMK supported the bill as the government changed it for Tamil Nadu. 🏛️",
+   "tags": [
+    "Kanimozhi",
+    "DMK",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZe-1vCLyS": {
+   "source": "the_hindu",
+   "createdUtc": 1796111512,
+   "code": "DgZe-1vCLyS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Owaisi Opposes",
+    "Contentious Bill"
+   ],
+   "sub": "AIMIM chief Owaisi spoke against the legislation.",
+   "caption": "AIMIM chief Asaduddin Owaisi strongly opposed the legislation in the Lok Sabha, warning the ruling benches. 🎙️",
+   "tags": [
+    "Asaduddin Owaisi",
+    "AIMIM",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZcfUSCeIy": {
+   "source": "the_hindu",
+   "createdUtc": 1796110247,
+   "code": "DgZcfUSCeIy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZbS8oiLBh": {
+   "source": "the_hindu",
+   "createdUtc": 1796109629,
+   "code": "DgZbS8oiLBh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZk1rCJ6QQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796114641,
+   "code": "DgZk1rCJ6QQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZk01LKFow": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796114575,
+   "code": "DgZk01LKFow",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Speaks",
+    "Parliament Stormy"
+   ],
+   "sub": "Lok Sabha debates the delimitation bill.",
+   "caption": "Amit Shah speaks in Parliament as the Lok Sabha faces stormy debates over the delimitation bill. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "Delimitation Bill",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZkUlJkkRV": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796114262,
+   "code": "DgZkUlJkkRV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Support For",
+    "Kanimozhi in Delhi"
+   ],
+   "sub": "Discussions continue in Parliament over delimitation.",
+   "caption": "Support is expressed for Kanimozhi during parliamentary discussions in Delhi. 📢",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "DMK",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZkM3aEq7F": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796114199,
+   "code": "DgZkM3aEq7F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZj4KvEsNl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796114029,
+   "code": "DgZj4KvEsNl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZiesuEiAB": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796113296,
+   "code": "DgZiesuEiAB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZiQi4pwV1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796113225,
+   "code": "DgZiQi4pwV1",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Speaks",
+    "On Delimitation"
+   ],
+   "sub": "DMK MP Kanimozhi speaks on the delimitation bill.",
+   "caption": "DMK MP Kanimozhi says her party first opposed the delimitation bill and the Centre understood Tamil Nadu's needs. 🗣️🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "DelimitationBill",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZiT5eErmZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796113208,
+   "code": "DgZiT5eErmZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZkNKUB63T": {
+   "source": "newindianexpress",
+   "createdUtc": 1796114255,
+   "code": "DgZkNKUB63T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZi8D3BtpV": {
+   "source": "newindianexpress",
+   "createdUtc": 1796113578,
+   "code": "DgZi8D3BtpV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZhxowhTPk": {
+   "source": "newindianexpress",
+   "createdUtc": 1796112969,
+   "code": "DgZhxowhTPk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children"
+  },
+  "DgZgksejar-": {
+   "source": "newindianexpress",
+   "createdUtc": 1796112297,
+   "code": "DgZgksejar-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
   }
  },
  "published": [
@@ -4373,5 +4880,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 6
 }
