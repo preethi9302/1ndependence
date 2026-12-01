@@ -1,6 +1,7 @@
 # @around.chennai auto-post
 
-Runs every 30 minutes on GitHub Actions: reads news channels, picks one story, makes a card and posts it.
+Runs on GitHub Actions every 30 minutes, started by a Google Apps Script timer: reads news channels,
+picks one story, makes a card and posts it.
 
 - Rules: `RULES.md`. Channels: `sources.json`. One run: `run.mjs`.
 - Test without posting: Actions > autopost > Run workflow (publish: no). The card is attached to the run.
