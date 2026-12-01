@@ -6228,7 +6228,7 @@
    "createdUtc": 1796121677,
    "code": "DgZydrBj838",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "trisha-politics-denial",
    "scene": "cinema",
@@ -6237,7 +6237,7 @@
     "No Entry to Politics"
    ],
    "sub": "Actor Trisha's team denies political entry rumors.",
-   "caption": "Actor Trisha's camp has clarified that she has no plans to enter politics, dismissing ongoing rumors. 🎬",
+   "caption": "Actor Trisha's camp has clarified that she has no plans to enter politics, dismissing ongoing rumors. 🎬\n\n[Trisha, Trisha Krishnan, Tamil Nadu cinema, Chennai news, Kollywood]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Trisha",
     "Trisha Krishnan",
@@ -6249,7 +6249,10 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZydrBj838.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796123683/cbg7pyxqsnt32lzmbiro.jpg",
+   "publishingAt": 1796123669
   },
   "DgZyKL3BgDD": {
    "source": "thanthitv",
@@ -6645,6 +6648,566 @@
    "rising": true,
    "status": "skipped",
    "reason": "Duplicate story about welfare schemes in Trichy"
+  },
+  "DgZ1lb_IJWZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796123313,
+   "code": "DgZ1lb_IJWZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ration-wheat-flour-tn",
+   "scene": "general",
+   "head": [
+    "TN Govt Issues",
+    "Wheat Flour Order"
+   ],
+   "sub": "Packaged wheat flour at ration shops in TN.",
+   "caption": "The Tamil Nadu government issued an order to supply packaged wheat flour through ration shops. 🌾🛒",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai news today",
+    "TN govt",
+    "Ration shop",
+    "Wheat flour"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "DgZ1W8fBNTK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796123238,
+   "code": "DgZ1W8fBNTK",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "parliament-kanimozhi-protest",
+   "scene": "politics",
+   "head": [
+    "Parliament Uproar",
+    "Over Kanimozhi Issue"
+   ],
+   "sub": "Congress and DMK MPs raise slogans in Lok Sabha.",
+   "caption": "Congress and DMK MPs raised slogans and protested in Parliament, showing support for Kanimozhi. 🏛️🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Parliament",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ0pstBHUE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796122964,
+   "code": "DgZ0pstBHUE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZyz4DhI_y": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796121980,
+   "code": "DgZyz4DhI_y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trisha-politics-denial",
+   "scene": "cinema",
+   "head": [
+    "Trisha Clears",
+    "Rumors"
+   ],
+   "sub": "Official statement denies political entry",
+   "caption": "Actor Trisha issued an official statement stating she has no plans to enter politics. 🎬🚫",
+   "tags": [
+    "Trisha Krishnan",
+    "Kollywood",
+    "Tamil Nadu politics",
+    "Actress Trisha",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgZyHkMIJZZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796121496,
+   "code": "DgZyHkMIJZZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZx9Gzh6LX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796121444,
+   "code": "DgZx9Gzh6LX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Demands",
+    "Fair Delimitation"
+   ],
+   "sub": "DMK MP speaks on the delimitation issue.",
+   "caption": "DMK MP Kanimozhi stated in Parliament that fair delimitation is needed, opposing any unfair changes. 🏛️📝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxKYRhEJZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796121287,
+   "code": "DgZxKYRhEJZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZwndnh7Ea": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796120800,
+   "code": "DgZwndnh7Ea",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ1NT3NMho": {
+   "source": "indiatoday",
+   "createdUtc": 1796123149,
+   "code": "DgZ1NT3NMho",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened."
+  },
+  "DgZzaUUS0vs": {
+   "source": "indiatoday",
+   "createdUtc": 1796122215,
+   "code": "DgZzaUUS0vs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZxBSlNG_z": {
+   "source": "indiatoday",
+   "createdUtc": 1796120959,
+   "code": "DgZxBSlNG_z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption",
+   "story": "empty-post-skip"
+  },
+  "DgZwi3QmMsv": {
+   "source": "indiatoday",
+   "createdUtc": 1796120671,
+   "code": "DgZwi3QmMsv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZt9lkyE8o": {
+   "source": "indiatoday",
+   "createdUtc": 1796119389,
+   "code": "DgZt9lkyE8o",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZrhERS3HO": {
+   "source": "indiatoday",
+   "createdUtc": 1796118078,
+   "code": "DgZrhERS3HO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZrS4yy0tY": {
+   "source": "indiatoday",
+   "createdUtc": 1796117973,
+   "code": "DgZrS4yy0tY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZqNhgymyn": {
+   "source": "indiatoday",
+   "createdUtc": 1796117421,
+   "code": "DgZqNhgymyn",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ1_vEijDz": {
+   "source": "abpnadu",
+   "createdUtc": 1796123569,
+   "code": "DgZ1_vEijDz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensationalized political rhetoric, non-substantive debate."
+  },
+  "DgZ1puuDdN-": {
+   "source": "abpnadu",
+   "createdUtc": 1796123386,
+   "code": "DgZ1puuDdN-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption about leaked investment data without clear official confirmation."
+  },
+  "DgZ1CcHiR6l": {
+   "source": "abpnadu",
+   "createdUtc": 1796123066,
+   "code": "DgZ1CcHiR6l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Internal party/family political statements not affecting daily life."
+  },
+  "DgZ0qDWJGFM": {
+   "source": "abpnadu",
+   "createdUtc": 1796122828,
+   "code": "DgZ0qDWJGFM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZzQNJp6wP": {
+   "source": "abpnadu",
+   "createdUtc": 1796122092,
+   "code": "DgZzQNJp6wP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZypm-oTyZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796121811,
+   "code": "DgZypm-oTyZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-rahul-gandhi-2029",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Slams",
+    "Congress MP Remarks"
+   ],
+   "sub": "Amit Shah reacts to remarks on Stalin and Pawar.",
+   "caption": "A Congress MP's remarks on Stalin and Sharad Pawar sparked a sharp reaction from Amit Shah in Parliament. 🗣️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "MK Stalin",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxq6LExIt": {
+   "source": "abpnadu",
+   "createdUtc": 1796121261,
+   "code": "DgZxq6LExIt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "A. Raja on BJP",
+    "Delimitation Stance"
+   ],
+   "sub": "DMK MP A. Raja speaks on the party's stance.",
+   "caption": "DMK MP A. Raja stated that they have made the BJP move towards their stance on delimitation. 🗳️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "A Raja",
+    "Delimitation",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxMiBCWam": {
+   "source": "abpnadu",
+   "createdUtc": 1796121049,
+   "code": "DgZxMiBCWam",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-rahul-gandhi-2029",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Reacts",
+    "to Congress MP"
+   ],
+   "sub": "Amit Shah responds to comments on Stalin and Pawar.",
+   "caption": "Amit Shah reacted strongly in Parliament following remarks made by a Congress MP regarding Stalin and Sharad Pawar. 🏛️🔥",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "MK Stalin",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ2KXOE5F5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796123616,
+   "code": "DgZ2KXOE5F5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not directly relevant to Chennai or Tamil Nadu daily life."
+  },
+  "DgZ1Lw4z9wP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796123197,
+   "code": "DgZ1Lw4z9wP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trisha-politics-denial",
+   "scene": "cinema",
+   "head": [
+    "Trisha Clarifies",
+    "On Political Entry"
+   ],
+   "sub": "Actor Trisha issues statement on entering politics.",
+   "caption": "Actor Trisha has given a clarification regarding her rumoured political entry. 🎬✨",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Trisha",
+    "Tamil cinema",
+    "Kollywood"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ1XHCEyXI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796123196,
+   "code": "DgZ1XHCEyXI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-kanimozhi-support",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Speaks",
+    "In Support of Kanimozhi"
+   ],
+   "sub": "Union Minister speaks regarding MP Kanimozhi.",
+   "caption": "Amit Shah spoke in support of MP Kanimozhi during discussions in Parliament. 🏛️🤝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "Kanimozhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ0cBIzGFX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796122844,
+   "code": "DgZ0cBIzGFX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ0c9PE69I": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796122719,
+   "code": "DgZ0c9PE69I",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thirumavalavan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan",
+    "Opposes Bill"
+   ],
+   "sub": "VCK leader speaks against delimitation in Lok Sabha",
+   "caption": "VCK leader Thirumavalavan strongly opposed the delimitation bill in Lok Sabha. 🗣️🏛️",
+   "tags": [
+    "Thirumavalavan",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Parliament news",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ0JXaE_j5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796122559,
+   "code": "DgZ0JXaE_j5",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thirumavalavan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan",
+    "In Parliament"
+   ],
+   "sub": "VCK MP speaks on the delimitation bill",
+   "caption": "VCK MP Thirumavalavan spoke in Lok Sabha regarding the delimitation bill. 🏛️🗣️",
+   "tags": [
+    "Thirumavalavan",
+    "VCK",
+    "Tamil Nadu news",
+    "Delimitation Bill",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZzv5mk_eh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796122350,
+   "code": "DgZzv5mk_eh",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trisha-politics-denial",
+   "scene": "cinema",
+   "head": [
+    "Trisha Denies",
+    "Politics"
+   ],
+   "sub": "Actor's lawyer releases statement on entry rumors",
+   "caption": "Actor Trisha's lawyer released a statement clarifying she has no interest in politics. 🎬📝",
+   "tags": [
+    "Trisha Krishnan",
+    "Kollywood",
+    "Tamil Nadu politics",
+    "Actress Trisha",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgZzFSkzB-f": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796122096,
+   "code": "DgZzFSkzB-f",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thirumavalavan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan",
+    "On Delimitation"
+   ],
+   "sub": "VCK leader opposes bill in parliament",
+   "caption": "VCK leader Thirumavalavan strongly opposed the constituency delimitation bill. 🏛️✊",
+   "tags": [
+    "Thirumavalavan",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Parliament News",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxQggErvY": {
+   "source": "timesofindia",
+   "createdUtc": 1796121001,
+   "code": "DgZxQggErvY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "trisha-chakraborty-noida-accident"
+  },
+  "DgZwXxEEhcy": {
+   "source": "timesofindia",
+   "createdUtc": 1796120580,
+   "code": "DgZwXxEEhcy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZsmjrg11w": {
+   "source": "timesofindia",
+   "createdUtc": 1796118629,
+   "code": "DgZsmjrg11w",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ0HxwB5PC": {
+   "source": "ndtv",
+   "createdUtc": 1796123440,
+   "code": "DgZ0HxwB5PC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes."
+  },
+  "DgZx4Qmg8oa": {
+   "source": "ndtv",
+   "createdUtc": 1796121411,
+   "code": "DgZx4Qmg8oa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "karti-chidambaram-gyanesh-kumar"
+  },
+  "DgZsxBJvl9h": {
+   "source": "ndtv",
+   "createdUtc": 1796118776,
+   "code": "DgZsxBJvl9h",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZsCVchyq4": {
+   "source": "ndtv",
+   "createdUtc": 1796118305,
+   "code": "DgZsCVchyq4",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -6898,5 +7461,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 16
 }
