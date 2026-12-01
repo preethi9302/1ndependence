@@ -5987,7 +5987,7 @@
    "createdUtc": 1796118093,
    "code": "DgZrld_jjEC",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "tamil-nadu-face-cream-inspection",
    "scene": "general",
@@ -5996,7 +5996,7 @@
     "On Face Creams"
    ],
    "sub": "Health dept checks mercury in cosmetics.",
-   "caption": "Tamil Nadu health department orders inspections on face creams sold in shops over mercury and chemical concerns. 🧴🔍",
+   "caption": "Tamil Nadu health department orders inspections on face creams sold in shops over mercury and chemical concerns. 🧴🔍\n\n[Tamil Nadu news today, Chennai news, Face Cream, Health Department, Inspection]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Tamil Nadu news today",
     "Chennai news",
@@ -6008,7 +6008,10 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZrld_jjEC.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796122007/c3z8dyg7bvdvbdbf40ku.jpg",
+   "publishingAt": 1796121995
   },
   "DgZt1irCX6X": {
    "source": "sunnews",
@@ -6211,6 +6214,437 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgZy19ROXgN": {
+   "source": "thanthitv",
+   "createdUtc": 1796121927,
+   "code": "DgZy19ROXgN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Actor Vijay is not the Chief Minister of Tamil Nadu; inaccurate title/caption."
+  },
+  "DgZydrBj838": {
+   "source": "thanthitv",
+   "createdUtc": 1796121677,
+   "code": "DgZydrBj838",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trisha-politics-denial",
+   "scene": "cinema",
+   "head": [
+    "Trisha Clarifies",
+    "No Entry to Politics"
+   ],
+   "sub": "Actor Trisha's team denies political entry rumors.",
+   "caption": "Actor Trisha's camp has clarified that she has no plans to enter politics, dismissing ongoing rumors. 🎬",
+   "tags": [
+    "Trisha",
+    "Trisha Krishnan",
+    "Tamil Nadu cinema",
+    "Chennai news",
+    "Kollywood"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgZyKL3BgDD": {
+   "source": "thanthitv",
+   "createdUtc": 1796121580,
+   "code": "DgZyKL3BgDD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about CM Vijay in Trichy"
+  },
+  "DgZx7oAv-XL": {
+   "source": "thanthitv",
+   "createdUtc": 1796121447,
+   "code": "DgZx7oAv-XL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trichy-stalin-tvk-dmk",
+   "scene": "politics",
+   "head": [
+    "CM Vijay",
+    "In Trichy"
+   ],
+   "sub": "CM Vijay shares a sweet moment with a little girl.",
+   "caption": "CM Vijay greets people and shares a sweet moment with a little girl in Trichy! 👧🤝",
+   "tags": [
+    "Trichy news today",
+    "Tamil Nadu politics",
+    "CM Vijay",
+    "Trichy visit",
+    "Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxukhhPyH": {
+   "source": "thanthitv",
+   "createdUtc": 1796121341,
+   "code": "DgZxukhhPyH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about CM Vijay in Trichy"
+  },
+  "DgZxnywD-zg": {
+   "source": "thanthitv",
+   "createdUtc": 1796121235,
+   "code": "DgZxnywD-zg",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trisha-politics-denial",
+   "scene": "cinema",
+   "head": [
+    "Trisha Clarifies",
+    "No Politics"
+   ],
+   "sub": "Actress Trisha says she has no plans to enter politics.",
+   "caption": "Actress Trisha clarifies she has no political intentions and no link to fan clubs! 🎬🚫",
+   "tags": [
+    "Actress Trisha",
+    "Tamil Nadu cinema",
+    "Trisha politics",
+    "Tamil Nadu news today",
+    "Kollywood"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZxWlkxzQi": {
+   "source": "thanthitv",
+   "createdUtc": 1796121171,
+   "code": "DgZxWlkxzQi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZxKG1D4Pq": {
+   "source": "thanthitv",
+   "createdUtc": 1796120992,
+   "code": "DgZxKG1D4Pq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZw-sTE3TX": {
+   "source": "newindianexpress",
+   "createdUtc": 1796120899,
+   "code": "DgZw-sTE3TX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZvUAOzknQ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796120060,
+   "code": "DgZvUAOzknQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZuD97B_o_": {
+   "source": "newindianexpress",
+   "createdUtc": 1796119471,
+   "code": "DgZuD97B_o_",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZsy_rzQLs": {
+   "source": "newindianexpress",
+   "createdUtc": 1796118786,
+   "code": "DgZsy_rzQLs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZsf18hG1m": {
+   "source": "newindianexpress",
+   "createdUtc": 1796118589,
+   "code": "DgZsf18hG1m",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZmUUIE1Q4": {
+   "source": "newindianexpress",
+   "createdUtc": 1796115309,
+   "code": "DgZmUUIE1Q4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZyjfQE01j": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121782,
+   "code": "DgZyjfQE01j",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thirumavalavan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan",
+    "Questions 850 MP Limit"
+   ],
+   "sub": "VCK leader raises concerns in Lok Sabha.",
+   "caption": "VCK leader Thirumavalavan questioned the basis for the proposed 850 Lok Sabha members during the delimitation debate. 🏛️",
+   "tags": [
+    "Thirumavalavan",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Parliament",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZyNjTgkFj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121657,
+   "code": "DgZyNjTgkFj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Actor Vijay is not the Chief Minister; caption contains unverified public claims."
+  },
+  "DgZyPkTj2g5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121584,
+   "code": "DgZyPkTj2g5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine departure news, low appeal"
+  },
+  "DgZxypuD-08": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121352,
+   "code": "DgZxypuD-08",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about CM Vijay in Trichy"
+  },
+  "DgZxgmQiURA": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121214,
+   "code": "DgZxgmQiURA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cable-tv-gst-reduction",
+   "scene": "business",
+   "head": [
+    "Cable TV Association",
+    "Seeks GST Cut"
+   ],
+   "sub": "Operators request GST reduction from 18% to 5%.",
+   "caption": "Cable TV operators urge the government to reduce GST from 18% to 5% to ease hardships! 📺💰",
+   "tags": [
+    "Cable TV",
+    "Tamil Nadu business",
+    "GST reduction",
+    "Chennai news today",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DgZxhMHj-5d": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796121211,
+   "code": "DgZxhMHj-5d",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZxIAngL33": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796120983,
+   "code": "DgZxIAngL33",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZwwoLE3_L": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796120892,
+   "code": "DgZwwoLE3_L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZyWcIDdsw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796121618,
+   "code": "DgZyWcIDdsw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgZxMQ_CYqx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796121010,
+   "code": "DgZxMQ_CYqx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZvfgsDicD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796120143,
+   "code": "DgZvfgsDicD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZvAe1mQaP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796119899,
+   "code": "DgZvAe1mQaP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZuzIeCYVi": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796119756,
+   "code": "DgZuzIeCYVi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZuyZpidv-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796119750,
+   "code": "DgZuyZpidv-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZukZUiQRF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796119635,
+   "code": "DgZukZUiQRF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZugIIm73i": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796119624,
+   "code": "DgZugIIm73i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZy6RAyK5D": {
+   "source": "news7tamil",
+   "createdUtc": 1796121949,
+   "code": "DgZy6RAyK5D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Actor Vijay is not the Chief Minister of Tamil Nadu; inaccurate title/caption."
+  },
+  "DgZy9NbhVQa": {
+   "source": "news7tamil",
+   "createdUtc": 1796121936,
+   "code": "DgZy9NbhVQa",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule on",
+    "Delimitation Bill"
+   ],
+   "sub": "Stated Kanimozhi's stand is her stand.",
+   "caption": "Supriya Sule stated in Parliament that Kanimozhi's stand on the delimitation bill is her stand. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Supriya Sule",
+    "Kanimozhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZy7A8pBy8": {
+   "source": "news7tamil",
+   "createdUtc": 1796121932,
+   "code": "DgZy7A8pBy8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Actor Vijay is not the Chief Minister of Tamil Nadu; inaccurate title/caption."
+  },
+  "DgZyrMPhGBj": {
+   "source": "news7tamil",
+   "createdUtc": 1796121788,
+   "code": "DgZyrMPhGBj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi on",
+    "Delimitation Bill"
+   ],
+   "sub": "Consulting with all opposition parties.",
+   "caption": "DMK MP Kanimozhi spoke regarding consultations with all opposition parties over the delimitation bill. 📋",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZyc4Guebf": {
+   "source": "news7tamil",
+   "createdUtc": 1796121700,
+   "code": "DgZyc4Guebf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo gallery / human interest visit without major news appeal."
+  },
+  "DgZyWH5hcrI": {
+   "source": "news7tamil",
+   "createdUtc": 1796121616,
+   "code": "DgZyWH5hcrI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive or political debate post without local appeal or urgent impact"
+  },
+  "DgZyS9OBIfM": {
+   "source": "news7tamil",
+   "createdUtc": 1796121589,
+   "code": "DgZyS9OBIfM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General history/discussion post, routine"
+  },
+  "DgZx4QrhOUN": {
+   "source": "news7tamil",
+   "createdUtc": 1796121391,
+   "code": "DgZx4QrhOUN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate story about welfare schemes in Trichy"
   }
  },
  "published": [
@@ -6445,5 +6879,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 10
 }
