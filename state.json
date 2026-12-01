@@ -8380,7 +8380,7 @@
    "createdUtc": 1796126911,
    "code": "DgZ8aBrj6bc",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "cm-vijay-senior-citizen-health-insurance",
    "scene": "politics",
@@ -9344,6 +9344,14 @@
    "source": "sunnews",
    "scene": "business",
    "at": 1796127293
+  },
+  {
+   "id": "DgZ8aBrj6bc",
+   "mediaId": "17957260635335830",
+   "story": "cm-vijay-senior-citizen-health-insurance",
+   "source": "newstamil24x7digital",
+   "scene": "politics",
+   "at": 1796129095
   }
  ],
  "log": [
@@ -9511,6 +9519,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796127282/tket8b301evtf3nx0odc.jpg",
    "permalink": "https://www.instagram.com/p/DgZ9KU7l6p0/",
    "synced": true
+  },
+  {
+   "number": 16,
+   "at": 1796129095,
+   "headline": "CM Vijay Launches Senior Health Scheme",
+   "caption": "CM Vijay launched the Chief Minister's senior citizen health insurance scheme without income limits and distributed cards. 🩺📋\n\n[Tamil Nadu news today, CM Vijay, Chennai news, Health Insurance, Senior Citizen]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/DgZ8aBrj6bc/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796129081/wh7qqol8x7w6m5dvy35c.jpg",
+   "permalink": "https://www.instagram.com/p/DgaAl6iF8qE/",
+   "synced": false
   }
  ],
  "cursor": 14
