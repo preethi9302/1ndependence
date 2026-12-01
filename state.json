@@ -5721,7 +5721,7 @@
    "createdUtc": 1796115602,
    "code": "DgZcmSPHwO-",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "atf-price-cut-december",
    "scene": "business",
@@ -5860,6 +5860,14 @@
    "source": "newstamil24x7digital",
    "scene": "general",
    "at": 1796116503
+  },
+  {
+   "id": "DgZcmSPHwO-",
+   "mediaId": "18156183472556617",
+   "story": "atf-price-cut-december",
+   "source": "hindustantimes",
+   "scene": "business",
+   "at": 1796118296
   }
  ],
  "log": [
@@ -5972,6 +5980,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796116491/cpwih2s2kez2ejszcias.jpg",
    "permalink": "https://www.instagram.com/p/DgZolQiDNGa/",
    "synced": true
+  },
+  {
+   "number": 11,
+   "at": 1796118296,
+   "headline": "ATF Prices Cut Sharply",
+   "caption": "Aviation turbine fuel prices have been significantly reduced for domestic and international airlines from December 1. ✈️📉\n\n[Chennai news today, Tamil Nadu business, ATF price, aviation fuel, airline tickets]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Hindustan Times",
+   "sourceUrl": "https://www.instagram.com/p/DgZcmSPHwO-/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796118287/ucuuuucan37awpz46xpu.jpg",
+   "permalink": "https://www.instagram.com/p/DgZsASVHGxg/",
+   "synced": false
   }
  ],
  "cursor": 18
