@@ -11684,7 +11684,7 @@
    "createdUtc": 1796137728,
    "code": "DgaRAuTEqEI",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "udhayanidhi-comeback-speech",
    "scene": "politics",
@@ -11693,7 +11693,7 @@
     "தோல்வி தற்காலிகம்"
    ],
    "sub": "நமக்கு ஏற்பட்ட தோல்வி தற்காலிகமானது என பேச்சு.",
-   "caption": "நமக்கு ஏற்பட்ட தோல்வி தற்காலிகமானது என்றும், நிச்சயம் மிகப்பெரிய கம்பேக் கொடுப்போம் என்றும் அமைச்சர் உதயநிதி ஸ்டாலின் தெரிவித்துள்ளார். 💪🔥",
+   "caption": "நமக்கு ஏற்பட்ட தோல்வி தற்காலிகமானது என்றும், நிச்சயம் மிகப்பெரிய கம்பேக் கொடுப்போம் என்றும் அமைச்சர் உதயநிதி ஸ்டாலின் தெரிவித்துள்ளார். 💪🔥\n\n[Chennai news today, Tamil Nadu politics, Udhayanidhi Stalin, DMK news, Chennai]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu politics",
@@ -11705,7 +11705,10 @@
    "flags": [
     "chennai",
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaRAuTEqEI.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796139883/i1ip4dujmf9nafwxwtej.jpg",
+   "publishingAt": 1796139868
   },
   "DgaQ2QwiVhh": {
    "source": "polimernews",
@@ -12077,6 +12080,581 @@
    "flags": [
     "chennai",
     "dailyLife"
+   ]
+  },
+  "DgaU1nTvmQI": {
+   "source": "thanthitv",
+   "createdUtc": 1796139745,
+   "code": "DgaU1nTvmQI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaUhjzgRCR": {
+   "source": "thanthitv",
+   "createdUtc": 1796139615,
+   "code": "DgaUhjzgRCR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-secretariat-pink-lights",
+   "scene": "chennai",
+   "head": [
+    "Secretariat Lit",
+    "In Pink for Day"
+   ],
+   "sub": "For International Day of Persons with Disabilities",
+   "caption": "Chennai Secretariat glows in pink lights for the International Day of Persons with Disabilities! 🏢✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Secretariat",
+    "Disability Awareness",
+    "Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgaUXr7Dw_X": {
+   "source": "thanthitv",
+   "createdUtc": 1796139453,
+   "code": "DgaUXr7Dw_X",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pakistan-medical-miracle-fetus",
+   "scene": "general",
+   "head": [
+    "Rare Surgery",
+    "In 10-Year-Old"
+   ],
+   "sub": "Doctors remove twin fetus from boy's stomach",
+   "caption": "Doctors removed a twin fetus from a 10-year-old boy's stomach through surgery. 🩺👶",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Medical Miracle",
+    "Surgery",
+    "Pakistan"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgaTshzD9cO": {
+   "source": "thanthitv",
+   "createdUtc": 1796139100,
+   "code": "DgaTshzD9cO",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pocket-novel-first-song",
+   "scene": "cinema",
+   "head": [
+    "Pocket Novel Song",
+    "Released Today"
+   ],
+   "sub": "The song 'Aasai Athaan' is out.",
+   "caption": "The 'Aasai Athaan' song from Pocket Novel has been released. 🎶🎬",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Pocket Novel",
+    "Vijay Sethupathi",
+    "Aasai Athaan"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgaTiryhKhw": {
+   "source": "thanthitv",
+   "createdUtc": 1796139074,
+   "code": "DgaTiryhKhw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Manickam Tagore",
+    "Slams Lok Sabha"
+   ],
+   "sub": "Opposition leader speaking time was cut.",
+   "caption": "Manickam Tagore condemns the restriction on the opposition leader's speaking time in Lok Sabha. 🏛️📢",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Manickam Tagore",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaStCYj0gH": {
+   "source": "thanthitv",
+   "createdUtc": 1796138580,
+   "code": "DgaStCYj0gH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statements or political reactions",
+   "story": "empty-post-skip"
+  },
+  "DgaRi0bhhvW": {
+   "source": "thanthitv",
+   "createdUtc": 1796138133,
+   "code": "DgaRi0bhhvW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-kanimozhi-support",
+   "scene": "politics",
+   "head": [
+    "Amit Shah And",
+    "Kanimozhi Mutual Support"
+   ],
+   "sub": "Mutual support seen in Lok Sabha",
+   "caption": "Amit Shah and Kanimozhi supported each other during Lok Sabha speeches. 🤝🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "Amit Shah",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaQ-X-j9ha": {
+   "source": "thanthitv",
+   "createdUtc": 1796137673,
+   "code": "DgaQ-X-j9ha",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Anbumani Ramadoss",
+    "On Delimitation Bill"
+   ],
+   "sub": "PMK leader hails historic victory",
+   "caption": "PMK leader Anbumani Ramadoss called the constituency delimitation bill a massive win. 🗳️✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Anbumani Ramadoss",
+    "Delimitation Bill",
+    "PMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaKyhLzP80": {
+   "source": "newindianexpress",
+   "createdUtc": 1796134479,
+   "code": "DgaKyhLzP80",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaIzU7D3IR": {
+   "source": "newindianexpress",
+   "createdUtc": 1796133447,
+   "code": "DgaIzU7D3IR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaHaw1Ddm4": {
+   "source": "newindianexpress",
+   "createdUtc": 1796132701,
+   "code": "DgaHaw1Ddm4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaU7NBD5yV": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796139770,
+   "code": "DgaU7NBD5yV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed in Lok Sabha"
+   ],
+   "sub": "Nainar Nagendran and Tamilisai celebrate",
+   "caption": "The delimitation bill passed in the Lok Sabha, leading to celebrations with crackers! 🎉🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Delimitation Bill",
+    "Nainar Nagendran"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaUevGlZN9": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796139545,
+   "code": "DgaUevGlZN9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaUVIWCYMa": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796139499,
+   "code": "DgaUVIWCYMa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaTPCoAjGw": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796139148,
+   "code": "DgaTPCoAjGw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaTrj9kl5q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796139115,
+   "code": "DgaTrj9kl5q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime or corruption accusation involving individuals"
+  },
+  "DgaSVoTgL_6": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796138427,
+   "code": "DgaSVoTgL_6",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-rain-forecast-dec1",
+   "scene": "weather",
+   "head": [
+    "Heavy Rain Alert",
+    "Issued For TN"
+   ],
+   "sub": "IMD warns of heavy downpours ahead.",
+   "caption": "A new weather alert warns of heavy rainfall across Tamil Nadu. 🌧️⚠️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu weather",
+    "Rain alert",
+    "IMD",
+    "Weather update"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaQ9_iDTRr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796137692,
+   "code": "DgaQ9_iDTRr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trichy-hospital-opening",
+   "scene": "general",
+   "head": [
+    "CM Vijay Launches",
+    "Trichy Projects"
+   ],
+   "sub": "New welfare schemes started in Trichy",
+   "caption": "Chief Minister Vijay inaugurated various welfare projects in Trichy. 🏥🌟",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "CM Vijay",
+    "Trichy",
+    "Hospital"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DgaQx0Sjouf": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796137680,
+   "code": "DgaQx0Sjouf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passes In Lok Sabha"
+   ],
+   "sub": "Major development in Parliament",
+   "caption": "The constituency delimitation bill was passed successfully in Lok Sabha. 🏛️📜",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Lok Sabha",
+    "Parliament",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaUd-7CfyX": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796139506,
+   "code": "DgaUd-7CfyX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "132nd Amendment",
+    "Bill Passed in LS"
+   ],
+   "sub": "Speaker Om Birla announces passage in Lok Sabha",
+   "caption": "Speaker Om Birla announced that the 132nd Constitutional Amendment Bill on delimitation passed in the Lok Sabha. 📜🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Om Birla",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaQOaxiSGG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796137280,
+   "code": "DgaQOaxiSGG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes",
+   "story": "empty-post-skip"
+  },
+  "DgaO5hqCfST": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796136586,
+   "code": "DgaO5hqCfST",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-increase-dec",
+   "scene": "business",
+   "head": [
+    "Gold Price Jumps",
+    "In Chennai"
+   ],
+   "sub": "Rate increases by Rs 960 per sovereign",
+   "caption": "Pure gold prices in Chennai rose by Rs 960 per sovereign today. 📈🪙",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Gold price",
+    "Chennai gold rate",
+    "Business news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaOtUUCVRR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796136486,
+   "code": "DgaOtUUCVRR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-court-order",
+   "scene": "general",
+   "head": [
+    "Dress Code For",
+    "Tirupparankundram"
+   ],
+   "sub": "New dress guidelines announced for temple",
+   "caption": "A new dress code has been announced for visitors at Tirupparankundram temple. 🛕✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tirupparankundram",
+    "Temple dress code",
+    "Madurai"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DgaM9EfiYWd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796135566,
+   "code": "DgaM9EfiYWd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "MK Stalin On",
+    "Delimitation Bill"
+   ],
+   "sub": "DMK fought and Tamil Nadu won, says CM",
+   "caption": "MK Stalin stated that DMK protected Tamil Nadu's representation for the next 25 years. 🏛️✊",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "Delimitation Bill",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaL8_PKHyp": {
+   "source": "thenewsminute",
+   "createdUtc": 1796135084,
+   "code": "DgaL8_PKHyp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened",
+   "story": "empty-post-skip"
+  },
+  "DgaUFzdhLDo": {
+   "source": "news7tamil",
+   "createdUtc": 1796139309,
+   "code": "DgaUFzdhLDo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaT5GthcAl": {
+   "source": "news7tamil",
+   "createdUtc": 1796139204,
+   "code": "DgaT5GthcAl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "MK Stalin",
+    "On Delimitation Bill"
+   ],
+   "sub": "Says DMK fought and Tamil Nadu won",
+   "caption": "MK Stalin stated that DMK fought and Tamil Nadu won the debate on the delimitation bill. 🏛️🔥",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "MK Stalin",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaTqfZhlJU": {
+   "source": "news7tamil",
+   "createdUtc": 1796139084,
+   "code": "DgaTqfZhlJU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaSnRtBDHe": {
+   "source": "news7tamil",
+   "createdUtc": 1796138534,
+   "code": "DgaSnRtBDHe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements or political reactions"
+  },
+  "DgaSbBahtJ6": {
+   "source": "news7tamil",
+   "createdUtc": 1796138433,
+   "code": "DgaSbBahtJ6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaSLfDh9z_": {
+   "source": "news7tamil",
+   "createdUtc": 1796138306,
+   "code": "DgaSLfDh9z_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements or political reactions"
+  },
+  "DgaR9wjBrzB": {
+   "source": "news7tamil",
+   "createdUtc": 1796138194,
+   "code": "DgaR9wjBrzB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements or political reactions"
+  },
+  "DgaL1KCB0gy": {
+   "source": "news7tamil",
+   "createdUtc": 1796134977,
+   "code": "DgaL1KCB0gy",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "DMK IT Wing",
+    "On Parliament Bill"
+   ],
+   "sub": "Social media post regarding delimitation bill",
+   "caption": "The DMK IT Wing shared a social media post regarding the recent parliament bill. 📱💬",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "DMK IT Wing",
+    "MK Stalin",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
    ]
   }
  },
@@ -12483,5 +13061,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 10
 }
