@@ -12095,7 +12095,7 @@
    "createdUtc": 1796139615,
    "code": "DgaUhjzgRCR",
    "rising": false,
-   "status": "publishing",
+   "status": "failed",
    "appeal": 2,
    "story": "chennai-secretariat-pink-lights",
    "scene": "chennai",
@@ -12118,7 +12118,8 @@
    ],
    "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaUhjzgRCR.jpg",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796141674/qrh09y6cn1zabfakekmb.jpg",
-   "publishingAt": 1796141662
+   "publishingAt": 1796141662,
+   "reason": "Instagram 18096505775240721: Unsupported get request. Object with ID '18096505775240721' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
   },
   "DgaUXr7Dw_X": {
    "source": "thanthitv",
