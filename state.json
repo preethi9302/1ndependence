@@ -3376,7 +3376,7 @@
    "createdUtc": 1796110605,
    "code": "DgZdWGzoENi",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "amit-shah-parliament-delimitation",
    "scene": "politics",
@@ -3385,7 +3385,7 @@
     "Delimitation Bill"
    ],
    "sub": "List of supporting parties in Parliament.",
-   "caption": "Reports outline the political parties extending support to the delimitation bill. 📊🏛️",
+   "caption": "Reports outline the political parties extending support to the delimitation bill. 📊🏛️\n\n[Delimitation Bill, Parliament Special Session, Chennai news today, Tamil Nadu politics, BJP]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Delimitation Bill",
     "Parliament Special Session",
@@ -3396,7 +3396,10 @@
    "urgent": false,
    "flags": [
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZdWGzoENi.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796112890/izyfdfbqdckwtpbdkc3v.jpg",
+   "publishingAt": 1796112877
   },
   "DgZct4bBajk": {
    "source": "sathiyamnews",
@@ -3834,6 +3837,384 @@
    "code": "DgZX6Xjz4I0",
    "rising": true,
    "status": "unjudged"
+  },
+  "DgZetU1iinX": {
+   "source": "timesofindia",
+   "createdUtc": 1796111379,
+   "code": "DgZetU1iinX",
+   "rising": false,
+   "status": "skipped",
+   "reason": " Uttarakhand news not affecting Tamil Nadu."
+  },
+  "DgZcVBGg2Wt": {
+   "source": "timesofindia",
+   "createdUtc": 1796110111,
+   "code": "DgZcVBGg2Wt",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZbg1zkqPo": {
+   "source": "timesofindia",
+   "createdUtc": 1796109644,
+   "code": "DgZbg1zkqPo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZaumBl_cH": {
+   "source": "timesofindia",
+   "createdUtc": 1796109243,
+   "code": "DgZaumBl_cH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgZY-fKA1qt": {
+   "source": "timesofindia",
+   "createdUtc": 1796108361,
+   "code": "DgZY-fKA1qt",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi On",
+    "Crucial Vote"
+   ],
+   "sub": "Says today is a test of courage in Lok Sabha",
+   "caption": "Rahul Gandhi said today is a test of courage ahead of the crucial Lok Sabha vote on women's reservation-linked bills. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai updates",
+    "Rahul Gandhi",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZVuNfEsun": {
+   "source": "timesofindia",
+   "createdUtc": 1796106601,
+   "code": "DgZVuNfEsun",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZP30Zg3JQ": {
+   "source": "timesofindia",
+   "createdUtc": 1796103566,
+   "code": "DgZP30Zg3JQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZhe0xhgmQ": {
+   "source": "ndtv",
+   "createdUtc": 1796112815,
+   "code": "DgZhe0xhgmQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics and speeches without direct impact on Tamil Nadu daily life or local policy."
+  },
+  "DgZgAJ9E9ZS": {
+   "source": "ndtv",
+   "createdUtc": 1796111998,
+   "code": "DgZgAJ9E9ZS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, awards, and event highlights are excluded."
+  },
+  "DgZdTQhgUX_": {
+   "source": "ndtv",
+   "createdUtc": 1796110626,
+   "code": "DgZdTQhgUX_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive or routine political statement without direct daily local impact"
+  },
+  "DgZbXfGNCYD": {
+   "source": "ndtv",
+   "createdUtc": 1796109642,
+   "code": "DgZbXfGNCYD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZaSrlBxZ2": {
+   "source": "ndtv",
+   "createdUtc": 1796109050,
+   "code": "DgZaSrlBxZ2",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rohit-pawar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rohit Pawar Alleges",
+    "Horse-Trading"
+   ],
+   "sub": "NCP MLA claims deals worth up to ₹130 crore",
+   "caption": "NCP MLA Rohit Pawar alleged horse-trading involving three MPs with transactions up to ₹130 crore amid the delimitation row. 💸",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rohit Pawar",
+    "Supriya Sule",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZJtsTh_LQ": {
+   "source": "ndtv",
+   "createdUtc": 1796105702,
+   "code": "DgZJtsTh_LQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "outside Chennai or Tamil Nadu focus"
+  },
+  "DgZQj1pk9Gp": {
+   "source": "ndtv",
+   "createdUtc": 1796103901,
+   "code": "DgZQj1pk9Gp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZNL-VhLdR": {
+   "source": "ndtv",
+   "createdUtc": 1796102105,
+   "code": "DgZNL-VhLdR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZSUvtH7Rf": {
+   "source": "hindustantimes",
+   "createdUtc": 1796112003,
+   "code": "DgZSUvtH7Rf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General national parliamentary procedure updates without specific local impact."
+  },
+  "DgZVt-FnyfH": {
+   "source": "hindustantimes",
+   "createdUtc": 1796110202,
+   "code": "DgZVt-FnyfH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece, too vague for a direct news update"
+  },
+  "DgZSYvCn1uX": {
+   "source": "hindustantimes",
+   "createdUtc": 1796108402,
+   "code": "DgZSYvCn1uX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "outside Chennai or Tamil Nadu focus"
+  },
+  "DgZgiavpIlw": {
+   "source": "indianexpress",
+   "createdUtc": 1796112236,
+   "code": "DgZgiavpIlw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Defends",
+    "Delimitation Bill"
+   ],
+   "sub": "DMK MP says the party's stance has not changed.",
+   "caption": "DMK MP Kanimozhi defended the party's support for the Delimitation Bill, stating the Bill has changed. 🗳️🤝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Delimitation Bill",
+    "DMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZcmipEVy2": {
+   "source": "indianexpress",
+   "createdUtc": 1796110215,
+   "code": "DgZcmipEVy2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZhgzABxc9": {
+   "source": "timesnow",
+   "createdUtc": 1796112789,
+   "code": "DgZhgzABxc9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National party internal dissent not directly affecting Chennai or Tamil Nadu daily life."
+  },
+  "DgZevk4C4aW": {
+   "source": "timesnow",
+   "createdUtc": 1796111338,
+   "code": "DgZevk4C4aW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trichy-hospital-opening",
+   "scene": "general",
+   "head": [
+    "New Hospital Block",
+    "Opened in Trichy"
+   ],
+   "sub": "Rs 134 crore building inaugurated at MGMGH in Puthur.",
+   "caption": "A new six-storey hospital building was inaugurated at MGMGH in Tiruchirappalli, built for Rs 134 crore. 🏥✨",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai medical update",
+    "Tiruchirappalli",
+    "healthcare infrastructure",
+    "MGM Government Hospital"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgZeoRzBSAO": {
+   "source": "timesnow",
+   "createdUtc": 1796111278,
+   "code": "DgZeoRzBSAO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political debates and speeches."
+  },
+  "DgZdBLmhP4U": {
+   "source": "timesnow",
+   "createdUtc": 1796110433,
+   "code": "DgZdBLmhP4U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delimation-bill-dmk-kanimozhi"
+  },
+  "DgZbzLcTq9J": {
+   "source": "timesnow",
+   "createdUtc": 1796109854,
+   "code": "DgZbzLcTq9J",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZbgUGqbOv": {
+   "source": "timesnow",
+   "createdUtc": 1796109662,
+   "code": "DgZbgUGqbOv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show promo and interview clip"
+  },
+  "DgZbNbjIHlP": {
+   "source": "timesnow",
+   "createdUtc": 1796109485,
+   "code": "DgZbNbjIHlP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZbJJtzB1U": {
+   "source": "timesnow",
+   "createdUtc": 1796109450,
+   "code": "DgZbJJtzB1U",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Thanks",
+    "Opposition Leaders"
+   ],
+   "sub": "Shah praises leaders supporting Delimitation Bill",
+   "caption": "Amit Shah thanked MK Stalin and other leaders for supporting the Delimitation Bill, praising them for upholding women's rights above party lines. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "MK Stalin",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZeXPKiLmK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796111138,
+   "code": "DgZeXPKiLmK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Parliamentary protests and minor procedural grievances."
+  },
+  "DgZd_o1hgdO": {
+   "source": "cnnnews18",
+   "createdUtc": 1796111015,
+   "code": "DgZd_o1hgdO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi & Sule",
+    "Defend Bill Stance"
+   ],
+   "sub": "MPs hit back at critics over delimitation support.",
+   "caption": "DMK MP Kanimozhi and Supriya Sule defended supporting the delimitation bill amidst criticism. 🏛️🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai updates",
+    "Kanimozhi",
+    "Supriya Sule",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZc3aEFI-M": {
+   "source": "cnnnews18",
+   "createdUtc": 1796110353,
+   "code": "DgZc3aEFI-M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "outside Chennai or Tamil Nadu focus"
+  },
+  "DgZaErzDUSr": {
+   "source": "cnnnews18",
+   "createdUtc": 1796108914,
+   "code": "DgZaErzDUSr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZZGMLhget": {
+   "source": "cnnnews18",
+   "createdUtc": 1796108549,
+   "code": "DgZZGMLhget",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -3973,5 +4354,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 0
 }
