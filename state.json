@@ -2032,6 +2032,659 @@
    "rising": true,
    "status": "skipped",
    "reason": "National political statements without direct impact on daily life in Tamil Nadu or Chennai are skipped."
+  },
+  "DgZVdKrNuNM": {
+   "source": "hindustantimes",
+   "createdUtc": 1796106519,
+   "code": "DgZVdKrNuNM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "kangana-ranaut-delmitaion",
+   "scene": "politics",
+   "head": [
+    "Kangana Ranaut",
+    "Slams Opposition"
+   ],
+   "sub": "Criticised Rahul Gandhi over delimitation debate.",
+   "caption": "BJP MP Kangana Ranaut criticised the Opposition and Rahul Gandhi over the Delimitation Bill debate. 🎙️ Parliament",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kangana Ranaut",
+    "Rahul Gandhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZUtx9hCYx": {
+   "source": "hindustantimes",
+   "createdUtc": 1796106141,
+   "code": "DgZUtx9hCYx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "DgZR_rHJcqR": {
+   "source": "hindustantimes",
+   "createdUtc": 1796104743,
+   "code": "DgZR_rHJcqR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZOkrDPqd1": {
+   "source": "hindustantimes",
+   "createdUtc": 1796102913,
+   "code": "DgZOkrDPqd1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZLyDvhU3F": {
+   "source": "hindustantimes",
+   "createdUtc": 1796101444,
+   "code": "DgZLyDvhU3F",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZLgwGn9oL": {
+   "source": "hindustantimes",
+   "createdUtc": 1796101202,
+   "code": "DgZLgwGn9oL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZLhAdn_Ru": {
+   "source": "hindustantimes",
+   "createdUtc": 1796099401,
+   "code": "DgZLhAdn_Ru",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZEc0fn5No": {
+   "source": "hindustantimes",
+   "createdUtc": 1796097552,
+   "code": "DgZEc0fn5No",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZX2O5Cf-C": {
+   "source": "indianexpress",
+   "createdUtc": 1796107823,
+   "code": "DgZX2O5Cf-C",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Priyanka Gandhi",
+    "On Delimitation"
+   ],
+   "sub": "Congress MP calls delimitation a conspiracy",
+   "caption": "Congress MP Priyanka Gandhi Vadra stated that her party is fighting to protect the Constitution against delimitation. 🗳️⚖️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Priyanka Gandhi",
+    "Lok Sabha",
+    "Congress"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZUtedicmz": {
+   "source": "indianexpress",
+   "createdUtc": 1796106481,
+   "code": "DgZUtedicmz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 0,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha",
+    "Adjourned Quickly"
+   ],
+   "sub": "House adjourned within minutes on day 2.",
+   "caption": "On the second day of the special Parliament session, the Lok Sabha was adjourned within minutes. ⏱️ New Delhi",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Parliament session",
+    "Delhi news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZBK8GkvsA": {
+   "source": "indianexpress",
+   "createdUtc": 1796104802,
+   "code": "DgZBK8GkvsA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Procedural news outside Tamil Nadu"
+  },
+  "DgZMEMsC-nY": {
+   "source": "indianexpress",
+   "createdUtc": 1796101695,
+   "code": "DgZMEMsC-nY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZLJf5jTY-": {
+   "source": "indianexpress",
+   "createdUtc": 1796101064,
+   "code": "DgZLJf5jTY-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgYzfK1kU6o": {
+   "source": "indianexpress",
+   "createdUtc": 1796099401,
+   "code": "DgYzfK1kU6o",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZWEEYBIKp": {
+   "source": "timesnow",
+   "createdUtc": 1796106811,
+   "code": "DgZWEEYBIKp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "rohit-pawar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rohit Pawar",
+    "On Delimitation"
+   ],
+   "sub": "Most NCP SP MPs are against delimitation.",
+   "caption": "NCP SP MLA Rohit Pawar stated that most party MPs are against the proposed delimitation bill. 🗣️ Parliament",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rohit Pawar",
+    "NCP SP",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZWGHjIeAW": {
+   "source": "timesnow",
+   "createdUtc": 1796106806,
+   "code": "DgZWGHjIeAW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgZVB1BBj4F": {
+   "source": "timesnow",
+   "createdUtc": 1796106244,
+   "code": "DgZVB1BBj4F",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "kangana-ranaut-delmitaion",
+   "scene": "politics",
+   "head": [
+    "Kangana Ranaut",
+    "on Delimitation"
+   ],
+   "sub": "Defended seat expansion citing population.",
+   "caption": "BJP MP Kangana Ranaut defended the proposed expansion of parliamentary seats citing India's population. 📊 Parliament",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kangana Ranaut",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZUMLCBkk6": {
+   "source": "timesnow",
+   "createdUtc": 1796105821,
+   "code": "DgZUMLCBkk6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Mahua Moitra",
+    "In Lok Sabha Clash"
+   ],
+   "sub": "Heated argument with Sanjay Jaiswal",
+   "caption": "TMC MP Mahua Moitra got into a heated argument with BJP chief whip Sanjay Jaiswal inside the Lok Sabha. 🗣️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Mahua Moitra",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZTJJysDHE": {
+   "source": "timesnow",
+   "createdUtc": 1796105256,
+   "code": "DgZTJJysDHE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lok-sabha-adjourned"
+  },
+  "DgZSlbUhled": {
+   "source": "timesnow",
+   "createdUtc": 1796104963,
+   "code": "DgZSlbUhled",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lok-sabha-adjourned"
+  },
+  "DgZRDhMBLd2": {
+   "source": "timesnow",
+   "createdUtc": 1796104161,
+   "code": "DgZRDhMBLd2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZQ2bsBtHA": {
+   "source": "timesnow",
+   "createdUtc": 1796104054,
+   "code": "DgZQ2bsBtHA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZYeIHiKzg": {
+   "source": "cnnnews18",
+   "createdUtc": 1796108049,
+   "code": "DgZYeIHiKzg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Explains",
+    "DMK Bill Stance"
+   ],
+   "sub": "DMK shifts position after Centre's assurance",
+   "caption": "MP Kanimozhi explained in the Lok Sabha why DMK changed its stance to support the delimitation bill. 🎙️🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "MK Stalin",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZU9H_juEw": {
+   "source": "cnnnews18",
+   "createdUtc": 1796106230,
+   "code": "DgZU9H_juEw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgZTtN0iD1T": {
+   "source": "cnnnews18",
+   "createdUtc": 1796105551,
+   "code": "DgZTtN0iD1T",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Ram Gopal Yadav",
+    "Predicts Win"
+   ],
+   "sub": "Opposition expects to defeat the bill",
+   "caption": "SP MP Ram Gopal Yadav predicts the Opposition will win by 4-5 votes and defeat the Delimitation Bill. 🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Ram Gopal Yadav",
+    "Delimitation Bill",
+    "Samajwadi Party"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZSrZQCIg9": {
+   "source": "cnnnews18",
+   "createdUtc": 1796105012,
+   "code": "DgZSrZQCIg9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lok-sabha-adjourned"
+  },
+  "DgZSNjpCASo": {
+   "source": "cnnnews18",
+   "createdUtc": 1796104767,
+   "code": "DgZSNjpCASo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZRIghEiyV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796104202,
+   "code": "DgZRIghEiyV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZQnKaCPmp": {
+   "source": "cnnnews18",
+   "createdUtc": 1796103929,
+   "code": "DgZQnKaCPmp",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZNHtFxaTe": {
+   "source": "cnnnews18",
+   "createdUtc": 1796102148,
+   "code": "DgZNHtFxaTe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZYjH6DX3C": {
+   "source": "polimernews",
+   "createdUtc": 1796108120,
+   "code": "DgZYjH6DX3C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Contains fictional or inaccurate chief minister references"
+  },
+  "DgZYkvQic9b": {
+   "source": "polimernews",
+   "createdUtc": 1796108104,
+   "code": "DgZYkvQic9b",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "DMK Supports",
+    "Delimitation Bill"
+   ],
+   "sub": "Centre accepts DMK's three key demands",
+   "caption": "MP Kanimozhi announced that DMK supports the delimitation bill after the Centre accepted their demands. 🏛️📋",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZYdqGDCxW": {
+   "source": "polimernews",
+   "createdUtc": 1796108068,
+   "code": "DgZYdqGDCxW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "stalin-chennai-return",
+   "scene": "politics",
+   "head": [
+    "MK Stalin Returns",
+    "To Anna Arivalayam"
+   ],
+   "sub": "Delimitation bill debate continues in Lok Sabha",
+   "caption": "Chief Minister MK Stalin arrived at Anna Arivalayam as the delimitation bill discussion continues. 🏢📍",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "DMK",
+    "Anna Arivalayam"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZYZFWHd52": {
+   "source": "polimernews",
+   "createdUtc": 1796108008,
+   "code": "DgZYZFWHd52",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZYT-WjnCC": {
+   "source": "polimernews",
+   "createdUtc": 1796108004,
+   "code": "DgZYT-WjnCC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Contains fictional or inaccurate chief minister references"
+  },
+  "DgZXwMyDhsm": {
+   "source": "polimernews",
+   "createdUtc": 1796107711,
+   "code": "DgZXwMyDhsm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Contains fictional or inaccurate chief minister references"
+  },
+  "DgZXszqD3Dy": {
+   "source": "polimernews",
+   "createdUtc": 1796107684,
+   "code": "DgZXszqD3Dy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Contains fictional or inaccurate chief minister references"
+  },
+  "DgZXP6DjV4C": {
+   "source": "polimernews",
+   "createdUtc": 1796107464,
+   "code": "DgZXP6DjV4C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgZX9q2ITXa": {
+   "source": "sunnews",
+   "createdUtc": 1796107884,
+   "code": "DgZX9q2ITXa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZXzHsj9wG": {
+   "source": "sunnews",
+   "createdUtc": 1796107697,
+   "code": "DgZXzHsj9wG",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "DMK to Support",
+    "Delimitation Bill"
+   ],
+   "sub": "Kanimozhi announced DMK's stance in Lok Sabha.",
+   "caption": "DMK MP Kanimozhi announced in Lok Sabha that the party will vote in support of the Delimitation Bill. 🗳️ Parliament",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZWDDlIWa3": {
+   "source": "sunnews",
+   "createdUtc": 1796106913,
+   "code": "DgZWDDlIWa3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "jothimani-election-statement",
+   "scene": "politics",
+   "head": [
+    "Jothimani Speaks",
+    "on Delimitation"
+   ],
+   "sub": "Congress MP Jothimani spoke during the debate.",
+   "caption": "Congress MP Jothimani spoke during the special Parliament session on the Delimitation Bill. 🏛️ Delhi",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Jothimani",
+    "Congress",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZV29eIB9y": {
+   "source": "sunnews",
+   "createdUtc": 1796106754,
+   "code": "DgZV29eIB9y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgZUfNZACBd": {
+   "source": "sunnews",
+   "createdUtc": 1796105961,
+   "code": "DgZUfNZACBd",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Blocks",
+    "Congress MP"
+   ],
+   "sub": "Jairam Ramesh makes a serious allegation",
+   "caption": "Jairam Ramesh alleges Amit Shah is blocking a Congress MP from reaching Delhi ahead of the delimitation vote. 🗳️🏛️\n\n[Tamil Nadu politics, Chennai news today, Delimitation Bill, Amit Shah, Jairam Ramesh]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Amit Shah",
+    "Jairam Ramesh"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZUfNZACBd.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796108199/wccnrmf1k9vlsademoef.jpg",
+   "publishingAt": 1796108183
+  },
+  "DgZURUDoC_q": {
+   "source": "sunnews",
+   "createdUtc": 1796105898,
+   "code": "DgZURUDoC_q",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "trichy-stalin-tvk-dmk",
+   "scene": "politics",
+   "head": [
+    "DMK Ex-MP Replies",
+    "To TVK Minister"
+   ],
+   "sub": "Political verbal exchanges continue",
+   "caption": "A former DMK MP fires back at remarks made by a TVK minister in a recent political exchange. 🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK",
+    "TVK",
+    "TN politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZSdRVDz8U": {
+   "source": "sunnews",
+   "createdUtc": 1796104896,
+   "code": "DgZSdRVDz8U",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-rain-forecast-dec1",
+   "scene": "weather",
+   "head": [
+    "Chennai Monsoon",
+    "Rainfall Drops"
+   ],
+   "sub": "Northeast monsoon 34% below normal",
+   "caption": "Chennai's northeast monsoon rainfall has recorded a 34% drop compared to normal levels. 🌧️📊",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu weather",
+    "Chennai rain",
+    "Northeast Monsoon",
+    "Weather Update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgZRcicjz6Q": {
+   "source": "sunnews",
+   "createdUtc": 1796104366,
+   "code": "DgZRcicjz6Q",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -2133,5 +2786,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 2
 }
