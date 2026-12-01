@@ -7883,7 +7883,7 @@
    "createdUtc": 1796123689,
    "code": "DgZ2TWxD3NA",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "indian-stock-market-crash-dec",
    "scene": "business",
@@ -8718,6 +8718,14 @@
    "source": "thanthitv",
    "scene": "cinema",
    "at": 1796123692
+  },
+  {
+   "id": "DgZ2TWxD3NA",
+   "mediaId": "18082980197756750",
+   "story": "indian-stock-market-crash-dec",
+   "source": "sunnews",
+   "scene": "business",
+   "at": 1796127293
   }
  ],
  "log": [
@@ -8874,6 +8882,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796123683/cbg7pyxqsnt32lzmbiro.jpg",
    "permalink": "https://www.instagram.com/p/DgZ2S47DxaF/",
    "synced": true
+  },
+  {
+   "number": 15,
+   "at": 1796127293,
+   "headline": "Indian Stock Market Registers Sharp Fall",
+   "caption": "The Indian stock market witnessed a severe slump, with major indices recording heavy losses today. 📉📉\n\n[Indian stock market, Sensex, Nifty50, Chennai news today, Tamil Nadu business]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/DgZ2TWxD3NA/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796127282/tket8b301evtf3nx0odc.jpg",
+   "permalink": "https://www.instagram.com/p/DgZ9KU7l6p0/",
+   "synced": false
   }
  ],
  "cursor": 8
