@@ -2457,7 +2457,7 @@
    "createdUtc": 1796108068,
    "code": "DgZYdqGDCxW",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "stalin-chennai-return",
    "scene": "politics",
@@ -2466,7 +2466,7 @@
     "To Anna Arivalayam"
    ],
    "sub": "Delimitation bill debate continues in Lok Sabha",
-   "caption": "Chief Minister MK Stalin arrived at Anna Arivalayam as the delimitation bill discussion continues. 🏢📍",
+   "caption": "Chief Minister MK Stalin arrived at Anna Arivalayam as the delimitation bill discussion continues. 🏢📍\n\n[Chennai news today, Tamil Nadu politics, MK Stalin, DMK, Anna Arivalayam]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai news today",
     "Tamil Nadu politics",
@@ -2478,7 +2478,10 @@
    "flags": [
     "chennai",
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZYdqGDCxW.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796111120/q1a42trzdny1384pkfij.jpg",
+   "publishingAt": 1796111105
   },
   "DgZYZFWHd52": {
    "source": "polimernews",
@@ -3188,6 +3191,649 @@
    "code": "DgZXyXmAbH-",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgZWG5utaYq": {
+   "source": "thenewsminute",
+   "createdUtc": 1796106915,
+   "code": "DgZWG5utaYq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZSY1RB27f": {
+   "source": "thenewsminute",
+   "createdUtc": 1796104993,
+   "code": "DgZSY1RB27f",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZPdnMhdB9": {
+   "source": "thenewsminute",
+   "createdUtc": 1796103328,
+   "code": "DgZPdnMhdB9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZNwydBwdx": {
+   "source": "thenewsminute",
+   "createdUtc": 1796102436,
+   "code": "DgZNwydBwdx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZMlGJtjeb": {
+   "source": "thenewsminute",
+   "createdUtc": 1796101817,
+   "code": "DgZMlGJtjeb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZMcFrBXg_": {
+   "source": "thenewsminute",
+   "createdUtc": 1796101742,
+   "code": "DgZMcFrBXg_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZd-p0BfNJ": {
+   "source": "news7tamil",
+   "createdUtc": 1796110938,
+   "code": "DgZd-p0BfNJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Questions",
+    "Congress Eligibility"
+   ],
+   "sub": "MP Kanimozhi speaks on the delimitation bill.",
+   "caption": "MP Kanimozhi questions the eligibility of Congress regarding the delimitation bill in Parliament. 🗣️🏛️",
+   "tags": [
+    "Kanimozhi",
+    "Delimitation Bill",
+    "DMK",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZcslNxy7V": {
+   "source": "news7tamil",
+   "createdUtc": 1796110284,
+   "code": "DgZcslNxy7V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZcTlzhGfe": {
+   "source": "news7tamil",
+   "createdUtc": 1796110078,
+   "code": "DgZcTlzhGfe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delimation-bill-dmk-kanimozhi"
+  },
+  "DgZcJIzB9lF": {
+   "source": "news7tamil",
+   "createdUtc": 1796109975,
+   "code": "DgZcJIzB9lF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZak_LihBE": {
+   "source": "news7tamil",
+   "createdUtc": 1796109171,
+   "code": "DgZak_LihBE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZaDfDh6RV": {
+   "source": "news7tamil",
+   "createdUtc": 1796108881,
+   "code": "DgZaDfDh6RV",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "BJP MPs Welcome",
+    "Delimitation Bill"
+   ],
+   "sub": "BJP MPs desk-thumping welcome in Parliament.",
+   "caption": "BJP MPs welcome the delimitation bill by desk-thumping in Parliament. 🏛️👏",
+   "tags": [
+    "BJP",
+    "Tamil Nadu politics",
+    "Delimitation Bill",
+    "Parliament",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZZmp9BKuQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796108645,
+   "code": "DgZZmp9BKuQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZX7kmPCBx": {
+   "source": "news7tamil",
+   "createdUtc": 1796107788,
+   "code": "DgZX7kmPCBx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZd03roDuI": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796110857,
+   "code": "DgZd03roDuI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Thanks",
+    "MK Stalin"
+   ],
+   "sub": "Home Minister Amit Shah speaks in Lok Sabha.",
+   "caption": "Union Home Minister Amit Shah thanks CM MK Stalin in Lok Sabha for supporting the delimitation bill. 🏛️🤝",
+   "tags": [
+    "Amit Shah",
+    "MK Stalin",
+    "Delimitation Bill",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZdM3Dh407": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796110719,
+   "code": "DgZdM3Dh407",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "DgZdWGzoENi": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796110605,
+   "code": "DgZdWGzoENi",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Parties Supporting",
+    "Delimitation Bill"
+   ],
+   "sub": "List of supporting parties in Parliament.",
+   "caption": "Reports outline the political parties extending support to the delimitation bill. 📊🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "Parliament Special Session",
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZct4bBajk": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796110393,
+   "code": "DgZct4bBajk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Parliament Session",
+    "Resumes in Delhi"
+   ],
+   "sub": "Lok Sabha reconvenes for special session.",
+   "caption": "The Lok Sabha parliament session reconvenes in New Delhi with discussions on the delimitation bill. 🏛️💼",
+   "tags": [
+    "Lok Sabha",
+    "Parliament Session",
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZc5LAIOqa": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796110368,
+   "code": "DgZc5LAIOqa",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi on",
+    "Delimitation Bill"
+   ],
+   "sub": "DMK stance remains steady as bill changes.",
+   "caption": "MP Kanimozhi says DMK's stand remains the same while the bill has changed, noting the Centre understood Tamil Nadu's needs. 🏛️📝",
+   "tags": [
+    "Kanimozhi",
+    "Delimitation",
+    "DMK",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZcGiAoN7L": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796109953,
+   "code": "DgZcGiAoN7L",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Slams",
+    "Critics Over Bill"
+   ],
+   "sub": "DMK MP Kanimozhi defends party's stance in Parliament.",
+   "caption": "Kanimozhi hits back at critics over the delimitation bill in Parliament. 🗣️🏛️",
+   "tags": [
+    "Kanimozhi",
+    "Tamil Nadu politics",
+    "Delimitation Bill",
+    "DMK news",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZb-eCBI9f": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796109936,
+   "code": "DgZb-eCBI9f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZbwVbBaXA": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796109809,
+   "code": "DgZbwVbBaXA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZczcejaAq": {
+   "source": "indiatoday",
+   "createdUtc": 1796110321,
+   "code": "DgZczcejaAq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZcOUhyOvv": {
+   "source": "indiatoday",
+   "createdUtc": 1796110042,
+   "code": "DgZcOUhyOvv",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Applauds Kanimozhi"
+   ],
+   "sub": "Supriya Sule reacts to Kanimozhi's speech.",
+   "caption": "NCP MP Supriya Sule reacts to DMK MP Kanimozhi's speech backing the delimitation proposal. 💬",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "Supriya Sule",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZbQ0XySqk": {
+   "source": "indiatoday",
+   "createdUtc": 1796109562,
+   "code": "DgZbQ0XySqk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Backs",
+    "Revised Bill"
+   ],
+   "sub": "Says Centre addressed Tamil Nadu's concerns.",
+   "caption": "DMK MP Kanimozhi says the party supports the revised Bill as the Centre addressed Tamil Nadu's concerns. 🏛️✨",
+   "tags": [
+    "Kanimozhi",
+    "Tamil Nadu politics",
+    "DMK",
+    "Delimitation Bill",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZYWm0SOGY": {
+   "source": "indiatoday",
+   "createdUtc": 1796108060,
+   "code": "DgZYWm0SOGY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZXLwRh4iz": {
+   "source": "indiatoday",
+   "createdUtc": 1796107374,
+   "code": "DgZXLwRh4iz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZVuv4SfYW": {
+   "source": "indiatoday",
+   "createdUtc": 1796106653,
+   "code": "DgZVuv4SfYW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZUqZlDSeD": {
+   "source": "indiatoday",
+   "createdUtc": 1796106052,
+   "code": "DgZUqZlDSeD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZTr7wyf5O": {
+   "source": "indiatoday",
+   "createdUtc": 1796105636,
+   "code": "DgZTr7wyf5O",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZd4wfirHS": {
+   "source": "abpnadu",
+   "createdUtc": 1796110925,
+   "code": "DgZd4wfirHS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZdrCelLhN": {
+   "source": "abpnadu",
+   "createdUtc": 1796110811,
+   "code": "DgZdrCelLhN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Su Venkatesan",
+    "Slams Stalin"
+   ],
+   "sub": "MP Su Venkatesan comments on CM Stalin.",
+   "caption": "MP Su Venkatesan criticises CM Stalin over political moves regarding delimitation. 🗳️💬",
+   "tags": [
+    "Su Venkatesan",
+    "MK Stalin",
+    "Delimitation Bill",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZc82JJXjI": {
+   "source": "abpnadu",
+   "createdUtc": 1796110399,
+   "code": "DgZc82JJXjI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZcyrXJerp": {
+   "source": "abpnadu",
+   "createdUtc": 1796110316,
+   "code": "DgZcyrXJerp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZce8zgJb_": {
+   "source": "abpnadu",
+   "createdUtc": 1796110214,
+   "code": "DgZce8zgJb_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZcNBmJKZ6": {
+   "source": "abpnadu",
+   "createdUtc": 1796110007,
+   "code": "DgZcNBmJKZ6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZb_F9gp_F": {
+   "source": "abpnadu",
+   "createdUtc": 1796109926,
+   "code": "DgZb_F9gp_F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZbhd7iGsR": {
+   "source": "abpnadu",
+   "createdUtc": 1796109683,
+   "code": "DgZbhd7iGsR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZdexFjayP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796110676,
+   "code": "DgZdexFjayP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Appeals",
+    "To KC Venugopal"
+   ],
+   "sub": "Home Minister speaks in Parliament session.",
+   "caption": "Home Minister Amit Shah makes an appeal to KC Venugopal during the delimitation discussions. 🏛️📋",
+   "tags": [
+    "Amit Shah",
+    "KC Venugopal",
+    "Delimitation Bill",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZdEeVE7OK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796110460,
+   "code": "DgZdEeVE7OK",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah on",
+    "Jammu and Kashmir"
+   ],
+   "sub": "Statehood will be restored at the right time.",
+   "caption": "Home Minister Amit Shah states the central government will restore statehood to Jammu and Kashmir at the right time. 🇮🇳🏛️",
+   "tags": [
+    "Amit Shah",
+    "Jammu and Kashmir",
+    "Delimitation Bill",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZcjf-jVMp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796110190,
+   "code": "DgZcjf-jVMp",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Thanks",
+    "MK Stalin"
+   ],
+   "sub": "Amit Shah thanks DMK leader MK Stalin.",
+   "caption": "Union Minister Amit Shah thanks DMK chief MK Stalin on behalf of the central government. 🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "Amit Shah",
+    "DelimitationBill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZblDikyI-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796109679,
+   "code": "DgZblDikyI-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah On",
+    "Womens Reservation"
+   ],
+   "sub": "Amit Shah speaks on women empowerment in Parliament.",
+   "caption": "Union Minister Amit Shah says women will get more power during his speech in Parliament. 👩‍⚖️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Amit Shah",
+    "Womens Reservation",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZaucYmimY": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796109231,
+   "code": "DgZaucYmimY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Congress Opposes",
+    "DMK's Bill Move"
+   ],
+   "sub": "Congress strongly opposes DMK's support for the Bill.",
+   "caption": "Congress strongly opposes DMK's stand on the delimitation bill. 🏛️⚠️",
+   "tags": [
+    "Congress",
+    "Tamil Nadu politics",
+    "DMK",
+    "Delimitation Bill",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZZ27Zk4nc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796108776,
+   "code": "DgZZ27Zk4nc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZY-n5Exj5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796108315,
+   "code": "DgZY-n5Exj5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZX6Xjz4I0": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796107846,
+   "code": "DgZX6Xjz4I0",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -3308,5 +3954,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 14
 }
