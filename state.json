@@ -12095,7 +12095,7 @@
    "createdUtc": 1796139615,
    "code": "DgaUhjzgRCR",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "chennai-secretariat-pink-lights",
    "scene": "chennai",
@@ -12104,7 +12104,7 @@
     "In Pink for Day"
    ],
    "sub": "For International Day of Persons with Disabilities",
-   "caption": "Chennai Secretariat glows in pink lights for the International Day of Persons with Disabilities! 🏢✨",
+   "caption": "Chennai Secretariat glows in pink lights for the International Day of Persons with Disabilities! 🏢✨\n\n[Chennai news today, Tamil Nadu news, Secretariat, Disability Awareness, Chennai]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai news today",
     "Tamil Nadu news",
@@ -12115,7 +12115,10 @@
    "urgent": false,
    "flags": [
     "chennai"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaUhjzgRCR.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796141674/qrh09y6cn1zabfakekmb.jpg",
+   "publishingAt": 1796141662
   },
   "DgaUXr7Dw_X": {
    "source": "thanthitv",
@@ -12656,6 +12659,146 @@
    "flags": [
     "politics"
    ]
+  },
+  "DgaX5UlhtPX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796141383,
+   "code": "DgaX5UlhtPX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "DgaN-UCB6VT": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796136693,
+   "code": "DgaN-UCB6VT",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "news18-debate-delimitation",
+   "scene": "politics",
+   "head": [
+    "DMK, Congress",
+    "and Delimitation"
+   ],
+   "sub": "Debate discusses national interest vs party friction.",
+   "caption": "Debate on DMK, Congress and national interest regarding the delimitation bill. 🏛️🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK",
+    "delimitation bill",
+    "Congress"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaOxhNh3Dg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796136673,
+   "code": "DgaOxhNh3Dg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "news18-debate-delimitation",
+   "scene": "politics",
+   "head": [
+    "DMK and BJP",
+    "Alliance Debate"
+   ],
+   "sub": "Panelists discuss political alignments on delimitation.",
+   "caption": "A TV debate questions what is wrong if DMK and BJP join hands over delimitation. 🤝🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK",
+    "BJP",
+    "delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaOcylh6aO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796136453,
+   "code": "DgaOcylh6aO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgaN_OyBMmd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796136252,
+   "code": "DgaN_OyBMmd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgaNoNBBNXE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796136024,
+   "code": "DgaNoNBBNXE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "news18-debate-delimitation",
+   "scene": "politics",
+   "head": [
+    "Tamil Nadu Interest",
+    "Over Congress"
+   ],
+   "sub": "Debate focuses on prioritizing state welfare.",
+   "caption": "Participants debate that Tamil Nadu's welfare comes before Congress interests. ⚖️🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Tamil Nadu",
+    "Congress",
+    "delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaNi8Phu85": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796135976,
+   "code": "DgaNi8Phu85",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgaNPpuBt_m": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796135857,
+   "code": "DgaNPpuBt_m",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "news18-debate-delimitation",
+   "scene": "politics",
+   "head": [
+    "Questions on",
+    "Social Justice"
+   ],
+   "sub": "Debate questions past reservation stances.",
+   "caption": "Panel questions where social justice was when 10% reservation was supported. ⚖️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "social justice",
+    "Congress",
+    "reservation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -13080,5 +13223,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 16
 }
