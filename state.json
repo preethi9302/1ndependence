@@ -5136,7 +5136,7 @@
    "createdUtc": 1796114010,
    "code": "DgZj10ToFER",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "vaiko-hospitalized-porur",
    "scene": "general",
@@ -5145,7 +5145,7 @@
     "Admitted in Hospital"
    ],
    "sub": "Vaiko admitted to a private hospital in Porur",
-   "caption": "MDMK General Secretary Vaiko has been admitted to a private hospital in Porur for heart treatment. 🏥❤️",
+   "caption": "MDMK General Secretary Vaiko has been admitted to a private hospital in Porur for heart treatment. 🏥❤️\n\n[Chennai news today, Tamil Nadu politics, Vaiko, MDMK, Porur Hospital]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu politics",
@@ -5158,7 +5158,10 @@
     "chennai",
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZj10ToFER.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796120079/ofqigheskegbazphd8zw.jpg",
+   "publishingAt": 1796120071
   },
   "DgZi70KIIet": {
    "source": "sathiyamnews",
@@ -5778,6 +5781,436 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgZs2dUR55g": {
+   "source": "timesnow",
+   "createdUtc": 1796118734,
+   "code": "DgZs2dUR55g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZqTXYodcP": {
+   "source": "timesnow",
+   "createdUtc": 1796117398,
+   "code": "DgZqTXYodcP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZpD8ky1kF": {
+   "source": "timesnow",
+   "createdUtc": 1796116747,
+   "code": "DgZpD8ky1kF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZoyz6M-hX": {
+   "source": "timesnow",
+   "createdUtc": 1796116607,
+   "code": "DgZoyz6M-hX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Supports Bill"
+   ],
+   "sub": "NCP-SP backs the Delimitation Bill.",
+   "caption": "Supriya Sule announces NCP-SP's support for the Delimitation Bill, invoking icons like Chhatrapati Shivaji Maharaj. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Supriya Sule",
+    "Delimitation Bill",
+    "Maharashtra"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZnk_qNTc8": {
+   "source": "timesnow",
+   "createdUtc": 1796115969,
+   "code": "DgZnk_qNTc8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZm5H7Iaam": {
+   "source": "timesnow",
+   "createdUtc": 1796115623,
+   "code": "DgZm5H7Iaam",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZmUIzBgQ3": {
+   "source": "timesnow",
+   "createdUtc": 1796115358,
+   "code": "DgZmUIzBgQ3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZlOh0hOED": {
+   "source": "timesnow",
+   "createdUtc": 1796114737,
+   "code": "DgZlOh0hOED",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZu-rxsLAI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796119878,
+   "code": "DgZu-rxsLAI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZr5TriEsY": {
+   "source": "cnnnews18",
+   "createdUtc": 1796118233,
+   "code": "DgZr5TriEsY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rohit-pawar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rohit Pawar Alleges",
+    "MP Bribes Offered"
+   ],
+   "sub": "NCP MLA claims ₹90–130 crore offered ahead of vote.",
+   "caption": "Rohit Pawar alleges three MPs were offered huge sums to switch sides ahead of the Delimitation Bill vote. 💸🏛️",
+   "tags": [
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rohit Pawar",
+    "NCP SP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZnv4poGs5": {
+   "source": "cnnnews18",
+   "createdUtc": 1796116059,
+   "code": "DgZnv4poGs5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZlWbMoFaJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796114802,
+   "code": "DgZlWbMoFaJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZkz18iWAI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796114518,
+   "code": "DgZkz18iWAI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZiyR6iD0c": {
+   "source": "cnnnews18",
+   "createdUtc": 1796113457,
+   "code": "DgZiyR6iD0c",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZvKm3iQra": {
+   "source": "polimernews",
+   "createdUtc": 1796119974,
+   "code": "DgZvKm3iQra",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos or memes"
+  },
+  "DgZthxpj9Ua": {
+   "source": "polimernews",
+   "createdUtc": 1796119123,
+   "code": "DgZthxpj9Ua",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos or memes"
+  },
+  "DgZtXiUEyYU": {
+   "source": "polimernews",
+   "createdUtc": 1796119031,
+   "code": "DgZtXiUEyYU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos or memes"
+  },
+  "DgZtLUtDJFM": {
+   "source": "polimernews",
+   "createdUtc": 1796118939,
+   "code": "DgZtLUtDJFM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZtHYWk0H3": {
+   "source": "polimernews",
+   "createdUtc": 1796118904,
+   "code": "DgZtHYWk0H3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZsppCgoI7": {
+   "source": "polimernews",
+   "createdUtc": 1796118669,
+   "code": "DgZsppCgoI7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZr0wmGWLH": {
+   "source": "polimernews",
+   "createdUtc": 1796118230,
+   "code": "DgZr0wmGWLH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZrld_jjEC": {
+   "source": "polimernews",
+   "createdUtc": 1796118093,
+   "code": "DgZrld_jjEC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-face-cream-inspection",
+   "scene": "general",
+   "head": [
+    "TN Orders Probe",
+    "On Face Creams"
+   ],
+   "sub": "Health dept checks mercury in cosmetics.",
+   "caption": "Tamil Nadu health department orders inspections on face creams sold in shops over mercury and chemical concerns. 🧴🔍",
+   "tags": [
+    "Tamil Nadu news today",
+    "Chennai news",
+    "Face Cream",
+    "Health Department",
+    "Inspection"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgZt1irCX6X": {
+   "source": "sunnews",
+   "createdUtc": 1796119252,
+   "code": "DgZt1irCX6X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZsqe5DXBT": {
+   "source": "sunnews",
+   "createdUtc": 1796118636,
+   "code": "DgZsqe5DXBT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZq2vCoa2c": {
+   "source": "sunnews",
+   "createdUtc": 1796117827,
+   "code": "DgZq2vCoa2c",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "su-venkatesan-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Su. Venkatesan Speaks",
+    "On Delimitation Bill"
+   ],
+   "sub": "CPM MP addresses the Lok Sabha on the legislation.",
+   "caption": "CPM MP Su. Venkatesan spoke on the delimitation bill in Parliament, stating the ruling party has a duty to frame laws based on public fairness. 🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai Parliament",
+    "Su Venkatesan",
+    "Delimitation Bill",
+    "CPM MP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZqxjGDwbb": {
+   "source": "sunnews",
+   "createdUtc": 1796117645,
+   "code": "DgZqxjGDwbb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "In Lok Sabha"
+   ],
+   "sub": "NCP-SP MP speaks on the Delimitation Bill.",
+   "caption": "NCP-SP MP Supriya Sule warns in Lok Sabha not to force her to speak up during the session. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Supriya Sule",
+    "Delimitation Bill",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZqOhFBhx9": {
+   "source": "sunnews",
+   "createdUtc": 1796117379,
+   "code": "DgZqOhFBhx9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "The post contains unverified or incorrect claims about actors in official government events."
+  },
+  "DgZowCqAI5U": {
+   "source": "sunnews",
+   "createdUtc": 1796116584,
+   "code": "DgZowCqAI5U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZoPlRRXeo": {
+   "source": "sunnews",
+   "createdUtc": 1796116358,
+   "code": "DgZoPlRRXeo",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZm2nDCSoT": {
+   "source": "sunnews",
+   "createdUtc": 1796115590,
+   "code": "DgZm2nDCSoT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZqHCZjQV_": {
+   "source": "the_hindu",
+   "createdUtc": 1796117297,
+   "code": "DgZqHCZjQV_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZn92tiYh8": {
+   "source": "the_hindu",
+   "createdUtc": 1796116428,
+   "code": "DgZn92tiYh8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgZu2lWpNIB": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796119829,
+   "code": "DgZu2lWpNIB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos or memes"
+  },
+  "DgZuEMUhZS6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796119385,
+   "code": "DgZuEMUhZS6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos or memes"
+  },
+  "DgZuCrQEpge": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796119358,
+   "code": "DgZuCrQEpge",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZtgbbkvCD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796119078,
+   "code": "DgZtgbbkvCD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZtNPAOyf1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796118937,
+   "code": "DgZtNPAOyf1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZs8cNEkNC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796118783,
+   "code": "DgZs8cNEkNC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZswd9EgC6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796118685,
+   "code": "DgZswd9EgC6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "kerala-chicken-ban-bird-flu",
+   "scene": "general",
+   "head": [
+    "Kerala Chicken Ban",
+    "Due To Bird Flu"
+   ],
+   "sub": "Import restrictions imposed to curb avian flu spread.",
+   "caption": "Chicken entry from Kerala has been banned following bird flu concerns. 🐔🚫",
+   "tags": [
+    "Kerala chicken ban",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Bird flu update",
+    "Kerala news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgZskuqJYDt": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796118623,
+   "code": "DgZskuqJYDt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -5993,5 +6426,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 4
 }
