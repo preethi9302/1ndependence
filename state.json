@@ -8688,7 +8688,7 @@
    "createdUtc": 1796127794,
    "code": "DgZ-INJBMiI",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "pocket-novel-first-song",
    "scene": "cinema",
@@ -8697,7 +8697,7 @@
     "Released"
    ],
    "sub": "The first single Aasa Aththaan is out.",
-   "caption": "The first song Aasa Aththaan from Pocket Novel is out now! 🎶🎬",
+   "caption": "The first song Aasa Aththaan from Pocket Novel is out now! 🎶🎬\n\n[Chennai news today, Tamil Nadu cinema, Pocket Novel, Aasa Aththaan, Vijay Sethupathi]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai news today",
     "Tamil Nadu cinema",
@@ -8708,7 +8708,10 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZ-INJBMiI.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796130885/dxd444udxhfw7rxzfbow.jpg",
+   "publishingAt": 1796130879
   },
   "DgZ9nWwhrLA": {
    "source": "news7tamil",
@@ -9222,6 +9225,631 @@
    "code": "DgZ8X4DE8lo",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgZ9bZQA5y5": {
+   "source": "timesofindia",
+   "createdUtc": 1796127469,
+   "code": "DgZ9bZQA5y5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule Hits Back",
+    "At Rahul Gandhi"
+   ],
+   "sub": "Says unparliamentary words hurt long-standing ties.",
+   "caption": "Supriya Sule said Rahul Gandhi used unparliamentary words against her, hurting their long-standing association. 🏛️🤝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ6_o7goM6": {
+   "source": "timesofindia",
+   "createdUtc": 1796126193,
+   "code": "DgZ6_o7goM6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ53DWhqzo": {
+   "source": "timesofindia",
+   "createdUtc": 1796125507,
+   "code": "DgZ53DWhqzo",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ2YMCgqqh": {
+   "source": "timesofindia",
+   "createdUtc": 1796123754,
+   "code": "DgZ2YMCgqqh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaB5f9PTTR": {
+   "source": "ndtv",
+   "createdUtc": 1796129880,
+   "code": "DgaB5f9PTTR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-gandhi-parliament-delimitation"
+  },
+  "DgZ_9irzrza": {
+   "source": "ndtv",
+   "createdUtc": 1796128903,
+   "code": "DgZ_9irzrza",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZ-rtcOdl1": {
+   "source": "ndtv",
+   "createdUtc": 1796128223,
+   "code": "DgZ-rtcOdl1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZ9ghcBcdz": {
+   "source": "ndtv",
+   "createdUtc": 1796127540,
+   "code": "DgZ9ghcBcdz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Row",
+    "Over Threat"
+   ],
+   "sub": "Supriya Sule objects to Rahul Gandhi's remark",
+   "caption": "Supriya Sule called Rahul Gandhi's remark unfair after he claimed she was threatened over the Delimitation vote. 🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Kanimozhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ5sLbTxCH": {
+   "source": "ndtv",
+   "createdUtc": 1796126204,
+   "code": "DgZ5sLbTxCH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ2-5NhEtP": {
+   "source": "ndtv",
+   "createdUtc": 1796124046,
+   "code": "DgZ2-5NhEtP",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaDYoJDJdX": {
+   "source": "hindustantimes",
+   "createdUtc": 1796130607,
+   "code": "DgaDYoJDJdX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaDLTiDiZA": {
+   "source": "hindustantimes",
+   "createdUtc": 1796130471,
+   "code": "DgaDLTiDiZA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-rahul-gandhi-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Denies",
+    "Rahul's Allegations"
+   ],
+   "sub": "Home Minister rejects claims in the Lok Sabha.",
+   "caption": "Union Home Minister Amit Shah vehemently denied Rahul Gandhi's allegations in the Lok Sabha. 🏛️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "Rahul Gandhi",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaC5o-COIr": {
+   "source": "hindustantimes",
+   "createdUtc": 1796130337,
+   "code": "DgaC5o-COIr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaCmcFjute": {
+   "source": "hindustantimes",
+   "createdUtc": 1796130138,
+   "code": "DgaCmcFjute",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaMqucn84_": {
+   "source": "hindustantimes",
+   "createdUtc": 1796130003,
+   "code": "DgaMqucn84_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaA-SvD-BC": {
+   "source": "hindustantimes",
+   "createdUtc": 1796129315,
+   "code": "DgaA-SvD-BC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results), or routine statements."
+  },
+  "DgZ9X-8EVcN": {
+   "source": "hindustantimes",
+   "createdUtc": 1796127426,
+   "code": "DgZ9X-8EVcN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Threat Allegation",
+    "In Lok Sabha"
+   ],
+   "sub": "Rahul Gandhi makes allegation against Supriya Sule.",
+   "caption": "Rahul Gandhi made a threat allegation against Supriya Sule to her face during the Delimitation Bill debate. 🏛️⚠️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rahul Gandhi",
+    "Supriya Sule",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaCZsqn35M": {
+   "source": "hindustantimes",
+   "createdUtc": 1796127302,
+   "code": "DgaCZsqn35M",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "atf-price-cut-december",
+   "scene": "business",
+   "head": [
+    "Commercial LPG Price",
+    "Increased by ₹20"
+   ],
+   "sub": "New rates effective Tuesday, December 1 in Delhi.",
+   "caption": "Commercial LPG cylinder prices rose by ₹20 to ₹2,840, increasing operating costs for businesses. 📈🛢️",
+   "tags": [
+    "Tamil Nadu business",
+    "Chennai market news",
+    "LPG price",
+    "Delhi",
+    "Commercial gas"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgaBDZ8Jga3": {
+   "source": "indianexpress",
+   "createdUtc": 1796128249,
+   "code": "DgaBDZ8Jga3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi Asks",
+    "Why Rush to Vote"
+   ],
+   "sub": "Protests not being allowed to make a speech",
+   "caption": "Rahul Gandhi questioned the rush to vote on the Constitutional Amendment Bill without a speech. 🏛️🗣️\n\n[Chennai news today, Tamil Nadu politics, Rahul Gandhi, Lok Sabha, Parliament]",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Rahul Gandhi",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ9-oNCrhf": {
+   "source": "indianexpress",
+   "createdUtc": 1796127763,
+   "code": "DgZ9-oNCrhf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "Rahul Alleges",
+    "Vote Chori"
+   ],
+   "sub": "Nagpur runway closure strands Congress MP",
+   "caption": "Rahul Gandhi alleged delimitation vote chori after a Nagpur runway closure stranded a Congress MP. ✈️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rahul Gandhi",
+    "Nagpur",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8hzUi1Ok": {
+   "source": "indianexpress",
+   "createdUtc": 1796127039,
+   "code": "DgZ8hzUi1Ok",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ6LHmila4": {
+   "source": "indianexpress",
+   "createdUtc": 1796125798,
+   "code": "DgZ6LHmila4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaDE8VQl0w": {
+   "source": "timesnow",
+   "createdUtc": 1796130409,
+   "code": "DgaDE8VQl0w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaDGutBXYD": {
+   "source": "timesnow",
+   "createdUtc": 1796130403,
+   "code": "DgaDGutBXYD",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "lok-sabha-expansion-cost",
+   "scene": "politics",
+   "head": [
+    "Constitution Bill",
+    "Secures 316 Votes"
+   ],
+   "sub": "NDA-backed legislation gets support in Lok Sabha.",
+   "caption": "The Constitution Amendment Bill secured 316 votes in favour and 148 against in the Lok Sabha. 🗳️📈",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Constitution Amendment",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaBha9iJwo": {
+   "source": "timesnow",
+   "createdUtc": 1796129572,
+   "code": "DgaBha9iJwo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "amit-shah-rahul-gandhi-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Denies",
+    "Rahul Allegation"
+   ],
+   "sub": "Shah rejects claims over Congress MP flight hold-up",
+   "caption": "Union Home Minister Amit Shah rejected Rahul Gandhi's allegation regarding an injured MP's flight in the Lok Sabha. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Amit Shah",
+    "Rahul Gandhi",
+    "Lok Sabha"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaAgQ8SAoH": {
+   "source": "timesnow",
+   "createdUtc": 1796129143,
+   "code": "DgaAgQ8SAoH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagpur-congress-protest-padole"
+  },
+  "DgZ-uscCDsA": {
+   "source": "timesnow",
+   "createdUtc": 1796128108,
+   "code": "DgZ-uscCDsA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ-BxysZJt": {
+   "source": "timesnow",
+   "createdUtc": 1796127815,
+   "code": "DgZ-BxysZJt",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule Rejects",
+    "Rahul Gandhi Claim"
+   ],
+   "sub": "Heated exchange in Lok Sabha over Delimitation Bill.",
+   "caption": "Supriya Sule rejected Rahul Gandhi's claim in the Lok Sabha that she was threatened over her party's stand. 🏛️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Kanimozhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ81bdiGP1": {
+   "source": "timesnow",
+   "createdUtc": 1796127114,
+   "code": "DgZ81bdiGP1",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-vote-chori-ruckus",
+   "scene": "politics",
+   "head": [
+    "RJD MPs Tear Copy",
+    "Of Delimitation Bill"
+   ],
+   "sub": "Protest registered during intense debate in Parliament.",
+   "caption": "RJD MPs Abhay Kumar Sinha and Surendra Yadav tore a copy of the Delimitation Bill in the Lok Sabha. 📜🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "RJD"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ7qfKpbyA": {
+   "source": "timesnow",
+   "createdUtc": 1796126524,
+   "code": "DgZ7qfKpbyA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaCTQkB1eO": {
+   "source": "cnnnews18",
+   "createdUtc": 1796130025,
+   "code": "DgaCTQkB1eO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaAlZhCBS6": {
+   "source": "cnnnews18",
+   "createdUtc": 1796129080,
+   "code": "DgaAlZhCBS6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi Alleges",
+    "House Speech Blocked"
+   ],
+   "sub": "Questions haste as House moves to voting",
+   "caption": "Rahul Gandhi alleged he was not allowed to speak during the Constitutional Amendment Bill discussion. 🏛️🗣️\n\n[Chennai news today, Tamil Nadu politics, Rahul Gandhi, Lok Sabha, Parliament]",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Rahul Gandhi",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaAfvhBGUM": {
+   "source": "cnnnews18",
+   "createdUtc": 1796129062,
+   "code": "DgaAfvhBGUM",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Extended",
+    "Until Bills Vote Done"
+   ],
+   "sub": "Speaker Om Birla announces session extension",
+   "caption": "Lok Sabha proceedings were extended by Speaker Om Birla until voting on all three Bills is completed. 📜⏰\n\n[Chennai news today, Tamil Nadu politics, Om Birla, Lok Sabha, Parliament]",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Om Birla",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ_pFzCIN-": {
+   "source": "cnnnews18",
+   "createdUtc": 1796128586,
+   "code": "DgZ_pFzCIN-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "rahul-gandhi-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi",
+    "Alleges Silence"
+   ],
+   "sub": "INDIA bloc MPs protest over the Delimitation Bill",
+   "caption": "Rahul Gandhi alleged he was not allowed to speak in the House during INDIA bloc protests over the Delimitation Bill. 📢",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rahul Gandhi",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ_hGrCJrO": {
+   "source": "cnnnews18",
+   "createdUtc": 1796128521,
+   "code": "DgZ_hGrCJrO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements or minor political detentions without major impact."
+  },
+  "DgZ-UXuBcAW": {
+   "source": "cnnnews18",
+   "createdUtc": 1796127974,
+   "code": "DgZ-UXuBcAW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "nagpur-congress-protest-padole",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi Alleges",
+    "MP Blocked in Nagpur"
+   ],
+   "sub": "Congress MP Prashant Padole stuck on flight.",
+   "caption": "Rahul Gandhi alleged that MP Prashant Padole was blocked from flying from Nagpur to Delhi, blaming Amit Shah. ✈️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rahul Gandhi",
+    "Prashant Padole",
+    "Amit Shah"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ-Fu4iE56": {
+   "source": "cnnnews18",
+   "createdUtc": 1796127772,
+   "code": "DgZ-Fu4iE56",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "nagpur-congress-protest-padole",
+   "scene": "politics",
+   "head": [
+    "MP Held Hostage",
+    "Rahul Gandhi Claims"
+   ],
+   "sub": "Flight delay could cost MP vote on Delimitation Bills.",
+   "caption": "Rahul Gandhi claimed MP Prashant Padole was held hostage on a Nagpur runway at Amit Shah's behest. ✈️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Rahul Gandhi",
+    "Prashant Padole",
+    "Amit Shah"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ88LcCPnc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796127169,
+   "code": "DgZ88LcCPnc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Reconvenes",
+    "At 6:00 PM Today"
+   ],
+   "sub": "Session adjourned amid uproar over three key bills.",
+   "caption": "The Lok Sabha reconvenes at 6:00 PM after proceedings were adjourned amid an uproar over three bills. 🏛️⏱️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -9532,5 +10160,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 0
 }
