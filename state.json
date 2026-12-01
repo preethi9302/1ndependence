@@ -11099,7 +11099,7 @@
    "createdUtc": 1796134859,
    "code": "DgaLmtEpGHv",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "gold-price-increase-dec",
    "scene": "business",
@@ -11108,7 +11108,7 @@
     "Rises Again"
    ],
    "sub": "Gold rates dropped in the morning and rose by evening",
-   "caption": "Gold rates witnessed a fluctuation, decreasing in the morning and rising by evening in the market. 📉📈",
+   "caption": "Gold rates witnessed a fluctuation, decreasing in the morning and rising by evening in the market. 📉📈\n\n[Chennai news today, Tamil Nadu business, gold price, gold rate, Chennai gold]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai news today",
     "Tamil Nadu business",
@@ -11121,7 +11121,10 @@
     "chennai",
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgaLmtEpGHv.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796138089/pt8aam1e3oizzhfimasb.jpg",
+   "publishingAt": 1796138071
   },
   "DgaJPUaJhFM": {
    "source": "abpnadu",
@@ -11411,6 +11414,670 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaRNQPCLMf": {
+   "source": "timesnow",
+   "createdUtc": 1796137795,
+   "code": "DgaRNQPCLMf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgaPeNviKwm": {
+   "source": "timesnow",
+   "createdUtc": 1796136886,
+   "code": "DgaPeNviKwm",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Key MPs Shift",
+    "On Delimitation"
+   ],
+   "sub": "Kanimozhi and others backed the Constitution Amendment",
+   "caption": "Opposition MPs like Kanimozhi and Supriya Sule played key roles in securing support for the Bill. 📊🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Lok Sabha",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgaO7InCOqc": {
+   "source": "timesnow",
+   "createdUtc": 1796136598,
+   "code": "DgaO7InCOqc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Mahua Moitra Alleges / Colleagues Are Traitors"
+  },
+  "DgaNshxhvEa": {
+   "source": "timesnow",
+   "createdUtc": 1796135998,
+   "code": "DgaNshxhvEa",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed In Lok Sabha"
+   ],
+   "sub": "Sushmita Dev speaks on Rahul Gandhi",
+   "caption": "BJP RS MP Sushmita Dev says Rahul Gandhi keeps shifting goalposts on the Delimitation Bill passed in Lok Sabha. 🏛️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Delhi news",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaNOdJBzCu": {
+   "source": "timesnow",
+   "createdUtc": 1796135742,
+   "code": "DgaNOdJBzCu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Sushmita Dev Credits",
+    "PM Modi & Amit Shah"
+   ],
+   "sub": "For building consensus on the Bill",
+   "caption": "BJP MP Sushmita Dev credits PM Modi and Amit Shah for building consensus on the Delimitation Bill. 🤝🇮🇳",
+   "tags": [
+    "Tamil Nadu politics",
+    "Delhi news",
+    "Delimitation Bill",
+    "Parliament",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaNNOmCKQ0": {
+   "source": "timesnow",
+   "createdUtc": 1796135698,
+   "code": "DgaNNOmCKQ0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "MK Stalin: DMK Fought,",
+    "Tamil Nadu Won"
+   ],
+   "sub": "Secured 7.18% representation share",
+   "caption": "MK Stalin hailed the Delimitation Bill passage, stating DMK secured safeguards for Tamil Nadu's 7.18% share. 🗳️✊",
+   "tags": [
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "DMK news",
+    "Delimitation Bill",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgaMtEASJ3G": {
+   "source": "timesnow",
+   "createdUtc": 1796135605,
+   "code": "DgaMtEASJ3G",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "lok-sabha-expansion-cost",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Clears Lok Sabha"
+   ],
+   "sub": "Passed with 363 votes in favour",
+   "caption": "The Delimitation Bill passed the Lok Sabha with 363 votes, bringing 33% women reservation from 2029. 📜🗳️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Lok Sabha",
+    "Delimitation Bill",
+    "Women Reservation",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaMIFtiF4F": {
+   "source": "timesnow",
+   "createdUtc": 1796135131,
+   "code": "DgaMIFtiF4F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaPhUiklcE": {
+   "source": "cnnnews18",
+   "createdUtc": 1796136911,
+   "code": "DgaPhUiklcE",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "MK Stalin Hails",
+    "Delimitation Bill"
+   ],
+   "sub": "DMK Chief says Tamil Nadu has won fair representation",
+   "caption": "MK Stalin declared DMK's support secured fair representation for Tamil Nadu for 25 years. 🗳️✨",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "MK Stalin",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgaOYzkiBp9": {
+   "source": "cnnnews18",
+   "createdUtc": 1796136317,
+   "code": "DgaOYzkiBp9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgaNS8-iOsL": {
+   "source": "cnnnews18",
+   "createdUtc": 1796135745,
+   "code": "DgaNS8-iOsL",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-rahul-gandhi-delimitation",
+   "scene": "politics",
+   "head": [
+    "Himanta Slams",
+    "Rahul Gandhi"
+   ],
+   "sub": "Assam CM hits out over Supriya Sule claims",
+   "caption": "Assam CM Himanta Biswa Sarma launched a sharp attack on Rahul Gandhi following claims regarding Supriya Sule. 🗣️⚖️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Delhi news",
+    "Rahul Gandhi",
+    "Himanta Biswa Sarma",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaMO5_iOqT": {
+   "source": "cnnnews18",
+   "createdUtc": 1796135187,
+   "code": "DgaMO5_iOqT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "international news not affecting Chennai"
+  },
+  "DgaMI59iLzK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796135138,
+   "code": "DgaMI59iLzK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaJ1vriEbH": {
+   "source": "cnnnews18",
+   "createdUtc": 1796133932,
+   "code": "DgaJ1vriEbH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaJAGdCPJb": {
+   "source": "cnnnews18",
+   "createdUtc": 1796133493,
+   "code": "DgaJAGdCPJb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaEruqh4Sa": {
+   "source": "cnnnews18",
+   "createdUtc": 1796132257,
+   "code": "DgaEruqh4Sa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaRAuTEqEI": {
+   "source": "polimernews",
+   "createdUtc": 1796137728,
+   "code": "DgaRAuTEqEI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "udhayanidhi-comeback-speech",
+   "scene": "politics",
+   "head": [
+    "உதயநிதி ஸ்டாலின்",
+    "தோல்வி தற்காலிகம்"
+   ],
+   "sub": "நமக்கு ஏற்பட்ட தோல்வி தற்காலிகமானது என பேச்சு.",
+   "caption": "நமக்கு ஏற்பட்ட தோல்வி தற்காலிகமானது என்றும், நிச்சயம் மிகப்பெரிய கம்பேக் கொடுப்போம் என்றும் அமைச்சர் உதயநிதி ஸ்டாலின் தெரிவித்துள்ளார். 💪🔥",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Udhayanidhi Stalin",
+    "DMK news",
+    "Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgaQ2QwiVhh": {
+   "source": "polimernews",
+   "createdUtc": 1796137607,
+   "code": "DgaQ2QwiVhh",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Delimitation Bill",
+    "Passed In LS"
+   ],
+   "sub": "The Delimitation Bill has been passed in Lok Sabha",
+   "caption": "The delimitation amendment bill was passed in the Lok Sabha today. 🏛️📋",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Lok Sabha",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaQmwajyBX": {
+   "source": "polimernews",
+   "createdUtc": 1796137502,
+   "code": "DgaQmwajyBX",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "BJP Celebrates",
+    "Delimitation Bill"
+   ],
+   "sub": "Nainar Nagendran celebrated the bill in Chennai",
+   "caption": "BJP leader Nainar Nagendran celebrated the passing of the delimitation bill by bursting firecrackers at the office. 🧨🎉",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Nainar Nagendran",
+    "BJP",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgaQQQ7nR0y": {
+   "source": "polimernews",
+   "createdUtc": 1796137296,
+   "code": "DgaQQQ7nR0y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trichy-stalin-tvk-dmk",
+   "scene": "politics",
+   "head": [
+    "Stalin Responds",
+    "To Bill Passing"
+   ],
+   "sub": "MK Stalin shared his thoughts on the bill online",
+   "caption": "DMK President MK Stalin shared his reaction online after the delimitation bill was passed in Parliament. 💻📝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "MK Stalin",
+    "DMK",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaPuMZFU7K": {
+   "source": "polimernews",
+   "createdUtc": 1796137049,
+   "code": "DgaPuMZFU7K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgaOkmXk5do": {
+   "source": "polimernews",
+   "createdUtc": 1796136413,
+   "code": "DgaOkmXk5do",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trichy-hospital-opening",
+   "scene": "general",
+   "head": [
+    "CM Vijay Launches",
+    "Projects In Trichy"
+   ],
+   "sub": "Inaugurates works worth Rs 224.65 crore",
+   "caption": "CM Vijay launched completed projects, laid foundation stones, and distributed welfare aid in Trichy. 🏗️💰",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai daily",
+    "CM Vijay",
+    "Trichy",
+    "Welfare scheme"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgaN3ZgheDz": {
+   "source": "polimernews",
+   "createdUtc": 1796136112,
+   "code": "DgaN3ZgheDz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-senior-citizen-health-insurance",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Launches",
+    "Trichy Projects"
+   ],
+   "sub": "Inaugurated projects worth Rs 224 crore",
+   "caption": "CM Joseph Vijay launched completed projects worth Rs 224 crore in Trichy and laid foundation stones for new ones. 🏗️✨",
+   "tags": [
+    "Tamil Nadu politics",
+    "Trichy news",
+    "CM Joseph Vijay",
+    "TVK party",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgaNCpBR-dA": {
+   "source": "polimernews",
+   "createdUtc": 1796135754,
+   "code": "DgaNCpBR-dA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "MK Stalin Welcomes",
+    "Delimitation Bill"
+   ],
+   "sub": "Passed in Lok Sabha successfully",
+   "caption": "MK Stalin has welcomed the passage of the Delimitation Bill in the Lok Sabha. 🏛️✅",
+   "tags": [
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "DelimitationBill",
+    "DMK news",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgaQn5qIkDk": {
+   "source": "sunnews",
+   "createdUtc": 1796137539,
+   "code": "DgaQn5qIkDk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaPjzSDwfS": {
+   "source": "sunnews",
+   "createdUtc": 1796136931,
+   "code": "DgaPjzSDwfS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgaMGyjDcrV": {
+   "source": "sunnews",
+   "createdUtc": 1796135121,
+   "code": "DgaMGyjDcrV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaKmxXh3A0": {
+   "source": "sunnews",
+   "createdUtc": 1796134377,
+   "code": "DgaKmxXh3A0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaKdzKgG7o": {
+   "source": "sunnews",
+   "createdUtc": 1796134261,
+   "code": "DgaKdzKgG7o",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaIBybBVUx": {
+   "source": "sunnews",
+   "createdUtc": 1796133023,
+   "code": "DgaIBybBVUx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaH7-roGOS": {
+   "source": "sunnews",
+   "createdUtc": 1796133022,
+   "code": "DgaH7-roGOS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgaPB9KiBls": {
+   "source": "the_hindu",
+   "createdUtc": 1796136807,
+   "code": "DgaPB9KiBls",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "trichy-hospital-opening",
+   "scene": "general",
+   "head": [
+    "Crowds Greet",
+    "CM Joseph Vijay"
+   ],
+   "sub": "People line routes in Tiruchirappalli for projects",
+   "caption": "Crowds gathered to catch a glimpse of CM Joseph Vijay during his visit to Tiruchirappalli. 🚗👥",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai updates",
+    "CM Vijay",
+    "Tiruchirappalli",
+    "Government projects"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgaMCnBiYYZ": {
+   "source": "the_hindu",
+   "createdUtc": 1796135138,
+   "code": "DgaMCnBiYYZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaINGTElfA": {
+   "source": "the_hindu",
+   "createdUtc": 1796133075,
+   "code": "DgaINGTElfA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgaRnQXBKG-": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796138009,
+   "code": "DgaRnQXBKG-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaQVuDJ7Zv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796137413,
+   "code": "DgaQVuDJ7Zv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgaQYjMQtq8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796137379,
+   "code": "DgaQYjMQtq8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgaQV7HEnYL": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796137342,
+   "code": "DgaQV7HEnYL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgaQJ3jsnxh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796137284,
+   "code": "DgaQJ3jsnxh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgaPsBmhbnr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796137022,
+   "code": "DgaPsBmhbnr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgaPQgsEp1M": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796136773,
+   "code": "DgaPQgsEp1M",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "DMK Fought And",
+    "Tamil Nadu Won"
+   ],
+   "sub": "MK Stalin hails party stance on Delimitation Bill",
+   "caption": "MK Stalin stated that DMK's struggle ensured victory for Tamil Nadu's parliamentary rights. 🏆📜",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "MK Stalin",
+    "DMK",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgaN97Hkrzc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796136097,
+   "code": "DgaN97Hkrzc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-rain-forecast-dec1",
+   "scene": "weather",
+   "head": [
+    "Rain Drop Expected",
+    "Low Chance"
+   ],
+   "sub": "Southern zone director Durai shares update",
+   "caption": "Southern zone director Durai states there is low chance for the low-pressure area to intensify. 🌧️📉",
+   "tags": [
+    "Chennai weather",
+    "Tamil Nadu rain",
+    "RainAlert",
+    "WeatherUpdate",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
   }
  },
  "published": [
@@ -11797,5 +12464,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 4
 }
