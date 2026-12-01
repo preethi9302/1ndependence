@@ -10989,7 +10989,7 @@
    "createdUtc": 1796133442,
    "code": "DgaIw_OSlQ4",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "kanimozhi-delimitation-speech",
    "scene": "politics",
@@ -11565,6 +11565,14 @@
    "source": "sathiyamnews",
    "scene": "politics",
    "at": 1796134569
+  },
+  {
+   "id": "DgaIw_OSlQ4",
+   "mediaId": "18151727071568417",
+   "story": "kanimozhi-delimitation-speech",
+   "source": "indiatoday",
+   "scene": "politics",
+   "at": 1796136321
   }
  ],
  "log": [
@@ -11776,6 +11784,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796134556/mnw2wcsnc2yponr9p37p.jpg",
    "permalink": "https://www.instagram.com/p/DgaLCRQG3mE/",
    "synced": true
+  },
+  {
+   "number": 20,
+   "at": 1796136321,
+   "headline": "Kanimozhi Hits Back At Congress In LS",
+   "caption": "DMK MP Kanimozhi hit back at Congress in Lok Sabha, rejecting traitor labels and defending party rights. 🗣️🇮🇳\n\n[Tamil Nadu politics, Chennai news today, Kanimozhi, Lok Sabha, DMK]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "India Today",
+   "sourceUrl": "https://www.instagram.com/p/DgaIw_OSlQ4/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796136311/fp5jfkisimgckhcndfbz.jpg",
+   "permalink": "https://www.instagram.com/p/DgaOYYqDVQ1/",
+   "synced": false
   }
  ],
  "cursor": 18
