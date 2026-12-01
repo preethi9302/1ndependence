@@ -5987,7 +5987,7 @@
    "createdUtc": 1796118093,
    "code": "DgZrld_jjEC",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tamil-nadu-face-cream-inspection",
    "scene": "general",
@@ -6743,6 +6743,14 @@
    "source": "sathiyamnews",
    "scene": "general",
    "at": 1796120096
+  },
+  {
+   "id": "DgZrld_jjEC",
+   "mediaId": "17915495247657982",
+   "story": "tamil-nadu-face-cream-inspection",
+   "source": "polimernews",
+   "scene": "general",
+   "at": 1796122022
   }
  ],
  "log": [
@@ -6877,6 +6885,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796120079/ofqigheskegbazphd8zw.jpg",
    "permalink": "https://www.instagram.com/p/DgZvbMODbGT/",
    "synced": true
+  },
+  {
+   "number": 13,
+   "at": 1796122022,
+   "headline": "TN Orders Probe On Face Creams",
+   "caption": "Tamil Nadu health department orders inspections on face creams sold in shops over mercury and chemical concerns. 🧴🔍\n\n[Tamil Nadu news today, Chennai news, Face Cream, Health Department, Inspection]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/DgZrld_jjEC/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796122007/c3z8dyg7bvdvbdbf40ku.jpg",
+   "permalink": "https://www.instagram.com/p/DgZzGgKiUB4/",
+   "synced": false
   }
  ],
  "cursor": 10
