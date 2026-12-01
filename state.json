@@ -7883,7 +7883,7 @@
    "createdUtc": 1796123689,
    "code": "DgZ2TWxD3NA",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "indian-stock-market-crash-dec",
    "scene": "business",
@@ -7892,7 +7892,7 @@
     "Registers Sharp Fall"
    ],
    "sub": "Sensex and Nifty see heavy drops",
-   "caption": "The Indian stock market witnessed a severe slump, with major indices recording heavy losses today. 📉📉",
+   "caption": "The Indian stock market witnessed a severe slump, with major indices recording heavy losses today. 📉📉\n\n[Indian stock market, Sensex, Nifty50, Chennai news today, Tamil Nadu business]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Indian stock market",
     "Sensex",
@@ -7904,7 +7904,10 @@
    "flags": [
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZ2TWxD3NA.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796127282/tket8b301evtf3nx0odc.jpg",
+   "publishingAt": 1796127270
   },
   "DgZzjBBt2pW": {
    "source": "sunnews",
@@ -7924,6 +7927,681 @@
    "source": "sunnews",
    "createdUtc": 1796122048,
    "code": "DgZzLBWjwQT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ3bUci4PY": {
+   "source": "the_hindu",
+   "createdUtc": 1796124370,
+   "code": "DgZ3bUci4PY",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZzXU2inbH": {
+   "source": "the_hindu",
+   "createdUtc": 1796122353,
+   "code": "DgZzXU2inbH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZye5UCsvV": {
+   "source": "the_hindu",
+   "createdUtc": 1796121767,
+   "code": "DgZye5UCsvV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZwWVaCwKZ": {
+   "source": "the_hindu",
+   "createdUtc": 1796120654,
+   "code": "DgZwWVaCwKZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ9AjKkul5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796127205,
+   "code": "DgZ9AjKkul5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgZ822NAOun": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796127143,
+   "code": "DgZ822NAOun",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "nagarcoil-car-accident",
+   "scene": "general",
+   "head": [
+    "Car Plunges Into",
+    "River in Nagercoil"
+   ],
+   "sub": "A woman escaped with minor injuries safely.",
+   "caption": "A car lost control and plunged into a river near Asaripallam in Nagercoil, but the woman driving escaped with minor injuries. 🚗💦",
+   "tags": [
+    "Nagercoil accident",
+    "Tamil Nadu news",
+    "Car rescue",
+    "Chennai news today",
+    "TN general"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgZ8nVSB2yR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796127026,
+   "code": "DgZ8nVSB2yR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgZ8bVlBhRA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796126933,
+   "code": "DgZ8bVlBhRA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "parliament-kanimozhi-protest",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Angered",
+    "In Parliament"
+   ],
+   "sub": "A tense moment over Rahul Gandhi's words.",
+   "caption": "Tension arose in Parliament after Kanimozhi reacted strongly to a statement made by Rahul Gandhi. 🏛️⚡",
+   "tags": [
+    "Kanimozhi",
+    "Rahul Gandhi",
+    "Parliament ruckus",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8U5kxcas": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796126876,
+   "code": "DgZ8U5kxcas",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations or sensitive local incidents"
+  },
+  "DgZ8MDsJ9EP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796126851,
+   "code": "DgZ8MDsJ9EP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Rahul & Supriya Sule",
+    "Delimitation Clash"
+   ],
+   "sub": "Kanimozhi reacts to Rahul Gandhi's remarks",
+   "caption": "Rahul Gandhi claimed Supriya Sule said BJP threatened her, which Sule denied, sparking Kanimozhi's anger. 🗳️🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Supriya Sule",
+    "Rahul Gandhi",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ8PigkhoH": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796126804,
+   "code": "DgZ8PigkhoH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "vaiko-hospitalized-porur",
+   "scene": "general",
+   "head": [
+    "Vaiko Undergoes",
+    "Routine Checkup"
+   ],
+   "sub": "MDMK leader Vaiko visits hospital",
+   "caption": "MDMK leader Vaiko underwent a routine medical checkup at the hospital. 🏥🩺",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Vaiko",
+    "MDMK",
+    "Chennai hospital"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ8ECRkj1I": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796126710,
+   "code": "DgZ8ECRkj1I",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule Says",
+    "It Is Painful"
+   ],
+   "sub": "Remarks on the delimitation bill controversy",
+   "caption": "Supriya Sule expressed that the ongoing situation regarding the delimitation bill is painful. 📉🗣️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Supriya Sule",
+    "Delimitation Bill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8mYbj_-p": {
+   "source": "thanthitv",
+   "createdUtc": 1796126991,
+   "code": "DgZ8mYbj_-p",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vaiko-hospitalized-porur",
+   "scene": "general",
+   "head": [
+    "MDMK Chief Vaiko",
+    "Admitted To Hospital"
+   ],
+   "sub": "Undergoing routine medical checkups.",
+   "caption": "MDMK General Secretary Vaiko has been admitted to the hospital for routine medical tests, management said. 🏥📋",
+   "tags": [
+    "Vaiko",
+    "MDMK hospital",
+    "Chennai health news",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZ7UWYmq9b": {
+   "source": "thanthitv",
+   "createdUtc": 1796126319,
+   "code": "DgZ7UWYmq9b",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "news18-debate-delimitation",
+   "scene": "politics",
+   "head": [
+    "Ayutha Ezhuthu",
+    "On Delimitation"
+   ],
+   "sub": "A debate on delimitation voting in Parliament.",
+   "caption": "A debate on the delimitation voting in Parliament tonight at 7.45 PM. 🗳️📺",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Delimitation",
+    "Parliament",
+    "Amit Shah"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ7JHxj2BM": {
+   "source": "thanthitv",
+   "createdUtc": 1796126227,
+   "code": "DgZ7JHxj2BM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sowmiya-anbumani-delimitation",
+   "scene": "politics",
+   "head": [
+    "Anbumani Backs",
+    "Delimitation Bill"
+   ],
+   "sub": "Says Tamil Nadu will get more MPs",
+   "caption": "PMK leader Anbumani says delimitation will benefit Tamil Nadu and bring women's reservation next year. 🗳️📈",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Anbumani Ramadoss",
+    "Delimitation Bill",
+    "PMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ61SLD5IM": {
+   "source": "thanthitv",
+   "createdUtc": 1796126064,
+   "code": "DgZ61SLD5IM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ6doiExoU": {
+   "source": "thanthitv",
+   "createdUtc": 1796125925,
+   "code": "DgZ6doiExoU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sowmiya-anbumani-delimitation",
+   "scene": "politics",
+   "head": [
+    "Anbumani On",
+    "Delimitation Seats"
+   ],
+   "sub": "Claims Tamil Nadu gets 59 seats",
+   "caption": "PMK leader Anbumani claims delimitation will give Tamil Nadu 59 seats compared to Gujarat's 39. 📊🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Anbumani Ramadoss",
+    "Delimitation",
+    "PMK"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZ52kTj2aN": {
+   "source": "thanthitv",
+   "createdUtc": 1796125551,
+   "code": "DgZ52kTj2aN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Notices, minor events",
+   "story": "empty-post-skip"
+  },
+  "DgZ5s7Aj7fg": {
+   "source": "thanthitv",
+   "createdUtc": 1796125472,
+   "code": "DgZ5s7Aj7fg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ5Jtfj19J": {
+   "source": "thanthitv",
+   "createdUtc": 1796125183,
+   "code": "DgZ5Jtfj19J",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi And Sule",
+    "Oppose Rahul"
+   ],
+   "sub": "Push back against speech in Parliament",
+   "caption": "Kanimozhi and Supriya Sule strongly objected to Rahul Gandhi's remarks in Parliament today. 🏛️⚖️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "Supriya Sule",
+    "Rahul Gandhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ8mjzzXw3": {
+   "source": "newindianexpress",
+   "createdUtc": 1796127070,
+   "code": "DgZ8mjzzXw3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anurag-thakur-rahul-gandhi-swipe",
+   "scene": "politics",
+   "head": [
+    "Anurag Thakur Takes",
+    "Swipe At Rahul Gandhi"
+   ],
+   "sub": "A Gen Z jab during the delimitation debate.",
+   "caption": "Anurag Thakur took a Gen Z swipe at Rahul Gandhi during the ongoing Parliament session. 🏛️💬",
+   "tags": [
+    "Anurag Thakur",
+    "Rahul Gandhi",
+    "Parliament session",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ2wQkmSL6": {
+   "source": "newindianexpress",
+   "createdUtc": 1796123958,
+   "code": "DgZ2wQkmSL6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ2BJqD0dd": {
+   "source": "newindianexpress",
+   "createdUtc": 1796123594,
+   "code": "DgZ2BJqD0dd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ85HLgbfW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796127205,
+   "code": "DgZ85HLgbfW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "parliament-kanimozhi-protest",
+   "scene": "politics",
+   "head": [
+    "Supria Sule",
+    "Denies Rahul's Claim"
+   ],
+   "sub": "Kanimozhi reacts in Parliament session.",
+   "caption": "Supriya Sule denied Rahul Gandhi's claim about receiving threats, sparking a reaction from Kanimozhi in Parliament. 🏛️🗣️",
+   "tags": [
+    "Supriya Sule",
+    "Kanimozhi",
+    "Parliament session",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZ8hY5CAdp": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796126990,
+   "code": "DgZ8hY5CAdp",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiruvannamalai-mahadeepam-8th-day",
+   "scene": "general",
+   "head": [
+    "Mahadeepam Glows",
+    "At Tiruvannamalai"
+   ],
+   "sub": "The flame shines bright on the hill peak.",
+   "caption": "The Mahadeepam continues to shine brightly as a flame of light for the 8th day atop the hill in Tiruvannamalai. 🔥⛰️",
+   "tags": [
+    "Tiruvannamalai Deepam",
+    "Mahadeepam",
+    "Tamil Nadu festival",
+    "Chennai news today",
+    "TN updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgZ8aBrj6bc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796126911,
+   "code": "DgZ8aBrj6bc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cm-vijay-senior-citizen-health-insurance",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Launches",
+    "Senior Health Scheme"
+   ],
+   "sub": "New medical insurance for those above 70 years",
+   "caption": "CM Vijay launched the Chief Minister's senior citizen health insurance scheme without income limits and distributed cards. 🩺📋",
+   "tags": [
+    "Tamil Nadu news today",
+    "CM Vijay",
+    "Chennai news",
+    "Health Insurance",
+    "Senior Citizen"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZ8IKvjzuz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796126783,
+   "code": "DgZ8IKvjzuz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "amit-shah-rahul-gandhi-delimitation"
+  },
+  "DgZ7xIsEUFb": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796126623,
+   "code": "DgZ7xIsEUFb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cable-tv-gst-reduction",
+   "scene": "general",
+   "head": [
+    "TCOA Silver Jubilee",
+    "Grand Preparations"
+   ],
+   "sub": "Nehru Indoor Stadium readies for event",
+   "caption": "Grand arrangements are underway at Nehru Indoor Stadium for the TCOA silver jubilee event. 🎉🏟️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Nehru Indoor Stadium",
+    "Cable TV",
+    "TCOA"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgZ6-cVjPY4": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796126158,
+   "code": "DgZ6-cVjPY4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-senior-citizen-health-insurance",
+   "scene": "chennai",
+   "head": [
+    "CM Vijay Gives",
+    "Gold Rings"
+   ],
+   "sub": "Gifts newborns at Trichy govt hospital",
+   "caption": "CM Vijay gifted gold rings to newborns at the Trichy government hospital under the welfare scheme. 👶✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "CM Vijay",
+    "Trichy",
+    "Gold Ring Scheme"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgZ6SoTEU4k": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796125790,
+   "code": "DgZ6SoTEU4k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine",
+   "story": "empty-post-skip"
+  },
+  "DgZ5W9ICt0q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796125327,
+   "code": "DgZ5W9ICt0q",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ8tJojYT1": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796127047,
+   "code": "DgZ8tJojYT1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZ8h0rCa-V": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796126954,
+   "code": "DgZ8h0rCa-V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgZ8d23DYik": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796126921,
+   "code": "DgZ8d23DYik",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "aurovill-president-visit",
+   "scene": "general",
+   "head": [
+    "President Invited",
+    "To Auroville"
+   ],
+   "sub": "Margazhi festival and lit fest in December",
+   "caption": "Jayanthi S. Ravi invited the President to visit Auroville for the literary festival and Margazhi festival. 🏛️📖",
+   "tags": [
+    "Tamil Nadu news today",
+    "Chennai news",
+    "Auroville",
+    "President of India",
+    "Margazhi Festival"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgZ7cbdnMgT": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796126407,
+   "code": "DgZ7cbdnMgT",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-thiruvottriyur-pothu",
+   "scene": "traffic",
+   "head": [
+    "5-Foot Pothole On",
+    "Thiruvottriyur Road"
+   ],
+   "sub": "Corporation workers rush to repair road",
+   "caption": "A sudden 5-foot deep pothole on Thiruvottriyur High Road caused panic as corporation workers began repairs. 🕳️🚧",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu traffic",
+    "Thiruvottriyur",
+    "Chennai Corporation",
+    "Road Safety"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgZ4ZVuDQhh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796124825,
+   "code": "DgZ4ZVuDQhh",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lok-sabha-adjourned",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Adjourned",
+    "Over Dispute"
+   ],
+   "sub": "House adjourned till 5:15 PM amid ruckus",
+   "caption": "Lok Sabha was adjourned till 5:15 PM after a clash over Rahul Gandhi's claim that Supriya Sule was threatened. 🏛️🛑",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Lok Sabha",
+    "Supriya Sule",
+    "Rahul Gandhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZ316YieTZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796124498,
+   "code": "DgZ316YieTZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZ28_olZnZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796124066,
+   "code": "DgZ28_olZnZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgZ2i-QiGFm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796123852,
+   "code": "DgZ2i-QiGFm",
    "rising": false,
    "status": "unjudged"
   }
@@ -8198,5 +8876,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 8
 }
