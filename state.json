@@ -3917,7 +3917,7 @@
    "source": "ndtv",
    "createdUtc": 1796112815,
    "code": "DgZhe0xhgmQ",
-   "rising": false,
+   "rising": true,
    "status": "skipped",
    "reason": "Politics and speeches without direct impact on Tamil Nadu daily life or local policy."
   },
@@ -5281,6 +5281,503 @@
    "code": "DgZhO5uSKq6",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgZruC-Jos7": {
+   "source": "abpnadu",
+   "createdUtc": 1796118142,
+   "code": "DgZruC-Jos7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZrBBbE8me": {
+   "source": "abpnadu",
+   "createdUtc": 1796117772,
+   "code": "DgZrBBbE8me",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "amit-shah-parliament-delimitation",
+   "scene": "politics",
+   "head": [
+    "Amit Shah Thanks",
+    "MK Stalin"
+   ],
+   "sub": "Home Minister thanks TN CM for support",
+   "caption": "Amit Shah thanked MK Stalin for supporting the bill beyond politics. 🙏🏛️",
+   "tags": [
+    "Amit Shah",
+    "MK Stalin",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgZpksXE01s": {
+   "source": "abpnadu",
+   "createdUtc": 1796117016,
+   "code": "DgZpksXE01s",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Speaks",
+    "For Tamil Nadu"
+   ],
+   "sub": "DMK MP addresses Parliament in Delhi",
+   "caption": "Kanimozhi stated that they have always stood up for Tamil Nadu's interests in Parliament. 🏛️✊",
+   "tags": [
+    "Kanimozhi",
+    "DMK MP",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZpC7ZpUBg": {
+   "source": "abpnadu",
+   "createdUtc": 1796116740,
+   "code": "DgZpC7ZpUBg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "gingee-missing-girl-stalin",
+   "scene": "politics",
+   "head": [
+    "Stalin On Gingee",
+    "Missing Child Case"
+   ],
+   "sub": "CM notes 50 days since girl went missing",
+   "caption": "MK Stalin stated that 50 days have passed since a seven-year-old child went missing in Gingee. 👧🔍",
+   "tags": [
+    "MK Stalin",
+    "Gingee missing girl",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "TN Police"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZlo2ZFNRZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796115048,
+   "code": "DgZlo2ZFNRZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gingee-missing-girl-stalin"
+  },
+  "DgZkzzmpcC8": {
+   "source": "abpnadu",
+   "createdUtc": 1796114519,
+   "code": "DgZkzzmpcC8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vaiko-hospitalized-porur",
+   "scene": "politics",
+   "head": [
+    "Vaiko Hospitalized",
+    "In Chennai"
+   ],
+   "sub": "MDMK General Secretary admitted to hospital",
+   "caption": "MDMK General Secretary Vaiko has been admitted to a hospital in Chennai for treatment. 🏥🩺",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Vaiko",
+    "MDMK",
+    "Hospitalized"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgZkQ-MFH4r": {
+   "source": "abpnadu",
+   "createdUtc": 1796114270,
+   "code": "DgZkQ-MFH4r",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule",
+    "Supports Kanimozhi"
+   ],
+   "sub": "Speaks out during delimitation debate",
+   "caption": "Supriya Sule strongly reacted during the delimitation debate in support of Kanimozhi in Parliament. 🏛️💬",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Supriya Sule",
+    "Kanimozhi",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZj63KkYfh": {
+   "source": "abpnadu",
+   "createdUtc": 1796114076,
+   "code": "DgZj63KkYfh",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Speaks",
+    "On Delimitation"
+   ],
+   "sub": "Raises key points in Parliament",
+   "caption": "DMK MP Kanimozhi addressed the delimitation bill and raised important points during the Parliament session. 🗣️📋",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Kanimozhi",
+    "DMK",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZqvhgTYHY": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796117677,
+   "code": "DgZqvhgTYHY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZqZi0T5wS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796117567,
+   "code": "DgZqZi0T5wS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Replies",
+    "To Durai Vaiko"
+   ],
+   "sub": "MP speaks in Lok Sabha on delimitation",
+   "caption": "Kanimozhi responded to Durai Vaiko's speech in Parliament regarding the delimitation bill. 🗣️🏛️",
+   "tags": [
+    "Kanimozhi",
+    "Durai Vaiko",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZpmuLTW3Z": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796117082,
+   "code": "DgZpmuLTW3Z",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Hits Out",
+    "At Congress MPs"
+   ],
+   "sub": "MP addresses Parliament on delimitation",
+   "caption": "Kanimozhi questioned Congress MPs during the delimitation debate in Lok Sabha. 🏛️💬",
+   "tags": [
+    "Kanimozhi",
+    "Congress MPs",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgZi20-zoMj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796113549,
+   "code": "DgZi20-zoMj",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-delimitation-speech",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Replies",
+    "To Congress MP"
+   ],
+   "sub": "Responds during delimitation debate",
+   "caption": "Kanimozhi gave a sharp reply after a Congress member shouted ED during her speech on the delimitation bill. 🏛️⚡",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Kanimozhi",
+    "DelimitationBill",
+    "Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZgW32mt5h": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796112184,
+   "code": "DgZgW32mt5h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgZfr9KExXs": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796111832,
+   "code": "DgZfr9KExXs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZezvlExLb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796111372,
+   "code": "DgZezvlExLb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZeUGnE6QL": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796111113,
+   "code": "DgZeUGnE6QL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgZrJGbAoqL": {
+   "source": "timesofindia",
+   "createdUtc": 1796117883,
+   "code": "DgZrJGbAoqL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supriya-sule-delimitation-bill",
+   "scene": "politics",
+   "head": [
+    "Supriya Sule On",
+    "Delimitation Bill"
+   ],
+   "sub": "NCP MP says exercise is national interest",
+   "caption": "Supriya Sule asserted that the delimitation bill is a matter of national interest and not party politics. 🇮🇳💬",
+   "tags": [
+    "Supriya Sule",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "NCP MP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgZmDbBAb08": {
+   "source": "timesofindia",
+   "createdUtc": 1796115209,
+   "code": "DgZmDbBAb08",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "amit-shah-rahul-gandhi-2029"
+  },
+  "DgZiEIpgsVe": {
+   "source": "timesofindia",
+   "createdUtc": 1796113119,
+   "code": "DgZiEIpgsVe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgZoENKx16Y": {
+   "source": "ndtv",
+   "createdUtc": 1796116296,
+   "code": "DgZoENKx16Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Tech/lifestyle feature about dating apps and AI."
+  },
+  "DgZoBTKBAMr": {
+   "source": "ndtv",
+   "createdUtc": 1796116205,
+   "code": "DgZoBTKBAMr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery recap of an event."
+  },
+  "DgZkOkCTQGO": {
+   "source": "ndtv",
+   "createdUtc": 1796114641,
+   "code": "DgZkOkCTQGO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgZrnd2huYa": {
+   "source": "hindustantimes",
+   "createdUtc": 1796118121,
+   "code": "DgZrnd2huYa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimation-bill-dmk-kanimozhi",
+   "scene": "politics",
+   "head": [
+    "Lok Sabha Seats",
+    "Could Grow To 816"
+   ],
+   "sub": "Interactive shows where new seats could go",
+   "caption": "Proposed changes could expand the Lok Sabha to 816 members, with Uttar Pradesh gaining 40 new seats. 🏛️📈",
+   "tags": [
+    "Lok Sabha",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation Bill",
+    "Indian Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgZgC8Nn6cU": {
+   "source": "hindustantimes",
+   "createdUtc": 1796117401,
+   "code": "DgZgC8Nn6cU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgZo-oiH8db": {
+   "source": "hindustantimes",
+   "createdUtc": 1796116704,
+   "code": "DgZo-oiH8db",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine protest march by union leaders in New Delhi without direct local impact or high appeal for Chennai."
+  },
+  "DgZogOLIMao": {
+   "source": "hindustantimes",
+   "createdUtc": 1796116455,
+   "code": "DgZogOLIMao",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/announcement asking readers to follow the source."
+  },
+  "DgZnh1xBfQT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796115947,
+   "code": "DgZnh1xBfQT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promotional post for a travel deal."
+  },
+  "DgZcmSPHwO-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796115602,
+   "code": "DgZcmSPHwO-",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "atf-price-cut-december",
+   "scene": "business",
+   "head": [
+    "ATF Prices",
+    "Cut Sharply"
+   ],
+   "sub": "Aviation turbine fuel rates drop from December 1.",
+   "caption": "Aviation turbine fuel prices have been significantly reduced for domestic and international airlines from December 1. ✈️📉\n\n[Chennai news today, Tamil Nadu business, ATF price, aviation fuel, airline tickets]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu business",
+    "ATF price",
+    "aviation fuel",
+    "airline tickets"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgZcmSPHwO-.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796118287/ucuuuucan37awpz46xpu.jpg",
+   "publishingAt": 1796118274
+  },
+  "DgZmBmkOFja": {
+   "source": "hindustantimes",
+   "createdUtc": 1796115204,
+   "code": "DgZmBmkOFja",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "amit-shah-akhilesh-yadav-lok-sabha"
+  },
+  "DgZla0KDQAe": {
+   "source": "hindustantimes",
+   "createdUtc": 1796114838,
+   "code": "DgZla0KDQAe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgZomj1JZAV": {
+   "source": "indianexpress",
+   "createdUtc": 1796116506,
+   "code": "DgZomj1JZAV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political exchange and statements between national parties."
+  },
+  "DgZjew9pLYZ": {
+   "source": "indianexpress",
+   "createdUtc": 1796113805,
+   "code": "DgZjew9pLYZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -5477,5 +5974,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 18
 }
