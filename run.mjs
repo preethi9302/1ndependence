@@ -5,7 +5,7 @@ import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { sensitive } from "./sensitive.mjs";
+import { sensitive, unattributed } from "./sensitive.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const env = process.env;
@@ -110,6 +110,7 @@ function problem(j, post) {
   if (!j.sub || String(j.sub).trim().length > 55) return "sub must be at most 50 characters";
   if (!Array.isArray(j.tags) || new Set(j.tags.map(t => String(t).toLowerCase())).size !== 5 || j.tags.length !== 5) return "exactly 5 different tags";
   if (j.tags.filter(t => /chennai|tamil ?nadu/i.test(String(t))).length < 2) return "at least 2 tags must contain Chennai or Tamil Nadu";
+  if (unattributed(j.head, post.caption, j.sub, j.caption)) return "this is an allegation, so the head must say who alleges it, using Alleges, Claims, Accuses or Says";
   if (!Number.isInteger(j.appeal) || j.appeal < 0 || j.appeal > 3) return "appeal must be an integer from 0 to 3";
   if ([...String(j.caption)].length > 200) return "caption must be at most 200 characters";
   if ([j.caption, j.sub, ...j.head, ...j.tags].some(t => String(t).toLowerCase().includes(names[post.source]))) return "do not name the source channel";

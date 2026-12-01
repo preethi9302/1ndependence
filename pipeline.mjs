@@ -12,7 +12,7 @@ import { readFileSync, writeFileSync, renameSync, mkdirSync, existsSync, rmSync,
 import { execFileSync } from "node:child_process";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { sensitive, sameStory } from "./sensitive.mjs";
+import { sensitive, sameStory, unattributed } from "./sensitive.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const LIMITS = { fetchPerRun: Number(process.env.FETCH_PER_RUN) || 4, restPosts: 5, perDay: 50, gapMinutes: 15, cinemaPerDay: 8, minScore: 2, waitMinutes: 30, maxAgeHours: 3, captionChars: 200, minAppeal: 2, appealPoints: 3, quietFrom: 23, quietTo: 6 };
@@ -173,6 +173,7 @@ async function choose(file) {
     })
     .filter(p => p.score >= LIMITS.minScore)
     .filter(p => !sensitive(p.head, p.sub, p.caption, p.tags))
+    .filter(p => !unattributed(p.head, p.sub, p.caption))
     .filter(p => !(state.log || []).some(r => now - r.at < DAY && sameStory(p.head.join(" "), r.headline)))
     // routine items are left out however they score; urgent alerts always qualify
     .filter(p => p.urgent || p.appeal >= LIMITS.minAppeal)

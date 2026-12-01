@@ -77,3 +77,4 @@ Every story gets an appeal rating. Only 2 and 3 are posted (urgent alerts always
 
 ## Accuracy
 - Report only what the caption says; attribute claims and allegations ("X says")
+- An allegation is never stated as fact: the headline itself says who alleges it, for example "Ramesh Alleges Shah / Is Blocking MP"
