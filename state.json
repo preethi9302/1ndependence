@@ -645,7 +645,7 @@
    "createdUtc": 1796541611,
    "code": "DgmTbIiksv6",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "weather-depression-formation",
    "scene": "weather",
@@ -913,6 +913,14 @@
    "source": "hindustantimes",
    "scene": "chennai",
    "at": 1796540586
+  },
+  {
+   "id": "DgmTbIiksv6",
+   "mediaId": "18020756456746661",
+   "story": "weather-depression-formation",
+   "source": "puthiyathalaimurai",
+   "scene": "weather",
+   "at": 1796543091
   }
  ],
  "log": [
@@ -1168,6 +1176,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796540571/qqt8m5cooxspxcvlkoiu.jpg",
    "permalink": "https://www.instagram.com/p/DgmRcuZGmQy/",
    "synced": true
+  },
+  {
+   "number": 24,
+   "at": 1796543091,
+   "headline": "Depression To Form Tomorrow",
+   "caption": "A new weather depression is expected to form tomorrow across the region. 🌧️⚠️\n\n[Chennai weather, Tamil Nadu weather, Weather update, Depression, Chennai news today]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/DgmTbIiksv6/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796543076/c7i0oazh3edt8sqgznpk.jpg",
+   "permalink": "https://www.instagram.com/p/DgmWOjijnDh/",
+   "synced": false
   }
  ],
  "cursor": 5
