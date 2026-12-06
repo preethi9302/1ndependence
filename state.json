@@ -3983,6 +3983,193 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgnGKe8iclw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796568214,
+   "code": "DgnGKe8iclw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Closed"
+   ],
+   "sub": "Zoo closed on Dec 7 as tiger search continues",
+   "photo": "zoo entrance park trees",
+   "caption": "🐅 Vandalur Arignar Anna Zoological Park will remain closed tomorrow, December 7, as the search for the missing tiger continues.\n\n📍 The closure affects the Vandalur zoo in Chennai, Tamil Nadu.\n\n🔍 Search operations are actively underway to locate the animal after it went missing.\n\nHave you heard any updates about this search? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Missing tiger",
+    "Tamil Nadu updates",
+    "Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgnDDjiGW7F": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796566608,
+   "code": "DgnDDjiGW7F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnCzMBCfxw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796566450,
+   "code": "DgnCzMBCfxw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnAZGtCWkK": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796565188,
+   "code": "DgnAZGtCWkK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm_hEtiWBq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796564729,
+   "code": "Dgm_hEtiWBq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgm-j5MCZHZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796564227,
+   "code": "Dgm-j5MCZHZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgm9kjsCNhG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796563738,
+   "code": "Dgm9kjsCNhG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgm9nuNCU0h": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796563735,
+   "code": "Dgm9nuNCU0h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgm93tPptiP": {
+   "source": "thenewsminute",
+   "createdUtc": 1796563867,
+   "code": "Dgm93tPptiP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "Dgm73l0Jxgm": {
+   "source": "thenewsminute",
+   "createdUtc": 1796562817,
+   "code": "Dgm73l0Jxgm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Visits Madurai"
+   ],
+   "sub": "Prime Minister visits Thiruparankundram temple",
+   "photo": "temple tower architecture Tamil Nadu",
+   "caption": "🏛️ Prime Minister Narendra Modi visited the Arulmigu Subrahmanya Swamy temple in Madurai on Sunday, December 6.\n\n📍 The visit took place at the Thiruparankundram hill temple in Tamil Nadu, following a week after Karthigai Deepam was lit at the contested stone pillar.\n\n🚁 Before arriving at the temple, Modi's helicopter flew over the hill and showered 20 kilograms of flowers on it. He also offered prayers, attended devotional performances, and addressed a public gathering.\n\nWhat do you think about this visit? 👇",
+   "tags": [
+    "PM Modi",
+    "Madurai news",
+    "Tamil Nadu politics",
+    "Thiruparankundram",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnEKHMB2AX": {
+   "source": "news7tamil",
+   "createdUtc": 1796567163,
+   "code": "DgnEKHMB2AX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnDavDBxCP": {
+   "source": "news7tamil",
+   "createdUtc": 1796566775,
+   "code": "DgnDavDBxCP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnDEOVhsWg": {
+   "source": "news7tamil",
+   "createdUtc": 1796566590,
+   "code": "DgnDEOVhsWg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnCvoMh-PW": {
+   "source": "news7tamil",
+   "createdUtc": 1796566421,
+   "code": "DgnCvoMh-PW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnBENaBBfy": {
+   "source": "news7tamil",
+   "createdUtc": 1796565542,
+   "code": "DgnBENaBBfy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnA2hqh18p": {
+   "source": "news7tamil",
+   "createdUtc": 1796565429,
+   "code": "DgnA2hqh18p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm_wQDhLwo": {
+   "source": "news7tamil",
+   "createdUtc": 1796564887,
+   "code": "Dgm_wQDhLwo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgm_huYBhUM": {
+   "source": "news7tamil",
+   "createdUtc": 1796564734,
+   "code": "Dgm_huYBhUM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
   }
  },
  "published": [
@@ -4326,5 +4513,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
