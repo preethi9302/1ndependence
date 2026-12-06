@@ -4208,7 +4208,7 @@
    "createdUtc": 1796563082,
    "code": "Dgm8SW3hLqA",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "karaikudi-tractor-subsidy",
    "scene": "general",
@@ -4866,6 +4866,14 @@
    "source": "abpnadu",
    "scene": "cinema",
    "at": 1796564756
+  },
+  {
+   "id": "Dgm8SW3hLqA",
+   "mediaId": "17927451837445974",
+   "story": "karaikudi-tractor-subsidy",
+   "source": "sathiyamnews",
+   "scene": "general",
+   "at": 1796571994
   }
  ],
  "log": [
@@ -5165,6 +5173,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796564743/ctgubbkggbhmisnpmbx0.jpg",
    "permalink": "https://www.instagram.com/p/Dgm_jbajKY3/",
    "synced": true
+  },
+  {
+   "number": 28,
+   "at": 1796571994,
+   "headline": "Tractors at 50% Subsidy",
+   "caption": "🚜 Did you know about the new 50% subsidy scheme for farmers?\n\n📍 Minister Prabhu launched a scheme offering tractors at a 50% subsidy for farmers in Karaikudi and Sivaganga, Tamil Nadu.\n\n🌱 The initiative aims to aid local agricultural development.\n\n👇 Are you a farmer benefiting from this? 👇\n\n[Tamil Nadu news, Chennai agriculture, Karaikudi, Sivaganga, Subsidy scheme]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/Dgm8SW3hLqA/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796571979/cggisuoeeubatlrdhkmd.jpg",
+   "permalink": "https://www.instagram.com/p/DgnNWtkjG7U/",
+   "synced": false
   }
  ],
  "cursor": 16
