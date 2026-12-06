@@ -4824,6 +4824,156 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnEuNFH2tr": {
+   "source": "hindustantimes",
+   "createdUtc": 1796572802,
+   "code": "DgnEuNFH2tr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensational political internal rift without direct daily impact on Chennai readers"
+  },
+  "DgnM2zoH1Uf": {
+   "source": "hindustantimes",
+   "createdUtc": 1796571722,
+   "code": "DgnM2zoH1Uf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnBQYFnxeq": {
+   "source": "hindustantimes",
+   "createdUtc": 1796570102,
+   "code": "DgnBQYFnxeq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion and report analysis without immediate local event"
+  },
+  "Dgm1NoJnwN_": {
+   "source": "hindustantimes",
+   "createdUtc": 1796567401,
+   "code": "Dgm1NoJnwN_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgnEjVtB4q8": {
+   "source": "hindustantimes",
+   "createdUtc": 1796567394,
+   "code": "DgnEjVtB4q8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgnD70bBbke": {
+   "source": "hindustantimes",
+   "createdUtc": 1796567070,
+   "code": "DgnD70bBbke",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgnBchThACK": {
+   "source": "hindustantimes",
+   "createdUtc": 1796565783,
+   "code": "DgnBchThACK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dgm_h5DuFVs": {
+   "source": "hindustantimes",
+   "createdUtc": 1796564818,
+   "code": "Dgm_h5DuFVs",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnLjv0pjJZ": {
+   "source": "indianexpress",
+   "createdUtc": 1796571006,
+   "code": "DgnLjv0pjJZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Podcast promo and opinion piece"
+  },
+  "Dgm26G-EeA0": {
+   "source": "indianexpress",
+   "createdUtc": 1796567402,
+   "code": "Dgm26G-EeA0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-3FJi4Ts": {
+   "source": "indianexpress",
+   "createdUtc": 1796564513,
+   "code": "Dgm-3FJi4Ts",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnPr9SyBMX": {
+   "source": "timesnow",
+   "createdUtc": 1796573255,
+   "code": "DgnPr9SyBMX",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnOipaowSK": {
+   "source": "timesnow",
+   "createdUtc": 1796572605,
+   "code": "DgnOipaowSK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Protest in Chhattisgarh outside Tamil Nadu"
+  },
+  "DgnMZemo4ES": {
+   "source": "timesnow",
+   "createdUtc": 1796571481,
+   "code": "DgnMZemo4ES",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and results in Punjab, outside Tamil Nadu"
+  },
+  "DgnLjqgBPPO": {
+   "source": "timesnow",
+   "createdUtc": 1796571041,
+   "code": "DgnLjqgBPPO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnLMk9y30G": {
+   "source": "timesnow",
+   "createdUtc": 1796570941,
+   "code": "DgnLMk9y30G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnI91UI9hL": {
+   "source": "timesnow",
+   "createdUtc": 1796569682,
+   "code": "DgnI91UI9hL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Ladakh election results, outside Tamil Nadu"
+  },
+  "DgnIQRVo1mK": {
+   "source": "timesnow",
+   "createdUtc": 1796569309,
+   "code": "DgnIQRVo1mK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgnHqJho1wK": {
+   "source": "timesnow",
+   "createdUtc": 1796568997,
+   "code": "DgnHqJho1wK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
   }
  },
  "published": [
@@ -5186,5 +5336,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
