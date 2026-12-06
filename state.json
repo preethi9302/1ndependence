@@ -3790,6 +3790,199 @@
    "rising": false,
    "status": "skipped",
    "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "DgnCeSun2D6": {
+   "source": "thanthitv",
+   "createdUtc": 1796566278,
+   "code": "DgnCeSun2D6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ambasamudram-byelection-aiadmk"
+  },
+  "DgnBWm5n06B": {
+   "source": "thanthitv",
+   "createdUtc": 1796565691,
+   "code": "DgnBWm5n06B",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnA05DHQdl": {
+   "source": "thanthitv",
+   "createdUtc": 1796565467,
+   "code": "DgnA05DHQdl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnA3jWnzrL": {
+   "source": "thanthitv",
+   "createdUtc": 1796565436,
+   "code": "DgnA3jWnzrL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnAMvJkiUH": {
+   "source": "thanthitv",
+   "createdUtc": 1796565152,
+   "code": "DgnAMvJkiUH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm_SqNnH4G": {
+   "source": "thanthitv",
+   "createdUtc": 1796564681,
+   "code": "Dgm_SqNnH4G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm_UnSH7B8": {
+   "source": "thanthitv",
+   "createdUtc": 1796564626,
+   "code": "Dgm_UnSH7B8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-jMIEsHQ": {
+   "source": "thanthitv",
+   "createdUtc": 1796564282,
+   "code": "Dgm-jMIEsHQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnBm8lk5Ua": {
+   "source": "newindianexpress",
+   "createdUtc": 1796565825,
+   "code": "DgnBm8lk5Ua",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgm_4JzBvxr": {
+   "source": "newindianexpress",
+   "createdUtc": 1796564964,
+   "code": "Dgm_4JzBvxr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgm9tSJBKY_": {
+   "source": "newindianexpress",
+   "createdUtc": 1796564055,
+   "code": "Dgm9tSJBKY_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Aerial Prayers"
+   ],
+   "sub": "PM Modi offered prayers to the Deepathoon.",
+   "photo": "Thiruparankundram hill Madurai",
+   "caption": "🚁 Did you know PM Modi offered prayers from a helicopter?\n\n📍 Prime Minister Narendra Modi offered prayers to the Deepathoon atop the Thirupparankundram hill during his visit.\n\n🚁 The prayers were offered from a helicopter flying over the historic site in Madurai.\n\nHave you ever seen this aerial view? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Thirupparankundram",
+    "Madurai news today",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmzBzbBnmU": {
+   "source": "newindianexpress",
+   "createdUtc": 1796558219,
+   "code": "DgmzBzbBnmU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgnCtXljPR0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796566411,
+   "code": "DgnCtXljPR0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnCXF6FWkk": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796566291,
+   "code": "DgnCXF6FWkk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnCSLNFew0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796566233,
+   "code": "DgnCSLNFew0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnB1njjLRc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796565953,
+   "code": "DgnB1njjLRc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnBpAelf96": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796565905,
+   "code": "DgnBpAelf96",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnBJQgiXHD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796565648,
+   "code": "DgnBJQgiXHD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnAoUjjAZ4": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796565320,
+   "code": "DgnAoUjjAZ4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "20 women MPs and 100 MLAs will emerge from TN.",
+   "photo": "Madurai Meenakshi Amman temple Gopuram",
+   "caption": "🎯 Will Tamil Nadu see over 100 women MLAs soon?\n\n📍 Prime Minister Narendra Modi addressed a gathering in Madurai, stating that former Chief Minister Jayalalithaa won continuous public support due to her unwavering affection for the people of Tamil Nadu.\n\n🏛️ PM Modi remarked that the opportunities once given to Jayalalithaa will now be available to many women across the state.\n\n🗳️ He predicted that Tamil Nadu will soon produce 20 women Parliament members and more than 100 women Legislative Assembly members.\n\nHave you heard about this political milestone? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Tamil Nadu politics",
+    "Madurai news today",
+    "Womens Reservation",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgnAiJxkVdP": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796565317,
+   "code": "DgnAiJxkVdP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -4133,5 +4326,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
