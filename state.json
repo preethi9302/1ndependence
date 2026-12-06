@@ -2203,7 +2203,7 @@
    "createdUtc": 1796552098,
    "code": "DgmnbWykk8J",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "google-search-cm-vijay",
    "scene": "general",
@@ -2843,6 +2843,14 @@
    "source": "newstamil24x7digital",
    "scene": "chennai",
    "at": 1796550307
+  },
+  {
+   "id": "DgmnbWykk8J",
+   "mediaId": "18076835087490400",
+   "story": "google-search-cm-vijay",
+   "source": "puthiyathalaimurai",
+   "scene": "general",
+   "at": 1796557592
   }
  ],
  "log": [
@@ -3120,6 +3128,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796550294/ktk7b1n4jl9xx1tyiiyo.jpg",
    "permalink": "https://www.instagram.com/p/Dgmj_xKmhGc/",
    "synced": true
+  },
+  {
+   "number": 26,
+   "at": 1796557592,
+   "headline": "CM Vijay ranks 14th",
+   "caption": "📱 Actor and leader Vijay has secured the 14th spot globally in Google search trends.\n\n🔍 The data reflects widespread public interest and global search queries surrounding the Tamil Nadu leader.\n\n📈 The ranking highlights the growing international curiosity and digital footprint of the political figure.\n\nWhat are you searching for online today? 👇\n\n[CM Vijay, Tamil Nadu news, Google search, Chennai updates, Vijay trend]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/DgmnbWykk8J/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796557575/mkuh0834urc46om4zzaf.jpg",
+   "permalink": "https://www.instagram.com/p/Dgmx4YVj2Y4/",
+   "synced": false
   }
  ],
  "cursor": 12
