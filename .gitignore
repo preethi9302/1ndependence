@@ -3,3 +3,4 @@ proof/
 out/
 state.json.lock
 state.json.tmp
+__pycache__/
