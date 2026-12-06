@@ -6146,6 +6146,14 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgnjuJ6HB49": {
+   "source": "thanthitv",
+   "createdUtc": 1796583746,
+   "code": "DgnjuJ6HB49",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -6508,5 +6516,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
