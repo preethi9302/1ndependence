@@ -1083,7 +1083,7 @@
    "createdUtc": 1796543660,
    "code": "DgmXRsOG_oz",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "legend-saravanan-chennai",
    "scene": "chennai",
@@ -1092,7 +1092,7 @@
     "In Padi"
    ],
    "sub": "Actor warmly welcomed by fans at a students festival.",
-   "caption": "Actor Legend Saravanan receives a grand welcome with crackers and drums at a students festival in Padi, Chennai. 🎉✨",
+   "caption": "Actor Legend Saravanan receives a grand welcome with crackers and drums at a students festival in Padi, Chennai. 🎉✨\n\n[Chennai news today, Tamil Nadu cinema, Legend Saravanan, Padi Chennai, Students Festival]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai news today",
     "Tamil Nadu cinema",
@@ -1104,7 +1104,12 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmXRsOG_oz.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796550294/ktk7b1n4jl9xx1tyiiyo.jpg",
+   "publishingAt": 1796550280
   },
   "DgmW9B-kyr-": {
    "source": "newstamil24x7digital",
@@ -1865,6 +1870,159 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "prakash-raj-car-attack-bjp"
+  },
+  "DgmiSSoEUi7": {
+   "source": "indianexpress",
+   "createdUtc": 1796549401,
+   "code": "DgmiSSoEUi7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks sufficient daily life impact."
+  },
+  "DgmbbT-JlAm": {
+   "source": "indianexpress",
+   "createdUtc": 1796545805,
+   "code": "DgmbbT-JlAm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened outside Tamil Nadu"
+  },
+  "DgmUnkEEVgr": {
+   "source": "indianexpress",
+   "createdUtc": 1796542218,
+   "code": "DgmUnkEEVgr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmjDoTOuQW": {
+   "source": "timesnow",
+   "createdUtc": 1796549807,
+   "code": "DgmjDoTOuQW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life and does not meet the high appeal threshold for general news."
+  },
+  "DgmhfkPhreO": {
+   "source": "timesnow",
+   "createdUtc": 1796548988,
+   "code": "DgmhfkPhreO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgmgfych4fW": {
+   "source": "timesnow",
+   "createdUtc": 1796548489,
+   "code": "Dgmgfych4fW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgmf3tAB_6x": {
+   "source": "timesnow",
+   "createdUtc": 1796548136,
+   "code": "Dgmf3tAB_6x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgmfsJbBgNk": {
+   "source": "timesnow",
+   "createdUtc": 1796548043,
+   "code": "DgmfsJbBgNk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgmfTB7BeFx": {
+   "source": "timesnow",
+   "createdUtc": 1796547881,
+   "code": "DgmfTB7BeFx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-car-attack-bjp"
+  },
+  "Dgme1UOB8sN": {
+   "source": "timesnow",
+   "createdUtc": 1796547593,
+   "code": "Dgme1UOB8sN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened outside Tamil Nadu"
+  },
+  "DgmddqZRizV": {
+   "source": "timesnow",
+   "createdUtc": 1796546874,
+   "code": "DgmddqZRizV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Happened outside Tamil Nadu"
+  },
+  "DgmiM-YiLma": {
+   "source": "cnnnews18",
+   "createdUtc": 1796549359,
+   "code": "DgmiM-YiLma",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgmhHz2CCq8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796548792,
+   "code": "DgmhHz2CCq8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgmgYM2iDfo": {
+   "source": "cnnnews18",
+   "createdUtc": 1796548402,
+   "code": "DgmgYM2iDfo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgmfTKUiEFa": {
+   "source": "cnnnews18",
+   "createdUtc": 1796547837,
+   "code": "DgmfTKUiEFa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International event outside Tamil Nadu and India"
+  },
+  "DgmctR6CFJ7": {
+   "source": "cnnnews18",
+   "createdUtc": 1796546478,
+   "code": "DgmctR6CFJ7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "Dgma_HOiEFu": {
+   "source": "cnnnews18",
+   "createdUtc": 1796545575,
+   "code": "Dgma_HOiEFu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu"
+  },
+  "DgmZCOojrE0": {
+   "source": "cnnnews18",
+   "createdUtc": 1796544552,
+   "code": "DgmZCOojrE0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news"
+  },
+  "DgmXMaviMyf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796543587,
+   "code": "DgmXMaviMyf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened outside Tamil Nadu"
   }
  },
  "published": [
@@ -2151,5 +2309,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
