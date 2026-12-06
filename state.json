@@ -3092,6 +3092,133 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgm3W_fB1l3": {
+   "source": "ndtv",
+   "createdUtc": 1796560495,
+   "code": "Dgm3W_fB1l3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgm2oBjTolo": {
+   "source": "ndtv",
+   "createdUtc": 1796560125,
+   "code": "Dgm2oBjTolo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmzN2-tTQ3": {
+   "source": "ndtv",
+   "createdUtc": 1796558418,
+   "code": "DgmzN2-tTQ3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgmvjZkk1ar": {
+   "source": "ndtv",
+   "createdUtc": 1796556358,
+   "code": "DgmvjZkk1ar",
+   "rising": true,
+   "status": "skipped",
+   "reason": "captions too vague to tell what happened"
+  },
+  "DgmtFDgE6FR": {
+   "source": "ndtv",
+   "createdUtc": 1796555061,
+   "code": "DgmtFDgE6FR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmiZOMBPYl": {
+   "source": "ndtv",
+   "createdUtc": 1796550601,
+   "code": "DgmiZOMBPYl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event promo and creator talk, lacks local news appeal."
+  },
+  "Dgm2Fa5zEuD": {
+   "source": "hindustantimes",
+   "createdUtc": 1796559785,
+   "code": "Dgm2Fa5zEuD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmxWyMH1Pp": {
+   "source": "hindustantimes",
+   "createdUtc": 1796557304,
+   "code": "DgmxWyMH1Pp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives In TN"
+   ],
+   "sub": "PM Modi arrives for temple visit and rally.",
+   "photo": "political rally crowd Tamil Nadu",
+   "caption": "🚁 Prime Minister Narendra Modi has arrived in Tamil Nadu for a major temple visit and public rally!\n\n🏛️ PM Modi arrived ahead of his scheduled visit to the Thirupparankundram temple and a political rally in the state.\n\n📍 The events are taking place in Tamil Nadu's temple town of Thirupparankundram.\n\nAre you following the political updates? 👇",
+   "tags": [
+    "PM Modi Tamil Nadu",
+    "Thirupparankundram temple",
+    "Tamil Nadu politics",
+    "Madurai news",
+    "PM Modi rally"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmwHVeEp0O": {
+   "source": "hindustantimes",
+   "createdUtc": 1796556601,
+   "code": "DgmwHVeEp0O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "opinion"
+  },
+  "DgmrOygn2It": {
+   "source": "hindustantimes",
+   "createdUtc": 1796554092,
+   "code": "DgmrOygn2It",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and appeal is low for local audience."
+  },
+  "Dgmq8iNkokp": {
+   "source": "hindustantimes",
+   "createdUtc": 1796551202,
+   "code": "Dgmq8iNkokp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion and survey piece with low local appeal."
+  },
+  "Dgm3F7tCbO8": {
+   "source": "indianexpress",
+   "createdUtc": 1796560450,
+   "code": "Dgm3F7tCbO8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmwDZTEZSy": {
+   "source": "indianexpress",
+   "createdUtc": 1796556601,
+   "code": "DgmwDZTEZSy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries"
+  },
+  "DgmiSrOESKz": {
+   "source": "indianexpress",
+   "createdUtc": 1796553001,
+   "code": "DgmiSrOESKz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
   }
  },
  "published": [
@@ -3416,5 +3543,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
