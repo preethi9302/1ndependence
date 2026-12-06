@@ -4974,6 +4974,304 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgnSTfTCM1x": {
+   "source": "cnnnews18",
+   "createdUtc": 1796574578,
+   "code": "DgnSTfTCM1x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgnQ0pOCBRp": {
+   "source": "cnnnews18",
+   "createdUtc": 1796573801,
+   "code": "DgnQ0pOCBRp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgnOaGajQkU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796572535,
+   "code": "DgnOaGajQkU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "DgnNKaECLwD": {
+   "source": "cnnnews18",
+   "createdUtc": 1796571882,
+   "code": "DgnNKaECLwD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "DgnMcZCBoYP": {
+   "source": "cnnnews18",
+   "createdUtc": 1796571548,
+   "code": "DgnMcZCBoYP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "diljit-dosanjh-concert-rules",
+   "scene": "cinema",
+   "head": [
+    "Diljit Questions Rules"
+   ],
+   "sub": "Singer hits out at restrictions on Indian artistes",
+   "photo": "concert stage lights microphone",
+   "caption": "🎤 Singer Diljit Dosanjh hits out at strict rules on Indian artistes mentioning alcohol and tobacco!\n\n🎶 Backing Sunidhi Chauhan's stand, Diljit questioned why local performers face notices while international acts do not, citing a poetry verse during his Lucknow concert.\n\n📜 He highlighted how identical actions lead to restrictions for artistes like him while being treated lightly elsewhere.\n\nDo you agree with his views? 👇",
+   "tags": [
+    "Diljit Dosanjh",
+    "Sunidhi Chauhan",
+    "Chennai music fans",
+    "Tamil Nadu entertainment",
+    "concert restrictions"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgnLZr8m4Ch": {
+   "source": "cnnnews18",
+   "createdUtc": 1796570959,
+   "code": "DgnLZr8m4Ch",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "DgnIHdxCFHJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796569237,
+   "code": "DgnIHdxCFHJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational or out-of-state incident without local relevance"
+  },
+  "DgnF9vmiLO2": {
+   "source": "cnnnews18",
+   "createdUtc": 1796568109,
+   "code": "DgnF9vmiLO2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National space news without direct Tamil Nadu or Chennai impact"
+  },
+  "DgnREoZgJuc": {
+   "source": "polimernews",
+   "createdUtc": 1796573971,
+   "code": "DgnREoZgJuc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnP2UMleCQ": {
+   "source": "polimernews",
+   "createdUtc": 1796573316,
+   "code": "DgnP2UMleCQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnP1T5CSvR": {
+   "source": "polimernews",
+   "createdUtc": 1796573283,
+   "code": "DgnP1T5CSvR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnOU8ajHqg": {
+   "source": "polimernews",
+   "createdUtc": 1796572531,
+   "code": "DgnOU8ajHqg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Tiruparankundram"
+   ],
+   "sub": "Prime Minister visits and worships at Madurai",
+   "photo": "ancient south indian temple",
+   "caption": "🛕 Prime Minister Narendra Modi visits and worships at Tiruparankundram in Madurai!\n\n🙏 The Prime Minister offered prayers at the famous temple, drawing remarks and reactions from leaders including Manickam Tagore.\n\n📍 The visit took place in Madurai district, marking a notable stop on the leader's itinerary.\n\nHave you visited this historic temple? 👇",
+   "tags": [
+    "PM Modi Madurai",
+    "Thiruparankundram temple",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Manickam Tagore"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgnNh8TmQK9": {
+   "source": "polimernews",
+   "createdUtc": 1796572145,
+   "code": "DgnNh8TmQK9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgnNUbeDR1i": {
+   "source": "polimernews",
+   "createdUtc": 1796572026,
+   "code": "DgnNUbeDR1i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "judge-victoria-gowri-bharathiyar",
+   "scene": "general",
+   "head": [
+    "Justice Victoria Gowri"
+   ],
+   "sub": "Speaks on historical clarity at Bharathiyar house",
+   "photo": "historic heritage library room",
+   "caption": "⚖️ High Court Judge Victoria Gowri emphasizes clarity when discussing historical figures!\n\n🏛️ Speaking after visiting the house, photographs, statue, and belongings of Mahakavi Bharathiyar in Tuticorin, she stressed the need for factual backing and clear context.\n\n📜 She noted that speakers must have absolute clarity on who, which era, and what evidence forms the basis of terms like 'Ettappan'.\n\nWhat are your thoughts on this statement? 👇",
+   "tags": [
+    "Justice Victoria Gowri",
+    "Tuticorin news",
+    "Bharathiyar house",
+    "Tamil Nadu high court",
+    "Chennai legal news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgnK8aGDQ6M": {
+   "source": "polimernews",
+   "createdUtc": 1796570757,
+   "code": "DgnK8aGDQ6M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnKrrONJSz": {
+   "source": "polimernews",
+   "createdUtc": 1796570677,
+   "code": "DgnKrrONJSz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnSknsIcsS": {
+   "source": "sunnews",
+   "createdUtc": 1796574792,
+   "code": "DgnSknsIcsS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnQ5Otoqxm": {
+   "source": "sunnews",
+   "createdUtc": 1796573912,
+   "code": "DgnQ5Otoqxm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnQukFE75v": {
+   "source": "sunnews",
+   "createdUtc": 1796573751,
+   "code": "DgnQukFE75v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgnQenRoTrC": {
+   "source": "sunnews",
+   "createdUtc": 1796573656,
+   "code": "DgnQenRoTrC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnPJPQoNzE": {
+   "source": "sunnews",
+   "createdUtc": 1796573009,
+   "code": "DgnPJPQoNzE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnOj76gPob": {
+   "source": "sunnews",
+   "createdUtc": 1796572616,
+   "code": "DgnOj76gPob",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "railway-protection-force-women-commando",
+   "scene": "general",
+   "head": [
+    "RPF Women Commando Force"
+   ],
+   "sub": "First time in history, 7 women commandos created",
+   "photo": "railway station security guards",
+   "caption": "💪 Railway Protection Force creates history with its first-ever all-women commando unit!\n\n🛡️ Seven women personnel have been inducted into a special commando team for the first time in the history of the Railway Protection Force.\n\n✨ Further details about their deployment and training are awaited as the milestone announcement garners widespread attention.\n\nWhat do you think of this inspiring step? 👇",
+   "tags": [
+    "RPF commando",
+    "Tamil Nadu news",
+    "Chennai women safety",
+    "Indian Railways",
+    "women achievers"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgnNPGJAEoh": {
+   "source": "sunnews",
+   "createdUtc": 1796571921,
+   "code": "DgnNPGJAEoh",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Temple Visit"
+   ],
+   "sub": "Glimpses of Prime Minister at Tiruparankundram",
+   "photo": "traditional indian temple gopuram",
+   "caption": "📸 Catch the glimpses of Prime Minister Narendra Modi's visit to the Tiruparankundram temple!\n\n🛕 The Prime Minister offered prayers during his visit to the temple located in Madurai district.\n\n✨ Photographs capturing the moments have been released, showcasing the high-profile religious visit.\n\nDid you follow these updates live? 👇",
+   "tags": [
+    "PM Modi Tiruparankundram",
+    "Madurai temple visit",
+    "Tamil Nadu politics",
+    "Chennai updates",
+    "BJP news Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgnK09volr-": {
+   "source": "sunnews",
+   "createdUtc": 1796570798,
+   "code": "DgnK09volr-",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiruvannamalai-karthigai-pradosham",
+   "scene": "general",
+   "head": [
+    "Tiruvannamalai Pradosham"
+   ],
+   "sub": "Special abishekam held at Annamalaiyar temple",
+   "photo": "deepam lamp temple corridor",
+   "caption": "🕯️ Special abishekam and aradhanas held at the grand Tiruvannamalai Annamalaiyar temple!\n\n🛕 Devotees gathered in large numbers to witness the special rituals performed on the auspicious occasion of Karthigai month Pradosham.\n\n✨ The temple premises glowed with traditional lamps and holy chants as devotees offered prayers.\n\nDid you visit any temple for Pradosham today? 👇",
+   "tags": [
+    "Tiruvannamalai temple",
+    "Karthigai Pradosham",
+    "Tamil Nadu temples",
+    "Chennai devotional",
+    "Annamalaiyar temple"
+   ],
+   "urgent": false,
+   "flags": []
   }
  },
  "published": [
@@ -5336,5 +5634,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
