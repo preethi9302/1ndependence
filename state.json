@@ -6154,6 +6154,49 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dgn0sD3woTb": {
+   "source": "indiatoday",
+   "createdUtc": 1796592605,
+   "code": "Dgn0sD3woTb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Madurai Meet"
+   ],
+   "sub": "BJP supporters gather in Thiruparankundram.",
+   "photo": "political rally crowd India",
+   "caption": " BJP supporters gather to attend Prime Minister Narendra Modi’s public meeting in Thiruparankundram! 🏛️\n\n📌 The public meeting took place in Thiruparankundram, Madurai, Tamil Nadu, on Sunday, drawing a large gathering of BJP supporters.\n\n🔍 What are your thoughts on this political visit? 👇",
+   "tags": [
+    "Madurai news",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "BJP Tamil Nadu",
+    "Thiruparankundram"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgnt7JshRM3": {
+   "source": "indiatoday",
+   "createdUtc": 1796589007,
+   "code": "Dgnt7JshRM3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / India general news not affecting Chennai"
+  },
+  "Dgnm8l0jRLY": {
+   "source": "indiatoday",
+   "createdUtc": 1796585401,
+   "code": "Dgnm8l0jRLY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news not related to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -6516,5 +6559,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
