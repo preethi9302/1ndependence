@@ -2023,6 +2023,156 @@
    "rising": false,
    "status": "skipped",
    "reason": "Happened outside Tamil Nadu"
+  },
+  "DgmmBL4D3pK": {
+   "source": "polimernews",
+   "createdUtc": 1796551380,
+   "code": "DgmmBL4D3pK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmlxl7jLIH": {
+   "source": "polimernews",
+   "createdUtc": 1796551260,
+   "code": "Dgmlxl7jLIH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmlv5LlM7X": {
+   "source": "polimernews",
+   "createdUtc": 1796551239,
+   "code": "Dgmlv5LlM7X",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmlswFjufW": {
+   "source": "polimernews",
+   "createdUtc": 1796551223,
+   "code": "DgmlswFjufW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmk9JZDm8b": {
+   "source": "polimernews",
+   "createdUtc": 1796550830,
+   "code": "Dgmk9JZDm8b",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmjmjqgiMl": {
+   "source": "polimernews",
+   "createdUtc": 1796550125,
+   "code": "DgmjmjqgiMl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmiMHCEVwN": {
+   "source": "polimernews",
+   "createdUtc": 1796549382,
+   "code": "DgmiMHCEVwN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dgmg5rgSpFX": {
+   "source": "polimernews",
+   "createdUtc": 1796548771,
+   "code": "Dgmg5rgSpFX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmnIpBIHza": {
+   "source": "sunnews",
+   "createdUtc": 1796551995,
+   "code": "DgmnIpBIHza",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmkoP8E4Pt": {
+   "source": "sunnews",
+   "createdUtc": 1796550631,
+   "code": "DgmkoP8E4Pt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmjwHJgLCc": {
+   "source": "sunnews",
+   "createdUtc": 1796550171,
+   "code": "DgmjwHJgLCc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmi434Im43": {
+   "source": "sunnews",
+   "createdUtc": 1796549762,
+   "code": "Dgmi434Im43",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "DgmiXXZIdzA": {
+   "source": "sunnews",
+   "createdUtc": 1796549503,
+   "code": "DgmiXXZIdzA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmhYy-kyZP": {
+   "source": "sunnews",
+   "createdUtc": 1796548931,
+   "code": "DgmhYy-kyZP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmgCcGkxqi": {
+   "source": "sunnews",
+   "createdUtc": 1796548224,
+   "code": "DgmgCcGkxqi",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmdxrMAIAH": {
+   "source": "sunnews",
+   "createdUtc": 1796547038,
+   "code": "DgmdxrMAIAH",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmmeNOivCS": {
+   "source": "the_hindu",
+   "createdUtc": 1796551769,
+   "code": "DgmmeNOivCS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgme8dyjgHk": {
+   "source": "the_hindu",
+   "createdUtc": 1796547686,
+   "code": "Dgme8dyjgHk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmd7nICb2F": {
+   "source": "the_hindu",
+   "createdUtc": 1796547215,
+   "code": "Dgmd7nICb2F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmcP3uj_vO": {
+   "source": "the_hindu",
+   "createdUtc": 1796546276,
+   "code": "DgmcP3uj_vO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, children, crime accusations"
+  },
+  "Dgmaaisgt7K": {
+   "source": "the_hindu",
+   "createdUtc": 1796545306,
+   "code": "Dgmaaisgt7K",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -2328,5 +2478,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
