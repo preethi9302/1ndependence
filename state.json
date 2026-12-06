@@ -2173,6 +2173,270 @@
    "code": "Dgmaaisgt7K",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgmqgNHEmmc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796553711,
+   "code": "DgmqgNHEmmc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmoGjxkgZV": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796552452,
+   "code": "DgmoGjxkgZV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmnjzREv8_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796552167,
+   "code": "DgmnjzREv8_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmnbWykk8J": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796552098,
+   "code": "DgmnbWykk8J",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "google-search-cm-vijay",
+   "scene": "general",
+   "head": [
+    "CM Vijay ranks 14th"
+   ],
+   "sub": "Globally in Google searches",
+   "photo": "smartphone google search",
+   "caption": "📱 Actor and leader Vijay has secured the 14th spot globally in Google search trends.\n\n🔍 The data reflects widespread public interest and global search queries surrounding the Tamil Nadu leader.\n\n📈 The ranking highlights the growing international curiosity and digital footprint of the political figure.\n\nWhat are you searching for online today? 👇",
+   "tags": [
+    "CM Vijay",
+    "Tamil Nadu news",
+    "Google search",
+    "Chennai updates",
+    "Vijay trend"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dgmm4YSkpN2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796551812,
+   "code": "Dgmm4YSkpN2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ladakh-elections-congress-win"
+  },
+  "DgmmjhdEvyr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796551641,
+   "code": "DgmmjhdEvyr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgmmg_Nh1SX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796551638,
+   "code": "Dgmmg_Nh1SX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmmfkokjoU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796551608,
+   "code": "DgmmfkokjoU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmqxRyH0SR": {
+   "source": "thanthitv",
+   "createdUtc": 1796553851,
+   "code": "DgmqxRyH0SR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmqhSmHxnQ": {
+   "source": "thanthitv",
+   "createdUtc": 1796553720,
+   "code": "DgmqhSmHxnQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgmp8erJPqo": {
+   "source": "thanthitv",
+   "createdUtc": 1796553490,
+   "code": "Dgmp8erJPqo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmpycJBD-M": {
+   "source": "thanthitv",
+   "createdUtc": 1796553381,
+   "code": "DgmpycJBD-M",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives in Madurai"
+   ],
+   "sub": "Prime Minister Narendra Modi arrived in Madurai.",
+   "photo": "Madurai airport runway airplane",
+   "caption": "✈️ Prime Minister Narendra Modi reaches Madurai via a special flight!\n\n📍 The Prime Minister landed safely at the Madurai airport using a special flight coming directly from Tirupati.\n\n🏛️ The visit has drawn significant attention from political circles and party cadres across the region.\n\n👇 Have you spotted any VIP movement in your area today?",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Tamil Nadu politics",
+    "Madurai news",
+    "Narendra Modi",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgmpq2mhrwZ": {
+   "source": "thanthitv",
+   "createdUtc": 1796553320,
+   "code": "Dgmpq2mhrwZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "EPS Travels to Madurai"
+   ],
+   "sub": "AIADMK General Secretary EPS heads to Madurai airport.",
+   "photo": "car convoy road travel",
+   "caption": "🚗 AIADMK General Secretary Edappadi K. Palaniswami leaves from a private hotel!\n\n📍 The opposition leader travelled from a private lodging to the Madurai airport.\n\n🤝 The trip is to welcome Prime Minister Narendra Modi during his visit to Madurai.\n\n👇 Are you following political updates from Madurai today?",
+   "tags": [
+    "AIADMK EPS",
+    "Tamil Nadu politics",
+    "Madurai airport",
+    "PM Modi visit",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgmpthmnyqa": {
+   "source": "thanthitv",
+   "createdUtc": 1796553296,
+   "code": "Dgmpthmnyqa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Search Continues for Tiger"
+   ],
+   "sub": "Forest officials try to track the escaped tiger.",
+   "photo": "dense forest bushes",
+   "caption": "🐅 The tense search for the escaped tiger near Vandalur continues with new challenges!\n\n📍 The animal was spotted moving around a 2-meter boundary wall overnight, with its location confirmed about 500 meters away from where it escaped.\n\n🌳 Forest department teams are trying to lure the animal using meat, while veterinary doctors remain on standby with tranquilizer darts.\n\n👇 Have you heard any updates about this search in your area?",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Chennai seithigal",
+    "forest department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgmpcVJhqJx": {
+   "source": "thanthitv",
+   "createdUtc": 1796553202,
+   "code": "DgmpcVJhqJx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmpBf2hYsh": {
+   "source": "thanthitv",
+   "createdUtc": 1796552976,
+   "code": "DgmpBf2hYsh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgmp5Yas7bb": {
+   "source": "newindianexpress",
+   "createdUtc": 1796553396,
+   "code": "Dgmp5Yas7bb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgmlo1VMIDY": {
+   "source": "newindianexpress",
+   "createdUtc": 1796551164,
+   "code": "Dgmlo1VMIDY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmeLohzQyl": {
+   "source": "newindianexpress",
+   "createdUtc": 1796547281,
+   "code": "DgmeLohzQyl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Modi's Madurai tour"
+   ],
+   "sub": "Helicopter tour over Thiruparankundram",
+   "photo": "helicopter in sky",
+   "caption": "🚁 Prime Minister Narendra Modi will take a helicopter tour of the Thiruparankundram Hill.\n\n📍 BJP State President Nainar Nagenthran announced the aerial tour schedule in Tamil Nadu.\n\n🏛️ Local authorities have made extensive arrangements for the high-profile visit.\n\nWill you be visiting Madurai this week? 👇",
+   "tags": [
+    "Thiruparankundram",
+    "Narendra Modi",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Madurai visit"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgmbaKSSwH9": {
+   "source": "newindianexpress",
+   "createdUtc": 1796545800,
+   "code": "DgmbaKSSwH9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rajasthan-sarpanch-literacy"
   }
  },
  "published": [
@@ -2478,5 +2742,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
