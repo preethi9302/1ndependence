@@ -192,6 +192,318 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
+  },
+  "DgmSm4TCHe1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796541182,
+   "code": "DgmSm4TCHe1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict / political attacks"
+  },
+  "DgmRvCXvIIh": {
+   "source": "cnnnews18",
+   "createdUtc": 1796540749,
+   "code": "DgmRvCXvIIh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgmQ-DkCJCv": {
+   "source": "cnnnews18",
+   "createdUtc": 1796540324,
+   "code": "DgmQ-DkCJCv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgmQFhgCDZn": {
+   "source": "cnnnews18",
+   "createdUtc": 1796539861,
+   "code": "DgmQFhgCDZn",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-spotify-wrapped",
+   "scene": "national",
+   "head": [
+    "PM Modi Shares",
+    "India's Growth"
+   ],
+   "sub": "PM Modi shares a Spotify Wrapped style growth recap.",
+   "caption": "PM Modi shared an India First growth recap inspired by Spotify Wrapped, highlighting national progress. 📈🎧",
+   "tags": [
+    "PM Modi",
+    "India growth",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Spotify Wrapped"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmOSMKCEtl": {
+   "source": "cnnnews18",
+   "createdUtc": 1796538916,
+   "code": "DgmOSMKCEtl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "DgmGWR0CHBP": {
+   "source": "cnnnews18",
+   "createdUtc": 1796534755,
+   "code": "DgmGWR0CHBP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news not relevant to Chennai"
+  },
+  "DgmDXrIIPdZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796533194,
+   "code": "DgmDXrIIPdZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Involves children and school education"
+  },
+  "DgmARM2CM5U": {
+   "source": "cnnnews18",
+   "createdUtc": 1796531568,
+   "code": "DgmARM2CM5U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened in Hyderabad and Andhra Pradesh, unrelated to Chennai"
+  },
+  "DgmSO0qAY98": {
+   "source": "polimernews",
+   "createdUtc": 1796541012,
+   "code": "DgmSO0qAY98",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "legend-saravanan-chennai",
+   "scene": "cinema",
+   "head": [
+    "Legend Saravanan",
+    "In Padi Chennai"
+   ],
+   "sub": "Actor receives a grand welcome from fans.",
+   "caption": "Actor Legend Saravanan received a grand welcome from fans at a student festival in Padi, Chennai. 🎉👏",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Legend Saravanan",
+    "Chennai",
+    "Student festival"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgmR4NSnMO6": {
+   "source": "polimernews",
+   "createdUtc": 1796540831,
+   "code": "DgmR4NSnMO6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "selvaperundhagai-delimitation",
+   "scene": "politics",
+   "head": [
+    "Selvaperundhagai",
+    "On Delimitation"
+   ],
+   "sub": "Congress leader comments on delimitation issue.",
+   "caption": "Congress leader Selvaperundhagai shared his thoughts on the constituency delimitation issue in Tamil Nadu. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Selvaperundhagai",
+    "Delimitation",
+    "Congress"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgmRWJ3GXLH": {
+   "source": "polimernews",
+   "createdUtc": 1796540545,
+   "code": "DgmRWJ3GXLH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmRHAytMZO": {
+   "source": "polimernews",
+   "createdUtc": 1796540541,
+   "code": "DgmRHAytMZO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives",
+    "In Madurai Today"
+   ],
+   "sub": "Prime Minister visits Thiruparankundram for event.",
+   "caption": "Prime Minister Narendra Modi arrived in Madurai, with public meeting stage arrangements fully ready. 🚁✨",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai updates",
+    "PM Modi",
+    "Madurai",
+    "Thiruparankundram"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgmRK4ShGMZ": {
+   "source": "polimernews",
+   "createdUtc": 1796540536,
+   "code": "DgmRK4ShGMZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmQjBkCaJj": {
+   "source": "polimernews",
+   "createdUtc": 1796540141,
+   "code": "DgmQjBkCaJj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmQF5ygE2U": {
+   "source": "polimernews",
+   "createdUtc": 1796539899,
+   "code": "DgmQF5ygE2U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmPL18CDs6": {
+   "source": "polimernews",
+   "createdUtc": 1796539428,
+   "code": "DgmPL18CDs6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-delimitation"
+  },
+  "DgmRTeRIWl1": {
+   "source": "sunnews",
+   "createdUtc": 1796540550,
+   "code": "DgmRTeRIWl1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgmRHMyowTS": {
+   "source": "sunnews",
+   "createdUtc": 1796540474,
+   "code": "DgmRHMyowTS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmOr_4iXup": {
+   "source": "sunnews",
+   "createdUtc": 1796539128,
+   "code": "DgmOr_4iXup",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "DgmONrbIZHx": {
+   "source": "sunnews",
+   "createdUtc": 1796538966,
+   "code": "DgmONrbIZHx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-delimitation"
+  },
+  "DgmMMjbI1Vs": {
+   "source": "sunnews",
+   "createdUtc": 1796537894,
+   "code": "DgmMMjbI1Vs",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "Minister Rajmohan",
+    "On Film Censor"
+   ],
+   "sub": "Censoring Ambedkar's name is painful, says Rajmohan",
+   "caption": "Minister Rajmohan expressed sadness over censoring Dr Ambedkar's name in the film Makkal Kavalan. 🎬⚖️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "MakkalKavalan",
+    "Rajmohan",
+    "SunNews"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgmLaiKCaVB": {
+   "source": "sunnews",
+   "createdUtc": 1796537412,
+   "code": "DgmLaiKCaVB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgmKVUioRF1": {
+   "source": "sunnews",
+   "createdUtc": 1796536896,
+   "code": "DgmKVUioRF1",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "politics",
+   "head": [
+    "Minister Rajmohan",
+    "Honours Ambedkar"
+   ],
+   "sub": "TVK's Rajmohan pays tribute to Dr B.R. Ambedkar.",
+   "caption": "Minister Rajmohan paid floral tributes to Dr B.R. Ambedkar on Ambedkar Remembrance Day on behalf of TVK. 🌸🏛️",
+   "tags": [
+    "Remembering Babasaheb",
+    "BRAmbedkar",
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmI6gxAHs5": {
+   "source": "sunnews",
+   "createdUtc": 1796536100,
+   "code": "DgmI6gxAHs5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bengaluru police news is outside Chennai and Tamil Nadu focus"
   }
  },
  "published": [
@@ -459,5 +771,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
