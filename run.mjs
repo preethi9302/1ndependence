@@ -23,7 +23,7 @@ const readJson = name => JSON.parse(readFileSync(file(name), "utf8"));
 const state = () => existsSync(file("state.json")) ? readJson("state.json") : { posts: {}, published: [] };
 const pipeline = (...args) => execFileSync("node", [file("pipeline.mjs"), ...args], {
   encoding: "utf8", stdio: ["ignore", "pipe", "inherit"], timeout: 600000,
-  env: { ...env, PUBLISH: String(publishing), TOLERANT: "1", PROOF_OPTIONAL: "1", FETCH_PER_RUN: env.FETCH_PER_RUN || "6" }
+  env: { ...env, PUBLISH: String(publishing), TOLERANT: "1", PROOF_OPTIONAL: "1", FETCH_PER_RUN: env.FETCH_PER_RUN || "3" }
 });
 
 // Saves state.json to the repository, so a later run knows what this one did.
@@ -81,6 +81,9 @@ async function settleUnconfirmed() {
   }
 }
 
+// Messages Meta sends when the app makes too many calls or is blocked.
+const backoff = error => /reduce the amount of data|access blocked|rate limit|too many calls|request limit|temporarily blocked/i.test(error.message);
+
 async function fetchPosts(handles) {
   const fetched = {}, captions = {};
   for (const handle of handles) {
@@ -95,7 +98,11 @@ async function fetchPosts(handles) {
         // the official API only returns the channel's own media, so the owner is the channel asked for
         return [[code, created, m.like_count || 0, m.comments_count || 0, code, handle]];
       });
-    } catch (error) { console.log(`${handle}: ${error.message}`); }
+    } catch (error) {
+      console.log(`${handle}: ${error.message}`);
+      // Meta is throttling or blocking the app: stop at once, more calls only make it worse
+      if (backoff(error)) throw new Error(`Meta asked us to slow down, stopping this run: ${error.message}`);
+    }
   }
   if (!Object.keys(fetched).length) throw new Error("no channel could be read");
   return { fetched, captions };

@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import { sensitive, sameStory, unattributed } from "./sensitive.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const LIMITS = { fetchPerRun: Number(process.env.FETCH_PER_RUN) || 4, restPosts: 5, perDay: 50, gapMinutes: 15, cinemaPerDay: 8, minScore: 2, waitMinutes: 30, maxAgeHours: 3, captionChars: 200, minAppeal: 2, appealPoints: 3, quietFrom: 23, quietTo: 6 };
+const LIMITS = { fetchPerRun: Number(process.env.FETCH_PER_RUN) || 4, restPosts: 5, perDay: 8, gapMinutes: 90, cinemaPerDay: 8, minScore: 2, waitMinutes: 30, maxAgeHours: 3, captionChars: 200, minAppeal: 2, appealPoints: 3, quietFrom: 23, quietTo: 6 };
 const POINTS = { chennai: 5, dailyLife: 3, bothChannels: 3, politics: 2, rising: 2, breaking: 1, major: 1 };
 const HOUR = 3600, DAY = 86400;
 
