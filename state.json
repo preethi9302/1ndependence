@@ -5979,6 +5979,173 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgn0sRCkU7F": {
+   "source": "indianexpress",
+   "createdUtc": 1796585401,
+   "code": "Dgn0sRCkU7F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
+  },
+  "DgnZOyxkZwL": {
+   "source": "indianexpress",
+   "createdUtc": 1796578202,
+   "code": "DgnZOyxkZwL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Feature article on family political divisions in Punjab, lacks appeal and local connection."
+  },
+  "Dgm9x72kWW-": {
+   "source": "indianexpress",
+   "createdUtc": 1796576404,
+   "code": "Dgm9x72kWW-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgncucdzNoi": {
+   "source": "timesnow",
+   "createdUtc": 1796580042,
+   "code": "DgncucdzNoi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity spiritual visit in Uttarakhand, lacks direct connection to Chennai."
+  },
+  "Dgnb8wth_Ro": {
+   "source": "timesnow",
+   "createdUtc": 1796579712,
+   "code": "Dgnb8wth_Ro",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political opinions and statements on a leader's visit, falls under routine statements."
+  },
+  "DgnZ3z4J556": {
+   "source": "timesnow",
+   "createdUtc": 1796578571,
+   "code": "DgnZ3z4J556",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Women's Reservation Bill will boost leadership.",
+   "photo": "Madurai temple Gopuram",
+   "caption": "📢 PM Modi says women will get more seats in the state.\n\n📍 Speaking at a public meeting in Madurai, Tamil Nadu, Prime Minister Narendra Modi stated that the Women’s Reservation Bill will create new political opportunities for thousands of women.\n\n🏛️ He referred to former Chief Minister Jayalalithaa and highlighted that the state will have around 20 women MPs and over 100 women MLAs in the coming years due to the legislation.\n\n💬 Do you think this will change state politics? 👇",
+   "tags": [
+    "Chennai politics",
+    "Tamil Nadu news",
+    "PM Modi",
+    "Madurai",
+    "Womens Reservation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnW9XBBPGw": {
+   "source": "timesnow",
+   "createdUtc": 1796577046,
+   "code": "DgnW9XBBPGw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religious ceremony"
+  },
+  "DgnUpH9B0Rd": {
+   "source": "timesnow",
+   "createdUtc": 1796575805,
+   "code": "DgnUpH9B0Rd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "CBFC Defends Mute"
+   ],
+   "sub": "Makers agreed to mute Ambedkar's name.",
+   "photo": "film censor board office",
+   "caption": "🎬 CBFC defends muting name in Tamil film.\n\n📍 The Central Board of Film Certification stated that filmmakers agreed to mute the name 'Ambedkar' in the Tamil film Makkal Kaavalan.\n\n🗣️ The decision involving protagonist Manikandan has sparked criticism and a debate over artistic freedom.\n\nWhat are your thoughts on this decision? 👇",
+   "tags": [
+    "Chennai cinema",
+    "Tamil Nadu news",
+    "Makkal Kaavalan",
+    "CBFC",
+    "BR Ambedkar"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dgne2UeCHW1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796581155,
+   "code": "Dgne2UeCHW1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity appearance at a Formula One race, lacks local connection and high appeal."
+  },
+  "DgneRT5Ergb": {
+   "source": "cnnnews18",
+   "createdUtc": 1796580852,
+   "code": "DgneRT5Ergb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International crime incident, sensitive topic involving an attack."
+  },
+  "DgndbYwhC5I": {
+   "source": "cnnnews18",
+   "createdUtc": 1796580452,
+   "code": "DgndbYwhC5I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Religious event observance in Uttar Pradesh, lacks direct connection to Chennai."
+  },
+  "DgncENTCPo8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796579696,
+   "code": "DgncENTCPo8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International drone strike in Saudi Arabia, lacks direct connection to Chennai."
+  },
+  "DgnYC6sNJVZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796577764,
+   "code": "DgnYC6sNJVZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Teaser or promo for an Indian Navy report or show."
+  },
+  "DgnXyCAhrZz": {
+   "source": "cnnnews18",
+   "createdUtc": 1796577616,
+   "code": "DgnXyCAhrZz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "DgnXVdTv-Ht": {
+   "source": "cnnnews18",
+   "createdUtc": 1796577314,
+   "code": "DgnXVdTv-Ht",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "DgnVye-CKfZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796576405,
+   "code": "DgnVye-CKfZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -6341,5 +6508,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
