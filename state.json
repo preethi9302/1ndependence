@@ -4170,6 +4170,429 @@
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
+  },
+  "DgnEaKMhnkP": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796567455,
+   "code": "DgnEaKMhnkP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnDabuBvnT": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796566926,
+   "code": "DgnDabuBvnT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-7GuhI9r": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796564512,
+   "code": "Dgm-7GuhI9r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm9nzZBgLd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796563868,
+   "code": "Dgm9nzZBgLd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics or political statements without sufficient daily impact appeal."
+  },
+  "Dgm8SW3hLqA": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796563082,
+   "code": "Dgm8SW3hLqA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "karaikudi-tractor-subsidy",
+   "scene": "general",
+   "head": [
+    "Tractors at 50% Subsidy"
+   ],
+   "sub": "New agricultural subsidy scheme launched",
+   "photo": "tractor farming field",
+   "caption": "🚜 Did you know about the new 50% subsidy scheme for farmers?\n\n📍 Minister Prabhu launched a scheme offering tractors at a 50% subsidy for farmers in Karaikudi and Sivaganga, Tamil Nadu.\n\n🌱 The initiative aims to aid local agricultural development.\n\n👇 Are you a farmer benefiting from this? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai agriculture",
+    "Karaikudi",
+    "Sivaganga",
+    "Subsidy scheme"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dgm7PRWhnJq": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796562570,
+   "code": "Dgm7PRWhnJq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "prakash-raj-car-attack-bjp",
+   "scene": "cinema",
+   "head": [
+    "Prakash Raj Car Attacked"
+   ],
+   "sub": "Eggs thrown at actor Prakash Raj's car in Telangana",
+   "photo": "damaged car windshield",
+   "caption": "🚗 Actor Prakash Raj's car was targeted in an unexpected attack!\n\n🥚 Unidentified individuals threw eggs at the car of well-known actor Prakash Raj.\n\n📍 The incident occurred in Telangana.\n\n💬 Have you heard about this incident? 👇",
+   "tags": [
+    "Tamil Nadu cinema",
+    "Chennai news",
+    "Prakash Raj",
+    "car attack",
+    "Telangana news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dgm5vxDB1j5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796561959,
+   "code": "Dgm5vxDB1j5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgm3nI4B7qV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796560671,
+   "code": "Dgm3nI4B7qV",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "New Twist in Vandalur Zoo"
+   ],
+   "sub": "Fresh complications arise in tracing the escaped tiger.",
+   "photo": "forest trees wildlife path",
+   "caption": "Is the search for the escaped tiger hitting major roadblocks? 🐅\n\n🔍 New complications have emerged in the ongoing efforts to locate and capture the tiger near the Vandalur Zoo area in Chennai.\n\n🌳 Forest Department teams are facing fresh hurdles on the ground as the search operation enters a critical phase.\n\nHave you heard any updates about this in your neighborhood? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Chennai tiger escape",
+    "Tamil Nadu news",
+    "Forest Department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgnIEccBdAP": {
+   "source": "indiatoday",
+   "createdUtc": 1796569205,
+   "code": "DgnIEccBdAP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgnFyK0S62V": {
+   "source": "indiatoday",
+   "createdUtc": 1796568070,
+   "code": "DgnFyK0S62V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgnCzbTyKkP": {
+   "source": "indiatoday",
+   "createdUtc": 1796566496,
+   "code": "DgnCzbTyKkP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Madurai Visit"
+   ],
+   "sub": "Prime Minister holds roadshow in Madurai",
+   "photo": "crowd street roadshow",
+   "caption": "👋 Did you know PM Modi is currently visiting Madurai?\n\n📍 Prime Minister Narendra Modi held a roadshow in Madurai, Tamil Nadu, greeting crowds gathered along the route.\n\n👇 Have you seen a roadshow in your area?",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai updates",
+    "PM Modi",
+    "Madurai",
+    "Narendra Modi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm_U2bGUJo": {
+   "source": "indiatoday",
+   "createdUtc": 1796564665,
+   "code": "Dgm_U2bGUJo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm9w8ixav4": {
+   "source": "indiatoday",
+   "createdUtc": 1796563888,
+   "code": "Dgm9w8ixav4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Diya Meets PM Modi"
+   ],
+   "sub": "Young singer performs at Thiruparankundram",
+   "photo": "young singer microphone",
+   "caption": "🎶 Have you heard about young Diya's special meeting with PM Modi?\n\n📍 Diya welcomed Prime Minister Narendra Modi by singing Thiruppugazh hymns at the Thiruparankundram temple in Madurai, Tamil Nadu.\n\n🤝 PM Modi praised her divine voice, invited her to his residence, and accepted a hug after hearing her performance.\n\n👇 Have you visited this temple? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Narendra Modi",
+    "Thiruparankundram",
+    "Thiruppugazh"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgm7nO7BAAf": {
+   "source": "indiatoday",
+   "createdUtc": 1796562681,
+   "code": "Dgm7nO7BAAf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgm4uVCR1gq": {
+   "source": "indiatoday",
+   "createdUtc": 1796561203,
+   "code": "Dgm4uVCR1gq",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "PM Modi visited Thiruparankundram Hill.",
+   "photo": "ancient stone pillar hill temple",
+   "caption": "Did you know PM Modi visited this sacred site in Tamil Nadu? 🏛️\n\n🙏 Prime Minister Narendra Modi paid reverence to the sacred Deepathoon stone pillar located atop Thiruparankundram Hill in Tamil Nadu.\n\n📍 The visit took place at the famous Arulmigu Subramaniya Swamy Temple area, honoring the historical and spiritual landmark.\n\nHave you ever visited this ancient temple? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Narendra Modi",
+    "Thiruparankundram",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm3lOhRxRw": {
+   "source": "indiatoday",
+   "createdUtc": 1796560625,
+   "code": "Dgm3lOhRxRw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Temple Visit"
+   ],
+   "sub": "PM Modi prayed at Thiruparankundram Temple.",
+   "photo": "historic hindu temple gopuram",
+   "caption": "Did you catch updates on PM Modi's temple visit in Tamil Nadu? 🛕\n\n🙏 Prime Minister Narendra Modi offered prayers at the revered Arulmigu Subramaniya Swamy Temple.\n\n📍 The sacred event took place at Thiruparankundram, drawing attention to the historic Lord Murugan temple.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Narendra Modi",
+    "Subramaniya Swamy Temple",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnJgtkDuwk": {
+   "source": "abpnadu",
+   "createdUtc": 1796570008,
+   "code": "DgnJgtkDuwk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnJWi9nNIC": {
+   "source": "abpnadu",
+   "createdUtc": 1796569922,
+   "code": "DgnJWi9nNIC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "Rajmohan on Makkal Kavalan"
+   ],
+   "sub": "Minister gives reply over Ambedkar name controversy",
+   "photo": "cinema film clapperboard",
+   "caption": "🎬 What is the controversy surrounding the title Makkal Kavalan?\n\n💬 Rajmohan has spoken out regarding the Ambedkar name controversy involving Makkal Kavalan, while a minister has given a reply on the issue.\n\n🎥 The discussion centers around Manikandan, Pa Ranjith, and Tamil cinema news developments.\n\nHave you been following this film update? 👇",
+   "tags": [
+    "Chennai cinema news",
+    "Tamil Nadu film updates",
+    "Makkal Kavalan",
+    "Pa Ranjith",
+    "TamilCinemaNews"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgnJJLBFS7y": {
+   "source": "abpnadu",
+   "createdUtc": 1796569812,
+   "code": "DgnJJLBFS7y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Meets Family"
+   ],
+   "sub": "Prime Minister meets Poornachandran's family",
+   "photo": "Madurai Meenakshi temple tower",
+   "caption": "🏛️ Prime Minister Narendra Modi meets local family during visit!\n\n🤝 PM Narendra Modi met Poornachandran and his family members during his visit to Thiruparankundram.\n\n📍 The meeting took place as part of the Prime Minister's official schedule in the region.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi",
+    "Thiruparankundram",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnJATVlHt9": {
+   "source": "abpnadu",
+   "createdUtc": 1796569770,
+   "code": "DgnJATVlHt9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnI3_wDzTE": {
+   "source": "abpnadu",
+   "createdUtc": 1796569709,
+   "code": "DgnI3_wDzTE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Thiruparankundram priest talks about PM's visit",
+   "photo": "Hindu temple Gopuram India",
+   "caption": "🛕 Prime Minister Narendra Modi experiences spiritual fervor in Tamil Nadu!\n\n🙏 The priest of the Thiruparankundram Murugan Temple has shared details about PM Modi's visit, describing him as being filled with devotion.\n\n📍 The event took place at the historic temple during the Prime Minister's trip to Madurai.\n\nHave you visited this temple recently? 👇",
+   "tags": [
+    "Chennai news updates",
+    "Tamil Nadu temple news",
+    "PM Modi",
+    "Thiruparankundram",
+    "Murugan Temple"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnIvhJjxmR": {
+   "source": "abpnadu",
+   "createdUtc": 1796569597,
+   "code": "DgnIvhJjxmR",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Singer Diya on PM Modi"
+   ],
+   "sub": "Singer shares emotional words about Modi's visit",
+   "photo": "microphone on stage",
+   "caption": "🎶 What did the Prime Minister say during his visit?\n\n🎤 Singer Diya has shared emotional remarks about what PM Modi told her during his Madurai visit.\n\n📍 The interaction happened during the Prime Minister's trip in Tamil Nadu.\n\nDid you catch any updates from this visit? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu celebrity news",
+    "PM Modi",
+    "Singer Diya",
+    "Modi Madurai Visit"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgnIhXbAmtV": {
+   "source": "abpnadu",
+   "createdUtc": 1796569505,
+   "code": "DgnIhXbAmtV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnH0dlpL47": {
+   "source": "abpnadu",
+   "createdUtc": 1796569082,
+   "code": "DgnH0dlpL47",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Criticises Congress"
+   ],
+   "sub": "Prime Minister points out Congress electoral defeats",
+   "photo": "Indian Parliament building Delhi",
+   "caption": "🗳️ Prime Minister Narendra Modi targets the opposition in Madurai!\n\n🗣️ PM Narendra Modi criticized the Congress party during his visit, pointing out that they have faced three defeats.\n\n📍 The remarks were made during his public engagement in Thiruparankundram and Madurai.\n\nWhat do you make of these political comments? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Narendra Modi",
+    "Congress",
+    "Madurai"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -4513,5 +4936,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
