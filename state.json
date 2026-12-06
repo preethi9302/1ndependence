@@ -5418,6 +5418,213 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgnK5f2Bgo5": {
+   "source": "newindianexpress",
+   "createdUtc": 1796570739,
+   "code": "DgnK5f2Bgo5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnJjzPBKdb": {
+   "source": "newindianexpress",
+   "createdUtc": 1796570063,
+   "code": "DgnJjzPBKdb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnJCTihIlp": {
+   "source": "newindianexpress",
+   "createdUtc": 1796569815,
+   "code": "DgnJCTihIlp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnIwrAh54w": {
+   "source": "newindianexpress",
+   "createdUtc": 1796569614,
+   "code": "DgnIwrAh54w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnIBS3k9Wl": {
+   "source": "newindianexpress",
+   "createdUtc": 1796569186,
+   "code": "DgnIBS3k9Wl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnT54fhSAc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796575618,
+   "code": "DgnT54fhSAc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnUEvOjSoO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796575533,
+   "code": "DgnUEvOjSoO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnSsIfDCwC": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796574788,
+   "code": "DgnSsIfDCwC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnRwjqTz45": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796574624,
+   "code": "DgnRwjqTz45",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnSQVBDwIe": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796574614,
+   "code": "DgnSQVBDwIe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgnR_lIAHEL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796574453,
+   "code": "DgnR_lIAHEL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgnRhO2jK7_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796574175,
+   "code": "DgnRhO2jK7_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnRCwMD0dJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796573988,
+   "code": "DgnRCwMD0dJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnYg6vCbpP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796577834,
+   "code": "DgnYg6vCbpP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnW65AjlWf": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796577024,
+   "code": "DgnW65AjlWf",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi meets L Murugan"
+   ],
+   "sub": "PM interacts with former Union Minister in Madurai.",
+   "photo": "Indian politicians meeting",
+   "caption": "🤝 Prime Minister Narendra Modi warmly interacted with former Union Minister L. Murugan.\n\n📍 The interaction took place in Madurai while L. Murugan was observing a fast wearing a sacred garland.\n\n💬 What are your thoughts on this visit? 👇",
+   "tags": [
+    "PM Modi",
+    "L Murugan",
+    "Madurai news",
+    "Tamil Nadu politics",
+    "BJP Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgnTeNgiea8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796575191,
+   "code": "DgnTeNgiea8",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "google-search-cm-vijay",
+   "scene": "cinema",
+   "head": [
+    "CM Vijay in Google top 15"
+   ],
+   "sub": "Ranked 14th globally in Google searches.",
+   "photo": "smartphone search screen",
+   "caption": "📊 Tamil Nadu Chief Minister Vijay has secured the 14th spot among the top 15 most searched personalities globally on Google search.\n\n📍 This information was revealed through an analytical report by 'Glimps'.\n\n💬 Are you surprised by this global search ranking? 👇",
+   "tags": [
+    "CM Vijay",
+    "Google Search",
+    "Tamil Nadu news",
+    "Kollywood update",
+    "Chennai trending"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgnTU3cE7ol": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796575151,
+   "code": "DgnTU3cE7ol",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnQvoviRTY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796573761,
+   "code": "DgnQvoviRTY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnPMs2idrz": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796572950,
+   "code": "DgnPMs2idrz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnO4dKCJt-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796572824,
+   "code": "DgnO4dKCJt-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnH8kPnH45": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796569186,
+   "code": "DgnH8kPnH45",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -5780,5 +5987,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
