@@ -2437,6 +2437,134 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "rajasthan-sarpanch-literacy"
+  },
+  "DgmuDN5vAB7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555636,
+   "code": "DgmuDN5vAB7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmtmVDSFJJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555446,
+   "code": "DgmtmVDSFJJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmtePtnSNY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555433,
+   "code": "DgmtePtnSNY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmtngNFkdD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555414,
+   "code": "DgmtngNFkdD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmtObNjN2d": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555161,
+   "code": "DgmtObNjN2d",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmtJYADkxH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555132,
+   "code": "DgmtJYADkxH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmtDGiDKg8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555067,
+   "code": "DgmtDGiDKg8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgms4DCRbzE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796555043,
+   "code": "Dgms4DCRbzE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmuFg0jbWC": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796555590,
+   "code": "DgmuFg0jbWC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgms0HjAsBY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796554962,
+   "code": "Dgms0HjAsBY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmsv8CjT1e": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796554888,
+   "code": "Dgmsv8CjT1e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmsKCejepI": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796554578,
+   "code": "DgmsKCejepI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmpzlalPqK": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796553366,
+   "code": "DgmpzlalPqK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmpv8ukp96": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796553349,
+   "code": "Dgmpv8ukp96",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmpTZWnOQm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796553104,
+   "code": "DgmpTZWnOQm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmpO_hHDNJ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796553072,
+   "code": "DgmpO_hHDNJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmjp3hpeMN": {
+   "source": "thenewsminute",
+   "createdUtc": 1796550122,
+   "code": "Dgmjp3hpeMN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-car-attack-bjp"
   }
  },
  "published": [
@@ -2742,5 +2870,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
