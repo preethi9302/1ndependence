@@ -1493,6 +1493,201 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgmd-h8yrY7": {
+   "source": "indiatoday",
+   "createdUtc": 1796547177,
+   "code": "Dgmd-h8yrY7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmcyWlDVfb": {
+   "source": "indiatoday",
+   "createdUtc": 1796546519,
+   "code": "DgmcyWlDVfb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-stalin-bjp-congress-alliance"
+  },
+  "Dgmbk1kys9x": {
+   "source": "indiatoday",
+   "createdUtc": 1796545909,
+   "code": "Dgmbk1kys9x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmbSIeGMTU": {
+   "source": "indiatoday",
+   "createdUtc": 1796545731,
+   "code": "DgmbSIeGMTU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmZ9WmjRzp": {
+   "source": "indiatoday",
+   "createdUtc": 1796545037,
+   "code": "DgmZ9WmjRzp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmYqnOGIop": {
+   "source": "indiatoday",
+   "createdUtc": 1796544359,
+   "code": "DgmYqnOGIop",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmTzZtDdqZ": {
+   "source": "indiatoday",
+   "createdUtc": 1796541809,
+   "code": "DgmTzZtDdqZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Happens in Hyderabad, not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgmSqmvDXwJ": {
+   "source": "indiatoday",
+   "createdUtc": 1796541213,
+   "code": "DgmSqmvDXwJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity personal news, not relevant to Chennai daily life"
+  },
+  "DgmdJ3uJnog": {
+   "source": "abpnadu",
+   "createdUtc": 1796546713,
+   "code": "DgmdJ3uJnog",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmcAcSEvzk": {
+   "source": "abpnadu",
+   "createdUtc": 1796546129,
+   "code": "DgmcAcSEvzk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmbWxoDDrz": {
+   "source": "abpnadu",
+   "createdUtc": 1796545796,
+   "code": "DgmbWxoDDrz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-car-attack-bjp"
+  },
+  "Dgma-XrpN6P": {
+   "source": "abpnadu",
+   "createdUtc": 1796545570,
+   "code": "Dgma-XrpN6P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmZgjsGW3K": {
+   "source": "abpnadu",
+   "createdUtc": 1796544830,
+   "code": "DgmZgjsGW3K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmZPnyCYV0": {
+   "source": "abpnadu",
+   "createdUtc": 1796544684,
+   "code": "DgmZPnyCYV0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmY9yKjRVn": {
+   "source": "abpnadu",
+   "createdUtc": 1796544536,
+   "code": "DgmY9yKjRVn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmX-bPBduy": {
+   "source": "abpnadu",
+   "createdUtc": 1796543998,
+   "code": "DgmX-bPBduy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgmct-Tk4g2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796546484,
+   "code": "Dgmct-Tk4g2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmcdVFE2Hb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796546347,
+   "code": "DgmcdVFE2Hb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "dindigul-bus-accident"
+  },
+  "Dgmb1wSE4bO": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796546023,
+   "code": "Dgmb1wSE4bO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "DgmXtKeE39k": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796543855,
+   "code": "DgmXtKeE39k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmWiFhk3iG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796543240,
+   "code": "DgmWiFhk3iG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmU3j0E5vy": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796542368,
+   "code": "DgmU3j0E5vy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmTLw_k_KB": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796541485,
+   "code": "DgmTLw_k_KB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgmSba1k3Zj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796541089,
+   "code": "DgmSba1k3Zj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-caste-discrimination"
   }
  },
  "published": [
@@ -1779,5 +1974,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
