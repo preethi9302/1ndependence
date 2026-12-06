@@ -5625,6 +5625,70 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgnT8XkhTRQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796575439,
+   "code": "DgnT8XkhTRQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnSxA9Bhor": {
+   "source": "news7tamil",
+   "createdUtc": 1796574822,
+   "code": "DgnSxA9Bhor",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnSXWXhB3G": {
+   "source": "news7tamil",
+   "createdUtc": 1796574611,
+   "code": "DgnSXWXhB3G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnRsIbBFvw": {
+   "source": "news7tamil",
+   "createdUtc": 1796574258,
+   "code": "DgnRsIbBFvw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnRkpZBuoi": {
+   "source": "news7tamil",
+   "createdUtc": 1796574195,
+   "code": "DgnRkpZBuoi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnRfM0BkaK": {
+   "source": "news7tamil",
+   "createdUtc": 1796574151,
+   "code": "DgnRfM0BkaK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnQZilh6Gs": {
+   "source": "news7tamil",
+   "createdUtc": 1796573581,
+   "code": "DgnQZilh6Gs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnP7-ehIUa": {
+   "source": "news7tamil",
+   "createdUtc": 1796573338,
+   "code": "DgnP7-ehIUa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -5987,5 +6051,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
