@@ -2203,7 +2203,7 @@
    "createdUtc": 1796552098,
    "code": "DgmnbWykk8J",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "google-search-cm-vijay",
    "scene": "general",
@@ -2212,7 +2212,7 @@
    ],
    "sub": "Globally in Google searches",
    "photo": "smartphone google search",
-   "caption": "📱 Actor and leader Vijay has secured the 14th spot globally in Google search trends.\n\n🔍 The data reflects widespread public interest and global search queries surrounding the Tamil Nadu leader.\n\n📈 The ranking highlights the growing international curiosity and digital footprint of the political figure.\n\nWhat are you searching for online today? 👇",
+   "caption": "📱 Actor and leader Vijay has secured the 14th spot globally in Google search trends.\n\n🔍 The data reflects widespread public interest and global search queries surrounding the Tamil Nadu leader.\n\n📈 The ranking highlights the growing international curiosity and digital footprint of the political figure.\n\nWhat are you searching for online today? 👇\n\n[CM Vijay, Tamil Nadu news, Google search, Chennai updates, Vijay trend]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "CM Vijay",
     "Tamil Nadu news",
@@ -2224,7 +2224,12 @@
    "flags": [
     "chennai",
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmnbWykk8J.jpg",
+   "photoPage": "https://stocksnap.io/photo/writing-paper-GS53C70S0A",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796557575/mkuh0834urc46om4zzaf.jpg",
+   "publishingAt": 1796557523
   },
   "Dgmm4YSkpN2": {
    "source": "puthiyathalaimurai",
@@ -2565,6 +2570,253 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "prakash-raj-car-attack-bjp"
+  },
+  "DgmwiPQBNU5": {
+   "source": "news7tamil",
+   "createdUtc": 1796556874,
+   "code": "DgmwiPQBNU5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmvzagyrhO": {
+   "source": "news7tamil",
+   "createdUtc": 1796556533,
+   "code": "DgmvzagyrhO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmvNtOBRfg": {
+   "source": "news7tamil",
+   "createdUtc": 1796556182,
+   "code": "DgmvNtOBRfg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmt8WwBMUt": {
+   "source": "news7tamil",
+   "createdUtc": 1796555516,
+   "code": "Dgmt8WwBMUt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmt2HVhW_y": {
+   "source": "news7tamil",
+   "createdUtc": 1796555465,
+   "code": "Dgmt2HVhW_y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmtTwQMfKZ": {
+   "source": "news7tamil",
+   "createdUtc": 1796555224,
+   "code": "DgmtTwQMfKZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmtJS0hbzQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796555096,
+   "code": "DgmtJS0hbzQ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives In Madurai"
+   ],
+   "sub": "Prime Minister visits Madurai and Thiruparankundram.",
+   "photo": "Madurai temple Gopuram",
+   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Madurai.\n\n📍 The visit includes stops in Madurai and Thiruparankundram for a temple visit and political events.\n\n👇 Are you following the Prime Minister's visit in Tamil Nadu?",
+   "tags": [
+    "PM Modi Madurai",
+    "Tamil Nadu politics",
+    "Madurai news",
+    "Thiruparankundram temple",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmrsVepJch": {
+   "source": "news7tamil",
+   "createdUtc": 1796554349,
+   "code": "DgmrsVepJch",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmwKUAhCzh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796556811,
+   "code": "DgmwKUAhCzh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tirunelveli-digital-arrest-scam"
+  },
+  "Dgms87uBfOK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796555037,
+   "code": "Dgms87uBfOK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics protest against visitor without major policy impact, low appeal."
+  },
+  "DgmrywgB76v": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796554483,
+   "code": "DgmrywgB76v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and press meet, appeal 1."
+  },
+  "DgmqntYhIS7": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796553948,
+   "code": "DgmqntYhIS7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives In Madurai"
+   ],
+   "sub": "Prime Minister reaches Madurai for roadshow and events.",
+   "photo": "Madurai temple Gopuram",
+   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Madurai for his scheduled engagements.\n\n📍 The visit features a roadshow and a visit to Thiruparankundram in Madurai, Tamil Nadu.\n\n👇 Did you catch the roadshow in Madurai?",
+   "tags": [
+    "PM Modi Madurai",
+    "Madurai roadshow",
+    "Tamil Nadu politics",
+    "Thiruparankundram",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgmnjshBUF6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796552288,
+   "code": "DgmnjshBUF6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "School event about sharing day, routine and low appeal."
+  },
+  "DgmlHyABYVd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796550974,
+   "code": "DgmlHyABYVd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmkN7ohpsV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796550535,
+   "code": "DgmkN7ohpsV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmjW8vh-fX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796550022,
+   "code": "DgmjW8vh-fX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmxEZpRs0N": {
+   "source": "indiatoday",
+   "createdUtc": 1796557217,
+   "code": "DgmxEZpRs0N",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgmu5nwBgQU": {
+   "source": "indiatoday",
+   "createdUtc": 1796557141,
+   "code": "Dgmu5nwBgQU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mathura-kar-seva-incident"
+  },
+  "Dgmvj7ORF43": {
+   "source": "indiatoday",
+   "createdUtc": 1796556389,
+   "code": "Dgmvj7ORF43",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmtMlGmCIj": {
+   "source": "indiatoday",
+   "createdUtc": 1796555123,
+   "code": "DgmtMlGmCIj",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives In Madurai"
+   ],
+   "sub": "Prime Minister arrives in Tamil Nadu for temple visit.",
+   "photo": "Madurai temple Gopuram",
+   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Tamil Nadu ahead of his scheduled visit to the Thirupparankundram temple and a political rally.\n\n📍 The events take place in Tamil Nadu with a specific focus on Thirupparankundram.\n\n👇 Will you be attending the political rally?",
+   "tags": [
+    "PM Modi Tamil Nadu",
+    "Thirupparankundram temple",
+    "Tamil Nadu politics",
+    "Madurai news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmqFAeyz8w": {
+   "source": "indiatoday",
+   "createdUtc": 1796553564,
+   "code": "DgmqFAeyz8w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Uttar Pradesh state politics, outside Tamil Nadu and Chennai scope."
+  },
+  "DgmoY3Bx9_w": {
+   "source": "indiatoday",
+   "createdUtc": 1796552639,
+   "code": "DgmoY3Bx9_w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Maharashtra politics, outside Tamil Nadu and Chennai scope."
+  },
+  "Dgmi_jtSs1V": {
+   "source": "indiatoday",
+   "createdUtc": 1796549820,
+   "code": "Dgmi_jtSs1V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgmh_EyjUvy": {
+   "source": "indiatoday",
+   "createdUtc": 1796549245,
+   "code": "Dgmh_EyjUvy",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -2870,5 +3122,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
