@@ -11,11 +11,12 @@
 import { readFileSync, writeFileSync, renameSync, mkdirSync, existsSync, rmSync, statSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { findPhoto } from "./photo.mjs";
 import { sensitive, sameStory, unattributed } from "./sensitive.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const LIMITS = { fetchPerRun: Number(process.env.FETCH_PER_RUN) || 4, restPosts: 5, perDay: 8, gapMinutes: 90, cinemaPerDay: 8, minScore: 2, waitMinutes: 30, maxAgeHours: 3, captionChars: 200, minAppeal: 2, appealPoints: 3, quietFrom: 23, quietTo: 6 };
+const LIMITS = { fetchPerRun: Number(process.env.FETCH_PER_RUN) || 4, restPosts: 5, perDay: 8, gapMinutes: 90, cinemaPerDay: 8, minScore: 2, waitMinutes: 30, maxAgeHours: 3, captionChars: 1000, minAppeal: 2, appealPoints: 3, quietFrom: 23, quietTo: 6 };
 const POINTS = { chennai: 5, dailyLife: 3, bothChannels: 3, politics: 2, rising: 2, breaking: 1, major: 1 };
 const HOUR = 3600, DAY = 86400;
 
@@ -144,12 +145,12 @@ async function choose(file) {
     const sub = String(j.sub || "").replace(/\s+/g, " ").trim();
     if (!sub || sub.length > 55) { reject(`judgement ${j.id} needs a sub line of at most 55 characters`); continue; }
     if (!Number.isInteger(j.appeal) || j.appeal < 0 || j.appeal > 3) { reject(`judgement ${j.id} needs appeal from 0 to 3`); continue; }
-    // the brief must stay short and must not name the channel it came from; the source lives only in the log
+    // the caption must stay under the limit and must not name the channel it came from; the source lives only in the log
     const brief = String(j.caption).split("\n").filter(line => !/^\s*source\s*:|follow\s+@/i.test(line)).join("\n").trim();
-    if (!brief || [...brief].length > LIMITS.captionChars) { reject(`judgement ${j.id} needs a short caption of at most ${LIMITS.captionChars} characters`); continue; }
+    if (!brief || [...brief].length > LIMITS.captionChars) { reject(`judgement ${j.id} needs a caption of at most ${LIMITS.captionChars} characters`); continue; }
     const channel = SOURCES[post.source];
     if (channel && [brief, ...tags, ...j.head, sub].some(text => String(text).toLowerCase().includes(channel.toLowerCase()))) { reject(`judgement ${j.id} names the source channel`); continue; }
-    Object.assign(post, { status: "waiting", appeal: j.appeal, story: j.story, scene: j.scene, head: j.head, sub, caption: j.caption, tags, urgent: !!j.urgent,
+    Object.assign(post, { status: "waiting", appeal: j.appeal, story: j.story, scene: j.scene, head: j.head, sub, photo: typeof j.photo === "string" ? j.photo.slice(0, 60) : "", caption: j.caption, tags, urgent: !!j.urgent,
       flags: Object.keys(POINTS).filter(k => k !== "rising" && k !== "bothChannels" && j[k] === true) });
   }
   const day = lastDay();
@@ -196,7 +197,15 @@ async function choose(file) {
     // the follow line on the card changes with every post; urgent alerts get a plain one
     const lines = read(join(here, "follow-lines.json"))[p.urgent ? "urgent" : "rotate"];
     const follow = lines[(state.log?.length || 0) % lines.length];
-    writeFileSync(storyFile, JSON.stringify({ scene: p.scene, head: p.head, sub: p.sub, follow }, null, 1));
+    // a free-licence photo of the story's subject; without one the card shows the news alone
+    let photo = "", credit = "", photoPage = "";
+    if (p.photo && process.env.NO_PHOTOS !== "1") {
+      try {
+        const found = await findPhoto(p.photo, join(here, "queue"), p.id);
+        if (found) ({ file: photo, credit, page: photoPage } = found);
+      } catch (error) { console.error(`photo: ${error.message}`); }
+    }
+    writeFileSync(storyFile, JSON.stringify({ scene: p.scene, head: p.head, sub: p.sub, follow, photo: photo ? pathToFileURL(photo).href : "", credit }, null, 1));
     // captions name no source channel; the source is kept only in the log
     const body = p.caption.split("\n").filter(line => !/^\s*source\s*:|follow\s+@|^\s*\[.*\]\s*$/i.test(line)).join("\n").trim();
     const caption = `${body}\n\n[${p.tags.join(", ")}]\n\n${FOLLOW[(state.log?.length || 0) % FOLLOW.length]}`;
@@ -205,7 +214,7 @@ async function choose(file) {
       state.posts[p.id].proof = proof(p.code, p.source);
     }
     catch (error) { Object.assign(state.posts[p.id], { status: "failed", reason: String(error.stderr || error.message).trim() }); continue; }
-    Object.assign(state.posts[p.id], { caption });
+    Object.assign(state.posts[p.id], { caption, photoPage, credit });
     const publishing = config().publishing === true;
     let imageUrl;
     if (publishing) {

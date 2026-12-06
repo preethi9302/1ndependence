@@ -1,70 +1,82 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><title>around.chennai news card</title>
 <style>
-  :root{--violet:#3B146B;--title-pink:#F4368F}
+  :root{--yellow:#FFD21F;--ink:#111;--bp:47,111,214}
   *{margin:0;padding:0;box-sizing:border-box}
-  html,body{width:1080px;height:1350px;overflow:hidden;color:#fff;font-family:Poppins,"Tamil Sangam MN",sans-serif}
-  body{background:linear-gradient(180deg,#230A42 0%,var(--violet) 55%,#4A1478 100%)}
-  .handle{position:absolute;top:54px;line-height:44px;font-size:30px}
-  .handle{right:56px;font-weight:700}
-  /* the title sits in the exact middle of the card */
-  .news{position:absolute;left:40px;right:40px;top:675px;transform:translateY(-50%);text-align:center}
-  h1{font-size:84px;font-weight:800;line-height:1.28}
-  .sub{display:table;margin:34px auto 0;white-space:nowrap;font-size:44px;font-weight:600;line-height:1.45;color:#FFE3F1;text-shadow:0 2px 14px rgba(15,3,32,.75)}
+  html,body{width:1080px;height:1350px;overflow:hidden;color:var(--ink);font-family:Poppins,"Tamil Sangam MN",sans-serif}
+  /* white paper with a faint blueprint grid: fine every 30px, stronger every 150px */
+  body{background-color:#fff;background-image:
+    linear-gradient(rgba(var(--bp),.10) 1.5px,transparent 1.5px),
+    linear-gradient(90deg,rgba(var(--bp),.10) 1.5px,transparent 1.5px),
+    linear-gradient(rgba(var(--bp),.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(var(--bp),.045) 1px,transparent 1px);
+    background-size:150px 150px,150px 150px,30px 30px,30px 30px;background-position:-1px -1px}
+  .details{position:absolute;inset:0}
+  .handle{position:absolute;top:56px;right:60px;font-size:30px;font-weight:700;letter-spacing:.14em;line-height:1}
+  .handle b{color:#E0A800}
+  /* the news is the star: centred in the space above the picture */
+  .news{position:absolute;left:50px;right:50px;top:470px;transform:translateY(-50%);text-align:center}
+  h1{display:inline-block;white-space:nowrap;background:var(--yellow);color:var(--ink);font-size:92px;font-weight:800;line-height:1.15;letter-spacing:-.015em;padding:10px 34px 6px}
+  .sub{margin:30px auto 0;max-width:880px;font-size:40px;font-weight:600;line-height:1.35;color:var(--ink)}
   .sub:empty{display:none}
-  h1 span{display:table;margin:0 auto;padding:0 26px;white-space:nowrap}
-  h1 span.hi{background:var(--title-pink)}
-  /* the illustration is only a soft texture: faint, slightly blurred, fading in from the top */
-  .art{position:absolute;inset:0;opacity:.3;filter:blur(1.5px);-webkit-mask-image:linear-gradient(180deg,transparent 40%,#000 66%);mask-image:linear-gradient(180deg,transparent 40%,#000 66%)}
-  .follow{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff;font-size:30px;font-weight:500;line-height:1.4;text-shadow:0 2px 12px rgba(15,3,32,.85)}
+  /* picture: keeps its ground, only the sky above the subject is cut away; yellow stroke along that top edge */
+  .photo{position:absolute;left:0;right:0;bottom:110px;height:540px;overflow:hidden}
+  .photo img{position:absolute;left:0;top:14px;width:100%;
+    filter:drop-shadow(0 -8px 0 var(--yellow)) drop-shadow(0 -2px 14px rgba(255,210,31,.85))}
+  .follow{position:absolute;left:0;right:0;bottom:0;height:110px;display:flex;align-items:center;justify-content:center;white-space:nowrap;font-size:30px;font-weight:500;background:#fff}
   .follow:empty{display:none}
+  body.nophoto .news{top:675px}
+  .credit{position:absolute;right:16px;bottom:116px;max-width:700px;padding:3px 8px;border-radius:4px;background:rgba(0,0,0,.45);color:#fff;font-size:15px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .credit:empty,body.nophoto .credit{display:none}
 </style></head><body>
-<div class="art">
-<svg width="1080" height="1350" viewBox="0 0 1080 1350">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A0D4F"/><stop offset=".34" stop-color="#3B146B"/><stop offset=".48" stop-color="#7B208F"/>
-      <stop offset=".57" stop-color="#C9349B"/><stop offset=".65" stop-color="#F36A78"/><stop offset=".72" stop-color="#FF9B55"/><stop offset=".78" stop-color="#FFB458"/>
-    </linearGradient>
-    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F87572"/><stop offset=".3" stop-color="#C9349B"/><stop offset=".65" stop-color="#5A1A7C"/><stop offset="1" stop-color="#230A42"/>
-    </linearGradient>
-  </defs>
-  <rect width="1080" height="1350" fill="url(#sky)"/>
-  <g id="scene"></g>
+<!-- blueprint details: corner marks, a ruler, dimension lines, faint construction circles -->
+<svg class="details" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" stroke="rgb(47,111,214)" stroke-opacity=".16" stroke-width="1.5">
+  <g id="crosses"></g>
+  <g id="ruler"></g>
+  <circle cx="900" cy="300" r="120"/><circle cx="900" cy="300" r="80" stroke-dasharray="6 8"/>
+  <path d="M780 300h240M900 180v240"/>
+  <circle cx="160" cy="250" r="70" stroke-dasharray="4 6"/><path d="M90 250h140M160 180v140"/>
+  <path d="M60 760h960" stroke-dasharray="10 8"/><path d="M60 750v20M1020 750v20"/>
+  <path d="M1040 150v600" /><path d="M1030 150h20M1030 750h20"/>
+  <text x="70" y="745" fill="rgb(47,111,214)" fill-opacity=".35" stroke="none" font-size="16" font-family="Menlo,monospace">1080 × 1350</text>
+  <text x="70" y="128" fill="rgb(47,111,214)" fill-opacity=".35" stroke="none" font-size="16" font-family="Menlo,monospace">SHEET A · CHENNAI</text>
 </svg>
-</div>
-<div class="handle">@around.chennai</div>
+<div class="handle">@AROUND<b>.</b>CHENNAI</div>
 <div class="news"><h1 id="head"></h1><p class="sub" id="sub"></p></div>
+<div class="photo"><img id="photo" alt=""></div>
 <div class="follow" id="follow"></div>
-<script src="scenes.js"></script>
+<div class="credit" id="credit"></div>
+
 <script>
-  // Story data arrives as JSON in the URL fragment; render.mjs builds that URL.
+  // small plus marks where the strong grid lines cross, and ruler ticks along the top
+  let crosses = "", ruler = "";
+  for (let x = 150; x < 1080; x += 150) for (let y = 150; y < 1350; y += 150) crosses += `<path d="M${x - 7} ${y}h14M${x} ${y - 7}v14" stroke-opacity=".28"/>`;
+  for (let x = 0; x <= 1080; x += 30) ruler += `<path d="M${x} 0v${x % 150 ? 8 : 18}"/>`;
+  document.getElementById("crosses").innerHTML = crosses;
+  document.getElementById("ruler").innerHTML = ruler;
+
   const s = JSON.parse(decodeURIComponent(location.hash.slice(1)));
   const $ = id => document.getElementById(id);
   document.documentElement.lang = s.lang || "en";
-  $("scene").innerHTML = (window.SCENES[s.scene] || window.SCENES.general)();
-  s.head.forEach((text, i) => {
-    const el = document.createElement("span"); el.textContent = text;
-    if (i < s.highlight) el.className = "hi";
-    $("head").append(el);
-  });
-  $("follow").textContent = s.follow || "";
+  $("head").textContent = s.head.join(" ");
   $("sub").textContent = s.sub || "";
+  $("follow").textContent = s.follow || "";
+  $("credit").textContent = s.credit || "";
+  if (s.photo) $("photo").src = s.photo; else { document.querySelector(".photo").remove(); document.body.classList.add("nophoto"); }
   document.fonts.ready.then(() => {
-    const p = $("sub");
-    let line = parseFloat(getComputedStyle(p).fontSize);
-    while (p.offsetWidth > 980 && line > 34) p.style.fontSize = (--line) + "px";
-    if (p.offsetWidth > 980) document.body.dataset.overflow = "1";
+    // headline stays on one line: shrink to fit, flag it if it would get too small
+    const h = $("head");
+    let size = 92;
+    while (h.offsetWidth > 980 && size > 56) h.style.fontSize = (--size) + "px";
+    if (h.offsetWidth > 980) document.body.dataset.overflow = "1";
+    // sub-headline: at most 2 lines
+    const p = $("sub"), lines = () => Math.round(p.offsetHeight / parseFloat(getComputedStyle(p).lineHeight));
+    let small = 40;
+    while (lines() > 2 && small > 30) p.style.fontSize = (--small) + "px";
+    if (lines() > 2) document.body.dataset.overflow = "1";
     const f = $("follow");
-    let small = parseFloat(getComputedStyle(f).fontSize);
-    while (f.offsetWidth > 980 && small > 24) f.style.fontSize = (--small) + "px";
-    if (f.offsetWidth > 980) document.body.dataset.overflow = "1";
-    // Each headline line must stay on one line; shrink to a readable minimum, else flag it.
-    const h = $("head"), tooWide = () => [...h.children].some(c => c.offsetWidth > 980);
-    let size = parseFloat(getComputedStyle(h).fontSize);
-    while (tooWide() && size > 56) h.style.fontSize = (--size) + "px";
-    if (tooWide()) document.body.dataset.overflow = "1";
+    let tiny = 30;
+    while (f.scrollWidth > 960 && tiny > 24) f.style.fontSize = (--tiny) + "px";
   });
 </script>
 </body></html>

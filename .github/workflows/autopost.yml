@@ -23,6 +23,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install photo cut-out tool
+        run: pip install -q -r requirements.txt
+      # the cut-out model (about 170 MB) is downloaded once and kept between runs
+      - uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: u2net-isnet-general-use
       - name: Install video tool and fonts
         run: |
           sudo apt-get update -qq

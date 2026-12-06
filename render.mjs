@@ -21,7 +21,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const url = pathToFileURL(join(here, "template.html")).href + "#" + encodeURIComponent(JSON.stringify(story));
 const work = mkdtempSync(join(tmpdir(), "card-"));
 const png = join(work, "card.png");
-const flags = ["--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1080,1350", "--virtual-time-budget=3000"];
+const flags = ["--headless=new", "--disable-gpu", "--allow-file-access-from-files", "--hide-scrollbars", "--force-device-scale-factor=1", "--window-size=1080,1350", "--virtual-time-budget=3000"];
 const extraFlags = (process.env.CHROME_FLAGS || "").split(" ").filter(Boolean);
 const run = extra => execFileSync(CHROME, [...flags, ...extraFlags, ...extra, url], { stdio: ["ignore", "pipe", "ignore"], timeout: 60000, encoding: "utf8" });
 try {

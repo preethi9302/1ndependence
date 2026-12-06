@@ -39,27 +39,31 @@ Every story gets an appeal rating. Only 2 and 3 are posted (urgent alerts always
 - Same story from several channels is posted once
 
 ## Headline and caption detail
-- Put the most recognisable names in the headline: people, party, place or team. Prefer "PM Modi Meets Kanimozhi / and Harsimrat Badal" to "PM Modi Meets / Women MPs".
+- Put the most recognisable names in the headline: people, party, place or team. Prefer "Modi Meets Kanimozhi" to "PM Modi Meets Women MPs".
 - If not every name fits, use the one or two readers know best and list the rest in the caption
 - The caption adds the other names, the place and what happened
 - Use only names stated in that post's caption; never add names from memory or guesswork
 - Names do not override the skip rules
 
 ## Caption style
-- A short brief about the post: 1 or 2 short sentences, at most 200 characters
-- A few emojis that suit the story; restrained for serious news
+- Opens with a one-line hook that makes people stop scrolling (a striking fact or a question), with an emoji
+- Then explains the story in full for someone who knows nothing about it: what happened, where (area, city, district), when, who is involved, how it happened, and what happens next, in short paragraphs with an emoji at the start of each
+- Uses only facts from that post's caption; if something (when, how) is not stated, it is left out, never guessed
+- Ends with one short question that invites comments, for example "Have you seen this in your area? 👇"
+- At most 1000 characters before the tags; restrained emojis for serious news
 - Use only facts from that post's caption, and attribute claims to who made them
 - Never name the source channel; the source goes only in the log sheet
 - No exaggeration or bait
 - The script adds the five tags and ends the caption with a follow line and emojis
 
 ## Headline and sub-text on the card
-- Headline: punchy, with an active verb and the key name
-- Sub-text: one line that adds context, using only facts from that post's caption
+- Headline: punchy, ONE line of at most 26 characters, with an active verb and the key name; shown in black on a yellow box
+- Sub-text: at most 2 short lines (50 characters) that add context, using only facts from that post's caption
+- Photo: a free stock photo of the story's place, object, animal or scene is found by a short English search phrase; never a person's face, so the wrong person can never appear
 - No teaser that the card or caption cannot back up
 
 ## Follow line on the card
-- Every card ends with a short, light follow line from `follow-lines.json`, in turn, as small plain white text
+- Every card ends with a short, light follow line from `follow-lines.json`, in turn, as small plain black text
 - Urgent alerts use the plain line, not a joke
 - Humour never targets a person, group, religion, party or the news itself
 
@@ -67,6 +71,7 @@ Every story gets an appeal rating. Only 2 and 3 are posted (urgent alerts always
 - Exactly 5 per post, shown as `[tag, tag, tag, tag, tag]` above the follow line
 - Phrases people in Chennai and Tamil Nadu would search, such as "Chennai news today" or "Tamil Nadu politics"
 - At least 2 local (Chennai or Tamil Nadu); the rest name the people, place or topic in that post's source
+- Locally engineered: the exact area or district, the city, the topic, and how people in Tamil Nadu search for it (Tamil words in English letters are fine, for example "Chennai seithigal")
 - No names or places the story does not involve
 
 ## Sources and rotation
@@ -77,4 +82,4 @@ Every story gets an appeal rating. Only 2 and 3 are posted (urgent alerts always
 
 ## Accuracy
 - Report only what the caption says; attribute claims and allegations ("X says")
-- An allegation is never stated as fact: the headline itself says who alleges it, for example "Ramesh Alleges Shah / Is Blocking MP"
+- An allegation is never stated as fact: the headline itself says who alleges it, for example "Ramesh Alleges Shah Block"
