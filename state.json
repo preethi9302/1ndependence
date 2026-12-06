@@ -1688,6 +1688,183 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "selvaperundhagai-caste-discrimination"
+  },
+  "DgmexEjgpw_": {
+   "source": "timesofindia",
+   "createdUtc": 1796547606,
+   "code": "DgmexEjgpw_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Does not affect Tamil Nadu and lacks local relevance to Chennai"
+  },
+  "DgmbBS-AbTL": {
+   "source": "timesofindia",
+   "createdUtc": 1796545632,
+   "code": "DgmbBS-AbTL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political figures meeting at a national event"
+  },
+  "DgmXSxOkpN7": {
+   "source": "timesofindia",
+   "createdUtc": 1796543639,
+   "code": "DgmXSxOkpN7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "makkal-kavalan-ambedkar"
+  },
+  "DgmVO2jFoFQ": {
+   "source": "timesofindia",
+   "createdUtc": 1796542562,
+   "code": "DgmVO2jFoFQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmUwRXkZsZ": {
+   "source": "timesofindia",
+   "createdUtc": 1796542312,
+   "code": "DgmUwRXkZsZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmUkUGkW0H": {
+   "source": "timesofindia",
+   "createdUtc": 1796542217,
+   "code": "DgmUkUGkW0H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmUORcERhZ": {
+   "source": "timesofindia",
+   "createdUtc": 1796542034,
+   "code": "DgmUORcERhZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmTcQFEdr6": {
+   "source": "timesofindia",
+   "createdUtc": 1796541624,
+   "code": "DgmTcQFEdr6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmgBBGk2Xt": {
+   "source": "ndtv",
+   "createdUtc": 1796548212,
+   "code": "DgmgBBGk2Xt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmd0fuMMY_": {
+   "source": "ndtv",
+   "createdUtc": 1796547117,
+   "code": "Dgmd0fuMMY_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Viral video from Kenya with no direct local impact on Chennai or Tamil Nadu"
+  },
+  "Dgmdzu-Bn-Z": {
+   "source": "ndtv",
+   "createdUtc": 1796547004,
+   "code": "Dgmdzu-Bn-Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political allegation without direct connection to Chennai"
+  },
+  "DgmcMa_E7CE": {
+   "source": "ndtv",
+   "createdUtc": 1796546209,
+   "code": "DgmcMa_E7CE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Procedural felicitation event with low general appeal"
+  },
+  "DgmbbZGBXh4": {
+   "source": "ndtv",
+   "createdUtc": 1796545805,
+   "code": "DgmbbZGBXh4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview snippet with a singer, routine content"
+  },
+  "DgmZwtMB4Wy": {
+   "source": "ndtv",
+   "createdUtc": 1796544904,
+   "code": "DgmZwtMB4Wy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic involving crime and assault",
+   "story": "uttar-pradesh-bhadohi-incident"
+  },
+  "DgmXkfPxIxn": {
+   "source": "ndtv",
+   "createdUtc": 1796543929,
+   "code": "DgmXkfPxIxn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmXKN3hCit": {
+   "source": "ndtv",
+   "createdUtc": 1796543523,
+   "code": "DgmXKN3hCit",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmgkZqnw2K": {
+   "source": "hindustantimes",
+   "createdUtc": 1796547601,
+   "code": "DgmgkZqnw2K",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Cricket opinion and controversy not relevant to Chennai daily life"
+  },
+  "DgmBv2CEqGa": {
+   "source": "hindustantimes",
+   "createdUtc": 1796545801,
+   "code": "DgmBv2CEqGa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global tech industry opinion piece not relevant to local daily life"
+  },
+  "DgmWT5oEh6O": {
+   "source": "hindustantimes",
+   "createdUtc": 1796543101,
+   "code": "DgmWT5oEh6O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmV3lGnytB": {
+   "source": "hindustantimes",
+   "createdUtc": 1796542892,
+   "code": "DgmV3lGnytB",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmUySgH_SS": {
+   "source": "hindustantimes",
+   "createdUtc": 1796542325,
+   "code": "DgmUySgH_SS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmTE6OHxXS": {
+   "source": "hindustantimes",
+   "createdUtc": 1796541428,
+   "code": "DgmTE6OHxXS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-car-attack-bjp"
   }
  },
  "published": [
@@ -1974,5 +2151,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
