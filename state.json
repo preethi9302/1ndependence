@@ -2817,6 +2817,281 @@
    "code": "Dgmh_EyjUvy",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgm0_vwEber": {
+   "source": "abpnadu",
+   "createdUtc": 1796559249,
+   "code": "Dgm0_vwEber",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgm09rqAFbP": {
+   "source": "abpnadu",
+   "createdUtc": 1796559222,
+   "code": "Dgm09rqAFbP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgm0zpgiuh3": {
+   "source": "abpnadu",
+   "createdUtc": 1796559153,
+   "code": "Dgm0zpgiuh3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "Raju Murugan on Ambedkar"
+   ],
+   "sub": "Director Raju Murugan speaks on Ambedkar's name",
+   "photo": "cinema film reel",
+   "caption": "🎬 \"Even in today's environment where Ambedkar's name is muted...\" Director Raju Murugan made a striking remark.\n\n🗣️ The statement was made regarding current censorship and social scenarios surrounding the revered leader's name.\n\n🎥 The discussion highlights ongoing debates about cinematic representation and freedom of expression.\n\nWhat are your thoughts on this issue? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Raju Murugan",
+    "Dr Ambedkar",
+    "Kollywood news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgm0rDTJldZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796559044,
+   "code": "Dgm0rDTJldZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-spotify-wrapped",
+   "scene": "cinema",
+   "head": [
+    "Sai Abhyankkar's Post"
+   ],
+   "sub": "Sai Abhyankkar shares PM Modi's post on Instagram",
+   "photo": "smartphone social media app",
+   "caption": "📱 Music composer Sai Abhyankkar shared Prime Minister Narendra Modi's photo post on his Instagram story!\n\n🎶 The post featured visuals connected to the Om song during the Madurai Thiruparankundram visit.\n\n✨ The young composer reposted the update, drawing attention from fans across social media.\n\nHave you heard this viral track yet? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Sai Abhyankkar",
+    "PM Modi Madurai",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgmzJf2p115": {
+   "source": "abpnadu",
+   "createdUtc": 1796558245,
+   "code": "DgmzJf2p115",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgmym67pQgb": {
+   "source": "abpnadu",
+   "createdUtc": 1796557961,
+   "code": "Dgmym67pQgb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "Dgmx1yBJ4a4": {
+   "source": "abpnadu",
+   "createdUtc": 1796557559,
+   "code": "Dgmx1yBJ4a4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmxJz8ipZC": {
+   "source": "abpnadu",
+   "createdUtc": 1796557237,
+   "code": "DgmxJz8ipZC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "Dgm06zKTcrk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796559219,
+   "code": "Dgm06zKTcrk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Arohara chants welcome PM Modi to Madurai",
+   "photo": "Madurai Meenakshi Temple tower",
+   "caption": "🙏 Arohara chants echoed as Prime Minister Narendra Modi received an enthusiastic welcome during his visit!\n\n🏛️ The event took place in Madurai, where devotees and public members gathered in large numbers to greet the Prime Minister.\n\n✨ Murugan devotees raised traditional chants as the leader arrived, creating a festive atmosphere in the region.\n\nHave you witnessed this grand welcome in Madurai? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Thiruparankundram",
+    "Madurai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm05bcE9VF": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796559160,
+   "code": "Dgm05bcE9VF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgm0s-UTeSK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796559111,
+   "code": "Dgm0s-UTeSK",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Waves in Madurai"
+   ],
+   "sub": "PM Modi waves to public on way to Thiruparankundram",
+   "photo": "crowd waving hands street",
+   "caption": "👋 Prime Minister Narendra Modi waved to the gathered crowds on his way to the Thiruparankundram temple!\n\n📍 The roadshow took place in Madurai as huge numbers of people lined up along the streets to catch a glimpse of the leader.\n\n🚗 The Prime Minister acknowledged the cheering supporters during his transit to the temple.\n\nDid you catch the roadshow in your area? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Madurai roadshow",
+    "Thiruparankundram"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm0uQ6k0KA": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796559069,
+   "code": "Dgm0uQ6k0KA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Temple Visit"
+   ],
+   "sub": "Poorana Kumbam welcome for PM Modi in Madurai",
+   "photo": "traditional temple entrance south india",
+   "caption": "🛕 Prime Minister Narendra Modi received a traditional Poorana Kumbam welcome at the temple!\n\n📍 The ceremony was held at the Thiruparankundram temple in Madurai during the Prime Minister's visit.\n\n✨ Temple authorities and priests greeted the leader with full traditional honours upon his arrival.\n\nHave you visited this historic temple? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Thiruparankundram temple",
+    "Madurai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm0AlxTRqv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796558738,
+   "code": "Dgm0AlxTRqv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgmziajk-7T": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796558447,
+   "code": "Dgmziajk-7T",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgmylc_zCX3": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796557998,
+   "code": "Dgmylc_zCX3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgmx2ajzNJ_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796557609,
+   "code": "Dgmx2ajzNJ_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgmsnjwklSn": {
+   "source": "timesofindia",
+   "createdUtc": 1796558401,
+   "code": "DgmsnjwklSn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgmxGytEi_6": {
+   "source": "timesofindia",
+   "createdUtc": 1796557173,
+   "code": "DgmxGytEi_6",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmpQdjhYEt": {
+   "source": "timesofindia",
+   "createdUtc": 1796553005,
+   "code": "DgmpQdjhYEt",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgmlx-BklxV": {
+   "source": "timesofindia",
+   "createdUtc": 1796551201,
+   "code": "Dgmlx-BklxV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgmi7Deig74": {
+   "source": "timesofindia",
+   "createdUtc": 1796549776,
+   "code": "Dgmi7Deig74",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgmixOiCh23": {
+   "source": "timesofindia",
+   "createdUtc": 1796549694,
+   "code": "DgmixOiCh23",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgmglB1kiMi": {
+   "source": "timesofindia",
+   "createdUtc": 1796548507,
+   "code": "DgmglB1kiMi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -3141,5 +3416,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
