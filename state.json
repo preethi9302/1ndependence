@@ -5689,6 +5689,201 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgne0B0xoQD": {
+   "source": "indiatoday",
+   "createdUtc": 1796581184,
+   "code": "Dgne0B0xoQD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgndkCVxrdm": {
+   "source": "indiatoday",
+   "createdUtc": 1796580511,
+   "code": "DgndkCVxrdm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgnblC6h3ZA": {
+   "source": "indiatoday",
+   "createdUtc": 1796579405,
+   "code": "DgnblC6h3ZA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgnWjhJS_cW": {
+   "source": "indiatoday",
+   "createdUtc": 1796576881,
+   "code": "DgnWjhJS_cW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnR32zjUa9": {
+   "source": "indiatoday",
+   "createdUtc": 1796574352,
+   "code": "DgnR32zjUa9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnQo62Ruum": {
+   "source": "indiatoday",
+   "createdUtc": 1796573754,
+   "code": "DgnQo62Ruum",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai"
+  },
+  "DgnN7GtGLM-": {
+   "source": "indiatoday",
+   "createdUtc": 1796572281,
+   "code": "DgnN7GtGLM-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnNR32hN14": {
+   "source": "indiatoday",
+   "createdUtc": 1796571906,
+   "code": "DgnNR32hN14",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and does not affect daily life there"
+  },
+  "DgnRQC6pDJJ": {
+   "source": "abpnadu",
+   "createdUtc": 1796574027,
+   "code": "DgnRQC6pDJJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnQOHLkVsc": {
+   "source": "abpnadu",
+   "createdUtc": 1796573518,
+   "code": "DgnQOHLkVsc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kotagiri-leopard-attack"
+  },
+  "DgnQAtnpE4s": {
+   "source": "abpnadu",
+   "createdUtc": 1796573376,
+   "code": "DgnQAtnpE4s",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnPjcECpeg": {
+   "source": "abpnadu",
+   "createdUtc": 1796573176,
+   "code": "DgnPjcECpeg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnOxQopO52": {
+   "source": "abpnadu",
+   "createdUtc": 1796572727,
+   "code": "DgnOxQopO52",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnOSgWEbRz": {
+   "source": "abpnadu",
+   "createdUtc": 1796572545,
+   "code": "DgnOSgWEbRz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnNa57J1RY": {
+   "source": "abpnadu",
+   "createdUtc": 1796572019,
+   "code": "DgnNa57J1RY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "nagai-green-ammonia-plant",
+   "scene": "business",
+   "head": [
+    "IOCL Green Ammonia Plant"
+   ],
+   "sub": "IOCL approves Rs 10,071 cr plant in Nagai district.",
+   "photo": "green ammonia plant industrial",
+   "caption": "🌿 A massive green investment is coming up in Tamil Nadu!\n\n🏢 Indian Oil (IOCL) has granted preliminary approval to set up a green ammonia plant in the Nagai district with an estimated investment of Rs 10,071 crore.\n\n📍 The project will be established in Nagai district, marking a major industrial development for the region.\n\n⚡ The initiative aims to boost sustainable energy production through the green ammonia project.\n\nWhat are your thoughts on this new industrial project? 👇",
+   "tags": [
+    "Nagai green ammonia",
+    "IOCL Tamil Nadu",
+    "Tamil Nadu business",
+    "Chennai news today",
+    "Indian Oil project"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgnUDF0TkJ-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796575656,
+   "code": "DgnUDF0TkJ-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgnTF3nTeRb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796575119,
+   "code": "DgnTF3nTeRb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children or crime accusations"
+  },
+  "DgnSUOAzJ0D": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796574641,
+   "code": "DgnSUOAzJ0D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnR9qQTnIx": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796574547,
+   "code": "DgnR9qQTnIx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnSID9ExO9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796574484,
+   "code": "DgnSID9ExO9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnRdahkyo3": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796574135,
+   "code": "DgnRdahkyo3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine diplomatic statement"
+  },
+  "DgnQedtzEtN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796573651,
+   "code": "DgnQedtzEtN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai"
+  },
+  "DgnP7WgzpIU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796573378,
+   "code": "DgnP7WgzpIU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai"
   }
  },
  "published": [
@@ -6051,5 +6246,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
