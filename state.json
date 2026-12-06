@@ -5272,6 +5272,152 @@
    ],
    "urgent": false,
    "flags": []
+  },
+  "DgnWWSJi_Cl": {
+   "source": "the_hindu",
+   "createdUtc": 1796576787,
+   "code": "DgnWWSJi_Cl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnTji7COx6": {
+   "source": "the_hindu",
+   "createdUtc": 1796575313,
+   "code": "DgnTji7COx6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnOS1OCI8x": {
+   "source": "the_hindu",
+   "createdUtc": 1796572705,
+   "code": "DgnOS1OCI8x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ladakh-elections-congress-win"
+  },
+  "DgnXTHFp1iX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796577261,
+   "code": "DgnXTHFp1iX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnWnWIEudv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796576838,
+   "code": "DgnWnWIEudv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnWeoYkpHb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796576766,
+   "code": "DgnWeoYkpHb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnV4fdhoTK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796576464,
+   "code": "DgnV4fdhoTK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnUD82pNBN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796575572,
+   "code": "DgnUD82pNBN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnTkzKQfOm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796575286,
+   "code": "DgnTkzKQfOm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnTKwtkrCn": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796575031,
+   "code": "DgnTKwtkrCn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnTAd_Eh0v": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796574947,
+   "code": "DgnTAd_Eh0v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnUMylBEYW": {
+   "source": "thanthitv",
+   "createdUtc": 1796575715,
+   "code": "DgnUMylBEYW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "edappadi-palaniswami-law-and-order"
+  },
+  "DgnUDDABJn2": {
+   "source": "thanthitv",
+   "createdUtc": 1796575519,
+   "code": "DgnUDDABJn2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnT6sjBt-g": {
+   "source": "thanthitv",
+   "createdUtc": 1796575503,
+   "code": "DgnT6sjBt-g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnT-sLuvfP": {
+   "source": "thanthitv",
+   "createdUtc": 1796575482,
+   "code": "DgnT-sLuvfP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgnTskjnxsq": {
+   "source": "thanthitv",
+   "createdUtc": 1796575308,
+   "code": "DgnTskjnxsq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnTb4pH4-S": {
+   "source": "thanthitv",
+   "createdUtc": 1796575171,
+   "code": "DgnTb4pH4-S",
+   "rising": true,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "DgnTW70n7PZ": {
+   "source": "thanthitv",
+   "createdUtc": 1796575131,
+   "code": "DgnTW70n7PZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnTQEcn6BU": {
+   "source": "thanthitv",
+   "createdUtc": 1796575074,
+   "code": "DgnTQEcn6BU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -5634,5 +5780,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
