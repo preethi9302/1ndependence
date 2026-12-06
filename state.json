@@ -2864,7 +2864,7 @@
    "createdUtc": 1796559044,
    "code": "Dgm0rDTJldZ",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "pm-modi-spotify-wrapped",
    "scene": "cinema",
@@ -2873,7 +2873,7 @@
    ],
    "sub": "Sai Abhyankkar shares PM Modi's post on Instagram",
    "photo": "smartphone social media app",
-   "caption": "📱 Music composer Sai Abhyankkar shared Prime Minister Narendra Modi's photo post on his Instagram story!\n\n🎶 The post featured visuals connected to the Om song during the Madurai Thiruparankundram visit.\n\n✨ The young composer reposted the update, drawing attention from fans across social media.\n\nHave you heard this viral track yet? 👇",
+   "caption": "📱 Music composer Sai Abhyankkar shared Prime Minister Narendra Modi's photo post on his Instagram story!\n\n🎶 The post featured visuals connected to the Om song during the Madurai Thiruparankundram visit.\n\n✨ The young composer reposted the update, drawing attention from fans across social media.\n\nHave you heard this viral track yet? 👇\n\n[Chennai news today, Tamil Nadu cinema, Sai Abhyankkar, PM Modi Madurai, Kollywood updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai news today",
     "Tamil Nadu cinema",
@@ -2882,7 +2882,12 @@
     "Kollywood updates"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgm0rDTJldZ.jpg",
+   "photoPage": "https://www.rawpixel.com/image/6112103/photo-image-instagram-phone-public-domain",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796564743/ctgubbkggbhmisnpmbx0.jpg",
+   "publishingAt": 1796564698
   },
   "DgmzJf2p115": {
    "source": "abpnadu",
@@ -3581,6 +3586,210 @@
    "code": "Dgm5_h4DuZ3",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dgm_MqVE8Vu": {
+   "source": "sunnews",
+   "createdUtc": 1796564561,
+   "code": "Dgm_MqVE8Vu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-z_CIT2Z": {
+   "source": "sunnews",
+   "createdUtc": 1796564403,
+   "code": "Dgm-z_CIT2Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm9CfME5Zm": {
+   "source": "sunnews",
+   "createdUtc": 1796563429,
+   "code": "Dgm9CfME5Zm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm8HM-IOxI": {
+   "source": "sunnews",
+   "createdUtc": 1796562992,
+   "code": "Dgm8HM-IOxI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm7lAfoJ-O": {
+   "source": "sunnews",
+   "createdUtc": 1796562735,
+   "code": "Dgm7lAfoJ-O",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm6ug6Ew2p": {
+   "source": "sunnews",
+   "createdUtc": 1796562217,
+   "code": "Dgm6ug6Ew2p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm6Hn4IJ-h": {
+   "source": "sunnews",
+   "createdUtc": 1796562029,
+   "code": "Dgm6Hn4IJ-h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm6Ad8o16U": {
+   "source": "sunnews",
+   "createdUtc": 1796561916,
+   "code": "Dgm6Ad8o16U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm_B-0ie7f": {
+   "source": "the_hindu",
+   "createdUtc": 1796564570,
+   "code": "Dgm_B-0ie7f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm9qhdkh4y": {
+   "source": "the_hindu",
+   "createdUtc": 1796563757,
+   "code": "Dgm9qhdkh4y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgm75oLmaxr": {
+   "source": "the_hindu",
+   "createdUtc": 1796562902,
+   "code": "Dgm75oLmaxr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "us-military-execution"
+  },
+  "Dgm1gp5jZDK": {
+   "source": "the_hindu",
+   "createdUtc": 1796559554,
+   "code": "Dgm1gp5jZDK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of prakash-raj-car-attack-bjp"
+  },
+  "Dgm0cUdDT1T": {
+   "source": "the_hindu",
+   "createdUtc": 1796558922,
+   "code": "Dgm0cUdDT1T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi High Court ruling on an unauthorized temple is not related to Chennai or Tamil Nadu daily life and does not meet the local interest threshold."
+  },
+  "DgmxNJjjeiH": {
+   "source": "the_hindu",
+   "createdUtc": 1796557225,
+   "code": "DgmxNJjjeiH",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Visiting Thirupparankundram temple and meeting public",
+   "photo": "Hindu temple Gopuram Madurai",
+   "caption": "🏛️ PM Modi arrives in Madurai today!\n\n📍 Prime Minister Narendra Modi has arrived in Madurai to visit the historic Thirupparankundram temple to offer prayers and address a public meeting.\n\n🚁 During his arrival, he is expected to shower flowers from a chopper on the Thirupparankundram hill, where the stone pillar was recently used to light the traditional Karthigai Deepam.\n\nHave you spotted the security arrangements in your area? 👇",
+   "tags": [
+    "Madurai news",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Thirupparankundram",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgmu8MZgZO1": {
+   "source": "the_hindu",
+   "createdUtc": 1796556100,
+   "code": "Dgmu8MZgZO1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Union Minister Ramdas Athawale's statements regarding Jammu and Kashmir statehood and delimitation do not affect Chennai or Tamil Nadu."
+  },
+  "Dgm_U3kvMaj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796564642,
+   "code": "Dgm_U3kvMaj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-iuNkpqi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796564217,
+   "code": "Dgm-iuNkpqi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-Y6LkvOD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796564137,
+   "code": "Dgm-Y6LkvOD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-TyBEqcK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796564095,
+   "code": "Dgm-TyBEqcK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm-DTVEluu": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796563960,
+   "code": "Dgm-DTVEluu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgm8ksPp00B": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796563260,
+   "code": "Dgm8ksPp00B",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm8hqykpxS": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796563160,
+   "code": "Dgm8hqykpxS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
+  },
+  "Dgm8NDtkt4f": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796562991,
+   "code": "Dgm8NDtkt4f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of pm-modi-madurai-visit"
   }
  },
  "published": [
@@ -3905,5 +4114,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
