@@ -504,6 +504,405 @@
    "rising": false,
    "status": "skipped",
    "reason": "Bengaluru police news is outside Chennai and Tamil Nadu focus"
+  },
+  "DgmV7qdi3PB": {
+   "source": "the_hindu",
+   "createdUtc": 1796542970,
+   "code": "DgmV7qdi3PB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Kochi restaurant fire is outside Tamil Nadu and does not affect Chennai."
+  },
+  "DgmQSVeCMW-": {
+   "source": "the_hindu",
+   "createdUtc": 1796540038,
+   "code": "DgmQSVeCMW-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "foreign-news"
+  },
+  "DgmNkUEj1_l": {
+   "source": "the_hindu",
+   "createdUtc": 1796538580,
+   "code": "DgmNkUEj1_l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "foreign-news"
+  },
+  "DgmMbcOtXK6": {
+   "source": "the_hindu",
+   "createdUtc": 1796537943,
+   "code": "DgmMbcOtXK6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "foreign-news"
+  },
+  "DgmGJqjiAMa": {
+   "source": "the_hindu",
+   "createdUtc": 1796534682,
+   "code": "DgmGJqjiAMa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmEzSKkpB_": {
+   "source": "the_hindu",
+   "createdUtc": 1796533944,
+   "code": "DgmEzSKkpB_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmCdzaipoM": {
+   "source": "the_hindu",
+   "createdUtc": 1796532820,
+   "code": "DgmCdzaipoM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmV4pVEvH5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796542901,
+   "code": "DgmV4pVEvH5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Birthdays and wishes are not posted."
+  },
+  "DgmVXp_BdC4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796542643,
+   "code": "DgmVXp_BdC4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-delimitation"
+  },
+  "DgmUrUCBEbC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796542287,
+   "code": "DgmUrUCBEbC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statements and debates on sports coaches are not posted."
+  },
+  "DgmTjkzphIb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796541760,
+   "code": "DgmTjkzphIb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "thangkabalu-dmk-congress",
+   "scene": "politics",
+   "head": [
+    "Thangkabalu Slams",
+    "DMK Critics"
+   ],
+   "sub": "Congress leader responds to criticism.",
+   "caption": "Former TNCC chief Thangkabalu says the DMK has no eligibility to call Congress traitors. 🗣️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Thangkabalu",
+    "Congress",
+    "DMK news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmTg8UylZW": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796541680,
+   "code": "DgmTg8UylZW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "selvaperundhagai-delimitation",
+   "scene": "politics",
+   "head": [
+    "Selvaperundhagai",
+    "Explains Stand"
+   ],
+   "sub": "Congress leader clarifies party position on DMK.",
+   "caption": "Selvaperundhagai clarifies why he speaks for the DMK while remaining in the Congress party. 🎙️🤝",
+   "tags": [
+    "Selvaperundhagai",
+    "Tamil Nadu politics",
+    "Congress",
+    "DMK",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmTbIiksv6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796541611,
+   "code": "DgmTbIiksv6",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Depression To",
+    "Form Tomorrow"
+   ],
+   "sub": "Weather system expected to form soon.",
+   "caption": "A new weather depression is expected to form tomorrow across the region. 🌧️⚠️\n\n[Chennai weather, Tamil Nadu weather, Weather update, Depression, Chennai news today]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Chennai weather",
+    "Tamil Nadu weather",
+    "Weather update",
+    "Depression",
+    "Chennai news today"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmTbIiksv6.jpg",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796543076/c7i0oazh3edt8sqgznpk.jpg",
+   "publishingAt": 1796543063
+  },
+  "DgmTMu8J6M2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796541553,
+   "code": "DgmTMu8J6M2",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "Mano Thangaraj",
+    "Hits BJP Over Film"
+   ],
+   "sub": "Ambedkar's name removal criticized.",
+   "caption": "Mano Thangaraj criticizes the removal of Ambedkar's name from 'Makkal Kaavalan'. 🎬📚",
+   "tags": [
+    "Makkal Kaavalan",
+    "Mano Thangaraj",
+    "Ambedkar",
+    "Tamil Nadu cinema",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgmSzpcJ_PC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796541396,
+   "code": "DgmSzpcJ_PC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "thangkabalu-ambedkar-legacy",
+   "scene": "politics",
+   "head": [
+    "Thangkabalu On",
+    "Ambedkar Laws"
+   ],
+   "sub": "Congress leader hails constitution architect.",
+   "caption": "Thangkabalu states that laws framed by Ambedkar continue to guide India's freedom and democracy. 📜⚖️",
+   "tags": [
+    "Thangkabalu",
+    "Ambedkar",
+    "Congress",
+    "Tamil Nadu politics",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmWD0NAFb3": {
+   "source": "thanthitv",
+   "createdUtc": 1796542992,
+   "code": "DgmWD0NAFb3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-spotify-wrapped",
+   "scene": "national",
+   "head": [
+    "PM Modi Shares",
+    "India 2026 Wrapped"
+   ],
+   "sub": "Prime Minister releases a Spotify-style 2026 review",
+   "caption": "PM Modi shared a Spotify-style 2026 Wrapped overview highlighting India's achievements. 📱📊",
+   "tags": [
+    "PM Modi",
+    "India 2026",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Spotify Wrapped"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmVoV_MU2M": {
+   "source": "thanthitv",
+   "createdUtc": 1796542815,
+   "code": "DgmVoV_MU2M",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Madurai Gears Up",
+    "For PM Modi Visit"
+   ],
+   "sub": "Heavy security and clean-up work underway in Madurai",
+   "caption": "Madurai sees heavy security, barricades, and clean-up drives ahead of PM Modi's visit to Thiruparankundram. 🏛️🚓",
+   "tags": [
+    "PM Modi Madurai",
+    "Tamil Nadu politics",
+    "Madurai news",
+    "Chennai updates",
+    "Thiruparankundram"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmUvGVBkvL": {
+   "source": "thanthitv",
+   "createdUtc": 1796542372,
+   "code": "DgmUvGVBkvL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "CPM Shanmugam",
+    "On PM Modi Visit"
+   ],
+   "sub": "CPM state secretary speaks on the Madurai visit timing",
+   "caption": "CPM state secretary Shanmugam questioned the timing of PM Modi's visit to Thiruparankundram. 🎙️⚠️",
+   "tags": [
+    "PM Modi visit",
+    "Tamil Nadu politics",
+    "CPM Shanmugam",
+    "Chennai updates",
+    "Madurai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmUhpqgFdA": {
+   "source": "thanthitv",
+   "createdUtc": 1796542188,
+   "code": "DgmUhpqgFdA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "selvaperundhagai-caste-discrimination",
+   "scene": "politics",
+   "head": [
+    "Selvaperunthagai",
+    "Questions Congress"
+   ],
+   "sub": "TN Congress former chief raises discrimination issue",
+   "caption": "TN Congress former chief Selvaperunthagai questions if untouchability exists in the party. 🛑🗳️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Selvaperunthagai",
+    "Congress",
+    "Ambedkar"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmUBcFgC9n": {
+   "source": "thanthitv",
+   "createdUtc": 1796541924,
+   "code": "DgmUBcFgC9n",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgmT8ZemnBN": {
+   "source": "thanthitv",
+   "createdUtc": 1796541884,
+   "code": "DgmT8ZemnBN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "whatsapp-sim-binding",
+   "scene": "business",
+   "head": [
+    "SIM Binding",
+    "Mandatory For Apps"
+   ],
+   "sub": "New rule for WhatsApp and Telegram from Jan 1",
+   "caption": "SIM binding becomes mandatory for WhatsApp, Telegram and 6 other apps from Jan 1. 📱🔒",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu tech",
+    "WhatsApp SIM binding",
+    "Telegram",
+    "Tech news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgmT3pYCr8v": {
+   "source": "thanthitv",
+   "createdUtc": 1796541879,
+   "code": "DgmT3pYCr8v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmS4IItqDL": {
+   "source": "thanthitv",
+   "createdUtc": 1796541371,
+   "code": "DgmS4IItqDL",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "STF Deployed For",
+    "Escaped Tiger"
+   ],
+   "sub": "Special forces arrive to catch Vandalur tiger.",
+   "caption": "Special Task Force personnel arrive with special training to safely capture the escaped Vandalur zoo tiger. 🐅🌲",
+   "tags": [
+    "Tiger escape Chennai",
+    "Vandalur Zoo",
+    "STF",
+    "Chennai news today",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
   }
  },
  "published": [
@@ -771,5 +1170,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
