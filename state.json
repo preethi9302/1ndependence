@@ -6197,6 +6197,30 @@
    "rising": true,
    "status": "skipped",
    "reason": "International news not related to Chennai or Tamil Nadu"
+  },
+  "Dgnq71vDI2n": {
+   "source": "timesofindia",
+   "createdUtc": 1796587525,
+   "code": "Dgnq71vDI2n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgnqdbWAdV_": {
+   "source": "timesofindia",
+   "createdUtc": 1796587281,
+   "code": "DgnqdbWAdV_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgnpQGKkxPm": {
+   "source": "timesofindia",
+   "createdUtc": 1796586644,
+   "code": "DgnpQGKkxPm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   }
  },
  "published": [
@@ -6559,5 +6583,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
