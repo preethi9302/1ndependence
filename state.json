@@ -4208,7 +4208,7 @@
    "createdUtc": 1796563082,
    "code": "Dgm8SW3hLqA",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "karaikudi-tractor-subsidy",
    "scene": "general",
@@ -4217,7 +4217,7 @@
    ],
    "sub": "New agricultural subsidy scheme launched",
    "photo": "tractor farming field",
-   "caption": "🚜 Did you know about the new 50% subsidy scheme for farmers?\n\n📍 Minister Prabhu launched a scheme offering tractors at a 50% subsidy for farmers in Karaikudi and Sivaganga, Tamil Nadu.\n\n🌱 The initiative aims to aid local agricultural development.\n\n👇 Are you a farmer benefiting from this? 👇",
+   "caption": "🚜 Did you know about the new 50% subsidy scheme for farmers?\n\n📍 Minister Prabhu launched a scheme offering tractors at a 50% subsidy for farmers in Karaikudi and Sivaganga, Tamil Nadu.\n\n🌱 The initiative aims to aid local agricultural development.\n\n👇 Are you a farmer benefiting from this? 👇\n\n[Tamil Nadu news, Chennai agriculture, Karaikudi, Sivaganga, Subsidy scheme]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Tamil Nadu news",
     "Chennai agriculture",
@@ -4228,7 +4228,12 @@
    "urgent": false,
    "flags": [
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgm8SW3hLqA.jpg",
+   "photoPage": "https://stocksnap.io/photo/tractor-field-OYF2RHMKWN",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796571979/cggisuoeeubatlrdhkmd.jpg",
+   "publishingAt": 1796571903
   },
   "Dgm7PRWhnJq": {
    "source": "sathiyamnews",
@@ -4593,6 +4598,232 @@
     "politics",
     "major"
    ]
+  },
+  "DgnLuBgk8Fa": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796571125,
+   "code": "DgnLuBgk8Fa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or program schedules."
+  },
+  "DgnLiBBTbn5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796571115,
+   "code": "DgnLiBBTbn5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "edappadi-palaniswami-law-and-order"
+  },
+  "DgnLhUlk6tZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796571021,
+   "code": "DgnLhUlk6tZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnK6S8k_Ik": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796570702,
+   "code": "DgnK6S8k_Ik",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnKB5kE5Lo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796570240,
+   "code": "DgnKB5kE5Lo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnIsirzirz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796569614,
+   "code": "DgnIsirzirz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnIWaRE5Ub": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796569359,
+   "code": "DgnIWaRE5Ub",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnH73Ek3i1": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796569142,
+   "code": "DgnH73Ek3i1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "aranthangi-bus-driver-attack"
+  },
+  "DgnIDhMkiqP": {
+   "source": "timesofindia",
+   "createdUtc": 1796569202,
+   "code": "DgnIDhMkiqP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgnCkTgA6Od": {
+   "source": "timesofindia",
+   "createdUtc": 1796566540,
+   "code": "DgnCkTgA6Od",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnAaZrEhCf": {
+   "source": "timesofindia",
+   "createdUtc": 1796565198,
+   "code": "DgnAaZrEhCf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "Dgm9W0oAicE": {
+   "source": "timesofindia",
+   "createdUtc": 1796563641,
+   "code": "Dgm9W0oAicE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm9MNUkvJw": {
+   "source": "timesofindia",
+   "createdUtc": 1796563508,
+   "code": "Dgm9MNUkvJw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgm7dkSklze": {
+   "source": "timesofindia",
+   "createdUtc": 1796562602,
+   "code": "Dgm7dkSklze",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Visits Madurai"
+   ],
+   "sub": "Offered prayers at Thirupparankundram Temple",
+   "photo": "ancient stone temple hill Madurai",
+   "caption": "🏛️ Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple atop Thirupparankundram Hill in Madurai, Tamil Nadu, on Sunday.\n\n🚁 During his visit, he also showered flower petals from a helicopter over the sacred Deepathoon pillar, where the traditional lamp was recently lit following a Supreme Court order.\n\nHave you visited this historic temple in Madurai? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Thirupparankundram temple",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Lord Murugan temple"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm6X3ZkgVn": {
+   "source": "timesofindia",
+   "createdUtc": 1796562001,
+   "code": "Dgm6X3ZkgVn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai news and does not affect daily life in Tamil Nadu"
+  },
+  "Dgm5kNcghqC": {
+   "source": "timesofindia",
+   "createdUtc": 1796561648,
+   "code": "Dgm5kNcghqC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai news and does not affect daily life in Tamil Nadu"
+  },
+  "DgnLtbXhAGI": {
+   "source": "ndtv",
+   "createdUtc": 1796571190,
+   "code": "DgnLtbXhAGI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgnHAxbkyI_": {
+   "source": "ndtv",
+   "createdUtc": 1796568658,
+   "code": "DgnHAxbkyI_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnE0bwhiZ2": {
+   "source": "ndtv",
+   "createdUtc": 1796567867,
+   "code": "DgnE0bwhiZ2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnDoN3PMT8": {
+   "source": "ndtv",
+   "createdUtc": 1796566939,
+   "code": "DgnDoN3PMT8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgnBfHqhKtv": {
+   "source": "ndtv",
+   "createdUtc": 1796565880,
+   "code": "DgnBfHqhKtv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgnAgSnE4_O": {
+   "source": "ndtv",
+   "createdUtc": 1796565246,
+   "code": "DgnAgSnE4_O",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Visits Madurai"
+   ],
+   "sub": "Offers prayers at Thiruparankundram temple.",
+   "photo": "helicopter flying sky",
+   "caption": "🚁 Prime Minister Narendra Modi visited Madurai amid the ongoing Deepam Pillar controversy.\n\n🌸 During his visit, he showered flower petals on the Deepam Pillar from a helicopter.\n\n🛕 He also offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram.\n\nHave you visited this temple? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Tamil Nadu news",
+    "Chennai seithigal",
+    "Madurai temple",
+    "Deepam controversy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm9MImvQym": {
+   "source": "ndtv",
+   "createdUtc": 1796563549,
+   "code": "Dgm9MImvQym",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm7NsMTdbx": {
+   "source": "ndtv",
+   "createdUtc": 1796562520,
+   "code": "Dgm7NsMTdbx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -4936,5 +5167,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
