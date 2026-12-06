@@ -3219,6 +3219,368 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgm7ozAI-fR": {
+   "source": "timesnow",
+   "createdUtc": 1796562694,
+   "code": "Dgm7ozAI-fR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Chennai focus"
+  },
+  "Dgm5Bd0yExN": {
+   "source": "timesnow",
+   "createdUtc": 1796561379,
+   "code": "Dgm5Bd0yExN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm26l1o8au": {
+   "source": "timesnow",
+   "createdUtc": 1796560201,
+   "code": "Dgm26l1o8au",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgm2cV9o-iI": {
+   "source": "timesnow",
+   "createdUtc": 1796559971,
+   "code": "Dgm2cV9o-iI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm1a60yzes": {
+   "source": "timesnow",
+   "createdUtc": 1796559546,
+   "code": "Dgm1a60yzes",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mathura-kar-seva-incident"
+  },
+  "Dgm08fmQV25": {
+   "source": "timesnow",
+   "createdUtc": 1796559244,
+   "code": "Dgm08fmQV25",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgmxl6pIw6w": {
+   "source": "timesnow",
+   "createdUtc": 1796557428,
+   "code": "Dgmxl6pIw6w",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Flowers showered on Thirupparankundram pillar",
+   "photo": "hilltop temple pillar aerial view",
+   "caption": "🌸 Flowers showered on the sacred pillar in Madurai!\n\nPrime Minister Narendra Modi showered flowers on the sacred pillar atop Thirupparankundram hill in Madurai, Tamil Nadu, where the traditional Karthigai Deepam was lit.\n\n🌿 The visit took place at one of the six sacred abodes of Lord Murugan, a site holding deep religious and cultural significance for devotees across the state.\n\nHave you witnessed Karthigai Deepam here? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Karthigai Deepam",
+    "Lord Murugan"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmvrKMyg17": {
+   "source": "timesnow",
+   "createdUtc": 1796556498,
+   "code": "DgmvrKMyg17",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Preparations in Madurai"
+   ],
+   "sub": "Arrangements for PM Modi temple visit",
+   "photo": "decorated temple corridor exterior",
+   "caption": "🏛️ Preparations underway for a high-profile temple visit!\n\nPreparations were put in place at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, ahead of Prime Minister Narendra Modi's arrival.\n\n🙏 The Prime Minister scheduled a special pooja and darshan at the ancient temple dedicated to Lord Murugan.\n\nDid you visit any temple today? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Madurai temple visit",
+    "Thiruparankundram",
+    "Lord Murugan"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgm7s7ICHI4": {
+   "source": "cnnnews18",
+   "createdUtc": 1796562728,
+   "code": "Dgm7s7ICHI4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm7HswiFxp": {
+   "source": "cnnnews18",
+   "createdUtc": 1796562423,
+   "code": "Dgm7HswiFxp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "Dgm4ebgIBT1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796561036,
+   "code": "Dgm4ebgIBT1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgm35XZiK-6": {
+   "source": "cnnnews18",
+   "createdUtc": 1796560733,
+   "code": "Dgm35XZiK-6",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgm3AOFsqDE": {
+   "source": "cnnnews18",
+   "createdUtc": 1796560343,
+   "code": "Dgm3AOFsqDE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Madurai"
+   ],
+   "sub": "Prime Minister offers prayers at temple",
+   "photo": "ancient stone temple pillars",
+   "caption": "🛕 Prime Minister Narendra Modi offers prayers in Madurai!\n\n🙏 Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu, and paid obeisance with a 'Sashtang Dandvat Pranam'.\n\n📍 The visit drew attention as part of his schedule in the temple town.\n\n💬 Have you visited this historic temple? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Tamil Nadu news",
+    "Thiruparankundram temple",
+    "Madurai updates",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm1wUeCHOl": {
+   "source": "cnnnews18",
+   "createdUtc": 1796559610,
+   "code": "Dgm1wUeCHOl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Temple Visit"
+   ],
+   "sub": "Prime Minister offers prayers in Madurai",
+   "photo": "traditional temple corridor",
+   "caption": "🛕 Prime Minister Narendra Modi visits Madurai temple!\n\n🙏 Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu.\n\n📍 The visit took place during his official engagements in the southern district.\n\n💬 Have you visited Thiruparankundram recently? 👇",
+   "tags": [
+    "PM Modi Madurai visit",
+    "Tamil Nadu politics",
+    "Thiruparankundram temple",
+    "Madurai news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm0_UdiA2k": {
+   "source": "cnnnews18",
+   "createdUtc": 1796559208,
+   "code": "Dgm0_UdiA2k",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi's Madurai Visit"
+   ],
+   "sub": "Aerial darshan of Thirupparankundram Deepathoon",
+   "photo": "ancient stone temple tower hill",
+   "caption": "🙏 A deeply moving spiritual experience in Madurai!\n\nPrime Minister Narendra Modi shared glimpses of his aerial darshan of the sacred Deepathoon atop Thirupparankundram Hill in Madurai, Tamil Nadu.\n\n✨ Highlighting the spiritual splendour of Thirupparankundram and the devotion of the Tamil people, PM Modi offered prayers and expressed his wishes for Lord Murugan's divine light.\n\nHave you visited this temple? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Thirupparankundram",
+    "Lord Murugan"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm0uACpZ7X": {
+   "source": "cnnnews18",
+   "createdUtc": 1796559151,
+   "code": "Dgm0uACpZ7X",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Visits Madurai"
+   ],
+   "sub": "Prays at Thiruparankundram temple",
+   "photo": "traditional indian temple entrance",
+   "caption": "🛕 Prayers offered at the sacred Murugan temple!\n\nPrime Minister Narendra Modi arrived at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu, to offer prayers.\n\n🎵 He was welcomed by a young girl named Diya, who sang Thiruppugazh hymns composed by Saint Arunagirinathar in praise of Lord Murugan.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Thiruparankundram Temple",
+    "Lord Murugan"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgm70yuCp2-": {
+   "source": "polimernews",
+   "createdUtc": 1796562833,
+   "code": "Dgm70yuCp2-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm7fG2EYcu": {
+   "source": "polimernews",
+   "createdUtc": 1796562641,
+   "code": "Dgm7fG2EYcu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "BJP Welcomes PM Modi"
+   ],
+   "sub": "Mahila Morcha presents Meenakshi idol to PM.",
+   "photo": "Madurai Meenakshi Amman temple",
+   "caption": "🎁 How was Prime Minister Narendra Modi welcomed in Madurai?\n\n📍 BJP women wing members welcomed Prime Minister Narendra Modi in Madurai, Tamil Nadu, by presenting him with a Meenakshi Amman idol.\n\n🤝 The event was part of his visit to the district for a public meeting.\n\nWhat do you think of this traditional welcome? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "BJP women wing",
+    "Madurai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgm7IBAEcK-": {
+   "source": "polimernews",
+   "createdUtc": 1796562485,
+   "code": "Dgm7IBAEcK-",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Nainar Nagendran Warns TVK"
+   ],
+   "sub": "Nainar Nagendran speaks at Madurai BJP meet.",
+   "photo": "political rally stage crowd",
+   "caption": "⚠️ What warning did Nainar Nagendran issue in Madurai?\n\n📍 Speaking at a political event in Madurai, Tamil Nadu, BJP leader Nainar Nagendran stated that Modi built the Ram Mandir in Ayodhya and resolved the dispute.\n\n🔥 He issued a warning to the TVK government, stating that people can play with anyone but should not play with Lord Murugan.\n\nHave you been following these political developments? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Nainar Nagendran",
+    "Madurai BJP",
+    "TVK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgm7A7LoBp0": {
+   "source": "polimernews",
+   "createdUtc": 1796562368,
+   "code": "Dgm7A7LoBp0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm7AiqCZJL": {
+   "source": "polimernews",
+   "createdUtc": 1796562365,
+   "code": "Dgm7AiqCZJL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Greets Women on Bill"
+   ],
+   "sub": "PM highlights women's reservation bill in Madurai.",
+   "photo": "women empowerment gathering India",
+   "caption": "👩‍⚖️ What did PM Modi say about women's reservation in Madurai?\n\n📍 During his public meeting in Madurai, Tamil Nadu, Prime Minister Narendra Modi extended his wishes to women following the passage of the Women's Reservation Bill.\n\n🎉 The announcement was part of his address highlighting key legislative milestones.\n\nWhat are your thoughts on this milestone? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Madurai",
+    "Women Reservation Bill",
+    "BJP meeting"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "Dgm6tOtCeGr": {
+   "source": "polimernews",
+   "createdUtc": 1796562207,
+   "code": "Dgm6tOtCeGr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate of Dgm70yuCp2-"
+  },
+  "Dgm6WzvFT2s": {
+   "source": "polimernews",
+   "createdUtc": 1796562053,
+   "code": "Dgm6WzvFT2s",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgm5_h4DuZ3": {
+   "source": "polimernews",
+   "createdUtc": 1796561861,
+   "code": "Dgm5_h4DuZ3",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -3543,5 +3905,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
