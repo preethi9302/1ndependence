@@ -1317,6 +1317,182 @@
     "politics",
     "major"
    ]
+  },
+  "DgmTvkyNSPS": {
+   "source": "thenewsminute",
+   "createdUtc": 1796541872,
+   "code": "DgmTvkyNSPS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague or opinion piece"
+  },
+  "DgmcNfHh6Y6": {
+   "source": "news7tamil",
+   "createdUtc": 1796546219,
+   "code": "DgmcNfHh6Y6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-private-bus-speed-governor",
+   "scene": "traffic",
+   "head": [
+    "Speed Governors",
+    "Made Mandatory"
+   ],
+   "sub": "New transport safety rules implemented in Tamil Nadu.",
+   "caption": "Speed control devices have been made mandatory for private buses in Tamil Nadu. 🚌🔒",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai transport",
+    "TN Transport",
+    "Private Bus",
+    "Tamilnadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DgmcHp6IVUk": {
+   "source": "news7tamil",
+   "createdUtc": 1796546191,
+   "code": "DgmcHp6IVUk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Religious or caste conflict / Sensitive topic"
+  },
+  "Dgmb607B2dk": {
+   "source": "news7tamil",
+   "createdUtc": 1796546092,
+   "code": "Dgmb607B2dk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Low local appeal"
+  },
+  "DgmbvDWBwjF": {
+   "source": "news7tamil",
+   "createdUtc": 1796545990,
+   "code": "DgmbvDWBwjF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Low local appeal"
+  },
+  "DgmbW6ztU8g": {
+   "source": "news7tamil",
+   "createdUtc": 1796545808,
+   "code": "DgmbW6ztU8g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Low local appeal"
+  },
+  "Dgma-7_hupI": {
+   "source": "news7tamil",
+   "createdUtc": 1796545624,
+   "code": "Dgma-7_hupI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine event / Low appeal"
+  },
+  "Dgma_jmBUVJ": {
+   "source": "news7tamil",
+   "createdUtc": 1796545581,
+   "code": "Dgma_jmBUVJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "DgmZ3vNhhGP": {
+   "source": "news7tamil",
+   "createdUtc": 1796544992,
+   "code": "DgmZ3vNhhGP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine event / Low appeal"
+  },
+  "DgmaeBCEdJf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796545304,
+   "code": "DgmaeBCEdJf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmVYSoBf4P": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796542723,
+   "code": "DgmVYSoBf4P",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgmStU1Efhs": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796541235,
+   "code": "DgmStU1Efhs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections or political protest slogans"
+  },
+  "DgmQ0KxBmIg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796540318,
+   "code": "DgmQ0KxBmIg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections or political protest slogans"
+  },
+  "DgmPpEHB_jy": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796539723,
+   "code": "DgmPpEHB_jy",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "selvaperundhagai-caste-discrimination",
+   "scene": "politics",
+   "head": [
+    "Selvaperunthagai",
+    "Raises Congress Issue"
+   ],
+   "sub": "Selvaperunthagai talks about caste issues in Congress",
+   "caption": "Selvaperunthagai spoke openly about caste untouchability within the Congress party in a press meet. 🗳️🤝",
+   "tags": [
+    "Selvaperunthagai",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Congress",
+    "TN news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgmPJFBh2N2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796539411,
+   "code": "DgmPJFBh2N2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmOhoGhu8R": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796539093,
+   "code": "DgmOhoGhu8R",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgmNtJlhQMQ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796538676,
+   "code": "DgmNtJlhQMQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -1603,5 +1779,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
