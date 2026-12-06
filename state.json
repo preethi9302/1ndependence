@@ -903,6 +903,420 @@
    "flags": [
     "chennai"
    ]
+  },
+  "DgmWltMSJ6h": {
+   "source": "newindianexpress",
+   "createdUtc": 1796543272,
+   "code": "DgmWltMSJ6h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgmTzEoM4gt": {
+   "source": "newindianexpress",
+   "createdUtc": 1796541810,
+   "code": "DgmTzEoM4gt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgmTN8hE-U5": {
+   "source": "newindianexpress",
+   "createdUtc": 1796541503,
+   "code": "DgmTN8hE-U5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgmSYzqytFA": {
+   "source": "newindianexpress",
+   "createdUtc": 1796541070,
+   "code": "DgmSYzqytFA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgmHnpTMF-e": {
+   "source": "newindianexpress",
+   "createdUtc": 1796535425,
+   "code": "DgmHnpTMF-e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and related databases fall under the election skip rule."
+  },
+  "DgmFJ7eMAtJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796534132,
+   "code": "DgmFJ7eMAtJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural / opinion column without direct Chennai or daily life impact."
+  },
+  "DgmZS11DvYL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796544711,
+   "code": "DgmZS11DvYL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption about an incident in another state"
+  },
+  "DgmZKuPhXV8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796544675,
+   "code": "DgmZKuPhXV8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Visit",
+    "Temple Inspected"
+   ],
+   "sub": "Former judges committee inspects temple in Madurai.",
+   "caption": "Former judges committee inspects the Tirupparankundram temple ahead of PM Modi's visit. 🛕🏛️",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi",
+    "Thiruparankundram",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmY3ajAlMR": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796544502,
+   "code": "DgmY3ajAlMR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Nainar Nagendran",
+    "On PM Modi Visit"
+   ],
+   "sub": "BJP leader gives interview on Madurai visit.",
+   "caption": "BJP state leader Nainar Nagendran speaks about PM Modi's upcoming Tirupparankundram visit. 🎙️🇮🇳",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Nainar Nagendran",
+    "PM Modi",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmYmIPhdyN": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796544413,
+   "code": "DgmYmIPhdyN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgmYMZhAlnK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796544153,
+   "code": "DgmYMZhAlnK",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Vinoj P. Selvam",
+    "Slams Opponents"
+   ],
+   "sub": "BJP state secretary comments on politics and harmony.",
+   "caption": "BJP state secretary Vinoj P. Selvam states that those spoiling religious harmony will see their politics fail. 🗣️🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Vinoj P Selvam",
+    "BJP",
+    "Madurai"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmXVWqPTNL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796543721,
+   "code": "DgmXVWqPTNL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Man-Eater Tiger",
+    "Search Using Drones"
+   ],
+   "sub": "Forest department uses drones to search for tiger.",
+   "caption": "Forest department deploys drones in dense forest areas to search for the man-eater tiger. 🐅🚁",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "TigerSearchOperation",
+    "ForestDepartment",
+    "WildlifeAlert"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgmXRsOG_oz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796543660,
+   "code": "DgmXRsOG_oz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "legend-saravanan-chennai",
+   "scene": "chennai",
+   "head": [
+    "Legend Saravanan",
+    "In Padi"
+   ],
+   "sub": "Actor warmly welcomed by fans at a students festival.",
+   "caption": "Actor Legend Saravanan receives a grand welcome with crackers and drums at a students festival in Padi, Chennai. 🎉✨",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Legend Saravanan",
+    "Padi Chennai",
+    "Students Festival"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgmW9B-kyr-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796543461,
+   "code": "DgmW9B-kyr-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgmYUKpAdKo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796544209,
+   "code": "DgmYUKpAdKo",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger Inside",
+    "Rescue Center"
+   ],
+   "sub": "Oonamancheri administration urges public not to panic.",
+   "caption": "Oonamancheri administration announces that the tiger is within the rescue center complex and urges the public not to panic. 🐅📢",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Oonamancheri",
+    "Tiger search",
+    "Vandalur Zoo"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgmYOl_iTwQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796544130,
+   "code": "DgmYOl_iTwQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "State politics outside Tamil Nadu"
+  },
+  "DgmXWt5iWX9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796543672,
+   "code": "DgmXWt5iWX9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kavalan-ambedkar",
+   "scene": "cinema",
+   "head": [
+    "Ambedkar Name",
+    "Muted In Film"
+   ],
+   "sub": "Manickam Tagore condemns muting Ambedkar's name.",
+   "caption": "Manickam Tagore condemns muting Ambedkar's name in the movie Makkal Kaavalan. 🎬📢",
+   "tags": [
+    "Tamil Nadu cinema",
+    "Chennai news",
+    "Manickam Tagore",
+    "Makkal Kaavalan",
+    "Ambedkar"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmVxTnAezb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796542863,
+   "code": "DgmVxTnAezb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo",
+    "Tiger Search"
+   ],
+   "sub": "Thick bushes delay the search for the tiger",
+   "caption": "Forest department uses 2.5ft camera trapping devices near the Vandalur Zoo rehabilitation center due to thick bushes. 🐅🌿",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "tiger search",
+    "forest department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgmVmLnj0Ga": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796542770,
+   "code": "DgmVmLnj0Ga",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo",
+    "Tiger Search"
+   ],
+   "sub": "Thick bushes delay the search for the tiger",
+   "caption": "Forest department uses 2.5ft camera trapping devices near the Vandalur Zoo rehabilitation center due to thick bushes. 🐅🌿",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "tiger search",
+    "forest department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgmTvwqDuup": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796541811,
+   "code": "DgmTvwqDuup",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi",
+    "Tiruparangundram"
+   ],
+   "sub": "Former judges inspect Tiruparangundram temple",
+   "caption": "Retired judges Vaithiyanathan and Parthiban inspected the Tiruparangundram temple ahead of PM Modi's visit this evening. 🏛️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "PM Modi",
+    "Tiruparangundram",
+    "Madurai visit"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgmR2wEGQ4i": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796540816,
+   "code": "DgmR2wEGQ4i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "selvaperundhagai-caste-discrimination",
+   "scene": "politics",
+   "head": [
+    "Selvaperunthagai",
+    "On Discrimination"
+   ],
+   "sub": "Congress leader speaks after paying respects",
+   "caption": "Selvaperunthagai stated that untouchability and oppression prevail in all parties, including the Congress, after paying respects to Ambedkar. 🕊️",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Selvaperunthagai",
+    "Congress",
+    "Ambedkar"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgmRiHTkgUn": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796540646,
+   "code": "DgmRiHTkgUn",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pm-modi-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "Edappadi Palaniswami",
+    "Welcomes PM Modi"
+   ],
+   "sub": "AIADMK leader arrives at Madurai airport",
+   "caption": "AIADMK General Secretary Edappadi Palaniswami arrived at Madurai airport to welcome PM Modi to Tiruparangundram. ✈️🤝",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Edappadi Palaniswami",
+    "PM Modi",
+    "Madurai airport"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -1189,5 +1603,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
