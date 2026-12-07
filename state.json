@@ -10500,7 +10500,7 @@
    "createdUtc": 1796647916,
    "code": "DgpeLyGmj8f",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "tn-digital-marksheets",
    "scene": "general",
@@ -10509,7 +10509,7 @@
    ],
    "sub": "TN Govt declares 2018-25 arrear students pass.",
    "photo": "student exam paper",
-   "caption": "🎉 Good news for students who had arrear exams!\n\n📋 The Tamil Nadu government has announced that all students who had arrear exams in the +1 public exams from 2018 to 2025 are declared passed.\n\n🏫 This decision applies across the state, bringing relief to many students who were waiting to clear their exams.\n\nWhat do you think of this sudden announcement? 👇",
+   "caption": "🎉 Good news for students who had arrear exams!\n\n📋 The Tamil Nadu government has announced that all students who had arrear exams in the +1 public exams from 2018 to 2025 are declared passed.\n\n🏫 This decision applies across the state, bringing relief to many students who were waiting to clear their exams.\n\nWhat do you think of this sudden announcement? 👇\n\n[Tamil Nadu news, Chennai education, TN Govt, 11th students, Tamil Nadu school exams]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Tamil Nadu news",
     "Chennai education",
@@ -10521,7 +10521,11 @@
    "flags": [
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": null,
+   "photoPage": "https://www.flickr.com/photos/51162085@N00/2517989292",
+   "credit": "Photo: Tahmid Munaz™ · CC BY-SA 2.0 · Flickr",
+   "publishingAt": 1796651108
   },
   "Dgpd55Cn9RI": {
    "source": "thanthitv",
@@ -10613,6 +10617,186 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgpdsIsGQdk": {
+   "source": "newindianexpress",
+   "createdUtc": 1796647722,
+   "code": "DgpdsIsGQdk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgpZkYQE3Px": {
+   "source": "newindianexpress",
+   "createdUtc": 1796645495,
+   "code": "DgpZkYQE3Px",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpX1ekh4mA": {
+   "source": "newindianexpress",
+   "createdUtc": 1796644588,
+   "code": "DgpX1ekh4mA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgpVJPAkwyh": {
+   "source": "newindianexpress",
+   "createdUtc": 1796643176,
+   "code": "DgpVJPAkwyh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpUAccDquF": {
+   "source": "newindianexpress",
+   "createdUtc": 1796642638,
+   "code": "DgpUAccDquF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact"
+  },
+  "DgpTrtyCDW1": {
+   "source": "newindianexpress",
+   "createdUtc": 1796642478,
+   "code": "DgpTrtyCDW1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Bihar assembly and delimitation news with no direct Chennai or Tamil Nadu daily impact"
+  },
+  "DgpQveTSNdy": {
+   "source": "newindianexpress",
+   "createdUtc": 1796640907,
+   "code": "DgpQveTSNdy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "DgpjlHPtnxE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650861,
+   "code": "DgpjlHPtnxE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpjgfcMSMI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650797,
+   "code": "DgpjgfcMSMI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague or routine local complaint without official action stated"
+  },
+  "Dgpjd64FBO8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650715,
+   "code": "Dgpjd64FBO8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement"
+  },
+  "DgpjKpVAJhj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650565,
+   "code": "DgpjKpVAJhj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement / duplicate topic"
+  },
+  "Dgpi3Fuk1z0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650440,
+   "code": "Dgpi3Fuk1z0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpilPyEQom": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796650283,
+   "code": "DgpilPyEQom",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgpgtp5l42Q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796649250,
+   "code": "Dgpgtp5l42Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgpggTmDu4t": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796649190,
+   "code": "DgpggTmDu4t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpkHpDCRnW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796651028,
+   "code": "DgpkHpDCRnW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpjcKbDLWs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796650726,
+   "code": "DgpjcKbDLWs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpjJSQCc9F": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796650517,
+   "code": "DgpjJSQCc9F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement"
+  },
+  "DgpixTsDSF2": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796650382,
+   "code": "DgpixTsDSF2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpik4WiYGb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796650219,
+   "code": "Dgpik4WiYGb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpgKP0idbh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796648951,
+   "code": "DgpgKP0idbh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgpf0cOidEZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796648774,
+   "code": "Dgpf0cOidEZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpeI9BAKFi": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796647913,
+   "code": "DgpeI9BAKFi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -11070,5 +11254,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
