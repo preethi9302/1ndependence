@@ -7046,6 +7046,172 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "edappadi-palaniswami-law-and-order"
+  },
+  "Dgoa_SNBbNW": {
+   "source": "news7tamil",
+   "createdUtc": 1796612687,
+   "code": "Dgoa_SNBbNW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoabGsBlem": {
+   "source": "news7tamil",
+   "createdUtc": 1796612390,
+   "code": "DgoabGsBlem",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoaEsjh_07": {
+   "source": "news7tamil",
+   "createdUtc": 1796612207,
+   "code": "DgoaEsjh_07",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoZyb1BXP3": {
+   "source": "news7tamil",
+   "createdUtc": 1796612057,
+   "code": "DgoZyb1BXP3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoXWDEBtXC": {
+   "source": "news7tamil",
+   "createdUtc": 1796610776,
+   "code": "DgoXWDEBtXC",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Tiger"
+   ],
+   "sub": "Location of the tiger traced",
+   "photo": "zoo enclosure tiger forest",
+   "caption": "🐅 Where is the missing tiger?\n\n📍 The location of the tiger has been traced according to updates from Vandalur Zoo.\n\n🔍 Search operations and monitoring are underway to secure the animal safely.\n\nWhat are your thoughts on this situation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tiger escape",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgoWfEqB9te": {
+   "source": "news7tamil",
+   "createdUtc": 1796610326,
+   "code": "DgoWfEqB9te",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoU9RKhbBN": {
+   "source": "news7tamil",
+   "createdUtc": 1796609525,
+   "code": "DgoU9RKhbBN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoQDgOhyNV": {
+   "source": "news7tamil",
+   "createdUtc": 1796606954,
+   "code": "DgoQDgOhyNV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoixQOhHsB": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796616810,
+   "code": "DgoixQOhHsB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoiXCCIOOo": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796616550,
+   "code": "DgoiXCCIOOo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgohbLHBMx1": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796616169,
+   "code": "DgohbLHBMx1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgofCqLBTOl": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796614904,
+   "code": "DgofCqLBTOl",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "sneha-ramp-walk-chennai",
+   "scene": "cinema",
+   "head": [
+    "Sneha's Stunning Walk"
+   ],
+   "sub": "Actress Sneha wowed fans with her ramp walk in Chennai",
+   "photo": "silk saree fashion show",
+   "caption": "✨ Actress Sneha stunned audiences with her style at an event!\n\n👗 The actress participated in a ramp walk event wearing a silk saree, leaving the crowd amazed at Meenambakkam in Chennai.\n\n🌟 Fans and attendees were mesmerized by her graceful appearance at the gathering.\n\nDid you catch this stylish event in the city? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Actress Sneha",
+    "Meenambakkam Chennai",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgoeVkqhFRw": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796614493,
+   "code": "DgoeVkqhFRw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ambasamudram-byelection-aiadmk"
+  },
+  "DgocXaAhLg7": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796613588,
+   "code": "DgocXaAhLg7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgobiIWBa2Q": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796613083,
+   "code": "DgobiIWBa2Q",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgoauw-hxAX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796612597,
+   "code": "Dgoauw-hxAX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -7427,5 +7593,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
