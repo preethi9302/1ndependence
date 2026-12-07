@@ -6359,6 +6359,77 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime accusations and robberies are skipped per safety rules"
+  },
+  "DgoRYLMk3AS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796607647,
+   "code": "DgoRYLMk3AS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Wishes and day commemorations are not picked up."
+  },
+  "DgoQee8zdKm": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796607260,
+   "code": "DgoQee8zdKm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gingee-missing-girl-cbcid"
+  },
+  "DgoQikYE57p": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796607207,
+   "code": "DgoQikYE57p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Roundup posts and generic promos are skipped."
+  },
+  "DgoPGUGE6VX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796606452,
+   "code": "DgoPGUGE6VX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgoOpWekwe-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796606214,
+   "code": "DgoOpWekwe-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgoONPik1bJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796605984,
+   "code": "DgoONPik1bJ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgoNP1-E3Je": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796605481,
+   "code": "DgoNP1-E3Je",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoQL0hkyz8": {
+   "source": "ndtv",
+   "createdUtc": 1796607001,
+   "code": "DgoQL0hkyz8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos and event broadcasts are skipped."
+  },
+  "DgoJVY5BbCd": {
+   "source": "ndtv",
+   "createdUtc": 1796603403,
+   "code": "DgoJVY5BbCd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   }
  },
  "published": [
@@ -6721,5 +6792,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
