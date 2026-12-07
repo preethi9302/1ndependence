@@ -10319,6 +10319,300 @@
    "code": "DgpW1XKole5",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgpgEmgHIBi": {
+   "source": "the_hindu",
+   "createdUtc": 1796648992,
+   "code": "DgpgEmgHIBi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpe-UriJP-": {
+   "source": "the_hindu",
+   "createdUtc": 1796648482,
+   "code": "Dgpe-UriJP-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpcnMCCjVj": {
+   "source": "the_hindu",
+   "createdUtc": 1796647184,
+   "code": "DgpcnMCCjVj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpV9jTCtgU": {
+   "source": "the_hindu",
+   "createdUtc": 1796643661,
+   "code": "DgpV9jTCtgU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpQYrSivx1": {
+   "source": "the_hindu",
+   "createdUtc": 1796640745,
+   "code": "DgpQYrSivx1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime accusations / violence"
+  },
+  "DgpOckPCFBL": {
+   "source": "the_hindu",
+   "createdUtc": 1796639791,
+   "code": "DgpOckPCFBL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news not affecting daily life in Chennai or Tamil Nadu"
+  },
+  "DgpguTahdhD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796649248,
+   "code": "DgpguTahdhD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpgh0KEgLI": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796649144,
+   "code": "Dgpgh0KEgLI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpgZKtNDwp": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796649112,
+   "code": "DgpgZKtNDwp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpgTMVkms3": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796649025,
+   "code": "DgpgTMVkms3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpfrMXpH3o": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796648738,
+   "code": "DgpfrMXpH3o",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgpe5Fph0NF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796648316,
+   "code": "Dgpe5Fph0NF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpd4KOkpn-": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796647755,
+   "code": "Dgpd4KOkpn-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cauvery-water-release-recommendation",
+   "scene": "general",
+   "head": [
+    "Cauvery Water Order"
+   ],
+   "sub": "Karnataka ordered to release water as per shortfall.",
+   "photo": "Cauvery river flow",
+   "caption": "🌊 Karnataka has been ordered to release water to Tamil Nadu!\n\n⚖️ The directive instructs the neighboring state to ensure water is released according to the existing shortfall requirements.\n\n💧 This comes as a crucial development for water management and agriculture in Tamil Nadu.\n\nHow will this affect our water levels? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai water",
+    "Cauvery River",
+    "Karnataka water release",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dgpddbbkt2C": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796647536,
+   "code": "Dgpddbbkt2C",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-digital-marksheets",
+   "scene": "general",
+   "head": [
+    "+1 Arrear System Cancelled"
+   ],
+   "sub": "TN School Education scraps plus one arrear exams.",
+   "photo": "school exam hall",
+   "caption": "📚 The plus one arrear examination system has been officially cancelled by the Tamil Nadu government!\n\n🏫 The School Education department announced this major change affecting students across the state.\n\n📋 This policy shift alters how arrear exams are handled in higher secondary classes.\n\nAre you glad about this decision? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai education",
+    "TN Govt school",
+    "Plus 1 exam",
+    "Tamil Nadu students"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dgpgb0on84F": {
+   "source": "thanthitv",
+   "createdUtc": 1796649095,
+   "code": "Dgpgb0on84F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgpf_jan4uE": {
+   "source": "thanthitv",
+   "createdUtc": 1796648864,
+   "code": "Dgpf_jan4uE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpfZtHn5QP": {
+   "source": "thanthitv",
+   "createdUtc": 1796648554,
+   "code": "DgpfZtHn5QP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpeLyGmj8f": {
+   "source": "thanthitv",
+   "createdUtc": 1796647916,
+   "code": "DgpeLyGmj8f",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-digital-marksheets",
+   "scene": "general",
+   "head": [
+    "+1 Arrear Pass!"
+   ],
+   "sub": "TN Govt declares 2018-25 arrear students pass.",
+   "photo": "student exam paper",
+   "caption": "🎉 Good news for students who had arrear exams!\n\n📋 The Tamil Nadu government has announced that all students who had arrear exams in the +1 public exams from 2018 to 2025 are declared passed.\n\n🏫 This decision applies across the state, bringing relief to many students who were waiting to clear their exams.\n\nWhat do you think of this sudden announcement? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai education",
+    "TN Govt",
+    "11th students",
+    "Tamil Nadu school exams"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dgpd55Cn9RI": {
+   "source": "thanthitv",
+   "createdUtc": 1796647769,
+   "code": "Dgpd55Cn9RI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Minister says escaped tiger is strong and fierce.",
+   "photo": "forest wildlife tracking",
+   "caption": "🐅 The escaped tiger from Vandalur is very strong and fierce, says Forest Minister Ranjith Kumar!\n\n🌲 Search operations and tracking are underway by the forest department to safely rescue the animal.\n\n🔍 Authorities are taking extreme caution to track its movements in the area.\n\nHave you heard any updates about this in your neighborhood? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur Tiger",
+    "Tiger rescue Chennai",
+    "Forest Department TN"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgpdyQ_H4aD": {
+   "source": "thanthitv",
+   "createdUtc": 1796647706,
+   "code": "DgpdyQ_H4aD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "angaali-shruti-haasan-first-look",
+   "scene": "cinema",
+   "head": [
+    "Shruti Haasan's Angaali"
+   ],
+   "sub": "First look poster of Angaali released today.",
+   "photo": "cinema film poster",
+   "caption": "🎬 The first look poster for the upcoming film 'Angaali' starring actress Shruti Haasan is out!\n\n🌟 Directed by Tarun Teja and produced by Arun Viswa under Shanthi Talkies, the poster has created great excitement among fans.\n\n🎥 Kollywood is buzzing with anticipation for this new project.\n\nAre you excited to watch this movie? 👇",
+   "tags": [
+    "Chennai cinema",
+    "Tamil Nadu movies",
+    "Shruti Haasan",
+    "Angaali first look",
+    "Kollywood news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgpdQlAs9AI": {
+   "source": "thanthitv",
+   "createdUtc": 1796647705,
+   "code": "DgpdQlAs9AI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Safe Rescue for Tiger"
+   ],
+   "sub": "Minister says capturing tiger alive is priority.",
+   "photo": "forest rescue team",
+   "caption": "🐅 Forest Minister Ranjith Kumar states that shooting the escaped Vandalur tiger is easy, but the priority is to catch it alive safely.\n\n🌳 The tiger is described as very fierce and strong, and full security measures are in place for the rescue operation.\n\n🔍 Officials are working continuously to secure the animal without harm.\n\nWhat do you think about the rescue efforts? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo",
+    "Tiger rescue",
+    "Chennai animals"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgpdju6D1Lt": {
+   "source": "thanthitv",
+   "createdUtc": 1796647626,
+   "code": "Dgpdju6D1Lt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -10776,5 +11070,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
