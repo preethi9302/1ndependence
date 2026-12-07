@@ -8213,7 +8213,7 @@
    "createdUtc": 1796624427,
    "code": "DgoxYgeiZc9",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "admk-jewel-loan-nirmala-sitharaman",
    "scene": "business",
@@ -8545,6 +8545,14 @@
    "source": "sathiyamnews",
    "scene": "cinema",
    "at": 1796622374
+  },
+  {
+   "id": "DgoxYgeiZc9",
+   "mediaId": "18591758116072081",
+   "story": "admk-jewel-loan-nirmala-sitharaman",
+   "source": "news18tamilnadu",
+   "scene": "business",
+   "at": 1796629573
   }
  ],
  "log": [
@@ -8877,6 +8885,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/DgotcddjViP/",
    "synced": true
+  },
+  {
+   "number": 31,
+   "at": 1796629573,
+   "headline": "AIADMK MP Seeks Loan Time",
+   "caption": "🏦 AIADMK MP Inbadurai has requested a 6-month extension to pay the jewellery loan difference amount!\n\n✉️ He wrote a formal letter addressed to Union Finance Minister Nirmala Sitharaman, urging the central government to grant the time period for the repayment.\n\n📋 The request has been raised to support borrowers dealing with financial constraints regarding their gold loans.\n\nDo you think this extension will help borrowers? 👇\n\n[Nirmala Sitharaman, AIADMK Inbadurai, Jewellery loan Chennai, Tamil Nadu business, Chennai news today]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "News18 Tamil Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgoxYgeiZc9/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796629562/zpnvojuuu37bcpnyzojm.jpg",
+   "permalink": "https://www.instagram.com/p/Dgo7L8VGmg8/",
+   "synced": false
   }
  ],
  "cursor": 12
