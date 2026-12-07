@@ -6299,7 +6299,7 @@
    "createdUtc": 1796603295,
    "code": "DgoJEt0q_b5",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "petrol-diesel-price-chennai",
    "scene": "business",
@@ -6308,7 +6308,7 @@
    ],
    "sub": "Check the latest petrol and diesel rates in Chennai.",
    "photo": "petrol bunk fuel station India",
-   "caption": "Have fuel prices changed in your area today? ⛽\n\n💰 The daily rate for petrol and diesel has been updated for consumers across Chennai and Tamil Nadu.\n\n📍 Chennai, Tamil Nadu.\n\nHow do these fuel prices affect your daily commute? 👇",
+   "caption": "Have fuel prices changed in your area today? ⛽\n\n💰 The daily rate for petrol and diesel has been updated for consumers across Chennai and Tamil Nadu.\n\n📍 Chennai, Tamil Nadu.\n\nHow do these fuel prices affect your daily commute? 👇\n\n[Chennai petrol price, Tamil Nadu fuel price, Diesel price Chennai, Chennai news today, TN business]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai petrol price",
     "Tamil Nadu fuel price",
@@ -6321,7 +6321,12 @@
     "chennai",
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgoJEt0q_b5.jpg",
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=184624579",
+   "credit": "Photo: Rupumped · CC BY-SA 3.0 · Wikimedia Commons",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796606141/mfixc4vc7onovsauourh.jpg",
+   "publishingAt": 1796606074
   },
   "DgoI4EWqAa-": {
    "source": "news7tamil",
@@ -6330,6 +6335,29 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoJULghFWo": {
+   "source": "indiatoday",
+   "createdUtc": 1796603404,
+   "code": "DgoJULghFWo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations are skipped per safety rules"
+  },
+  "DgoCbCoJUTz": {
+   "source": "indiatoday",
+   "createdUtc": 1796599806,
+   "code": "DgoCbCoJUTz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgn7n7rBU71": {
+   "source": "indiatoday",
+   "createdUtc": 1796596206,
+   "code": "Dgn7n7rBU71",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and robberies are skipped per safety rules"
   }
  },
  "published": [
@@ -6692,5 +6720,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
