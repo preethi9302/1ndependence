@@ -10024,6 +10024,133 @@
    "rising": false,
    "status": "skipped",
    "reason": "statements"
+  },
+  "DgpPxH6n4Fv": {
+   "source": "hindustantimes",
+   "createdUtc": 1796643001,
+   "code": "DgpPxH6n4Fv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece"
+  },
+  "DgpPr5en5rp": {
+   "source": "hindustantimes",
+   "createdUtc": 1796640301,
+   "code": "DgpPr5en5rp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu"
+  },
+  "DgpN85RgvBR": {
+   "source": "hindustantimes",
+   "createdUtc": 1796639407,
+   "code": "DgpN85RgvBR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu"
+  },
+  "DgpKiuDn-Dn": {
+   "source": "hindustantimes",
+   "createdUtc": 1796637602,
+   "code": "DgpKiuDn-Dn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu"
+  },
+  "DgpFXgwDQhT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796634905,
+   "code": "DgpFXgwDQhT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu"
+  },
+  "DgoXA1QH5c0": {
+   "source": "hindustantimes",
+   "createdUtc": 1796634901,
+   "code": "DgoXA1QH5c0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpVN0Fpctw": {
+   "source": "indianexpress",
+   "createdUtc": 1796643055,
+   "code": "DgpVN0Fpctw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpFVVbJXSf": {
+   "source": "indianexpress",
+   "createdUtc": 1796634886,
+   "code": "DgpFVVbJXSf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpY5g8o1BY": {
+   "source": "timesnow",
+   "createdUtc": 1796645144,
+   "code": "DgpY5g8o1BY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpYKqWIanx": {
+   "source": "timesnow",
+   "createdUtc": 1796644801,
+   "code": "DgpYKqWIanx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpYA-3hRpg": {
+   "source": "timesnow",
+   "createdUtc": 1796644703,
+   "code": "DgpYA-3hRpg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/commercial content"
+  },
+  "DgpWR4MoyOF": {
+   "source": "timesnow",
+   "createdUtc": 1796643771,
+   "code": "DgpWR4MoyOF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpUdxsI7Ik": {
+   "source": "timesnow",
+   "createdUtc": 1796642820,
+   "code": "DgpUdxsI7Ik",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpTyTTSRUQ": {
+   "source": "timesnow",
+   "createdUtc": 1796642541,
+   "code": "DgpTyTTSRUQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpTF4htERJ": {
+   "source": "timesnow",
+   "createdUtc": 1796642100,
+   "code": "DgpTF4htERJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine spiritual post"
+  },
+  "DgpSgd4SGG5": {
+   "source": "timesnow",
+   "createdUtc": 1796641822,
+   "code": "DgpSgd4SGG5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
   }
  },
  "published": [
@@ -10481,5 +10608,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
