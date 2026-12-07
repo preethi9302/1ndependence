@@ -6723,7 +6723,7 @@
    "createdUtc": 1796612477,
    "code": "Dgoal4fErFo",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "vande-bharat-food-rule",
    "scene": "business",
@@ -6732,7 +6732,7 @@
    ],
    "sub": "Food charges are compulsory on Vande Bharat trains.",
    "photo": "Indian train railway",
-   "caption": "🍽️ Are you planning to travel on a Vande Bharat train soon?\n\n🚆 Catering charges for meals have now been made mandatory for passengers booking certain ticket categories.\n\n📍 This rule applies to Vande Bharat train services operating across the railway network.\n\n⚡ Passengers need to note this mandatory payment policy when planning their journey.\n\nHave you traveled on this train recently? 👇",
+   "caption": "🍽️ Are you planning to travel on a Vande Bharat train soon?\n\n🚆 Catering charges for meals have now been made mandatory for passengers booking certain ticket categories.\n\n📍 This rule applies to Vande Bharat train services operating across the railway network.\n\n⚡ Passengers need to note this mandatory payment policy when planning their journey.\n\nHave you traveled on this train recently? 👇\n\n[Vande Bharat train, Indian Railways, Chennai railway, Tamil Nadu travel, Train news today]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Vande Bharat train",
     "Indian Railways",
@@ -6743,7 +6743,12 @@
    "urgent": false,
    "flags": [
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgoal4fErFo.jpg",
+   "photoPage": "https://www.rawpixel.com/image/9858838/indian-head-railway-station-saskatchewan-september-1921",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796615123/reevwkloc1aol15f5r7o.jpg",
+   "publishingAt": 1796615069
   },
   "DgoaW6dJIMc": {
    "source": "puthiyathalaimurai",
@@ -6863,6 +6868,184 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine statement or political quote without direct new impact"
+  },
+  "DgoXBOLPY0Q": {
+   "source": "newindianexpress",
+   "createdUtc": 1796610606,
+   "code": "DgoXBOLPY0Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoeIY_OwDs": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796614393,
+   "code": "DgoeIY_OwDs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgodxA9gFO7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796614197,
+   "code": "DgodxA9gFO7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgodpruFxjq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796614090,
+   "code": "DgodpruFxjq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Closed Today"
+   ],
+   "sub": "Man-eater tiger is still untraced.",
+   "photo": "zoo entrance gate",
+   "caption": "🐅 Vandalur Zoo remains closed today!\n\n📍 The Arignar Anna Zoological Park in Vandalur, Tamil Nadu remains closed today as authorities continue efforts to catch the untraced man-eater tiger.\n\n⏳ The park management announced the closure on 07 December 2026 after the animal remained at large.\n\n👇 Have you heard about this security measure in your area?",
+   "tags": [
+    "Vandalur Zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur news",
+    "Chennai zoo closed"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgocnFIDfxv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796613561,
+   "code": "DgocnFIDfxv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgocmKlDEk8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796613538,
+   "code": "DgocmKlDEk8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Bay Depression May Form"
+   ],
+   "sub": "Low pressure over southwest Bay of Bengal persists.",
+   "photo": "heavy rain street",
+   "caption": "🌧️ Deep depression expected to intensify soon!\n\n📍 The persistent deep depression over the southwest Bay of Bengal is likely to strengthen into a depression today, according to meteorological forecasts.\n\n⏳ The weather system has been active in the region, bringing potential changes to weather patterns across Tamil Nadu.\n\n👇 Are you seeing rain in your area yet? ☔",
+   "tags": [
+    "Tamil Nadu weather",
+    "Chennai rain update",
+    "Bay of Bengal depression",
+    "IMD weather alert",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgocZVXDoaC": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796613447,
+   "code": "DgocZVXDoaC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgocT1mjJlb": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796613387,
+   "code": "DgocT1mjJlb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgocMKrnDcU": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796613347,
+   "code": "DgocMKrnDcU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgofeDMicwr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796615035,
+   "code": "DgofeDMicwr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgobaxfT-wh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796613033,
+   "code": "DgobaxfT-wh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoZf1mDFq_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796611941,
+   "code": "DgoZf1mDFq_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoZUg2E2-t": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796611851,
+   "code": "DgoZUg2E2-t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgoYys8TWyR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796611581,
+   "code": "DgoYys8TWyR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoXQB6DlXq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796610759,
+   "code": "DgoXQB6DlXq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoW03SzYLM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796610529,
+   "code": "DgoW03SzYLM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoVO7anNUi": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796609693,
+   "code": "DgoVO7anNUi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "edappadi-palaniswami-law-and-order"
   }
  },
  "published": [
@@ -7225,5 +7408,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
