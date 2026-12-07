@@ -10948,6 +10948,184 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgpqSvCDSgI": {
+   "source": "indiatoday",
+   "createdUtc": 1796654264,
+   "code": "DgpqSvCDSgI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crimes"
+  },
+  "DgppOSnjSkv": {
+   "source": "indiatoday",
+   "createdUtc": 1796653703,
+   "code": "DgppOSnjSkv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgpmPXcjVgr": {
+   "source": "indiatoday",
+   "createdUtc": 1796652139,
+   "code": "DgpmPXcjVgr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpkNRAST0D": {
+   "source": "indiatoday",
+   "createdUtc": 1796651158,
+   "code": "DgpkNRAST0D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpivp1mKoH": {
+   "source": "indiatoday",
+   "createdUtc": 1796650306,
+   "code": "Dgpivp1mKoH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgphxI4u3h7": {
+   "source": "indiatoday",
+   "createdUtc": 1796649820,
+   "code": "DgphxI4u3h7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpfJWsy3HU": {
+   "source": "indiatoday",
+   "createdUtc": 1796648562,
+   "code": "DgpfJWsy3HU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpdTTGyTew": {
+   "source": "indiatoday",
+   "createdUtc": 1796647508,
+   "code": "DgpdTTGyTew",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgppq9RE6NG": {
+   "source": "abpnadu",
+   "createdUtc": 1796653938,
+   "code": "Dgppq9RE6NG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgppcvagj4m": {
+   "source": "abpnadu",
+   "createdUtc": 1796653847,
+   "code": "Dgppcvagj4m",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ariyalur-school-caste-issue"
+  },
+  "Dgpnm4TEj53": {
+   "source": "abpnadu",
+   "createdUtc": 1796652884,
+   "code": "Dgpnm4TEj53",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpnLkUJt2m": {
+   "source": "abpnadu",
+   "createdUtc": 1796652634,
+   "code": "DgpnLkUJt2m",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpm0s8J0Ys": {
+   "source": "abpnadu",
+   "createdUtc": 1796652446,
+   "code": "Dgpm0s8J0Ys",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpmuBHEyVj": {
+   "source": "abpnadu",
+   "createdUtc": 1796652390,
+   "code": "DgpmuBHEyVj",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpmZlUFKu0": {
+   "source": "abpnadu",
+   "createdUtc": 1796652249,
+   "code": "DgpmZlUFKu0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgplQfsJPUJ": {
+   "source": "abpnadu",
+   "createdUtc": 1796651625,
+   "code": "DgplQfsJPUJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpq9kXk4AC": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796654615,
+   "code": "Dgpq9kXk4AC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpolObT-f3": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796654025,
+   "code": "DgpolObT-f3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "DgppmJbE0Md": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796653898,
+   "code": "DgppmJbE0Md",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgpphF-z0uU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796653808,
+   "code": "DgpphF-z0uU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpoxYyTlAp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796653581,
+   "code": "DgpoxYyTlAp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpnDrEE60y": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796652567,
+   "code": "DgpnDrEE60y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgplndnE9uT": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796651812,
+   "code": "DgplndnE9uT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgplMHBk-IZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796651588,
+   "code": "DgplMHBk-IZ",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -11424,5 +11602,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
