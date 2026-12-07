@@ -12543,6 +12543,111 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgqGkc4hxcZ": {
+   "source": "ndtv",
+   "createdUtc": 1796669053,
+   "code": "DgqGkc4hxcZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgqGAkJhGsu": {
+   "source": "ndtv",
+   "createdUtc": 1796668796,
+   "code": "DgqGAkJhGsu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgqEQKtg76r": {
+   "source": "ndtv",
+   "createdUtc": 1796668034,
+   "code": "DgqEQKtg76r",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgqDHQ9Ncui": {
+   "source": "ndtv",
+   "createdUtc": 1796667318,
+   "code": "DgqDHQ9Ncui",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgqCw2QBsDW": {
+   "source": "ndtv",
+   "createdUtc": 1796667208,
+   "code": "DgqCw2QBsDW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgqCkMdk94V": {
+   "source": "ndtv",
+   "createdUtc": 1796666990,
+   "code": "DgqCkMdk94V",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgqBdzvBjkk": {
+   "source": "ndtv",
+   "createdUtc": 1796666553,
+   "code": "DgqBdzvBjkk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgqAfGNvjSP": {
+   "source": "ndtv",
+   "createdUtc": 1796665970,
+   "code": "DgqAfGNvjSP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgp-Ed9H49A": {
+   "source": "hindustantimes",
+   "createdUtc": 1796667301,
+   "code": "Dgp-Ed9H49A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgp475xHyX_": {
+   "source": "hindustantimes",
+   "createdUtc": 1796664604,
+   "code": "Dgp475xHyX_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpzvbRH2y2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796661903,
+   "code": "DgpzvbRH2y2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpuoWlH06q": {
+   "source": "hindustantimes",
+   "createdUtc": 1796659281,
+   "code": "DgpuoWlH06q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgp-AstjaaS": {
+   "source": "indianexpress",
+   "createdUtc": 1796664606,
+   "code": "Dgp-AstjaaS",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpfL86pc5g": {
+   "source": "indianexpress",
+   "createdUtc": 1796662815,
+   "code": "DgpfL86pc5g",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgqLw3XpDLB": {
+   "source": "indianexpress",
+   "createdUtc": 1796659201,
+   "code": "DgqLw3XpDLB",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -13057,5 +13162,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
