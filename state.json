@@ -7159,7 +7159,7 @@
    "createdUtc": 1796614904,
    "code": "DgofCqLBTOl",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "sneha-ramp-walk-chennai",
    "scene": "cinema",
@@ -7168,7 +7168,7 @@
    ],
    "sub": "Actress Sneha wowed fans with her ramp walk in Chennai",
    "photo": "silk saree fashion show",
-   "caption": "✨ Actress Sneha stunned audiences with her style at an event!\n\n👗 The actress participated in a ramp walk event wearing a silk saree, leaving the crowd amazed at Meenambakkam in Chennai.\n\n🌟 Fans and attendees were mesmerized by her graceful appearance at the gathering.\n\nDid you catch this stylish event in the city? 👇",
+   "caption": "✨ Actress Sneha stunned audiences with her style at an event!\n\n👗 The actress participated in a ramp walk event wearing a silk saree, leaving the crowd amazed at Meenambakkam in Chennai.\n\n🌟 Fans and attendees were mesmerized by her graceful appearance at the gathering.\n\nDid you catch this stylish event in the city? 👇\n\n[Chennai news today, Tamil Nadu cinema, Actress Sneha, Meenambakkam Chennai, Kollywood updates]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu cinema",
@@ -7179,7 +7179,11 @@
    "urgent": false,
    "flags": [
     "chennai"
-   ]
+   ],
+   "proof": null,
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=162206039",
+   "credit": "Photo: DOLL CUPCAKE · CC BY-SA 4.0 · Wikimedia Commons",
+   "publishingAt": 1796622285
   },
   "DgoeVkqhFRw": {
    "source": "sathiyamnews",
@@ -7553,6 +7557,150 @@
    "rising": false,
    "status": "skipped",
    "reason": "International politics is not relevant to Chennai"
+  },
+  "Dgos79qjeDH": {
+   "source": "indianexpress",
+   "createdUtc": 1796622096,
+   "code": "Dgos79qjeDH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgngFEgkVna": {
+   "source": "indianexpress",
+   "createdUtc": 1796617802,
+   "code": "DgngFEgkVna",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgod7ojkTPd": {
+   "source": "indianexpress",
+   "createdUtc": 1796614202,
+   "code": "Dgod7ojkTPd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgorXXTHHxd": {
+   "source": "timesnow",
+   "createdUtc": 1796621312,
+   "code": "DgorXXTHHxd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoqrP6PuGM": {
+   "source": "timesnow",
+   "createdUtc": 1796621073,
+   "code": "DgoqrP6PuGM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religion or caste conflict"
+  },
+  "DgoprQwiMea": {
+   "source": "timesnow",
+   "createdUtc": 1796620386,
+   "code": "DgoprQwiMea",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DgooqsIowU2": {
+   "source": "timesnow",
+   "createdUtc": 1796619857,
+   "code": "DgooqsIowU2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgomVQqB2rz": {
+   "source": "timesnow",
+   "createdUtc": 1796618634,
+   "code": "DgomVQqB2rz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgolXoKqp88": {
+   "source": "timesnow",
+   "createdUtc": 1796618148,
+   "code": "DgolXoKqp88",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgokwvwRK7o": {
+   "source": "timesnow",
+   "createdUtc": 1796617840,
+   "code": "DgokwvwRK7o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: international conflict and disputes"
+  },
+  "DgojwYDo3Dw": {
+   "source": "timesnow",
+   "createdUtc": 1796617282,
+   "code": "DgojwYDo3Dw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgomwSHID2Z": {
+   "source": "cnnnews18",
+   "createdUtc": 1796618854,
+   "code": "DgomwSHID2Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Religion or caste conflict"
+  },
+  "DgollQfv0iV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796618284,
+   "code": "DgollQfv0iV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgok6b7iH2d": {
+   "source": "cnnnews18",
+   "createdUtc": 1796617889,
+   "code": "Dgok6b7iH2d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgoiVBViHgW": {
+   "source": "cnnnews18",
+   "createdUtc": 1796616534,
+   "code": "DgoiVBViHgW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgofpQzCEkm": {
+   "source": "cnnnews18",
+   "createdUtc": 1796615127,
+   "code": "DgofpQzCEkm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgobYNAiCeN": {
+   "source": "cnnnews18",
+   "createdUtc": 1796612890,
+   "code": "DgobYNAiCeN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoZX6-IJaD": {
+   "source": "cnnnews18",
+   "createdUtc": 1796611839,
+   "code": "DgoZX6-IJaD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: civil unrest and protests"
   }
  },
  "published": [
@@ -7934,5 +8082,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
