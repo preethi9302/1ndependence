@@ -8738,6 +8738,143 @@
    "rising": false,
    "status": "skipped",
    "reason": "Reactions and statements by minor political activist"
+  },
+  "DgpANdABsZm": {
+   "source": "ndtv",
+   "createdUtc": 1796632205,
+   "code": "DgpANdABsZm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo9mzePPWu": {
+   "source": "ndtv",
+   "createdUtc": 1796630911,
+   "code": "Dgo9mzePPWu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgo5VcENLgp": {
+   "source": "ndtv",
+   "createdUtc": 1796628679,
+   "code": "Dgo5VcENLgp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgo5OqTOv3U": {
+   "source": "ndtv",
+   "createdUtc": 1796628579,
+   "code": "Dgo5OqTOv3U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgo02AAx711": {
+   "source": "ndtv",
+   "createdUtc": 1796626313,
+   "code": "Dgo02AAx711",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgoha5dBZhG": {
+   "source": "ndtv",
+   "createdUtc": 1796623202,
+   "code": "Dgoha5dBZhG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpB3E1n3ty": {
+   "source": "hindustantimes",
+   "createdUtc": 1796633066,
+   "code": "DgpB3E1n3ty",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religious or caste conflict"
+  },
+  "DgpAPJJHxty": {
+   "source": "hindustantimes",
+   "createdUtc": 1796632202,
+   "code": "DgpAPJJHxty",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-delimitation"
+  },
+  "Dgo-RrDIM-6": {
+   "source": "hindustantimes",
+   "createdUtc": 1796631187,
+   "code": "Dgo-RrDIM-6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bilkis-bano-supreme-court"
+  },
+  "Dgo84AKn-LK": {
+   "source": "hindustantimes",
+   "createdUtc": 1796630402,
+   "code": "Dgo84AKn-LK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo7E47n-F1": {
+   "source": "hindustantimes",
+   "createdUtc": 1796628602,
+   "code": "Dgo7E47n-F1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgo4UkwH86v": {
+   "source": "hindustantimes",
+   "createdUtc": 1796628064,
+   "code": "Dgo4UkwH86v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgo17ymnxp9": {
+   "source": "hindustantimes",
+   "createdUtc": 1796626801,
+   "code": "Dgo17ymnxp9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgo0ZSJCQpR": {
+   "source": "hindustantimes",
+   "createdUtc": 1796626100,
+   "code": "Dgo0ZSJCQpR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgo6WJCpW1-": {
+   "source": "indianexpress",
+   "createdUtc": 1796629126,
+   "code": "Dgo6WJCpW1-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgoyZXIRKms": {
+   "source": "indianexpress",
+   "createdUtc": 1796624997,
+   "code": "DgoyZXIRKms",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgouS1PDdbh": {
+   "source": "indianexpress",
+   "createdUtc": 1796622807,
+   "code": "DgouS1PDdbh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -9157,5 +9294,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
