@@ -10500,7 +10500,7 @@
    "createdUtc": 1796647916,
    "code": "DgpeLyGmj8f",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tn-digital-marksheets",
    "scene": "general",
@@ -10887,6 +10887,14 @@
    "source": "news7tamil",
    "scene": "politics",
    "at": 1796643980
+  },
+  {
+   "id": "DgpeLyGmj8f",
+   "mediaId": "18082319984404369",
+   "story": "tn-digital-marksheets",
+   "source": "thanthitv",
+   "scene": "general",
+   "at": 1796651208
   }
  ],
  "log": [
@@ -11252,6 +11260,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796643966/kodsoecclfe9lwya06of.jpg",
    "permalink": "https://www.instagram.com/p/DgpWqQYF99v/",
    "synced": true
+  },
+  {
+   "number": 34,
+   "at": 1796651208,
+   "headline": "+1 Arrear Pass!",
+   "caption": "🎉 Good news for students who had arrear exams!\n\n📋 The Tamil Nadu government has announced that all students who had arrear exams in the +1 public exams from 2018 to 2025 are declared passed.\n\n🏫 This decision applies across the state, bringing relief to many students who were waiting to clear their exams.\n\nWhat do you think of this sudden announcement? 👇\n\n[Tamil Nadu news, Chennai education, TN Govt, 11th students, Tamil Nadu school exams]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/DgpeLyGmj8f/",
+   "proofUrl": "",
+   "permalink": "https://www.instagram.com/p/DgpkcU4mhil/",
+   "synced": false
   }
  ],
  "cursor": 8
