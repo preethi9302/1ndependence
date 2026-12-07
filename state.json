@@ -9273,6 +9273,174 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgpMKTMH2Wk": {
+   "source": "thanthitv",
+   "createdUtc": 1796638466,
+   "code": "DgpMKTMH2Wk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpLMxgH1uV": {
+   "source": "thanthitv",
+   "createdUtc": 1796637962,
+   "code": "DgpLMxgH1uV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpKulDn-9s": {
+   "source": "thanthitv",
+   "createdUtc": 1796637715,
+   "code": "DgpKulDn-9s",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpKrftmrLD": {
+   "source": "thanthitv",
+   "createdUtc": 1796637690,
+   "code": "DgpKrftmrLD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpKj_gH21l": {
+   "source": "thanthitv",
+   "createdUtc": 1796637628,
+   "code": "DgpKj_gH21l",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpJjtGJeE9": {
+   "source": "thanthitv",
+   "createdUtc": 1796637166,
+   "code": "DgpJjtGJeE9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpJi-jD5cr": {
+   "source": "thanthitv",
+   "createdUtc": 1796637095,
+   "code": "DgpJi-jD5cr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpJTzGhd91": {
+   "source": "thanthitv",
+   "createdUtc": 1796637026,
+   "code": "DgpJTzGhd91",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpLXP-E7W-": {
+   "source": "newindianexpress",
+   "createdUtc": 1796638048,
+   "code": "DgpLXP-E7W-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpKQRCzxvm": {
+   "source": "newindianexpress",
+   "createdUtc": 1796637494,
+   "code": "DgpKQRCzxvm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpHeSrz8xo": {
+   "source": "newindianexpress",
+   "createdUtc": 1796636038,
+   "code": "DgpHeSrz8xo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpEJuGSy6K": {
+   "source": "newindianexpress",
+   "createdUtc": 1796634270,
+   "code": "DgpEJuGSy6K",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpA0LxyWm_": {
+   "source": "newindianexpress",
+   "createdUtc": 1796632544,
+   "code": "DgpA0LxyWm_",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgo_MVTTG4H": {
+   "source": "newindianexpress",
+   "createdUtc": 1796631694,
+   "code": "Dgo_MVTTG4H",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgo9NCHTnUd": {
+   "source": "newindianexpress",
+   "createdUtc": 1796630653,
+   "code": "Dgo9NCHTnUd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgo5nPLSDui": {
+   "source": "newindianexpress",
+   "createdUtc": 1796628766,
+   "code": "Dgo5nPLSDui",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpMHkxl_Lq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796638453,
+   "code": "DgpMHkxl_Lq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpL8cbDC1Y": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796638428,
+   "code": "DgpL8cbDC1Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpL-2okjOE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796638410,
+   "code": "DgpL-2okjOE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpL5wgvB-L": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796638382,
+   "code": "DgpL5wgvB-L",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpLffcl7Yu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796638124,
+   "code": "DgpLffcl7Yu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpK9FWtRP9": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796637985,
+   "code": "DgpK9FWtRP9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpKHLdGZDE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796637422,
+   "code": "DgpKHLdGZDE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpJpxgibG7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796637172,
+   "code": "DgpJpxgibG7",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -9711,5 +9879,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
