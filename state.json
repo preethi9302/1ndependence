@@ -9088,7 +9088,7 @@
    "createdUtc": 1796630939,
    "code": "Dgo9ux0jRKA",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "coimbatore-govt-school-students-flight",
    "scene": "general",
@@ -9097,7 +9097,7 @@
    ],
    "sub": "Govt school students fly from Chennai to Coimbatore.",
    "photo": "airplane window in flight",
-   "caption": "✈️ Have you ever experienced your very first flight? \n\n📍 Government school students from Tamil Nadu recently experienced their first-ever flight journey from Chennai to Coimbatore.\n\n🌟 The excited youngsters shared their joyous reactions, stating that it was a truly fun and memorable experience to fly for the very first time.\n\n💬 What was your very first travel experience like? 👇",
+   "caption": "✈️ Have you ever experienced your very first flight? \n\n📍 Government school students from Tamil Nadu recently experienced their first-ever flight journey from Chennai to Coimbatore.\n\n🌟 The excited youngsters shared their joyous reactions, stating that it was a truly fun and memorable experience to fly for the very first time.\n\n💬 What was your very first travel experience like? 👇\n\n[Chennai news today, Tamil Nadu school students, Coimbatore news, Govt school students, Chennai to Coimbatore flight]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu school students",
@@ -9108,7 +9108,12 @@
    "urgent": false,
    "flags": [
     "chennai"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgo9ux0jRKA.jpg",
+   "photoPage": "https://stocksnap.io/photo/airplane-window-91ZWDHRPM8",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796636763/wwwmlqtcthsn9chacz4k.jpg",
+   "publishingAt": 1796636698
   },
   "Dgo9PDEAcLq": {
    "source": "polimernews",
@@ -9125,6 +9130,149 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
+  },
+  "DgpIrH8jNYd": {
+   "source": "sunnews",
+   "createdUtc": 1796636638,
+   "code": "DgpIrH8jNYd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpHcuujEGQ": {
+   "source": "sunnews",
+   "createdUtc": 1796635995,
+   "code": "DgpHcuujEGQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpGNYxIyAZ": {
+   "source": "sunnews",
+   "createdUtc": 1796635390,
+   "code": "DgpGNYxIyAZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpGCG9DCos": {
+   "source": "sunnews",
+   "createdUtc": 1796635254,
+   "code": "DgpGCG9DCos",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpFdfLk5I8": {
+   "source": "sunnews",
+   "createdUtc": 1796634953,
+   "code": "DgpFdfLk5I8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpDnQKINu4": {
+   "source": "sunnews",
+   "createdUtc": 1796634012,
+   "code": "DgpDnQKINu4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpBPwFgAKq": {
+   "source": "sunnews",
+   "createdUtc": 1796632743,
+   "code": "DgpBPwFgAKq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpACgnIJ53": {
+   "source": "sunnews",
+   "createdUtc": 1796632153,
+   "code": "DgpACgnIJ53",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgpBVBmiAHp": {
+   "source": "the_hindu",
+   "createdUtc": 1796632843,
+   "code": "DgpBVBmiAHp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo4sArjdIU": {
+   "source": "the_hindu",
+   "createdUtc": 1796628256,
+   "code": "Dgo4sArjdIU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo2sMFDcKA": {
+   "source": "the_hindu",
+   "createdUtc": 1796627209,
+   "code": "Dgo2sMFDcKA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpIGwFknH9": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796636340,
+   "code": "DgpIGwFknH9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpF-oCp5dr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796635289,
+   "code": "DgpF-oCp5dr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madurai-lost-luggage-recovery"
+  },
+  "DgpFksQp5YY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796635071,
+   "code": "DgpFksQp5YY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "DgpEX1GkukU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796634382,
+   "code": "DgpEX1GkukU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpEJU7JXyQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796634311,
+   "code": "DgpEJU7JXyQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political temple visit"
+  },
+  "DgpEIKovwVC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796634270,
+   "code": "DgpEIKovwVC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpEEx1EvOa": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796634226,
+   "code": "DgpEEx1EvOa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpDXFIzH-L": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796633864,
+   "code": "DgpDXFIzH-L",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -9544,5 +9692,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
