@@ -10419,7 +10419,7 @@
    "createdUtc": 1796647755,
    "code": "Dgpd4KOkpn-",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "cauvery-water-release-recommendation",
    "scene": "general",
@@ -10428,7 +10428,7 @@
    ],
    "sub": "Karnataka ordered to release water as per shortfall.",
    "photo": "Cauvery river flow",
-   "caption": "🌊 Karnataka has been ordered to release water to Tamil Nadu!\n\n⚖️ The directive instructs the neighboring state to ensure water is released according to the existing shortfall requirements.\n\n💧 This comes as a crucial development for water management and agriculture in Tamil Nadu.\n\nHow will this affect our water levels? 👇",
+   "caption": "🌊 Karnataka has been ordered to release water to Tamil Nadu!\n\n⚖️ The directive instructs the neighboring state to ensure water is released according to the existing shortfall requirements.\n\n💧 This comes as a crucial development for water management and agriculture in Tamil Nadu.\n\nHow will this affect our water levels? 👇\n\n[Tamil Nadu news, Chennai water, Cauvery River, Karnataka water release, Tamil Nadu politics]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Tamil Nadu news",
     "Chennai water",
@@ -10441,7 +10441,12 @@
     "dailyLife",
     "breaking",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgpd4KOkpn-.jpg",
+   "photoPage": "https://www.flickr.com/photos/36674132@N02/3442763526",
+   "credit": "Photo: legends2k · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796658406/yxf8qv2nu4bzuo0yzbvq.jpg",
+   "publishingAt": 1796658318
   },
   "Dgpddbbkt2C": {
    "source": "puthiyathalaimurai",
@@ -11290,6 +11295,166 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "DgpvSG_jW2S": {
+   "source": "indianexpress",
+   "createdUtc": 1796656880,
+   "code": "DgpvSG_jW2S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgppcaJpjKK": {
+   "source": "indianexpress",
+   "createdUtc": 1796652709,
+   "code": "DgppcaJpjKK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DgqZiPNpfle": {
+   "source": "indianexpress",
+   "createdUtc": 1796652003,
+   "code": "DgqZiPNpfle",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DgpfltJirx-": {
+   "source": "indianexpress",
+   "createdUtc": 1796648804,
+   "code": "DgpfltJirx-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "Dgpxb4EBMWC": {
+   "source": "timesnow",
+   "createdUtc": 1796658009,
+   "code": "Dgpxb4EBMWC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgpt6Wkl376": {
+   "source": "timesnow",
+   "createdUtc": 1796656186,
+   "code": "Dgpt6Wkl376",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgptYzuqpfy": {
+   "source": "timesnow",
+   "createdUtc": 1796655941,
+   "code": "DgptYzuqpfy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgptGOkSH-u": {
+   "source": "timesnow",
+   "createdUtc": 1796655825,
+   "code": "DgptGOkSH-u",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgpsa5yIzSK": {
+   "source": "timesnow",
+   "createdUtc": 1796655379,
+   "code": "Dgpsa5yIzSK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DgprwH2AgS3": {
+   "source": "timesnow",
+   "createdUtc": 1796655113,
+   "code": "DgprwH2AgS3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DgprRmalc03": {
+   "source": "timesnow",
+   "createdUtc": 1796654812,
+   "code": "DgprRmalc03",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "Dgpqoi-Qn9b": {
+   "source": "timesnow",
+   "createdUtc": 1796654460,
+   "code": "Dgpqoi-Qn9b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DgpwTSnCKtF": {
+   "source": "cnnnews18",
+   "createdUtc": 1796657414,
+   "code": "DgpwTSnCKtF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgpvfD9Pbwm": {
+   "source": "cnnnews18",
+   "createdUtc": 1796657012,
+   "code": "DgpvfD9Pbwm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpu_TNCGq7": {
+   "source": "cnnnews18",
+   "createdUtc": 1796656726,
+   "code": "Dgpu_TNCGq7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgpt6duiLqI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796656162,
+   "code": "Dgpt6duiLqI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgptCuLBJai": {
+   "source": "cnnnews18",
+   "createdUtc": 1796655959,
+   "code": "DgptCuLBJai",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgpsVDEiD9M": {
+   "source": "cnnnews18",
+   "createdUtc": 1796655331,
+   "code": "DgpsVDEiD9M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "Dgpo1PRiAAJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796653498,
+   "code": "Dgpo1PRiAAJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "Dgpnf9oiPkr": {
+   "source": "cnnnews18",
+   "createdUtc": 1796652799,
+   "code": "Dgpnf9oiPkr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mk-stalin-vijay-tiruparangundram"
   }
  },
  "published": [
@@ -11766,5 +11931,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
