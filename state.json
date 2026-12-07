@@ -8069,6 +8069,181 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dgo1-neGnQK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626874,
+   "code": "Dgo1-neGnQK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo1z9BFVYM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626771,
+   "code": "Dgo1z9BFVYM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo1qmEDPiX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626734,
+   "code": "Dgo1qmEDPiX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo1niIgmNR": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626678,
+   "code": "Dgo1niIgmNR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo1n5xHEdM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626659,
+   "code": "Dgo1n5xHEdM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgo1isqnO6W": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626616,
+   "code": "Dgo1isqnO6W",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgo04shjZ-S": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626293,
+   "code": "Dgo04shjZ-S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo053eifYc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796626274,
+   "code": "Dgo053eifYc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo1TJEjeSc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796626480,
+   "code": "Dgo1TJEjeSc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgo0KSMEXEI": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796625942,
+   "code": "Dgo0KSMEXEI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgozaDxlARV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796625509,
+   "code": "DgozaDxlARV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgozTK1GzMS": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796625487,
+   "code": "DgozTK1GzMS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgoy_30CYip": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796625274,
+   "code": "Dgoy_30CYip",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "mk-stalin-vijay-tiruparangundram",
+   "scene": "politics",
+   "head": [
+    "Stalin Questions Vijay"
+   ],
+   "sub": "MK Stalin asks TVK's stand on Tiruparangundram.",
+   "photo": "Madurai Meenakshi Amman Temple street",
+   "caption": "🐘 When will Chief Minister Vijay open up about Tiruparangundram and delimitation?\n\n💬 DMK leader MK Stalin questioned Tamilaga Vettri Kazhagam leader and Chief Minister Vijay in an X post about his stand on the Tiruparangundram issue.\n\n🏛️ Stalin stated that Prime Minister Narendra Modi spoke in detail in Madurai yesterday against the Tamil Nadu government's stance on the Tiruparangundram lamp issue, adding that speaking publicly about a matter under Supreme Court review is improper.\n\n❓ What is the TVK government's stand on this, and what is CM Vijay afraid of disclosing?\n\nWhat are your thoughts on this political debate? 👇",
+   "tags": [
+    "MK Stalin",
+    "TVK Vijay",
+    "Tiruparangundram",
+    "Chennai politics",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgoyjpOAZSE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796625065,
+   "code": "DgoyjpOAZSE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgox0ohE6VN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796624714,
+   "code": "Dgox0ohE6VN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoxYgeiZc9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796624427,
+   "code": "DgoxYgeiZc9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "admk-jewel-loan-nirmala-sitharaman",
+   "scene": "business",
+   "head": [
+    "AIADMK MP Seeks Loan Time"
+   ],
+   "sub": "AIADMK MP Inbadurai writes to Nirmala Sitharaman.",
+   "photo": "Indian currency and gold coins",
+   "caption": "🏦 AIADMK MP Inbadurai has requested a 6-month extension to pay the jewellery loan difference amount!\n\n✉️ He wrote a formal letter addressed to Union Finance Minister Nirmala Sitharaman, urging the central government to grant the time period for the repayment.\n\n📋 The request has been raised to support borrowers dealing with financial constraints regarding their gold loans.\n\nDo you think this extension will help borrowers? 👇",
+   "tags": [
+    "Nirmala Sitharaman",
+    "AIADMK Inbadurai",
+    "Jewellery loan Chennai",
+    "Tamil Nadu business",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgoogYmKDDj": {
+   "source": "thenewsminute",
+   "createdUtc": 1796619933,
+   "code": "DgoogYmKDDj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -8469,5 +8644,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
