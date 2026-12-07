@@ -6723,7 +6723,7 @@
    "createdUtc": 1796612477,
    "code": "Dgoal4fErFo",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "vande-bharat-food-rule",
    "scene": "business",
@@ -7096,6 +7096,14 @@
    "source": "sathiyamnews",
    "scene": "general",
    "at": 1796571994
+  },
+  {
+   "id": "Dgoal4fErFo",
+   "mediaId": "18087182069339458",
+   "story": "vande-bharat-food-rule",
+   "source": "puthiyathalaimurai",
+   "scene": "business",
+   "at": 1796615136
   }
  ],
  "log": [
@@ -7406,6 +7414,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796571979/cggisuoeeubatlrdhkmd.jpg",
    "permalink": "https://www.instagram.com/p/DgnNWtkjG7U/",
    "synced": true
+  },
+  {
+   "number": 29,
+   "at": 1796615136,
+   "headline": "Vande Bharat Meals",
+   "caption": "🍽️ Are you planning to travel on a Vande Bharat train soon?\n\n🚆 Catering charges for meals have now been made mandatory for passengers booking certain ticket categories.\n\n📍 This rule applies to Vande Bharat train services operating across the railway network.\n\n⚡ Passengers need to note this mandatory payment policy when planning their journey.\n\nHave you traveled on this train recently? 👇\n\n[Vande Bharat train, Indian Railways, Chennai railway, Tamil Nadu travel, Train news today]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/Dgoal4fErFo/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796615123/reevwkloc1aol15f5r7o.jpg",
+   "permalink": "https://www.instagram.com/p/Dgofpcimrdp/",
+   "synced": false
   }
  ],
  "cursor": 8
