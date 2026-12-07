@@ -11455,6 +11455,262 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "mk-stalin-vijay-tiruparangundram"
+  },
+  "Dgp1WUTFEmD": {
+   "source": "polimernews",
+   "createdUtc": 1796660090,
+   "code": "Dgp1WUTFEmD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruverkadu-sanitation-issue",
+   "scene": "chennai",
+   "head": [
+    "Thiruverkadu Road Mess"
+   ],
+   "sub": "Garbage and overflow trouble devotees in Thiruverkadu.",
+   "photo": "muddy street garbage",
+   "caption": "⚠️ Are bad roads and sewage leaks ruining your temple visits?\n\n🚽 The famous Sri Devi Karumariamman Temple area in Thiruverkadu is currently facing severe health and sanitation issues.\n\n🛣️ Roads have been left covered in mud and overflowing sewage, causing immense hardship for the visiting devotees.\n\nHave you seen this in your area? 👇",
+   "tags": [
+    "Thiruverkadu news",
+    "Chennai sanitation",
+    "Devotees suffer",
+    "Chennai local news",
+    "Tamil Nadu roads"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgpzE3JkvTs": {
+   "source": "polimernews",
+   "createdUtc": 1796658940,
+   "code": "DgpzE3JkvTs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpyxKVFHlw": {
+   "source": "polimernews",
+   "createdUtc": 1796658730,
+   "code": "DgpyxKVFHlw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpykNxjCGl": {
+   "source": "polimernews",
+   "createdUtc": 1796658624,
+   "code": "DgpykNxjCGl",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Tiger Spotted"
+   ],
+   "sub": "New drone and CCTV visuals emerge of the escaped tiger.",
+   "photo": "dense forest aerial view",
+   "caption": "🐅 Has the missing zoo animal finally been tracked down?\n\n📹 Fresh visuals have emerged showing the tiger that escaped from the Vandalur Zoo, captured once again on surveillance cameras.\n\n📍 The new footage offers updated clues from the Chengalpattu area as search efforts continue.\n\nHave you heard any updates about this search? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Tiger missing Chennai",
+    "Chengalpattu news",
+    "Chennai wildlife",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgpyMTNCDh-": {
+   "source": "polimernews",
+   "createdUtc": 1796658445,
+   "code": "DgpyMTNCDh-",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "google-search-cm-vijay",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Departs Norway"
+   ],
+   "sub": "Chief Minister Vijay leaves Chennai airport for Norway.",
+   "photo": "airport departure lounge",
+   "caption": "✈️ Where is Tamil Nadu's Chief Minister headed today?\n\n🛫 Chief Minister Vijay has departed from the Chennai International Airport to Norway to participate in upcoming international events.\n\n🇳🇴 He is scheduled to attend various high-profile programmes and events during his official visit abroad.\n\nAre you following these international political visits? 👇",
+   "tags": [
+    "CM Vijay",
+    "Chennai Airport",
+    "Norway visit",
+    "Tamil Nadu politics",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "Dgpx0UriU8n": {
+   "source": "polimernews",
+   "createdUtc": 1796658209,
+   "code": "Dgpx0UriU8n",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpv68UEVem": {
+   "source": "polimernews",
+   "createdUtc": 1796657253,
+   "code": "Dgpv68UEVem",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "DgpuhmXgLaE": {
+   "source": "polimernews",
+   "createdUtc": 1796656516,
+   "code": "DgpuhmXgLaE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgp0-olExVD": {
+   "source": "sunnews",
+   "createdUtc": 1796659866,
+   "code": "Dgp0-olExVD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpy-5tE0kl": {
+   "source": "sunnews",
+   "createdUtc": 1796658820,
+   "code": "Dgpy-5tE0kl",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpxiDmxAAb": {
+   "source": "sunnews",
+   "createdUtc": 1796658108,
+   "code": "DgpxiDmxAAb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "The caption is too vague and contradictory regarding real events."
+  },
+  "DgpxJefE1ZZ": {
+   "source": "sunnews",
+   "createdUtc": 1796657858,
+   "code": "DgpxJefE1ZZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpwAMmoPGG": {
+   "source": "sunnews",
+   "createdUtc": 1796657284,
+   "code": "DgpwAMmoPGG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgpvTiJE5zs": {
+   "source": "sunnews",
+   "createdUtc": 1796656892,
+   "code": "DgpvTiJE5zs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "The caption is too vague to tell what happened."
+  },
+  "Dgpu__tiSZe": {
+   "source": "sunnews",
+   "createdUtc": 1796656785,
+   "code": "Dgpu__tiSZe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "DgpuVyHk-TF": {
+   "source": "sunnews",
+   "createdUtc": 1796656386,
+   "code": "DgpuVyHk-TF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "viduthalai-rajendran-modi"
+  },
+  "Dgp1JTJCx6t": {
+   "source": "the_hindu",
+   "createdUtc": 1796660062,
+   "code": "Dgp1JTJCx6t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "DgpzJwpCesD": {
+   "source": "the_hindu",
+   "createdUtc": 1796659017,
+   "code": "DgpzJwpCesD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgpvzhUCgHc": {
+   "source": "the_hindu",
+   "createdUtc": 1796657233,
+   "code": "DgpvzhUCgHc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "Dgpq550izsO": {
+   "source": "the_hindu",
+   "createdUtc": 1796654673,
+   "code": "Dgpq550izsO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgpm9YeDfnn": {
+   "source": "the_hindu",
+   "createdUtc": 1796652516,
+   "code": "Dgpm9YeDfnn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgpld_KFGp5": {
+   "source": "the_hindu",
+   "createdUtc": 1796651775,
+   "code": "Dgpld_KFGp5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Located"
+   ],
+   "sub": "Zoo director says missing tiger is inside premises.",
+   "photo": "zoo enclosure forest trees",
+   "caption": "🐅 Is the missing Vandalur Zoo tiger still inside the grounds?\n\n🌳 Arignar Anna Zoological Park director Ritto Cyriac stated on Monday that the missing tiger is safely inside the zoo premises and has not escaped outside.\n\n📷 Officials confirmed that 25 GSM-enabled cameras captured the tiger's movement live on Sunday night, alongside department video footage and images.\n\n🚁 Search operations are actively continuing with forest personnel using thermal drones and surveillance equipment to track the animal.\n\nHave you been following this wildlife search? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "Chennai tiger escape",
+    "wildlife Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
   }
  },
  "published": [
@@ -11950,5 +12206,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
