@@ -12648,6 +12648,14 @@
    "code": "DgqLw3XpDLB",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgqKIgDDsIH": {
+   "source": "polimernews",
+   "createdUtc": 1796670981,
+   "code": "DgqKIgDDsIH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
   }
  },
  "published": [
@@ -13162,5 +13170,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
