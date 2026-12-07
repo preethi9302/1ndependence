@@ -6430,6 +6430,70 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgoR5RIEkU5": {
+   "source": "hindustantimes",
+   "createdUtc": 1796607901,
+   "code": "DgoR5RIEkU5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sports event outside Chennai with low local daily impact."
+  },
+  "DgnO7kwn2nq": {
+   "source": "hindustantimes",
+   "createdUtc": 1796605203,
+   "code": "DgnO7kwn2nq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National airline financial results with no specific Chennai impact mentioned in the caption."
+  },
+  "DgoQLwUEcox": {
+   "source": "indianexpress",
+   "createdUtc": 1796607001,
+   "code": "DgoQLwUEcox",
+   "rising": false,
+   "status": "skipped",
+   "reason": "West Bengal event with no direct connection to Chennai or Tamil Nadu."
+  },
+  "DgoJX_mEcdb": {
+   "source": "indianexpress",
+   "createdUtc": 1796603401,
+   "code": "DgoJX_mEcdb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Parliamentary statistics on women MPs without local Chennai or Tamil Nadu context."
+  },
+  "DgoCektESdR": {
+   "source": "indianexpress",
+   "createdUtc": 1796599801,
+   "code": "DgoCektESdR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Multi-state medical fraud case without specific details regarding Chennai or Tamil Nadu."
+  },
+  "DgoUu8aq1ic": {
+   "source": "timesnow",
+   "createdUtc": 1796609406,
+   "code": "DgoUu8aq1ic",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and does not meet appeal criteria for local readers."
+  },
+  "DgoS4yGIQP4": {
+   "source": "timesnow",
+   "createdUtc": 1796608440,
+   "code": "DgoS4yGIQP4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news not relevant to local daily life in Chennai or Tamil Nadu."
+  },
+  "DgoRPJpu9cs": {
+   "source": "timesnow",
+   "createdUtc": 1796607581,
+   "code": "DgoRPJpu9cs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi pollution news, not relevant to Chennai or Tamil Nadu readers."
   }
  },
  "published": [
@@ -6792,5 +6856,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
