@@ -7849,6 +7849,226 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgoz4mPp1Aq": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796625768,
+   "code": "Dgoz4mPp1Aq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine police activity"
+  },
+  "DgozMnApr0Z": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796625409,
+   "code": "DgozMnApr0Z",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Tiger"
+   ],
+   "sub": "Minister Vanni Arasu responds on the escaped tiger.",
+   "photo": "zoo entrance green trees",
+   "caption": "🐅 Minister Vanni Arasu has addressed questions regarding the tiger that escaped at Vandalur Zoo.\n\n🔍 Authorities have been reviewing CCTV footage and tracking the situation closely in the area.\n\n🌳 The incident has drawn significant public attention surrounding safety measures at the zoo in Chengalpattu district.\n\nDid you follow updates on this search operation? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu animals",
+    "Chennai wildlife",
+    "Vanni Arasu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgoyrofBpyG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796625109,
+   "code": "DgoyrofBpyG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgoybiApu9c": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796625047,
+   "code": "DgoybiApu9c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgoxu67K9V5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796624630,
+   "code": "Dgoxu67K9V5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgoxvJDkjH9": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796624612,
+   "code": "DgoxvJDkjH9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgoxhKphiGQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796624499,
+   "code": "DgoxhKphiGQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgoxM4SJS66": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796624375,
+   "code": "DgoxM4SJS66",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgo0Cj3AKVD": {
+   "source": "thanthitv",
+   "createdUtc": 1796625840,
+   "code": "Dgo0Cj3AKVD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by DgozavZj2oC"
+  },
+  "Dgoz-YlBFdF": {
+   "source": "thanthitv",
+   "createdUtc": 1796625829,
+   "code": "Dgoz-YlBFdF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "Dgozr4hD3wN": {
+   "source": "thanthitv",
+   "createdUtc": 1796625634,
+   "code": "Dgozr4hD3wN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine court petition"
+  },
+  "DgoziuHnPZm": {
+   "source": "thanthitv",
+   "createdUtc": 1796625590,
+   "code": "DgoziuHnPZm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by a detailed report or too brief"
+  },
+  "DgozavZj2oC": {
+   "source": "thanthitv",
+   "createdUtc": 1796625493,
+   "code": "DgozavZj2oC",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgozHzRD8fj": {
+   "source": "thanthitv",
+   "createdUtc": 1796625338,
+   "code": "DgozHzRD8fj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political criticism"
+  },
+  "Dgoy_Mbjg6w": {
+   "source": "thanthitv",
+   "createdUtc": 1796625298,
+   "code": "Dgoy_Mbjg6w",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tn-digital-marksheets",
+   "scene": "general",
+   "head": [
+    "Digital Marksheets TN"
+   ],
+   "sub": "Tamil Nadu government issues new GO",
+   "photo": "digital tablet and student books",
+   "caption": "Public exam mark sheets are going digital! 📱\n\n📄 The Tamil Nadu government has officially issued a government order to digitize public examination mark sheets across the state.\n\n🏫 This move aims to modernize how student academic records are stored, accessed, and managed for public exams.\n\nWhat do you think about this digital shift in education? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai education",
+    "TN Govt",
+    "public examinations",
+    "marksheet GO"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dgoy7GRjzXG": {
+   "source": "thanthitv",
+   "createdUtc": 1796625235,
+   "code": "Dgoy7GRjzXG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, wishes or personal remarks"
+  },
+  "DgoyGrgyPAz": {
+   "source": "newindianexpress",
+   "createdUtc": 1796624807,
+   "code": "DgoyGrgyPAz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgor1LrSXId": {
+   "source": "newindianexpress",
+   "createdUtc": 1796621555,
+   "code": "Dgor1LrSXId",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Tiger Sighted in Zoo"
+   ],
+   "sub": "Gudalur tiger spotted on Vandalur premises",
+   "photo": "forest trees ground path mist",
+   "caption": "Fresh evidence found in the search for the escaped tiger! 🐅\n\n👀 The 12-year-old Gudalur tiger that escaped from the Vandalur zoo rescue centre was spotted moving inside the premises by a ground patrol team at 4.45 am on Monday.\n\n🌲 This sighting gives forest officials crucial clues about the big cat’s movements as the intensive search operation enters its third day.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo",
+    "tiger escape",
+    "Gudalur tiger"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgoppBDMSRB": {
+   "source": "newindianexpress",
+   "createdUtc": 1796620370,
+   "code": "DgoppBDMSRB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgojRHJsJDj": {
+   "source": "newindianexpress",
+   "createdUtc": 1796617029,
+   "code": "DgojRHJsJDj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -8249,5 +8469,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
