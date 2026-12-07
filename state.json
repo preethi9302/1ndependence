@@ -11711,6 +11711,214 @@
     "chennai",
     "major"
    ]
+  },
+  "Dgp4VA3JoyE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796661703,
+   "code": "Dgp4VA3JoyE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague political statement without verifiable new facts or events"
+  },
+  "Dgp3_ZzkjKt": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796661445,
+   "code": "Dgp3_ZzkjKt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai scope"
+  },
+  "Dgp2_GuJH4b": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796661044,
+   "code": "Dgp2_GuJH4b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and speeches"
+  },
+  "Dgp1qMLEpec": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796660223,
+   "code": "Dgp1qMLEpec",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Out of state news (Himachal Pradesh) with no direct impact on Chennai or Tamil Nadu."
+  },
+  "Dgp1IUuJnnS": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796659966,
+   "code": "Dgp1IUuJnnS",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgp0iepJifY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796659841,
+   "code": "Dgp0iepJifY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement and criticism (Manickam Tagore criticizing DMK), which falls under routine statements with appeal 1."
+  },
+  "Dgp0yLjkqfl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796659764,
+   "code": "Dgp0yLjkqfl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpzGeDpnBf": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796658936,
+   "code": "DgpzGeDpnBf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgp4d3Yn4KY": {
+   "source": "thanthitv",
+   "createdUtc": 1796661695,
+   "code": "Dgp4d3Yn4KY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "google-search-cm-vijay",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Leaves For Norway"
+   ],
+   "sub": "Tamil Nadu Chief Minister departs for Norway.",
+   "photo": "airport departure flight",
+   "caption": "✈️ Tamil Nadu Chief Minister Vijay has left for Norway today.\n\n📍 The departure took place from the airport, with official travel to Norway now underway as reported in recent updates.\n\n💬 Have you ever visited Norway? 👇",
+   "tags": [
+    "CM Vijay Norway",
+    "Tamil Nadu politics",
+    "Chennai airport news",
+    "Vijay foreign trip",
+    "TN news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgp4G3xhX-A": {
+   "source": "thanthitv",
+   "createdUtc": 1796661553,
+   "code": "Dgp4G3xhX-A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political commentary and opinions"
+  },
+  "Dgp4CzlBwDl": {
+   "source": "thanthitv",
+   "createdUtc": 1796661548,
+   "code": "Dgp4CzlBwDl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague political criticism without clear factual updates"
+  },
+  "Dgp3yQrH8FK": {
+   "source": "thanthitv",
+   "createdUtc": 1796661338,
+   "code": "Dgp3yQrH8FK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "Dgp3pxzGvDu": {
+   "source": "thanthitv",
+   "createdUtc": 1796661269,
+   "code": "Dgp3pxzGvDu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgp3Z9Qn9Aw": {
+   "source": "thanthitv",
+   "createdUtc": 1796661139,
+   "code": "Dgp3Z9Qn9Aw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "Dgp3K0TBJKp": {
+   "source": "thanthitv",
+   "createdUtc": 1796661071,
+   "code": "Dgp3K0TBJKp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and meetings"
+  },
+  "Dgp3B5rMeZk": {
+   "source": "thanthitv",
+   "createdUtc": 1796660967,
+   "code": "Dgp3B5rMeZk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensory/Caste/Political accusation without sufficient localized daily impact, and lacks full clarity."
+  },
+  "Dgp1e09k_-2": {
+   "source": "newindianexpress",
+   "createdUtc": 1796660130,
+   "code": "Dgp1e09k_-2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Event photo gallery and award ceremony details, which are skipped under news pickup rules."
+  },
+  "Dgp0BIpB2JY": {
+   "source": "newindianexpress",
+   "createdUtc": 1796659362,
+   "code": "Dgp0BIpB2JY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Award ceremony photo gallery and profile post, skipped under the rules."
+  },
+  "Dgpyw5shG8H": {
+   "source": "newindianexpress",
+   "createdUtc": 1796658705,
+   "code": "Dgpyw5shG8H",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Award ceremony profile post and photo gallery, skipped under rules."
+  },
+  "Dgpw6UHBmiR": {
+   "source": "newindianexpress",
+   "createdUtc": 1796657734,
+   "code": "Dgpw6UHBmiR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Award ceremony profile post and photo gallery, skipped under rules."
+  },
+  "Dgpvnp8Boaw": {
+   "source": "newindianexpress",
+   "createdUtc": 1796657056,
+   "code": "Dgpvnp8Boaw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
+  },
+  "DgpuciOhm6D": {
+   "source": "newindianexpress",
+   "createdUtc": 1796656441,
+   "code": "DgpuciOhm6D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
+  },
+  "Dgps9WUhQ1R": {
+   "source": "newindianexpress",
+   "createdUtc": 1796655661,
+   "code": "Dgps9WUhQ1R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
+  },
+  "Dgpq1URk_sJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796654547,
+   "code": "Dgpq1URk_sJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
   }
  },
  "published": [
@@ -12206,5 +12414,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
