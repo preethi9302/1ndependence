@@ -10797,6 +10797,157 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpiuRhtWLN": {
+   "source": "thenewsminute",
+   "createdUtc": 1796650336,
+   "code": "DgpiuRhtWLN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgpUmO_tdwm": {
+   "source": "thenewsminute",
+   "createdUtc": 1796642892,
+   "code": "DgpUmO_tdwm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpUhpZhnIc": {
+   "source": "thenewsminute",
+   "createdUtc": 1796642853,
+   "code": "DgpUhpZhnIc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgpl97lhuyp": {
+   "source": "news7tamil",
+   "createdUtc": 1796652017,
+   "code": "Dgpl97lhuyp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpkECrhY2M": {
+   "source": "news7tamil",
+   "createdUtc": 1796650999,
+   "code": "DgpkECrhY2M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpjYHPhrLV": {
+   "source": "news7tamil",
+   "createdUtc": 1796650639,
+   "code": "DgpjYHPhrLV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpi9MyhMbE": {
+   "source": "news7tamil",
+   "createdUtc": 1796650419,
+   "code": "Dgpi9MyhMbE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgpi3OyhzPh": {
+   "source": "news7tamil",
+   "createdUtc": 1796650369,
+   "code": "Dgpi3OyhzPh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgphfdNBY4x": {
+   "source": "news7tamil",
+   "createdUtc": 1796649671,
+   "code": "DgphfdNBY4x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpg_XwT9Te": {
+   "source": "news7tamil",
+   "createdUtc": 1796649416,
+   "code": "Dgpg_XwT9Te",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgpf-Z6BtCn": {
+   "source": "news7tamil",
+   "createdUtc": 1796648938,
+   "code": "Dgpf-Z6BtCn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpnZusBOcH": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796652845,
+   "code": "DgpnZusBOcH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpm-zyB-NV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796652610,
+   "code": "Dgpm-zyB-NV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgplSD5BnnG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796652552,
+   "code": "DgplSD5BnnG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgpl0jAh0sM": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796652011,
+   "code": "Dgpl0jAh0sM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgplORQBYY9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796651635,
+   "code": "DgplORQBYY9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgpkwdzh86_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796651538,
+   "code": "Dgpkwdzh86_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpko7dBJQ5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796651354,
+   "code": "Dgpko7dBJQ5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgpkJHahfXn": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796651220,
+   "code": "DgpkJHahfXn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -11273,5 +11424,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
