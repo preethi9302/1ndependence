@@ -9441,6 +9441,145 @@
    "code": "DgpJpxgibG7",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgpO-OFCcTB": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796639941,
+   "code": "DgpO-OFCcTB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, judges or court matters"
+  },
+  "DgpOSrQjY50": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796639655,
+   "code": "DgpOSrQjY50",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpOCkYmnzV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796639487,
+   "code": "DgpOCkYmnzV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpN6QhidFF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796639409,
+   "code": "DgpN6QhidFF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpNaX1jeWG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796639144,
+   "code": "DgpNaX1jeWG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpMdnaR5Ym": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796638663,
+   "code": "DgpMdnaR5Ym",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpL2QgHPEx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796638375,
+   "code": "DgpL2QgHPEx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpLghFk2xS": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796638146,
+   "code": "DgpLghFk2xS",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpNlTzBerw": {
+   "source": "news7tamil",
+   "createdUtc": 1796639213,
+   "code": "DgpNlTzBerw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpMwfwBAhV": {
+   "source": "news7tamil",
+   "createdUtc": 1796638780,
+   "code": "DgpMwfwBAhV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpLFgtBghI": {
+   "source": "news7tamil",
+   "createdUtc": 1796637904,
+   "code": "DgpLFgtBghI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpKQnQhuvG": {
+   "source": "news7tamil",
+   "createdUtc": 1796637471,
+   "code": "DgpKQnQhuvG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "puducherry-assembly-december-16",
+   "scene": "politics",
+   "head": [
+    "Puducherry Assembly Dec 16"
+   ],
+   "sub": "Assembly session scheduled to convene on December 16",
+   "photo": "legislative assembly building",
+   "caption": "🏛️ Puducherry Assembly to meet on December 16!\n\n📅 The Puducherry Legislative Assembly is scheduled to convene for its session on December 16.\n\n🗳️ Discussions during the upcoming assembly session are expected to cover key legislative matters and regional issues in the union territory.\n\nWill you be following the assembly proceedings? 👇",
+   "tags": [
+    "Puducherry Assembly",
+    "Tamil Nadu politics",
+    "Puducherry news",
+    "Tamil News",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgpJrfVhaxM": {
+   "source": "news7tamil",
+   "createdUtc": 1796637166,
+   "code": "DgpJrfVhaxM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpI6L5qWan": {
+   "source": "news7tamil",
+   "createdUtc": 1796636784,
+   "code": "DgpI6L5qWan",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpIfg2RXfQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796636589,
+   "code": "DgpIfg2RXfQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpH6uQBJmi": {
+   "source": "news7tamil",
+   "createdUtc": 1796636243,
+   "code": "DgpH6uQBJmi",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -9879,5 +10018,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
