@@ -12135,6 +12135,161 @@
     "politics",
     "major"
    ]
+  },
+  "Dgp-EvEliCs": {
+   "source": "news7tamil",
+   "createdUtc": 1796664661,
+   "code": "Dgp-EvEliCs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, ads, or vague educational guidance posts"
+  },
+  "Dgp3OnOBeN8": {
+   "source": "news7tamil",
+   "createdUtc": 1796661060,
+   "code": "Dgp3OnOBeN8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, film promos, or trailer launch events"
+  },
+  "Dgp2142BsZ9": {
+   "source": "news7tamil",
+   "createdUtc": 1796660844,
+   "code": "Dgp2142BsZ9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "General celebrity sightings outside Tamil Nadu"
+  },
+  "Dgp1qCWhhDw": {
+   "source": "news7tamil",
+   "createdUtc": 1796660223,
+   "code": "Dgp1qCWhhDw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgp1U6lBFFN": {
+   "source": "news7tamil",
+   "createdUtc": 1796660050,
+   "code": "Dgp1U6lBFFN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp1PBLleld": {
+   "source": "news7tamil",
+   "createdUtc": 1796660040,
+   "code": "Dgp1PBLleld",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp0We0BeFd": {
+   "source": "news7tamil",
+   "createdUtc": 1796659539,
+   "code": "Dgp0We0BeFd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgpzblcy3NJ": {
+   "source": "news7tamil",
+   "createdUtc": 1796659111,
+   "code": "Dgpzblcy3NJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgp0GZHBtgK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796659493,
+   "code": "Dgp0GZHBtgK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgp-kUGSOkZ": {
+   "source": "indiatoday",
+   "createdUtc": 1796664987,
+   "code": "Dgp-kUGSOkZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or sports interviews without major local or urgent impact"
+  },
+  "Dgp9xWdE4qW": {
+   "source": "indiatoday",
+   "createdUtc": 1796664476,
+   "code": "Dgp9xWdE4qW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National political arrests outside Chennai and Tamil Nadu"
+  },
+  "Dgp9fXSkwzM": {
+   "source": "indiatoday",
+   "createdUtc": 1796664329,
+   "code": "Dgp9fXSkwzM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General statements on defence technology without direct Tamil Nadu or urgent impact"
+  },
+  "Dgp60nyDcnQ": {
+   "source": "indiatoday",
+   "createdUtc": 1796662930,
+   "code": "Dgp60nyDcnQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Legislative news from other states (Kerala Assembly)"
+  },
+  "Dgp5f4yyury": {
+   "source": "indiatoday",
+   "createdUtc": 1796662276,
+   "code": "Dgp5f4yyury",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-vetrivel-tamilisai",
+   "scene": "politics",
+   "head": [
+    "Modi Checks Tamil Slogan"
+   ],
+   "sub": "PM Modi seeks help from Tamilisai to say Vetrivel",
+   "photo": "Indian Parliament Delhi",
+   "caption": "🗣️ Did Prime Minister Narendra Modi just check his pronunciation of a Tamil slogan on camera?\n\n📍 New Delhi\n\n🕒 Recently\n\n👤 PM Narendra Modi and BJP leader Tamilisai Soundararajan\n\n💬 A moment involving Prime Minister Narendra Modi has caught attention online after he was seen double-checking the pronunciation of the Tamil slogan ‘Vetrivel’ with BJP leader Tamilisai Soundararajan before chanting it. The brief exchange showed Modi seeking Tamilisai's guidance before joining in the slogan, making for a viral moment online.\n\nHave you ever struggled to pronounce a word in another language? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi",
+    "Tamilisai Soundararajan",
+    "Vetrivel slogan"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgp40VakwSp": {
+   "source": "indiatoday",
+   "createdUtc": 1796661879,
+   "code": "Dgp40VakwSp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political security updates from Bihar"
+  },
+  "Dgp2oqNDaWM": {
+   "source": "indiatoday",
+   "createdUtc": 1796660735,
+   "code": "Dgp2oqNDaWM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Court proceedings from Mumbai courts"
+  },
+  "Dgp0Y7Dx-LN": {
+   "source": "indiatoday",
+   "createdUtc": 1796659592,
+   "code": "Dgp0Y7Dx-LN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   }
  },
  "published": [
@@ -12649,5 +12804,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
