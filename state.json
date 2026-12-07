@@ -11126,6 +11126,170 @@
    "code": "DgplMHBk-IZ",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgppe0WkgnI": {
+   "source": "timesofindia",
+   "createdUtc": 1796653801,
+   "code": "Dgppe0WkgnI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpjKxoAnsS": {
+   "source": "timesofindia",
+   "createdUtc": 1796650625,
+   "code": "DgpjKxoAnsS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "DgpijlWSAyb": {
+   "source": "timesofindia",
+   "createdUtc": 1796650281,
+   "code": "DgpijlWSAyb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague, photo gallery or minor profile without enough context."
+  },
+  "DgpePdaEgA9": {
+   "source": "timesofindia",
+   "createdUtc": 1796647945,
+   "code": "DgpePdaEgA9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political news not specific to Chennai or Tamil Nadu."
+  },
+  "DgpbulQBfOi": {
+   "source": "timesofindia",
+   "createdUtc": 1796646608,
+   "code": "DgpbulQBfOi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpuFEEExEp": {
+   "source": "ndtv",
+   "createdUtc": 1796656249,
+   "code": "DgpuFEEExEp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgptKZfhb99": {
+   "source": "ndtv",
+   "createdUtc": 1796655861,
+   "code": "DgptKZfhb99",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpscrzBtIc": {
+   "source": "ndtv",
+   "createdUtc": 1796655596,
+   "code": "DgpscrzBtIc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgprM94hK3c": {
+   "source": "ndtv",
+   "createdUtc": 1796654829,
+   "code": "DgprM94hK3c",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpqd6_E4Lz": {
+   "source": "ndtv",
+   "createdUtc": 1796654355,
+   "code": "Dgpqd6_E4Lz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgpocKNk1hH": {
+   "source": "ndtv",
+   "createdUtc": 1796653292,
+   "code": "DgpocKNk1hH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpiWGaxwAv": {
+   "source": "ndtv",
+   "createdUtc": 1796650178,
+   "code": "DgpiWGaxwAv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine awards event announcement without direct impact on Chennai or Tamil Nadu."
+  },
+  "DgphbCwBK8X": {
+   "source": "ndtv",
+   "createdUtc": 1796649604,
+   "code": "DgphbCwBK8X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened."
+  },
+  "DgpmDCdH3Fz": {
+   "source": "hindustantimes",
+   "createdUtc": 1796653801,
+   "code": "DgpmDCdH3Fz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgppHLtP8YP": {
+   "source": "hindustantimes",
+   "createdUtc": 1796653745,
+   "code": "DgppHLtP8YP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-venice-biennale-remark"
+  },
+  "DgpoYctMqjb": {
+   "source": "hindustantimes",
+   "createdUtc": 1796653265,
+   "code": "DgpoYctMqjb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgpfJpUn7p7": {
+   "source": "hindustantimes",
+   "createdUtc": 1796651102,
+   "code": "DgpfJpUn7p7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks sufficient local appeal."
+  },
+  "Dgpj0a4NfBt": {
+   "source": "hindustantimes",
+   "createdUtc": 1796650921,
+   "code": "Dgpj0a4NfBt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "Dgph8sEtz7T": {
+   "source": "hindustantimes",
+   "createdUtc": 1796649891,
+   "code": "Dgph8sEtz7T",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National/international news not specific to Chennai or Tamil Nadu daily life."
+  },
+  "DgphW3ynxSM": {
+   "source": "hindustantimes",
+   "createdUtc": 1796649579,
+   "code": "DgphW3ynxSM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity pictures, falls under skipped categories (photos/wishes)."
+  },
+  "Dgpf5U-h5w2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796648897,
+   "code": "Dgpf5U-h5w2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
   }
  },
  "published": [
@@ -11602,5 +11766,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
