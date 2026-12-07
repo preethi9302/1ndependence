@@ -11461,7 +11461,7 @@
    "createdUtc": 1796660090,
    "code": "Dgp1WUTFEmD",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "thiruverkadu-sanitation-issue",
    "scene": "chennai",
@@ -12241,6 +12241,14 @@
    "source": "puthiyathalaimurai",
    "scene": "general",
    "at": 1796658421
+  },
+  {
+   "id": "Dgp1WUTFEmD",
+   "mediaId": "18174563539475131",
+   "story": "thiruverkadu-sanitation-issue",
+   "source": "polimernews",
+   "scene": "chennai",
+   "at": 1796664175
   }
  ],
  "log": [
@@ -12628,6 +12636,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796658406/yxf8qv2nu4bzuo0yzbvq.jpg",
    "permalink": "https://www.instagram.com/p/DgpyM5lEVaf/",
    "synced": true
+  },
+  {
+   "number": 36,
+   "at": 1796664175,
+   "headline": "Thiruverkadu Road Mess",
+   "caption": "⚠️ Are bad roads and sewage leaks ruining your temple visits?\n\n🚽 The famous Sri Devi Karumariamman Temple area in Thiruverkadu is currently facing severe health and sanitation issues.\n\n🛣️ Roads have been left covered in mud and overflowing sewage, causing immense hardship for the visiting devotees.\n\nHave you seen this in your area? 👇\n\n[Thiruverkadu news, Chennai sanitation, Devotees suffer, Chennai local news, Tamil Nadu roads]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dgp1WUTFEmD/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796664160/q5l0dafni0pysbeekkus.jpg",
+   "permalink": "https://www.instagram.com/p/Dgp9LQID1rQ/",
+   "synced": false
   }
  ],
  "cursor": 9
