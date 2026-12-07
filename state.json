@@ -6299,7 +6299,7 @@
    "createdUtc": 1796603295,
    "code": "DgoJEt0q_b5",
    "rising": false,
-   "status": "publishing",
+   "status": "failed",
    "appeal": 3,
    "story": "petrol-diesel-price-chennai",
    "scene": "business",
@@ -6326,7 +6326,8 @@
    "photoPage": "https://commons.wikimedia.org/w/index.php?curid=184624579",
    "credit": "Photo: Rupumped · CC BY-SA 3.0 · Wikimedia Commons",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796606141/mfixc4vc7onovsauourh.jpg",
-   "publishingAt": 1796606074
+   "publishingAt": 1796606074,
+   "reason": "publish was not confirmed"
   },
   "DgoI4EWqAa-": {
    "source": "news7tamil",
