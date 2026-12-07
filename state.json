@@ -6494,6 +6494,151 @@
    "rising": false,
    "status": "skipped",
    "reason": "Delhi pollution news, not relevant to Chennai or Tamil Nadu readers."
+  },
+  "DgoXoRgiMPp": {
+   "source": "cnnnews18",
+   "createdUtc": 1796610924,
+   "code": "DgoXoRgiMPp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgoVtP5CFxh": {
+   "source": "cnnnews18",
+   "createdUtc": 1796609916,
+   "code": "DgoVtP5CFxh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgoR53MPwXC": {
+   "source": "cnnnews18",
+   "createdUtc": 1796607961,
+   "code": "DgoR53MPwXC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and low local appeal"
+  },
+  "DgoYJBgEjQ8": {
+   "source": "polimernews",
+   "createdUtc": 1796611216,
+   "code": "DgoYJBgEjQ8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgoVePKD-QY": {
+   "source": "polimernews",
+   "createdUtc": 1796609832,
+   "code": "DgoVePKD-QY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoUZzUgcKV": {
+   "source": "polimernews",
+   "createdUtc": 1796609298,
+   "code": "DgoUZzUgcKV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoTpyDmTQ9": {
+   "source": "polimernews",
+   "createdUtc": 1796608864,
+   "code": "DgoTpyDmTQ9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoTEBCG7X9": {
+   "source": "polimernews",
+   "createdUtc": 1796608569,
+   "code": "DgoTEBCG7X9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgoR-aDDOl_": {
+   "source": "polimernews",
+   "createdUtc": 1796608012,
+   "code": "DgoR-aDDOl_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoREcHitgo": {
+   "source": "polimernews",
+   "createdUtc": 1796607563,
+   "code": "DgoREcHitgo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgoQ6wFkhfF": {
+   "source": "polimernews",
+   "createdUtc": 1796607432,
+   "code": "DgoQ6wFkhfF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "trichy-dna-murder-arrest"
+  },
+  "DgoYJV4oMOa": {
+   "source": "sunnews",
+   "createdUtc": 1796611279,
+   "code": "DgoYJV4oMOa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoXpeloLz5": {
+   "source": "sunnews",
+   "createdUtc": 1796610977,
+   "code": "DgoXpeloLz5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoXKGRoI4e": {
+   "source": "sunnews",
+   "createdUtc": 1796610755,
+   "code": "DgoXKGRoI4e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgoWEZpj57I": {
+   "source": "sunnews",
+   "createdUtc": 1796610106,
+   "code": "DgoWEZpj57I",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgoVZK0ocBY": {
+   "source": "sunnews",
+   "createdUtc": 1796609796,
+   "code": "DgoVZK0ocBY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoUqyZALOg": {
+   "source": "sunnews",
+   "createdUtc": 1796609372,
+   "code": "DgoUqyZALOg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoTAATIe3n": {
+   "source": "sunnews",
+   "createdUtc": 1796608585,
+   "code": "DgoTAATIe3n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "tiger-escape-chennai"
+  },
+  "DgoSpaxjxp0": {
+   "source": "sunnews",
+   "createdUtc": 1796608312,
+   "code": "DgoSpaxjxp0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "up-election-seat-sharing"
   }
  },
  "published": [
@@ -6856,5 +7001,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
