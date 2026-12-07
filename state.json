@@ -10151,6 +10151,174 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statement"
+  },
+  "DgpahUZiAlp": {
+   "source": "cnnnews18",
+   "createdUtc": 1796645995,
+   "code": "DgpahUZiAlp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZGg1tIZN": {
+   "source": "cnnnews18",
+   "createdUtc": 1796645290,
+   "code": "DgpZGg1tIZN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpYSwSCOgU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796644827,
+   "code": "DgpYSwSCOgU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpXeybCNBu": {
+   "source": "cnnnews18",
+   "createdUtc": 1796644401,
+   "code": "DgpXeybCNBu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpWnlQj_7Y": {
+   "source": "cnnnews18",
+   "createdUtc": 1796643974,
+   "code": "DgpWnlQj_7Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpWa_CiM00": {
+   "source": "cnnnews18",
+   "createdUtc": 1796643845,
+   "code": "DgpWa_CiM00",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpVS1VB1uV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796643295,
+   "code": "DgpVS1VB1uV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpUmUHCA0p": {
+   "source": "cnnnews18",
+   "createdUtc": 1796642890,
+   "code": "DgpUmUHCA0p",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpdQc-GpAg": {
+   "source": "polimernews",
+   "createdUtc": 1796647430,
+   "code": "DgpdQc-GpAg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpc4FaFHxA": {
+   "source": "polimernews",
+   "createdUtc": 1796647294,
+   "code": "Dgpc4FaFHxA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpc4l4EjxG": {
+   "source": "polimernews",
+   "createdUtc": 1796647271,
+   "code": "Dgpc4l4EjxG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpcFPUDkXM": {
+   "source": "polimernews",
+   "createdUtc": 1796646842,
+   "code": "DgpcFPUDkXM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpbdY3Dlq2": {
+   "source": "polimernews",
+   "createdUtc": 1796646510,
+   "code": "DgpbdY3Dlq2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpaIbGjAOc": {
+   "source": "polimernews",
+   "createdUtc": 1796645829,
+   "code": "DgpaIbGjAOc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZ9iMCZky": {
+   "source": "polimernews",
+   "createdUtc": 1796645702,
+   "code": "DgpZ9iMCZky",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZmUfARqD": {
+   "source": "polimernews",
+   "createdUtc": 1796645539,
+   "code": "DgpZmUfARqD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpdDPlAOuq": {
+   "source": "sunnews",
+   "createdUtc": 1796647321,
+   "code": "DgpdDPlAOuq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgpcb0ggNsZ": {
+   "source": "sunnews",
+   "createdUtc": 1796646998,
+   "code": "Dgpcb0ggNsZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpbW-4o0dy": {
+   "source": "sunnews",
+   "createdUtc": 1796646587,
+   "code": "DgpbW-4o0dy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZnXUE-pR": {
+   "source": "sunnews",
+   "createdUtc": 1796645520,
+   "code": "DgpZnXUE-pR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZj0Okw0x": {
+   "source": "sunnews",
+   "createdUtc": 1796645491,
+   "code": "DgpZj0Okw0x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpZJbooeIJ": {
+   "source": "sunnews",
+   "createdUtc": 1796645419,
+   "code": "DgpZJbooeIJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpXbODIDqq": {
+   "source": "sunnews",
+   "createdUtc": 1796644458,
+   "code": "DgpXbODIDqq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgpW1XKole5": {
+   "source": "sunnews",
+   "createdUtc": 1796644106,
+   "code": "DgpW1XKole5",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -10608,5 +10776,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
