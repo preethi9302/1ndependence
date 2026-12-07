@@ -11461,7 +11461,7 @@
    "createdUtc": 1796660090,
    "code": "Dgp1WUTFEmD",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "thiruverkadu-sanitation-issue",
    "scene": "chennai",
@@ -11470,7 +11470,7 @@
    ],
    "sub": "Garbage and overflow trouble devotees in Thiruverkadu.",
    "photo": "muddy street garbage",
-   "caption": "⚠️ Are bad roads and sewage leaks ruining your temple visits?\n\n🚽 The famous Sri Devi Karumariamman Temple area in Thiruverkadu is currently facing severe health and sanitation issues.\n\n🛣️ Roads have been left covered in mud and overflowing sewage, causing immense hardship for the visiting devotees.\n\nHave you seen this in your area? 👇",
+   "caption": "⚠️ Are bad roads and sewage leaks ruining your temple visits?\n\n🚽 The famous Sri Devi Karumariamman Temple area in Thiruverkadu is currently facing severe health and sanitation issues.\n\n🛣️ Roads have been left covered in mud and overflowing sewage, causing immense hardship for the visiting devotees.\n\nHave you seen this in your area? 👇\n\n[Thiruverkadu news, Chennai sanitation, Devotees suffer, Chennai local news, Tamil Nadu roads]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Thiruverkadu news",
     "Chennai sanitation",
@@ -11482,7 +11482,12 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgp1WUTFEmD.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796664160/q5l0dafni0pysbeekkus.jpg",
+   "publishingAt": 1796664123
   },
   "DgpzE3JkvTs": {
    "source": "polimernews",
@@ -11919,6 +11924,217 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
+  },
+  "Dgp5qUQhumY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796662500,
+   "code": "Dgp5qUQhumY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgp5HHbF2qr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796662042,
+   "code": "Dgp5HHbF2qr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgp40gGJFQi": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661972,
+   "code": "Dgp40gGJFQi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp4AxeCfS8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661623,
+   "code": "Dgp4AxeCfS8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp4C8Sl3FK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661483,
+   "code": "Dgp4C8Sl3FK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lokesh-kanagaraj-kaithi-2"
+  },
+  "Dgp33fMMxXh": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661466,
+   "code": "Dgp33fMMxXh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp3hzOnMcc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661241,
+   "code": "Dgp3hzOnMcc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp3WqtEriq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796661175,
+   "code": "Dgp3WqtEriq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lokesh-kanagaraj-kaithi-2"
+  },
+  "Dgp6wZ5Td-9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796662944,
+   "code": "Dgp6wZ5Td-9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgp5cObTo4u": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796662270,
+   "code": "Dgp5cObTo4u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgp3y1nCa0x": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796661342,
+   "code": "Dgp3y1nCa0x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgp2FpEG8_W": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796660477,
+   "code": "Dgp2FpEG8_W",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "google-search-cm-vijay",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Leaves For Norway"
+   ],
+   "sub": "Chief Minister Vijay heads to Norway for Nobel events.",
+   "photo": "airplane flying in sky",
+   "caption": "✈️ Chief Minister Vijay has departed for Norway to attend the Nobel Prize presentation and other events.\n\n🇳🇴 The trip involves participation in international ceremonies and related programs.\n\n🌍 Further details regarding the official itinerary are awaited.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "CM Vijay Norway",
+    "Tamil Nadu politics",
+    "Chennai seithigal",
+    "Tamil Nadu news",
+    "Nobel Prize event"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "Dgp1fSyjcIR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796660134,
+   "code": "Dgp1fSyjcIR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement by a politician, low appeal rating."
+  },
+  "Dgp0PUzDYdD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796659517,
+   "code": "Dgp0PUzDYdD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tn-digital-marksheets",
+   "scene": "business",
+   "head": [
+    "No UPI SMS Alerts For Tea"
+   ],
+   "sub": "SMS alerts for small UPI payments like tea shops stop.",
+   "photo": "smartphone mobile payment",
+   "caption": "☕ UPI payment SMS alerts for small transactions at tea shops and similar stores will no longer be received.\n\n💳 The change affects regular micro-transactions where customers make small digital payments.\n\n📱 Users will need to check their payment apps directly for confirmation instead of relying on text messages.\n\nDo you rely on SMS alerts for your daily UPI payments? 👇",
+   "tags": [
+    "UPI payment alert",
+    "Chennai business",
+    "Tamil Nadu economy",
+    "digital transactions",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dgpyo9aCWjq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796658640,
+   "code": "Dgpyo9aCWjq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "google-search-cm-vijay",
+   "scene": "politics",
+   "head": [
+    "CM Vijay At Chennai Airport"
+   ],
+   "sub": "Chief Minister Vijay spotted at Chennai airport.",
+   "photo": "airport terminal departure",
+   "caption": "🛫 Chief Minister Vijay was spotted at the Chennai airport ahead of his international travel.\n\n📍 The departure took place from Chennai as he heads out for events including the Nobel Prize ceremony in Norway.\n\n🇳🇴 Security and official personnel were present at the premises.\n\nDid you spot any travel updates today? 👇",
+   "tags": [
+    "CM Vijay airport",
+    "Chennai airport news",
+    "Tamil Nadu politics",
+    "Chennai seithigal",
+    "CM Vijay Norway"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgpwuiZAPzq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796657661,
+   "code": "DgpwuiZAPzq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "google-search-cm-vijay",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Leaves For Norway"
+   ],
+   "sub": "Chief Minister Vijay heads to Norway for Nobel events.",
+   "photo": "airplane flying in sky",
+   "caption": "✈️ Chief Minister Vijay has departed for Norway to attend the Nobel Prize presentation and other events.\n\n🇳🇴 The trip involves participation in international ceremonies and related programs.\n\n🌍 Further details regarding the official itinerary are awaited.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "CM Vijay Norway",
+    "Tamil Nadu politics",
+    "Chennai seithigal",
+    "Tamil Nadu news",
+    "Nobel Prize event"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -12414,5 +12630,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
