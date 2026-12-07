@@ -7701,6 +7701,154 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: civil unrest and protests"
+  },
+  "DgowKkVH3sR": {
+   "source": "polimernews",
+   "createdUtc": 1796623821,
+   "code": "DgowKkVH3sR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgowHNZDgux": {
+   "source": "polimernews",
+   "createdUtc": 1796623801,
+   "code": "DgowHNZDgux",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgov1N_ICXm": {
+   "source": "polimernews",
+   "createdUtc": 1796623614,
+   "code": "Dgov1N_ICXm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgotlGnlT2w": {
+   "source": "polimernews",
+   "createdUtc": 1796622472,
+   "code": "DgotlGnlT2w",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgotItPkZ3O": {
+   "source": "polimernews",
+   "createdUtc": 1796622224,
+   "code": "DgotItPkZ3O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgotCifkzOY": {
+   "source": "polimernews",
+   "createdUtc": 1796622202,
+   "code": "DgotCifkzOY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgotChvkmRx": {
+   "source": "polimernews",
+   "createdUtc": 1796622188,
+   "code": "DgotChvkmRx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgotDu7CWF6": {
+   "source": "polimernews",
+   "createdUtc": 1796622160,
+   "code": "DgotDu7CWF6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgowQQWAEc0": {
+   "source": "sunnews",
+   "createdUtc": 1796623835,
+   "code": "DgowQQWAEc0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgotGFGDxik": {
+   "source": "sunnews",
+   "createdUtc": 1796622178,
+   "code": "DgotGFGDxik",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgosTWCD0JI": {
+   "source": "sunnews",
+   "createdUtc": 1796621763,
+   "code": "DgosTWCD0JI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgosEh7oAkw": {
+   "source": "sunnews",
+   "createdUtc": 1796621725,
+   "code": "DgosEh7oAkw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoqzFwoNLN": {
+   "source": "sunnews",
+   "createdUtc": 1796621022,
+   "code": "DgoqzFwoNLN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoqCtro9go": {
+   "source": "sunnews",
+   "createdUtc": 1796620648,
+   "code": "DgoqCtro9go",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgopTunD77R": {
+   "source": "sunnews",
+   "createdUtc": 1796620193,
+   "code": "DgopTunD77R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgoocudIicx": {
+   "source": "sunnews",
+   "createdUtc": 1796619828,
+   "code": "DgoocudIicx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgornN8CPch": {
+   "source": "the_hindu",
+   "createdUtc": 1796621524,
+   "code": "DgornN8CPch",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgop7yQDUqu": {
+   "source": "the_hindu",
+   "createdUtc": 1796620521,
+   "code": "Dgop7yQDUqu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pm-modi-madurai-visit"
+  },
+  "DgoigNUDUO0": {
+   "source": "the_hindu",
+   "createdUtc": 1796616625,
+   "code": "DgoigNUDUO0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -8101,5 +8249,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
