@@ -9580,6 +9580,197 @@
    "code": "DgpH6uQBJmi",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgpQ55UICeD": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796640953,
+   "code": "DgpQ55UICeD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results) / political strategy / not enough detail to verify"
+  },
+  "DgpPKDMBMFO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796640117,
+   "code": "DgpPKDMBMFO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpOpSpBsKK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796639839,
+   "code": "DgpOpSpBsKK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpMu7lB2-L": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796638862,
+   "code": "DgpMu7lB2-L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled / meme post about Vandalur tiger."
+  },
+  "DgpL7Muhn2h": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796638389,
+   "code": "DgpL7Muhn2h",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgpLU0SIOeO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796638028,
+   "code": "DgpLU0SIOeO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement / low appeal"
+  },
+  "DgpK0fMhLzy": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796637808,
+   "code": "DgpK0fMhLzy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old controversy from 23 years ago regarding a film title."
+  },
+  "DgpJ90OBzSL": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796637337,
+   "code": "DgpJ90OBzSL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague / minor social media clip with no clear news value."
+  },
+  "DgpQlJdCG2Q": {
+   "source": "indiatoday",
+   "createdUtc": 1796640783,
+   "code": "DgpQlJdCG2Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpO7ZRDd7J": {
+   "source": "indiatoday",
+   "createdUtc": 1796639917,
+   "code": "DgpO7ZRDd7J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpNUW1yzVe": {
+   "source": "indiatoday",
+   "createdUtc": 1796639127,
+   "code": "DgpNUW1yzVe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu."
+  },
+  "DgpL_kwSdNa": {
+   "source": "indiatoday",
+   "createdUtc": 1796638493,
+   "code": "DgpL_kwSdNa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu."
+  },
+  "DgpJWS3SgOk": {
+   "source": "indiatoday",
+   "createdUtc": 1796637032,
+   "code": "DgpJWS3SgOk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational political remark with no connection to Chennai or Tamil Nadu daily life"
+  },
+  "DgpIlywS8VQ": {
+   "source": "indiatoday",
+   "createdUtc": 1796636672,
+   "code": "DgpIlywS8VQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "elections (including results) / political statements and reactions"
+  },
+  "DgpHNVjSI98": {
+   "source": "indiatoday",
+   "createdUtc": 1796635972,
+   "code": "DgpHNVjSI98",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi local news with no relevance to Chennai or Tamil Nadu"
+  },
+  "DgpFE9qS0X0": {
+   "source": "indiatoday",
+   "createdUtc": 1796634777,
+   "code": "DgpFE9qS0X0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bihar assembly statements without relevance to Chennai or Tamil Nadu"
+  },
+  "DgpRTeJplGv": {
+   "source": "abpnadu",
+   "createdUtc": 1796641164,
+   "code": "DgpRTeJplGv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpQ4jppDFr": {
+   "source": "abpnadu",
+   "createdUtc": 1796640943,
+   "code": "DgpQ4jppDFr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpPzMEJjUk": {
+   "source": "abpnadu",
+   "createdUtc": 1796640376,
+   "code": "DgpPzMEJjUk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpO1KnJdkj": {
+   "source": "abpnadu",
+   "createdUtc": 1796639867,
+   "code": "DgpO1KnJdkj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpOCmjp9yo": {
+   "source": "abpnadu",
+   "createdUtc": 1796639451,
+   "code": "DgpOCmjp9yo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgpNlwZDywh": {
+   "source": "abpnadu",
+   "createdUtc": 1796639250,
+   "code": "DgpNlwZDywh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu and lacks sufficient detail in the caption."
+  },
+  "DgpNU7GJ9Xb": {
+   "source": "abpnadu",
+   "createdUtc": 1796639078,
+   "code": "DgpNU7GJ9Xb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lokesh-kanagaraj-kaithi-2"
+  },
+  "DgpM86_kXn6": {
+   "source": "abpnadu",
+   "createdUtc": 1796638917,
+   "code": "DgpM86_kXn6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "elections (including results) / political strategy / vague caption"
   }
  },
  "published": [
@@ -10018,5 +10209,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
