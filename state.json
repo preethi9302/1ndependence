@@ -7212,6 +7212,196 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgolV7-DS3u": {
+   "source": "indiatoday",
+   "createdUtc": 1796618114,
+   "code": "DgolV7-DS3u",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgokGL0Sxl2": {
+   "source": "indiatoday",
+   "createdUtc": 1796617501,
+   "code": "DgokGL0Sxl2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgojSIOyeKP": {
+   "source": "indiatoday",
+   "createdUtc": 1796617088,
+   "code": "DgojSIOyeKP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Children"
+  },
+  "Dgoek0iyy5_": {
+   "source": "indiatoday",
+   "createdUtc": 1796614607,
+   "code": "Dgoek0iyy5_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgocWKXyngD": {
+   "source": "indiatoday",
+   "createdUtc": 1796613439,
+   "code": "DgocWKXyngD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgoaAIAo28-": {
+   "source": "indiatoday",
+   "createdUtc": 1796612168,
+   "code": "DgoaAIAo28-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgoYys8DUFF": {
+   "source": "indiatoday",
+   "createdUtc": 1796611534,
+   "code": "DgoYys8DUFF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgoX0LFiFxT": {
+   "source": "indiatoday",
+   "createdUtc": 1796611022,
+   "code": "DgoX0LFiFxT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgolNayhBGs": {
+   "source": "abpnadu",
+   "createdUtc": 1796618045,
+   "code": "DgolNayhBGs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgojOPuJrzf": {
+   "source": "abpnadu",
+   "createdUtc": 1796617004,
+   "code": "DgojOPuJrzf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgogvloNfFJ": {
+   "source": "abpnadu",
+   "createdUtc": 1796615704,
+   "code": "DgogvloNfFJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgoduQdAIA7": {
+   "source": "abpnadu",
+   "createdUtc": 1796614187,
+   "code": "DgoduQdAIA7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgoc842JEIa": {
+   "source": "abpnadu",
+   "createdUtc": 1796613716,
+   "code": "Dgoc842JEIa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgobUExiF5W": {
+   "source": "abpnadu",
+   "createdUtc": 1796612932,
+   "code": "DgobUExiF5W",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgoZ4ftoLX1": {
+   "source": "abpnadu",
+   "createdUtc": 1796612107,
+   "code": "DgoZ4ftoLX1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoZQ0ypdrC": {
+   "source": "abpnadu",
+   "createdUtc": 1796611782,
+   "code": "DgoZQ0ypdrC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dgok4AIzXu1": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617961,
+   "code": "Dgok4AIzXu1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgok3u_E1DS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617867,
+   "code": "Dgok3u_E1DS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgokkFlz-HG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617784,
+   "code": "DgokkFlz-HG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "erode-solar-murder"
+  },
+  "DgokShQE_nN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617562,
+   "code": "DgokShQE_nN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgoj6GLE8fL": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617362,
+   "code": "Dgoj6GLE8fL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgojf3Nzbsc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617213,
+   "code": "Dgojf3Nzbsc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tvk-bjp-alliance-debate"
+  },
+  "DgojWieEyBS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796617070,
+   "code": "DgojWieEyBS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgogOp2ExnU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796615433,
+   "code": "DgogOp2ExnU",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -7593,5 +7783,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
