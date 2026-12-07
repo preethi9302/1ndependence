@@ -7402,6 +7402,157 @@
    "code": "DgogOp2ExnU",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgooMwOkrv-": {
+   "source": "timesofindia",
+   "createdUtc": 1796619600,
+   "code": "DgooMwOkrv-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgooEmxiGMw": {
+   "source": "timesofindia",
+   "createdUtc": 1796619576,
+   "code": "DgooEmxiGMw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dgokvx9koIe": {
+   "source": "timesofindia",
+   "createdUtc": 1796617802,
+   "code": "Dgokvx9koIe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgohtPCgqNd": {
+   "source": "timesofindia",
+   "createdUtc": 1796616276,
+   "code": "DgohtPCgqNd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgoengyEjPB": {
+   "source": "timesofindia",
+   "createdUtc": 1796614562,
+   "code": "DgoengyEjPB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Mumbai news is not relevant to Chennai"
+  },
+  "Dgoac42kgcH": {
+   "source": "timesofindia",
+   "createdUtc": 1796612402,
+   "code": "Dgoac42kgcH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bihar local news is not relevant to Chennai"
+  },
+  "DgoYUJjgr5V": {
+   "source": "timesofindia",
+   "createdUtc": 1796611328,
+   "code": "DgoYUJjgr5V",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Temple photo gallery is skipped"
+  },
+  "Dgopo2HB40E": {
+   "source": "ndtv",
+   "createdUtc": 1796620435,
+   "code": "Dgopo2HB40E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dgomg6QE1Xr": {
+   "source": "ndtv",
+   "createdUtc": 1796618702,
+   "code": "Dgomg6QE1Xr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgok23XBOru": {
+   "source": "ndtv",
+   "createdUtc": 1796617803,
+   "code": "Dgok23XBOru",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgohWZzjgIG": {
+   "source": "ndtv",
+   "createdUtc": 1796616000,
+   "code": "DgohWZzjgIG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensational or entertainment news without local Chennai connection or daily life impact"
+  },
+  "DgoajQuh-L2": {
+   "source": "ndtv",
+   "createdUtc": 1796612405,
+   "code": "DgoajQuh-L2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Accident in Gandhinagar is not relevant to Chennai"
+  },
+  "DgooRFHH7d6": {
+   "source": "hindustantimes",
+   "createdUtc": 1796619601,
+   "code": "DgooRFHH7d6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dgon7tvHwoI": {
+   "source": "hindustantimes",
+   "createdUtc": 1796619472,
+   "code": "Dgon7tvHwoI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgokPsHH4Az": {
+   "source": "hindustantimes",
+   "createdUtc": 1796617539,
+   "code": "DgokPsHH4Az",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgohVeykmO-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796616001,
+   "code": "DgohVeykmO-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion pieces are skipped"
+  },
+  "DgoXCqakm22": {
+   "source": "hindustantimes",
+   "createdUtc": 1796613302,
+   "code": "DgoXCqakm22",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International conflict news is not relevant to Chennai"
+  },
+  "DgoYxlXn5KU": {
+   "source": "hindustantimes",
+   "createdUtc": 1796611525,
+   "code": "DgoYxlXn5KU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo or call to action for the news channel itself"
+  },
+  "DgoXBYkEi6r": {
+   "source": "hindustantimes",
+   "createdUtc": 1796610602,
+   "code": "DgoXBYkEi6r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International politics is not relevant to Chennai"
   }
  },
  "published": [
@@ -7783,5 +7934,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
