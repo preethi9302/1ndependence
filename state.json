@@ -6229,6 +6229,107 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoKW5MhvUA": {
+   "source": "news7tamil",
+   "createdUtc": 1796603967,
+   "code": "DgoKW5MhvUA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Open Today"
+   ],
+   "sub": "Schools and zoo function normally as per updates.",
+   "photo": "Vandalur zoo entrance Chennai",
+   "caption": "Are schools functioning normally near Vandalur? 🏫\n\n🦁 Schools will operate as usual in the area, according to recent updates from Chengalpattu.\n\n📍 Vandalur, Chengalpattu district.\n\nHave you planned a visit to the zoo this week? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Chengalpattu",
+    "Chennai schools",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgoJzRQKexy": {
+   "source": "news7tamil",
+   "createdUtc": 1796603677,
+   "code": "DgoJzRQKexy",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Closed Again"
+   ],
+   "sub": "Park holiday declared for the 2nd consecutive day.",
+   "photo": "zoological park gate closed",
+   "caption": "Is Vandalur Zoo closed for a second day? 🐅\n\n🌳 The park remains closed for the second consecutive day following ongoing situations.\n\n📍 Vandalur Zoo, Tamil Nadu.\n\nHave you been affected by this closure? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tiger escape Chennai",
+    "Tamil Nadu updates",
+    "Chennai local news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgoJUneKZYj": {
+   "source": "news7tamil",
+   "createdUtc": 1796603426,
+   "code": "DgoJUneKZYj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgoJEt0q_b5": {
+   "source": "news7tamil",
+   "createdUtc": 1796603295,
+   "code": "DgoJEt0q_b5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "petrol-diesel-price-chennai",
+   "scene": "business",
+   "head": [
+    "Fuel Prices Today in TN"
+   ],
+   "sub": "Check the latest petrol and diesel rates in Chennai.",
+   "photo": "petrol bunk fuel station India",
+   "caption": "Have fuel prices changed in your area today? ⛽\n\n💰 The daily rate for petrol and diesel has been updated for consumers across Chennai and Tamil Nadu.\n\n📍 Chennai, Tamil Nadu.\n\nHow do these fuel prices affect your daily commute? 👇",
+   "tags": [
+    "Chennai petrol price",
+    "Tamil Nadu fuel price",
+    "Diesel price Chennai",
+    "Chennai news today",
+    "TN business"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgoI4EWqAa-": {
+   "source": "news7tamil",
+   "createdUtc": 1796603192,
+   "code": "DgoI4EWqAa-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -6591,5 +6692,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
