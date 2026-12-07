@@ -8875,6 +8875,256 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgpE-nfCBdw": {
+   "source": "timesnow",
+   "createdUtc": 1796634700,
+   "code": "DgpE-nfCBdw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, promos, or general film legal updates without strong local daily impact"
+  },
+  "DgpDMWAqIPQ": {
+   "source": "timesnow",
+   "createdUtc": 1796633796,
+   "code": "DgpDMWAqIPQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine national committee news without direct daily impact on Chennai"
+  },
+  "DgpCp3Rtw44": {
+   "source": "timesnow",
+   "createdUtc": 1796633482,
+   "code": "DgpCp3Rtw44",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Viral student election story from Rajasthan, lacks direct Chennai relevance"
+  },
+  "DgpCf5bvjKJ": {
+   "source": "timesnow",
+   "createdUtc": 1796633428,
+   "code": "DgpCf5bvjKJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Firing incident in Ludhiana, sensitive crime topic and outside Tamil Nadu"
+  },
+  "Dgo_tUGvegB": {
+   "source": "timesnow",
+   "createdUtc": 1796631949,
+   "code": "Dgo_tUGvegB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgo_QrnI67b": {
+   "source": "timesnow",
+   "createdUtc": 1796631702,
+   "code": "Dgo_QrnI67b",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgo-QA_hAI6": {
+   "source": "timesnow",
+   "createdUtc": 1796631227,
+   "code": "Dgo-QA_hAI6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgo9BP_CH2Q": {
+   "source": "timesnow",
+   "createdUtc": 1796630527,
+   "code": "Dgo9BP_CH2Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgpDGjQBDqV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796633765,
+   "code": "DgpDGjQBDqV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global health news with no confirmed cases in India and no local impact"
+  },
+  "DgpA2jMCJyI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796632537,
+   "code": "DgpA2jMCJyI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Protest in Bengaluru, outside Tamil Nadu"
+  },
+  "Dgo_IePjuf1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796631635,
+   "code": "Dgo_IePjuf1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgo4XRiF2ES": {
+   "source": "cnnnews18",
+   "createdUtc": 1796628086,
+   "code": "Dgo4XRiF2ES",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dgo3i6ziNRs": {
+   "source": "cnnnews18",
+   "createdUtc": 1796627658,
+   "code": "Dgo3i6ziNRs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and low general appeal"
+  },
+  "Dgo3Qq4CGRQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796627508,
+   "code": "Dgo3Qq4CGRQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgozC04B0RZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796625381,
+   "code": "DgozC04B0RZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/show clip for an event outside Chennai"
+  },
+  "DgoyY7AtL6U": {
+   "source": "cnnnews18",
+   "createdUtc": 1796625045,
+   "code": "DgoyY7AtL6U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/partnered content not relevant to Chennai"
+  },
+  "DgpB13iEoJ1": {
+   "source": "polimernews",
+   "createdUtc": 1796633087,
+   "code": "DgpB13iEoJ1",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt"
+   ],
+   "sub": "Three more dogs deployed to catch escaped tiger.",
+   "photo": "Vandalur zoo forest path",
+   "caption": "🐾 Efforts to catch the tiger that escaped from the Vandalur zoo have intensified!\n\n🐅 Three additional dogs have been brought in to help track and capture the animal in the Chengalpattu area.\n\n🔍 Authorities are utilizing specialized tracking methods to locate the big cat safely.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chengalpattu news",
+    "Chennai zoo tiger",
+    "Tamil Nadu wildlife",
+    "Tiger escape Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgpAqMFCafI": {
+   "source": "polimernews",
+   "createdUtc": 1796632437,
+   "code": "DgpAqMFCafI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Dogs and goats used to track escaped zoo tiger.",
+   "photo": "zoo enclosure fence forest",
+   "caption": "🐅 The search for the escaped tiger in Vandalur continues as officials try new methods!\n\n🐕 Authorities are now using dogs and goats to lure and track the big cat in the Chengalpattu region.\n\n📍 The operation remains active as teams comb the area to secure the animal safely.\n\nWhat do you think of this tracking method? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Chengalpattu news",
+    "Chennai wildlife",
+    "Tamil Nadu animal rescue",
+    "Tiger search Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "DgpAHBuCUAC": {
+   "source": "polimernews",
+   "createdUtc": 1796632149,
+   "code": "DgpAHBuCUAC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine DTCP inspection without sufficient details for a strong story"
+  },
+  "Dgo_xcPFJe5": {
+   "source": "polimernews",
+   "createdUtc": 1796632009,
+   "code": "Dgo_xcPFJe5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine ministerial statement and advice, lacks strong daily impact"
+  },
+  "Dgo-motip5A": {
+   "source": "polimernews",
+   "createdUtc": 1796631393,
+   "code": "Dgo-motip5A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results) / political imagery associated with CM title before official context"
+  },
+  "Dgo9ux0jRKA": {
+   "source": "polimernews",
+   "createdUtc": 1796630939,
+   "code": "Dgo9ux0jRKA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "coimbatore-govt-school-students-flight",
+   "scene": "general",
+   "head": [
+    "First Flight Joy"
+   ],
+   "sub": "Govt school students fly from Chennai to Coimbatore.",
+   "photo": "airplane window in flight",
+   "caption": "✈️ Have you ever experienced your very first flight? \n\n📍 Government school students from Tamil Nadu recently experienced their first-ever flight journey from Chennai to Coimbatore.\n\n🌟 The excited youngsters shared their joyous reactions, stating that it was a truly fun and memorable experience to fly for the very first time.\n\n💬 What was your very first travel experience like? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu school students",
+    "Coimbatore news",
+    "Govt school students",
+    "Chennai to Coimbatore flight"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgo9PDEAcLq": {
+   "source": "polimernews",
+   "createdUtc": 1796630664,
+   "code": "Dgo9PDEAcLq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "procedural"
+  },
+  "Dgo8NkaiXCa": {
+   "source": "polimernews",
+   "createdUtc": 1796630105,
+   "code": "Dgo8NkaiXCa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
   }
  },
  "published": [
@@ -9294,5 +9544,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
