@@ -10419,7 +10419,7 @@
    "createdUtc": 1796647755,
    "code": "Dgpd4KOkpn-",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "cauvery-water-release-recommendation",
    "scene": "general",
@@ -11553,6 +11553,14 @@
    "source": "thanthitv",
    "scene": "general",
    "at": 1796651208
+  },
+  {
+   "id": "Dgpd4KOkpn-",
+   "mediaId": "18133949165486222",
+   "story": "cauvery-water-release-recommendation",
+   "source": "puthiyathalaimurai",
+   "scene": "general",
+   "at": 1796658421
   }
  ],
  "log": [
@@ -11929,6 +11937,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/DgpkcU4mhil/",
    "synced": true
+  },
+  {
+   "number": 35,
+   "at": 1796658421,
+   "headline": "Cauvery Water Order",
+   "caption": "🌊 Karnataka has been ordered to release water to Tamil Nadu!\n\n⚖️ The directive instructs the neighboring state to ensure water is released according to the existing shortfall requirements.\n\n💧 This comes as a crucial development for water management and agriculture in Tamil Nadu.\n\nHow will this affect our water levels? 👇\n\n[Tamil Nadu news, Chennai water, Cauvery River, Karnataka water release, Tamil Nadu politics]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/Dgpd4KOkpn-/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796658406/yxf8qv2nu4bzuo0yzbvq.jpg",
+   "permalink": "https://www.instagram.com/p/DgpyM5lEVaf/",
+   "synced": false
   }
  ],
  "cursor": 0
