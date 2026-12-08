@@ -19054,6 +19054,298 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsnfniOmVD": {
+   "source": "timesnow",
+   "createdUtc": 1796753492,
+   "code": "DgsnfniOmVD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sabarimala-pilgrim-rush"
+  },
+  "DgslGSKoZO5": {
+   "source": "timesnow",
+   "createdUtc": 1796752205,
+   "code": "DgslGSKoZO5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Travel advisory for Maldives; does not affect daily life or news in Tamil Nadu."
+  },
+  "DgskmmfNeQh": {
+   "source": "timesnow",
+   "createdUtc": 1796752000,
+   "code": "DgskmmfNeQh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political panel discussion and opinions on Akhilesh Yadav's temple visit; routine debate."
+  },
+  "DgskTwJI8TI": {
+   "source": "timesnow",
+   "createdUtc": 1796751790,
+   "code": "DgskTwJI8TI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsjzoJhVMF": {
+   "source": "timesnow",
+   "createdUtc": 1796751592,
+   "code": "DgsjzoJhVMF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsjkPHBeF0": {
+   "source": "timesnow",
+   "createdUtc": 1796751460,
+   "code": "DgsjkPHBeF0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsjLpDhRAV": {
+   "source": "timesnow",
+   "createdUtc": 1796751274,
+   "code": "DgsjLpDhRAV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "akhilesh-yadav-ayodhya-visit",
+   "scene": "politics",
+   "head": [
+    "Akhilesh Yadav at Ram Mandir"
+   ],
+   "sub": "SP chief offers prayers at the Ram Mandir.",
+   "photo": "temple architecture exterior",
+   "caption": "🏛️ SP Chief Akhilesh Yadav offered prayers at the Ram Mandir in Ayodhya.\n\n🗣️ SP National Spokesperson Juhi Singh stated that Akhilesh had said he would visit when called by Lord Ram, noting they have won a Faizabad/Ayodhya seat before.\n\n💬 BJP National Spokesperson Tuhin Sinha criticized the visit, remarking that it is too late and the events of 1990 cannot be forgotten.\n\nWhat are your thoughts on this temple visit? 👇",
+   "tags": [
+    "Akhilesh Yadav",
+    "Ram Mandir",
+    "Ayodhya news",
+    "Tamil Nadu politics",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgsi1DviKd1": {
+   "source": "timesnow",
+   "createdUtc": 1796751001,
+   "code": "Dgsi1DviKd1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgsp4rdB1gs": {
+   "source": "cnnnews18",
+   "createdUtc": 1796754717,
+   "code": "Dgsp4rdB1gs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensationalism/minor entertainment news not meeting appeal threshold for Chennai audience."
+  },
+  "DgspY1Eks5C": {
+   "source": "cnnnews18",
+   "createdUtc": 1796754453,
+   "code": "DgspY1Eks5C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Transport rule change in Karnataka; does not affect daily life or interest in Chennai/Tamil Nadu."
+  },
+  "DgsnWBTCAkX": {
+   "source": "cnnnews18",
+   "createdUtc": 1796753381,
+   "code": "DgsnWBTCAkX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bihar-boat-capssize-rohtas"
+  },
+  "DgsnI4AEcIx": {
+   "source": "cnnnews18",
+   "createdUtc": 1796753364,
+   "code": "DgsnI4AEcIx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International project audit report; lacks direct local relevance to Chennai or daily life."
+  },
+  "Dgsm3RoDHx4": {
+   "source": "cnnnews18",
+   "createdUtc": 1796753194,
+   "code": "Dgsm3RoDHx4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National court proceeding regarding 26/11 accused; routine legal update without immediate local impact."
+  },
+  "DgslW1BBoeh": {
+   "source": "cnnnews18",
+   "createdUtc": 1796752491,
+   "code": "DgslW1BBoeh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Hospital dispute in Greater Noida; sensitive medical/crime accusation topic."
+  },
+  "Dgsj6AZjG2A": {
+   "source": "cnnnews18",
+   "createdUtc": 1796751629,
+   "code": "Dgsj6AZjG2A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A decision with real effects, a record, a first, a big upcoming vote or release"
+  },
+  "DgsiB58Ek1e": {
+   "source": "cnnnews18",
+   "createdUtc": 1796750669,
+   "code": "DgsiB58Ek1e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A decision with real effects, a record, a first, a big upcoming vote or release"
+  },
+  "DgsnPZrANXN": {
+   "source": "polimernews",
+   "createdUtc": 1796753380,
+   "code": "DgsnPZrANXN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Movie event statement; fails to meet the threshold for major cinema news."
+  },
+  "DgskoqzNlmO": {
+   "source": "polimernews",
+   "createdUtc": 1796752006,
+   "code": "DgskoqzNlmO",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mr-bhaarath-ragawa-lawrance",
+   "scene": "cinema",
+   "head": [
+    "Ragawa Lawrance Dances"
+   ],
+   "sub": "Actor Ragawa Lawrance danced at the event.",
+   "photo": "stage dance performance lights",
+   "caption": "🎬 Actor Ragawa Lawrance surprised everyone by dancing enthusiastically on stage at the 'Mr. Bhaarath' movie event.\n\n📍 The event took place in Chennai, drawing attention from fans and film enthusiasts.\n\n✨ He joined the celebrations and showcased his dance moves during the gathering.\n\nHave you seen his dance performance yet? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Ragawa Lawrance",
+    "Mr Bhaarath",
+    "Lokesh Kanagaraj"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgshXzyh2Hu": {
+   "source": "polimernews",
+   "createdUtc": 1796750254,
+   "code": "DgshXzyh2Hu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgsg3g9R7qz": {
+   "source": "polimernews",
+   "createdUtc": 1796750040,
+   "code": "Dgsg3g9R7qz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Holiday"
+   ],
+   "sub": "Holiday declared for schools near Vandalur zoo.",
+   "photo": "dense forest trees",
+   "caption": "🐅 A holiday has been declared for all schools and colleges under the Vandalur circle tomorrow due to a tiger roaming after escaping from Vandalur.\n\n📍 The order was issued by the Chengalpattu District Collector considering the safety and welfare of students.\n\n⚠️ Authorities have taken note of the missing animal situation in the area.\n\nDid your school receive this holiday notice? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu school holiday",
+    "Vandalur Zoo",
+    "Tiger missing Chennai",
+    "Chengalpattu district"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dgsf-6zCW82": {
+   "source": "polimernews",
+   "createdUtc": 1796749522,
+   "code": "Dgsf-6zCW82",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsfzEAFIwL": {
+   "source": "polimernews",
+   "createdUtc": 1796749455,
+   "code": "DgsfzEAFIwL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "minister-arun-raj-accident-help"
+  },
+  "DgseZdEj7Qt": {
+   "source": "polimernews",
+   "createdUtc": 1796748730,
+   "code": "DgseZdEj7Qt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "mr-bhaarath-lokesh-kanagaraj",
+   "scene": "cinema",
+   "head": [
+    "Why 'Mr Bhaarath' Title?"
+   ],
+   "sub": "Director Lokesh Kanagaraj explains movie title.",
+   "photo": "film clapperboard on set",
+   "caption": "🎥 Director Lokesh Kanagaraj explained why he produced a film featuring a new actor and director using Rajinikanth's former movie title 'Mr. Bhaarath'.\n\n💬 He stated, 'I got ahead first... if not us, someone else would have done it.'\n\n📍 The discussion about the project took place in Chennai.\n\nWould you watch this new movie? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Lokesh Kanagaraj",
+    "Mr Bhaarath movie",
+    "Ragawa Lawrance"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgsd5ZBnMYx": {
+   "source": "polimernews",
+   "createdUtc": 1796748501,
+   "code": "Dgsd5ZBnMYx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "hockey-india-sekar-manoharan",
+   "scene": "general",
+   "head": [
+    "Hockey India Secretary"
+   ],
+   "sub": "Sekar Manoharan talks about hockey players.",
+   "photo": "hockey stick and ball field",
+   "caption": "🏑 Hockey India Treasurer Sekar Manoharan stated that hockey is a rich person's sport played by the poor, noting that many impoverished players come from villages.\n\n🗣️ He cited Karthi, who came from a humble background to play for India and now holds a good position in the Income Tax Department, as a prime example.\n\n📍 He shared these details during an interaction in Chennai after being appointed Hockey India Treasurer for the second time.\n\nDid you know about this player's background? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu sports",
+    "Hockey India",
+    "Sekar Manoharan",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
   }
  },
  "published": [
@@ -19701,5 +19993,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
