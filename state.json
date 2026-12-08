@@ -13728,6 +13728,133 @@
     "chennai",
     "dailyLife"
    ]
+  },
+  "Dgq-_ErATpn": {
+   "source": "timesofindia",
+   "createdUtc": 1796704202,
+   "code": "Dgq-_ErATpn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrEf5mEqZH": {
+   "source": "timesofindia",
+   "createdUtc": 1796701501,
+   "code": "DgrEf5mEqZH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgq-tKRyBIF": {
+   "source": "timesofindia",
+   "createdUtc": 1796698742,
+   "code": "Dgq-tKRyBIF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq7qZ3gyA-": {
+   "source": "timesofindia",
+   "createdUtc": 1796696997,
+   "code": "Dgq7qZ3gyA-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq4cRsEjpd": {
+   "source": "timesofindia",
+   "createdUtc": 1796695201,
+   "code": "Dgq4cRsEjpd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrGLQUBpTA": {
+   "source": "ndtv",
+   "createdUtc": 1796703002,
+   "code": "DgrGLQUBpTA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrEEujMsv0": {
+   "source": "ndtv",
+   "createdUtc": 1796701375,
+   "code": "DgrEEujMsv0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgq_TitBSyH": {
+   "source": "ndtv",
+   "createdUtc": 1796698805,
+   "code": "Dgq_TitBSyH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq65kKhKea": {
+   "source": "ndtv",
+   "createdUtc": 1796696564,
+   "code": "Dgq65kKhKea",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq4bGlk3IG": {
+   "source": "ndtv",
+   "createdUtc": 1796695201,
+   "code": "Dgq4bGlk3IG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrK6MqH149": {
+   "source": "hindustantimes",
+   "createdUtc": 1796704919,
+   "code": "DgrK6MqH149",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, children, religion or caste conflict, elections"
+  },
+  "DgrKJ06n53j": {
+   "source": "hindustantimes",
+   "createdUtc": 1796704522,
+   "code": "DgrKJ06n53j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrGGs9n6qa": {
+   "source": "hindustantimes",
+   "createdUtc": 1796702400,
+   "code": "DgrGGs9n6qa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrA9q0H9PF": {
+   "source": "hindustantimes",
+   "createdUtc": 1796699700,
+   "code": "DgrA9q0H9PF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq5IhhBeVY": {
+   "source": "hindustantimes",
+   "createdUtc": 1796697002,
+   "code": "Dgq5IhhBeVY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq2qyLn7gP": {
+   "source": "hindustantimes",
+   "createdUtc": 1796694301,
+   "code": "Dgq2qyLn7gP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -14261,5 +14388,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
