@@ -13605,7 +13605,7 @@
    "createdUtc": 1796702670,
    "code": "DgrGnWpzlUU",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "world-chess-championship-gukesh",
    "scene": "cricket",
@@ -14460,6 +14460,14 @@
    "source": "news7tamil",
    "scene": "politics",
    "at": 1796703366
+  },
+  {
+   "id": "DgrGnWpzlUU",
+   "mediaId": "18141691300646358",
+   "story": "world-chess-championship-gukesh",
+   "source": "jayaplusnews",
+   "scene": "cricket",
+   "at": 1796710637
   }
  ],
  "log": [
@@ -14869,6 +14877,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796703352/ittmllj4sn0o5sdyo9zf.jpg",
    "permalink": "https://www.instagram.com/p/DgrH7dMIZYq/",
    "synced": true
+  },
+  {
+   "number": 38,
+   "at": 1796710637,
+   "headline": "Gukesh Wins Chess Match",
+   "caption": "🏆 Can anyone stop India's chess star right now?\n\n♟️ Indian chess player Gukesh secured a brilliant victory against Uzbekistan's Javokhir Sindarov in the 11th round of the World Chess Championship.\n\n📍 The high-stakes tournament match saw intense competition before the Indian contender emerged victorious.\n\n💬 Did you follow this exciting match? Tell us in the comments! 👇\n\n[Gukesh chess, World Chess Championship, Indian chess player, Chennai news today, Tamil Nadu sports news]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Jaya Plus",
+   "sourceUrl": "https://www.instagram.com/p/DgrGnWpzlUU/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796710624/dscf3obys8f6k5hzriwo.jpg",
+   "permalink": "https://www.instagram.com/p/DgrVzICF9ws/",
+   "synced": false
   }
  ],
  "cursor": 6
