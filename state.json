@@ -14911,7 +14911,7 @@
    "createdUtc": 1796713955,
    "code": "DgrcGrXDdRV",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "cm-vijay-norway-visit",
    "scene": "cinema",
@@ -14920,7 +14920,7 @@
    ],
    "sub": "People bid a warm send-off at the airport.",
    "photo": "Chennai airport terminal",
-   "caption": "✈️ CM Vijay heads to Norway to attend a special Nobel event!\n\n🌟 Supporters and well-wishers gathered in large numbers to give him an enthusiastic send-off at the airport.\n\n📍 The departure took place from Chennai as he travels abroad for the program.\n\n👥 Crowds cheered as the leader prepared to board his flight.\n\nHave you ever spotted a celebrity at the airport? 👇",
+   "caption": "✈️ CM Vijay heads to Norway to attend a special Nobel event!\n\n🌟 Supporters and well-wishers gathered in large numbers to give him an enthusiastic send-off at the airport.\n\n📍 The departure took place from Chennai as he travels abroad for the program.\n\n👥 Crowds cheered as the leader prepared to board his flight.\n\nHave you ever spotted a celebrity at the airport? 👇\n\n[CM Joseph Vijay, Norway, Chennai airport, Tamil Nadu news, Chennai seithigal]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "CM Joseph Vijay",
     "Norway",
@@ -14933,7 +14933,12 @@
     "chennai",
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrcGrXDdRV.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796717753/ylsovnh5axtp41hudk9m.jpg",
+   "publishingAt": 1796717711
   },
   "DgrbmJiEbIV": {
    "source": "abpnadu",
@@ -15123,6 +15128,179 @@
    "code": "DgrOxM8BbaH",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgrg-tBBkTM": {
+   "source": "ndtv",
+   "createdUtc": 1796716531,
+   "code": "Dgrg-tBBkTM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrcI1khCZm": {
+   "source": "ndtv",
+   "createdUtc": 1796713924,
+   "code": "DgrcI1khCZm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrZT_btUWq": {
+   "source": "ndtv",
+   "createdUtc": 1796712541,
+   "code": "DgrZT_btUWq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrXlW4uNjb": {
+   "source": "ndtv",
+   "createdUtc": 1796711716,
+   "code": "DgrXlW4uNjb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgrU5mGhXgY": {
+   "source": "ndtv",
+   "createdUtc": 1796710431,
+   "code": "DgrU5mGhXgY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger Escapes Vandalur"
+   ],
+   "sub": "Escaped tiger spotted on Vandalur-Kelambakkam Road",
+   "photo": "Bengal tiger wildlife forest",
+   "caption": "🐅 A tiger escaped from a rehabilitation centre near Vandalur Zoo and wandered onto a road!\n\n🐾 The animal was spotted moving from the Wildlife Conservation Centre entrance onto the Vandalur-Kelambakkam Road in Chengalpattu district early on Tuesday.\n\n🛑 Traffic was immediately halted for public safety, and forest guards along with commandos deployed to tranquilise and capture the big cat.\n\n🌲 Officials later confirmed that the tiger has moved back into the forest area.\n\nHave you ever encountered wildlife unexpectedly in your area? 👇",
+   "tags": [
+    "Chennai tiger escape",
+    "Vandalur zoo news",
+    "Chengalpattu district",
+    "Tamil Nadu wildlife",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrRgumhFMm": {
+   "source": "ndtv",
+   "createdUtc": 1796708430,
+   "code": "DgrRgumhFMm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgri1WRnwxx": {
+   "source": "hindustantimes",
+   "createdUtc": 1796717462,
+   "code": "Dgri1WRnwxx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dgq0rseOKNu": {
+   "source": "hindustantimes",
+   "createdUtc": 1796715903,
+   "code": "Dgq0rseOKNu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrfF_fMLk8": {
+   "source": "hindustantimes",
+   "createdUtc": 1796715537,
+   "code": "DgrfF_fMLk8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgreDlJoZGr": {
+   "source": "hindustantimes",
+   "createdUtc": 1796714958,
+   "code": "DgreDlJoZGr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrLTfnzvs-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796713201,
+   "code": "DgrLTfnzvs-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrZXX3O5ML": {
+   "source": "hindustantimes",
+   "createdUtc": 1796712610,
+   "code": "DgrZXX3O5ML",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrWNcen5De": {
+   "source": "hindustantimes",
+   "createdUtc": 1796710801,
+   "code": "DgrWNcen5De",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgrV7W5H8jM": {
+   "source": "hindustantimes",
+   "createdUtc": 1796710738,
+   "code": "DgrV7W5H8jM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgreO05p574": {
+   "source": "indianexpress",
+   "createdUtc": 1796714879,
+   "code": "DgreO05p574",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, wishes, promos, show clips, memes"
+  },
+  "DgrZ5zPiQPe": {
+   "source": "indianexpress",
+   "createdUtc": 1796712832,
+   "code": "DgrZ5zPiQPe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrXo9KCKJA": {
+   "source": "indianexpress",
+   "createdUtc": 1796711598,
+   "code": "DgrXo9KCKJA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgrXSJDJXAO": {
+   "source": "indianexpress",
+   "createdUtc": 1796709501,
+   "code": "DgrXSJDJXAO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgrPlBBCYaM": {
+   "source": "indianexpress",
+   "createdUtc": 1796707371,
+   "code": "DgrPlBBCYaM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   }
  },
  "published": [
@@ -15675,5 +15853,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
