@@ -15668,7 +15668,7 @@
    "createdUtc": 1796718931,
    "code": "DgrloRMpNb9",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "weather-depression-formation",
    "scene": "weather",
@@ -16292,6 +16292,14 @@
    "source": "abpnadu",
    "scene": "cinema",
    "at": 1796717766
+  },
+  {
+   "id": "DgrloRMpNb9",
+   "mediaId": "18506695357106031",
+   "story": "weather-depression-formation",
+   "source": "puthiyathalaimurai",
+   "scene": "weather",
+   "at": 1796724915
   }
  ],
  "log": [
@@ -16723,6 +16731,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796717753/ylsovnh5axtp41hudk9m.jpg",
    "permalink": "https://www.instagram.com/p/DgrjZXcHN05/",
    "synced": true
+  },
+  {
+   "number": 40,
+   "at": 1796724915,
+   "headline": "Fishing Ban Due to Storm",
+   "caption": "⚠️ A ban on fishing has been implemented in Ramanathapuram as a weather depression develops over the Bay of Bengal.\n\n🌊 Authorities issued the restriction to ensure the safety of fishermen as sea conditions turn rough along the coast.\n\n⛵ Fishermen have been strictly advised not to venture into the sea until further notice.\n\nHave you noticed any weather changes in your area? 👇\n\n[Ramanathapuram, Tamil Nadu weather, Chennai news today, Fishing ban, Bay of Bengal depression]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/DgrloRMpNb9/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796724898/sgqxcjkev4fjjtkr0t4b.jpg",
+   "permalink": "https://www.instagram.com/p/DgrxBpRDt6q/",
+   "synced": false
   }
  ],
  "cursor": 10
