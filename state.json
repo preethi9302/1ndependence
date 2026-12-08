@@ -14911,7 +14911,7 @@
    "createdUtc": 1796713955,
    "code": "DgrcGrXDdRV",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "cm-vijay-norway-visit",
    "scene": "cinema",
@@ -15431,6 +15431,14 @@
    "source": "jayaplusnews",
    "scene": "cricket",
    "at": 1796710637
+  },
+  {
+   "id": "DgrcGrXDdRV",
+   "mediaId": "18384140176300296",
+   "story": "cm-vijay-norway-visit",
+   "source": "abpnadu",
+   "scene": "cinema",
+   "at": 1796717766
   }
  ],
  "log": [
@@ -15851,6 +15859,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796710624/dscf3obys8f6k5hzriwo.jpg",
    "permalink": "https://www.instagram.com/p/DgrVzICF9ws/",
    "synced": true
+  },
+  {
+   "number": 39,
+   "at": 1796717766,
+   "headline": "CM Vijay Flies To Norway",
+   "caption": "✈️ CM Vijay heads to Norway to attend a special Nobel event!\n\n🌟 Supporters and well-wishers gathered in large numbers to give him an enthusiastic send-off at the airport.\n\n📍 The departure took place from Chennai as he travels abroad for the program.\n\n👥 Crowds cheered as the leader prepared to board his flight.\n\nHave you ever spotted a celebrity at the airport? 👇\n\n[CM Joseph Vijay, Norway, Chennai airport, Tamil Nadu news, Chennai seithigal]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgrcGrXDdRV/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796717753/ylsovnh5axtp41hudk9m.jpg",
+   "permalink": "https://www.instagram.com/p/DgrjZXcHN05/",
+   "synced": false
   }
  ],
  "cursor": 18
