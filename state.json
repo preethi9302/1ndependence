@@ -13855,6 +13855,165 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgrJqrQCxP4": {
+   "source": "indianexpress",
+   "createdUtc": 1796704272,
+   "code": "DgrJqrQCxP4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgscAXFjWU1": {
+   "source": "indianexpress",
+   "createdUtc": 1796704202,
+   "code": "DgscAXFjWU1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrCr2rkYQm": {
+   "source": "indianexpress",
+   "createdUtc": 1796700601,
+   "code": "DgrCr2rkYQm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgq71N_Jpau": {
+   "source": "indianexpress",
+   "createdUtc": 1796697006,
+   "code": "Dgq71N_Jpau",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrOJKUhOFU": {
+   "source": "timesnow",
+   "createdUtc": 1796706614,
+   "code": "DgrOJKUhOFU",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrLwaaBUlE": {
+   "source": "timesnow",
+   "createdUtc": 1796705364,
+   "code": "DgrLwaaBUlE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National security / international border tension outside Tamil Nadu scope."
+  },
+  "DgrLFmGB_1R": {
+   "source": "timesnow",
+   "createdUtc": 1796705013,
+   "code": "DgrLFmGB_1R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths."
+  },
+  "DgrKxfluuYY": {
+   "source": "timesnow",
+   "createdUtc": 1796704880,
+   "code": "DgrKxfluuYY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political meetings and statements."
+  },
+  "DgrIxujtOPx": {
+   "source": "timesnow",
+   "createdUtc": 1796703801,
+   "code": "DgrIxujtOPx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrIK7jNkzS": {
+   "source": "timesnow",
+   "createdUtc": 1796703483,
+   "code": "DgrIK7jNkzS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrHxl2F5Sk": {
+   "source": "timesnow",
+   "createdUtc": 1796703275,
+   "code": "DgrHxl2F5Sk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrERsTsY_O": {
+   "source": "timesnow",
+   "createdUtc": 1796701442,
+   "code": "DgrERsTsY_O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrOOGTiKIB": {
+   "source": "cnnnews18",
+   "createdUtc": 1796706655,
+   "code": "DgrOOGTiKIB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, personal lives, or lack of direct local connection."
+  },
+  "DgrNGqbA8ad": {
+   "source": "cnnnews18",
+   "createdUtc": 1796706166,
+   "code": "DgrNGqbA8ad",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks sufficient local appeal"
+  },
+  "DgrMmL5NAYR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796705849,
+   "code": "DgrMmL5NAYR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope and lacks direct everyday impact on local residents."
+  },
+  "DgrMreSiIis": {
+   "source": "cnnnews18",
+   "createdUtc": 1796705847,
+   "code": "DgrMreSiIis",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict."
+  },
+  "DgrLzP9h-rq": {
+   "source": "cnnnews18",
+   "createdUtc": 1796705435,
+   "code": "DgrLzP9h-rq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope; national political spat without local daily effect."
+  },
+  "DgrKfWQCGR1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796704699,
+   "code": "DgrKfWQCGR1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope; actor political speculation in Karnataka."
+  },
+  "DgrJOTGuQNs": {
+   "source": "cnnnews18",
+   "createdUtc": 1796704078,
+   "code": "DgrJOTGuQNs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrHPoNiGuA": {
+   "source": "cnnnews18",
+   "createdUtc": 1796702997,
+   "code": "DgrHPoNiGuA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -14388,5 +14547,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
