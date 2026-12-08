@@ -15741,6 +15741,213 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrrZ10mvh4": {
+   "source": "thanthitv",
+   "createdUtc": 1796721956,
+   "code": "DgrrZ10mvh4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "manamadurai-medical-waste-protest"
+  },
+  "DgrqFQtN9ZE": {
+   "source": "thanthitv",
+   "createdUtc": 1796721266,
+   "code": "DgrqFQtN9ZE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "cuddalore-fire-accident"
+  },
+  "DgrpxjutoUj": {
+   "source": "thanthitv",
+   "createdUtc": 1796721104,
+   "code": "DgrpxjutoUj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgrpfkHROD8": {
+   "source": "thanthitv",
+   "createdUtc": 1796720957,
+   "code": "DgrpfkHROD8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrpNNTgT4z": {
+   "source": "thanthitv",
+   "createdUtc": 1796720856,
+   "code": "DgrpNNTgT4z",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Rumour"
+   ],
+   "sub": "Ground updates emerge from the Red Zone.",
+   "photo": "zoo entrance gate",
+   "caption": "🐅 Ground reports emerge from inside the Red Zone regarding the Vandalur Zoo tiger situation.\n\n🌳 Authorities have been closely monitoring the area following concerns over the animal's movement.\n\n📍 The incident has drawn significant attention from residents around Vandalur and Tambaram.\n\nHave you heard about this situation near your neighbourhood? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur",
+    "Chennai wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgro48oETbt": {
+   "source": "thanthitv",
+   "createdUtc": 1796720665,
+   "code": "Dgro48oETbt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cauvery-water-release-recommendation",
+   "scene": "politics",
+   "head": [
+    "Cauvery Water Dispute"
+   ],
+   "sub": "High Court notice to TN govt over BJP petition.",
+   "photo": "court building law",
+   "caption": "⚖️ The Madras High Court has issued an order to the Tamil Nadu government regarding a petition filed by the BJP.\n\n🏛️ The legal action centres on water release for religious rituals in Mayiladuthurai district.\n\n📜 Further details are awaited as authorities prepare their responses for the court.\n\nShould religious events get priority in water allocation? 👇",
+   "tags": [
+    "Tamil Nadu government",
+    "BJP petition",
+    "Chennai High Court",
+    "Tamil Nadu politics",
+    "Cauvery news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgroWEFvKsR": {
+   "source": "thanthitv",
+   "createdUtc": 1796720354,
+   "code": "DgroWEFvKsR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgrn_fKBdHU": {
+   "source": "thanthitv",
+   "createdUtc": 1796720170,
+   "code": "Dgrn_fKBdHU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrrTgKBIvk": {
+   "source": "newindianexpress",
+   "createdUtc": 1796721906,
+   "code": "DgrrTgKBIvk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations and sensitive violence outside Tamil Nadu"
+  },
+  "DgrfHJohHSu": {
+   "source": "newindianexpress",
+   "createdUtc": 1796715557,
+   "code": "DgrfHJohHSu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "selvaperundhagai-delimitation"
+  },
+  "DgrezzRBPgW": {
+   "source": "newindianexpress",
+   "createdUtc": 1796715392,
+   "code": "DgrezzRBPgW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgrbj57Blya": {
+   "source": "newindianexpress",
+   "createdUtc": 1796713675,
+   "code": "Dgrbj57Blya",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrbI0oB9V9": {
+   "source": "newindianexpress",
+   "createdUtc": 1796713453,
+   "code": "DgrbI0oB9V9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgrtbZRHOmh": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796723025,
+   "code": "DgrtbZRHOmh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrsqRiuEMy": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796722688,
+   "code": "DgrsqRiuEMy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and local disputes"
+  },
+  "DgrsIhPiGvu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796722380,
+   "code": "DgrsIhPiGvu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine religious pilgrimage updates"
+  },
+  "Dgrr_fGAnDn": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796722304,
+   "code": "Dgrr_fGAnDn",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgrr2kUg_cC": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796722289,
+   "code": "Dgrr2kUg_cC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrq9iWPS_g": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796721873,
+   "code": "Dgrq9iWPS_g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrrDMZHLgZ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796721778,
+   "code": "DgrrDMZHLgZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgrqmbdnILz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796721543,
+   "code": "DgrqmbdnILz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "avadi-drug-raid-thirumullaivoyal"
   }
  },
  "published": [
@@ -16312,5 +16519,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
