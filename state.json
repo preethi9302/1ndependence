@@ -18437,7 +18437,7 @@
    "createdUtc": 1796739503,
    "code": "DgsM31diRvM",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "admk-leaders-relief",
    "scene": "politics",
@@ -18660,6 +18660,14 @@
    "source": "indiatoday",
    "scene": "cinema",
    "at": 1796741208
+  },
+  {
+   "id": "DgsM31diRvM",
+   "mediaId": "18121055783465881",
+   "story": "admk-leaders-relief",
+   "source": "news18tamilnadu",
+   "scene": "politics",
+   "at": 1796748394
   }
  ],
  "log": [
@@ -19124,6 +19132,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796741191/gxedw12hibxis7c4opxv.jpg",
    "permalink": "https://www.instagram.com/p/DgsQGoHD5hn/",
    "synced": true
+  },
+  {
+   "number": 43,
+   "at": 1796748394,
+   "headline": "ADMK Leaders Removed",
+   "caption": "⚖️ Natham Viswanathan and S.P. Velumani have been relieved from their positions as AIADMK deputy general secretaries.\n\n📝 The order was issued by AIADMK General Secretary Edappadi K. Palaniswami.\n\n📍 The changes were announced in Tamil Nadu.\n\nWhat do you think about these party changes? 👇\n\n[Chennai seithigal, Tamil Nadu politics, Edappadi Palanisamy, ADMK updates, SP Velumani]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "News18 Tamil Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgsM31diRvM/",
+   "proofUrl": "",
+   "permalink": "https://www.instagram.com/p/Dgsd0CyF0g0/",
+   "synced": false
   }
  ],
  "cursor": 9
