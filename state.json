@@ -18067,6 +18067,196 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "telangana-nipah-outbreak"
+  },
+  "DgsZxbbpKyr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796746338,
+   "code": "DgsZxbbpKyr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsZlzWpRxj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796746276,
+   "code": "DgsZlzWpRxj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsYbXep2-k": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796745564,
+   "code": "DgsYbXep2-k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsXjUBJZcm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796745105,
+   "code": "DgsXjUBJZcm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsXcgCojI_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796745084,
+   "code": "DgsXcgCojI_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsXX7HpfIc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796745012,
+   "code": "DgsXX7HpfIc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsXOVNopmX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796744976,
+   "code": "DgsXOVNopmX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Children",
+   "story": "gingee-missing-girl-cbcid"
+  },
+  "DgsWYqJJ8gT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796744495,
+   "code": "DgsWYqJJ8gT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsaEITmjbb": {
+   "source": "thanthitv",
+   "createdUtc": 1796746419,
+   "code": "DgsaEITmjbb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsZR0gRBrR": {
+   "source": "thanthitv",
+   "createdUtc": 1796746031,
+   "code": "DgsZR0gRBrR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsZL7DtWDp": {
+   "source": "thanthitv",
+   "createdUtc": 1796746008,
+   "code": "DgsZL7DtWDp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsYnWyB7C5": {
+   "source": "thanthitv",
+   "createdUtc": 1796745662,
+   "code": "DgsYnWyB7C5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsYBg9GiIt": {
+   "source": "thanthitv",
+   "createdUtc": 1796745349,
+   "code": "DgsYBg9GiIt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsXZn8v32A": {
+   "source": "thanthitv",
+   "createdUtc": 1796745094,
+   "code": "DgsXZn8v32A",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsXfMZMx-z": {
+   "source": "thanthitv",
+   "createdUtc": 1796745070,
+   "code": "DgsXfMZMx-z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsWubsB6c_": {
+   "source": "thanthitv",
+   "createdUtc": 1796744671,
+   "code": "DgsWubsB6c_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsYLRqh2IB": {
+   "source": "newindianexpress",
+   "createdUtc": 1796745432,
+   "code": "DgsYLRqh2IB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgsUBpbEpgI": {
+   "source": "newindianexpress",
+   "createdUtc": 1796743283,
+   "code": "DgsUBpbEpgI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Appeal rating too low"
+  },
+  "DgsQnqtkkwn": {
+   "source": "newindianexpress",
+   "createdUtc": 1796741498,
+   "code": "DgsQnqtkkwn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Appeal rating too low"
+  },
+  "DgsQNRCCbnb": {
+   "source": "newindianexpress",
+   "createdUtc": 1796741290,
+   "code": "DgsQNRCCbnb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths",
+   "story": "bihar-boat-capssize-rohtas"
+  },
+  "DgsPe_0ByBe": {
+   "source": "newindianexpress",
+   "createdUtc": 1796740875,
+   "code": "DgsPe_0ByBe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: national security and cross-border tensions"
+  },
+  "DgsNs0GlTjM": {
+   "source": "newindianexpress",
+   "createdUtc": 1796739961,
+   "code": "DgsNs0GlTjM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague caption about rumors and speculation"
+  },
+  "DgsM3HqhFFr": {
+   "source": "newindianexpress",
+   "createdUtc": 1796739498,
+   "code": "DgsM3HqhFFr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bihar-boat-capssize-rohtas"
+  },
+  "DgsLrgqiEQr": {
+   "source": "newindianexpress",
+   "createdUtc": 1796738908,
+   "code": "DgsLrgqiEQr",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -18695,5 +18885,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
