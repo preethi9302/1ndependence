@@ -17914,6 +17914,159 @@
    "rising": true,
    "status": "skipped",
    "reason": "Happened in Gujarat, no Chennai or Tamil Nadu connection"
+  },
+  "DgsWJwTE-ro": {
+   "source": "polimernews",
+   "createdUtc": 1796744438,
+   "code": "DgsWJwTE-ro",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsU24vifln": {
+   "source": "polimernews",
+   "createdUtc": 1796743690,
+   "code": "DgsU24vifln",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsUg3IigFw": {
+   "source": "polimernews",
+   "createdUtc": 1796743545,
+   "code": "DgsUg3IigFw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsTGQGDnKp": {
+   "source": "polimernews",
+   "createdUtc": 1796742795,
+   "code": "DgsTGQGDnKp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgsTJIiCZNr": {
+   "source": "polimernews",
+   "createdUtc": 1796742790,
+   "code": "DgsTJIiCZNr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsRa8NJ5ph": {
+   "source": "polimernews",
+   "createdUtc": 1796741972,
+   "code": "DgsRa8NJ5ph",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsQTSdn6i2": {
+   "source": "polimernews",
+   "createdUtc": 1796741332,
+   "code": "DgsQTSdn6i2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsO_xAvYdb": {
+   "source": "polimernews",
+   "createdUtc": 1796740651,
+   "code": "DgsO_xAvYdb",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsWdEVIbzE": {
+   "source": "sunnews",
+   "createdUtc": 1796744530,
+   "code": "DgsWdEVIbzE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsTy0_oC9I": {
+   "source": "sunnews",
+   "createdUtc": 1796743135,
+   "code": "DgsTy0_oC9I",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsSIiIIOiE": {
+   "source": "sunnews",
+   "createdUtc": 1796742265,
+   "code": "DgsSIiIIOiE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgsRah6ofLo": {
+   "source": "sunnews",
+   "createdUtc": 1796741888,
+   "code": "DgsRah6ofLo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsQM1RILWT": {
+   "source": "sunnews",
+   "createdUtc": 1796741251,
+   "code": "DgsQM1RILWT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgsPFKcI_qX": {
+   "source": "sunnews",
+   "createdUtc": 1796740664,
+   "code": "DgsPFKcI_qX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsNdvXiW9r": {
+   "source": "sunnews",
+   "createdUtc": 1796739814,
+   "code": "DgsNdvXiW9r",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsLHhBoP8v": {
+   "source": "sunnews",
+   "createdUtc": 1796738654,
+   "code": "DgsLHhBoP8v",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsWAZ6DQT6": {
+   "source": "the_hindu",
+   "createdUtc": 1796744291,
+   "code": "DgsWAZ6DQT6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsTFHFDTlk": {
+   "source": "the_hindu",
+   "createdUtc": 1796742757,
+   "code": "DgsTFHFDTlk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsOxWkiBXK": {
+   "source": "the_hindu",
+   "createdUtc": 1796740579,
+   "code": "DgsOxWkiBXK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsLNBfDfYv": {
+   "source": "the_hindu",
+   "createdUtc": 1796738627,
+   "code": "DgsLNBfDfYv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-nipah-outbreak"
   }
  },
  "published": [
@@ -18542,5 +18695,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
