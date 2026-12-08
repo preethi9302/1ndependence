@@ -18666,6 +18666,202 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgsayvrOLmm": {
+   "source": "abpnadu",
+   "createdUtc": 1796746803,
+   "code": "DgsayvrOLmm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story already handled under tiger-escape-chennai"
+  },
+  "Dgsao0VGcMZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796746755,
+   "code": "Dgsao0VGcMZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsZk4FkyDb": {
+   "source": "abpnadu",
+   "createdUtc": 1796746163,
+   "code": "DgsZk4FkyDb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsXPqkOGNv": {
+   "source": "abpnadu",
+   "createdUtc": 1796744943,
+   "code": "DgsXPqkOGNv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsXGXQDVQu": {
+   "source": "abpnadu",
+   "createdUtc": 1796744885,
+   "code": "DgsXGXQDVQu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story already handled under tiger-escape-chennai"
+  },
+  "DgsWY0cAS-P": {
+   "source": "abpnadu",
+   "createdUtc": 1796744530,
+   "code": "DgsWY0cAS-P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsWMRrucBN": {
+   "source": "abpnadu",
+   "createdUtc": 1796744391,
+   "code": "DgsWMRrucBN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate story already handled under tiger-escape-chennai"
+  },
+  "Dgsfcx6TbxO": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796749208,
+   "code": "Dgsfcx6TbxO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "DgsfHo9T2FT": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796749143,
+   "code": "DgsfHo9T2FT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dgsey5xTFg9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796749023,
+   "code": "Dgsey5xTFg9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "DgsekizT9kq": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796748854,
+   "code": "DgsekizT9kq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "DgseUP-zb47": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796748726,
+   "code": "DgseUP-zb47",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dgsd8S7TKTY": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796748494,
+   "code": "Dgsd8S7TKTY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "DgscRmlTeyq": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796747705,
+   "code": "DgscRmlTeyq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dgsb_eHzHyw": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796747408,
+   "code": "Dgsb_eHzHyw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dgsi55zkmgL": {
+   "source": "timesofindia",
+   "createdUtc": 1796751001,
+   "code": "Dgsi55zkmgL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Karnataka school controversy outside Tamil Nadu and Chennai focus"
+  },
+  "DgsfbC4kqR5": {
+   "source": "timesofindia",
+   "createdUtc": 1796749201,
+   "code": "DgsfbC4kqR5",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt On"
+   ],
+   "sub": "12-year-old tiger spotted outside rescue centre",
+   "photo": "dense forest road wildlife",
+   "caption": "🐅 A 12-year-old tiger that escaped from the Vandalur zoo has evaded capture for four days!\n\n🌳 The search operation involves hundreds of personnel, thermal drones, sniffer dogs, camera traps, and specially placed cages across a dense 92-hectare forest.\n\n🚶‍♂️ The hunt intensified after the big cat was spotted outside the campus walking along a road before darting back into the forest.\n\nHave you heard any updates about this search in your area? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo",
+    "Tiger search operation",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgsb_Wphu3z": {
+   "source": "timesofindia",
+   "createdUtc": 1796747405,
+   "code": "Dgsb_Wphu3z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsaxrpAKNb": {
+   "source": "timesofindia",
+   "createdUtc": 1796746859,
+   "code": "DgsaxrpAKNb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsKz8HknNu": {
+   "source": "timesofindia",
+   "createdUtc": 1796745601,
+   "code": "DgsKz8HknNu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsVJ-IBehE": {
+   "source": "timesofindia",
+   "createdUtc": 1796743805,
+   "code": "DgsVJ-IBehE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsOP1vBvvv": {
+   "source": "timesofindia",
+   "createdUtc": 1796742003,
+   "code": "DgsOP1vBvvv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -19313,5 +19509,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
