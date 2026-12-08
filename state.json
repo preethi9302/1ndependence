@@ -16154,6 +16154,174 @@
     "dailyLife",
     "major"
    ]
+  },
+  "Dgry6Rvhp6d": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796726141,
+   "code": "Dgry6Rvhp6d",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgryp7xhiBn": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796725760,
+   "code": "Dgryp7xhiBn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrySNzB0gO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796725604,
+   "code": "DgrySNzB0gO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrxrC9hns2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796725446,
+   "code": "DgrxrC9hns2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrxlZOB2jt": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796725198,
+   "code": "DgrxlZOB2jt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrw30OB7Kb": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796724859,
+   "code": "Dgrw30OB7Kb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrvZ9mhG4J": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796724056,
+   "code": "DgrvZ9mhG4J",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrt1p6B69Q": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796723295,
+   "code": "Dgrt1p6B69Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgryS3RyPtg": {
+   "source": "indiatoday",
+   "createdUtc": 1796725647,
+   "code": "DgryS3RyPtg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrwj7gyntj": {
+   "source": "indiatoday",
+   "createdUtc": 1796724682,
+   "code": "Dgrwj7gyntj",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgrv1EBmHB9": {
+   "source": "indiatoday",
+   "createdUtc": 1796724275,
+   "code": "Dgrv1EBmHB9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrvSCPS7k7": {
+   "source": "indiatoday",
+   "createdUtc": 1796724057,
+   "code": "DgrvSCPS7k7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrvFufy3Qw": {
+   "source": "indiatoday",
+   "createdUtc": 1796724027,
+   "code": "DgrvFufy3Qw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgruY6GDY8N": {
+   "source": "indiatoday",
+   "createdUtc": 1796723520,
+   "code": "DgruY6GDY8N",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrtfKnRLwu": {
+   "source": "indiatoday",
+   "createdUtc": 1796723110,
+   "code": "DgrtfKnRLwu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrtBUjSCt9": {
+   "source": "indiatoday",
+   "createdUtc": 1796722806,
+   "code": "DgrtBUjSCt9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrzBPsuIcO": {
+   "source": "abpnadu",
+   "createdUtc": 1796725951,
+   "code": "DgrzBPsuIcO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgryt8CpxOb": {
+   "source": "abpnadu",
+   "createdUtc": 1796725791,
+   "code": "Dgryt8CpxOb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrw5LguzoU": {
+   "source": "abpnadu",
+   "createdUtc": 1796724836,
+   "code": "Dgrw5LguzoU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrwveeihY6": {
+   "source": "abpnadu",
+   "createdUtc": 1796724776,
+   "code": "DgrwveeihY6",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgrwe73JOuo": {
+   "source": "abpnadu",
+   "createdUtc": 1796724620,
+   "code": "Dgrwe73JOuo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrwND5gXs0": {
+   "source": "abpnadu",
+   "createdUtc": 1796724604,
+   "code": "DgrwND5gXs0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrueHEOeek": {
+   "source": "abpnadu",
+   "createdUtc": 1796723566,
+   "code": "DgrueHEOeek",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgruMMcnB31": {
+   "source": "abpnadu",
+   "createdUtc": 1796723456,
+   "code": "DgruMMcnB31",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -16744,5 +16912,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
