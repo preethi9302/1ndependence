@@ -12656,6 +12656,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
+  },
+  "DgqpCEBk7Eq": {
+   "source": "indiatoday",
+   "createdUtc": 1796687102,
+   "code": "DgqpCEBk7Eq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, routine meeting"
+  },
+  "DgqiJWphUOd": {
+   "source": "indiatoday",
+   "createdUtc": 1796683506,
+   "code": "DgqiJWphUOd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgqE-BZyoX-": {
+   "source": "indiatoday",
+   "createdUtc": 1796679903,
+   "code": "DgqE-BZyoX-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
   }
  },
  "published": [
@@ -13170,5 +13194,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
