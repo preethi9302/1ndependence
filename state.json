@@ -19697,6 +19697,56 @@
    "rising": true,
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgs3f3vE_yO": {
+   "source": "indiatoday",
+   "createdUtc": 1796761801,
+   "code": "Dgs3f3vE_yO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Children"
+  },
+  "Dgswn3XBJaF": {
+   "source": "indiatoday",
+   "createdUtc": 1796758206,
+   "code": "Dgswn3XBJaF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Children"
+  },
+  "DgsqPjhyNWy": {
+   "source": "indiatoday",
+   "createdUtc": 1796755038,
+   "code": "DgsqPjhyNWy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgsoiBny7It": {
+   "source": "indiatoday",
+   "createdUtc": 1796754148,
+   "code": "DgsoiBny7It",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgsoGI9SfU4": {
+   "source": "indiatoday",
+   "createdUtc": 1796753928,
+   "code": "DgsoGI9SfU4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgsmwGAjXar": {
+   "source": "indiatoday",
+   "createdUtc": 1796753070,
+   "code": "DgsmwGAjXar",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "admk-leaders-relief"
   }
  },
  "published": [
@@ -20344,5 +20394,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
