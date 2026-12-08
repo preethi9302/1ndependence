@@ -17297,6 +17297,274 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "DgsLmbpSwYI": {
+   "source": "indiatoday",
+   "createdUtc": 1796738838,
+   "code": "DgsLmbpSwYI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgsLJEkGNOf": {
+   "source": "indiatoday",
+   "createdUtc": 1796738595,
+   "code": "DgsLJEkGNOf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgsJ5TkS6MX": {
+   "source": "indiatoday",
+   "createdUtc": 1796738067,
+   "code": "DgsJ5TkS6MX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "stree-3-release-update",
+   "scene": "cinema",
+   "head": [
+    "Stree 3 Update Revealed"
+   ],
+   "sub": "Producer Dinesh Vijan shares major sequel details.",
+   "photo": "cinema film clapperboard",
+   "caption": "🎬 Is Stree 3 going to be the biggest film in the franchise?\n\n📝 Producer Dinesh Vijan has revealed that the writing for Stree 3 is complete and expects the film to arrive soon.\n\n🎥 Director Amar Kaushik will begin work on the sequel after completing Mahavatar, while the lead character's name was revealed as Eetha.\n\n🍿 Are you excited for the third instalment? 👇",
+   "tags": [
+    "Stree 3",
+    "Shraddha Kapoor movie",
+    "Dinesh Vijan",
+    "Bollywood news Chennai",
+    "Tamil Nadu cinema fans"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgsJi9oStGh": {
+   "source": "indiatoday",
+   "createdUtc": 1796737811,
+   "code": "DgsJi9oStGh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsGp_5yf2v": {
+   "source": "indiatoday",
+   "createdUtc": 1796736562,
+   "code": "DgsGp_5yf2v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsFp0YyHPQ": {
+   "source": "indiatoday",
+   "createdUtc": 1796735720,
+   "code": "DgsFp0YyHPQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgsDvlmymF7": {
+   "source": "indiatoday",
+   "createdUtc": 1796734799,
+   "code": "DgsDvlmymF7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgr-BvNyq_T": {
+   "source": "indiatoday",
+   "createdUtc": 1796731765,
+   "code": "Dgr-BvNyq_T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-punjab-drugs-vow"
+  },
+  "DgsL1Klp7sI": {
+   "source": "abpnadu",
+   "createdUtc": 1796738957,
+   "code": "DgsL1Klp7sI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgsKUOqua3p": {
+   "source": "abpnadu",
+   "createdUtc": 1796738165,
+   "code": "DgsKUOqua3p",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsKT1Cpg33": {
+   "source": "abpnadu",
+   "createdUtc": 1796738160,
+   "code": "DgsKT1Cpg33",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensible topics or non-local routine news"
+  },
+  "DgsJ6qMAfVL": {
+   "source": "abpnadu",
+   "createdUtc": 1796737976,
+   "code": "DgsJ6qMAfVL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgsIip3Jhfu": {
+   "source": "abpnadu",
+   "createdUtc": 1796737233,
+   "code": "DgsIip3Jhfu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsHdM6uHYG": {
+   "source": "abpnadu",
+   "createdUtc": 1796736666,
+   "code": "DgsHdM6uHYG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsHT9siSmT": {
+   "source": "abpnadu",
+   "createdUtc": 1796736612,
+   "code": "DgsHT9siSmT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsFUuGpync": {
+   "source": "abpnadu",
+   "createdUtc": 1796735546,
+   "code": "DgsFUuGpync",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsLGwvzkrv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796738579,
+   "code": "DgsLGwvzkrv",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Forest Department tracks tiger near Vandalur Zoo.",
+   "photo": "forest trees wildlife search",
+   "caption": "🐅 Is a tiger roaming near Vandalur?\n\n🌳 The Tamil Nadu Forest Department is actively searching for a tiger near the Vandalur Zoo area.\n\n🔍 Officials are closely tracking the animal's movements to ensure public safety.\n\n👀 Have you heard any updates about this in your area? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tiger search Chennai",
+    "Tamil Nadu Forest Department",
+    "Chennai wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgsKx7Xz1wW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796738407,
+   "code": "DgsKx7Xz1wW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rajiv-gandhi-bjp-stance",
+   "scene": "politics",
+   "head": [
+    "Rajiv Gandhi Slams BJP"
+   ],
+   "sub": "We will be the first to oppose BJP, says Rajiv Gandhi.",
+   "photo": "political meeting podium",
+   "caption": "🗳️ Will Congress oppose the BJP first?\n\n💬 Rajiv Gandhi stated that they would be the very first people to oppose the BJP.\n\n🏛️ The remark has sparked political discussions across Tamil Nadu regarding party alliances and opposition stands.\n\n💭 What do you think about this political stance? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Rajiv Gandhi Congress",
+    "BJP Tamil Nadu",
+    "Chennai political news",
+    "DMK alliance"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgsJ9iLTE9N": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796737979,
+   "code": "DgsJ9iLTE9N",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Located?"
+   ],
+   "sub": "Forest Department closing in on the escaped tiger.",
+   "photo": "forest trees path",
+   "caption": "🐅 Is the forest department getting closer to the tiger?\n\n🌳 Officials from the Forest Department have reportedly neared the tiger in the Vandalur Zoo area.\n\n🔍 Search operations are ongoing to safely secure the animal.\n\n👀 Have you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tiger search Chennai",
+    "Tamil Nadu Forest Department",
+    "Chennai animals"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgsJmeAT2bV": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796737791,
+   "code": "DgsJmeAT2bV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsJUVtzLHN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796737642,
+   "code": "DgsJUVtzLHN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsJIzDzCm6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796737547,
+   "code": "DgsJIzDzCm6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsIR8FTQmo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796737098,
+   "code": "DgsIR8FTQmo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgsHbluTNhW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796736606,
+   "code": "DgsHbluTNhW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -17906,5 +18174,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
