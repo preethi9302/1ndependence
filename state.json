@@ -12680,6 +12680,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgqxOTpTbRS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796691479,
+   "code": "DgqxOTpTbRS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, international incident without local relevance"
+  },
+  "DgqwjZLhOB4": {
+   "source": "ndtv",
+   "createdUtc": 1796691357,
+   "code": "DgqwjZLhOB4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, Goa welfare agenda"
+  },
+  "DgqLzh-B446": {
+   "source": "ndtv",
+   "createdUtc": 1796686202,
+   "code": "DgqLzh-B446",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National entertainment news without direct Chennai connection"
   }
  },
  "published": [
@@ -13194,5 +13218,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
