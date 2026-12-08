@@ -12915,6 +12915,123 @@
    "code": "Dgq0QnaonAQ",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgq82dkJcYl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796697579,
+   "code": "Dgq82dkJcYl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq8o0ABaTe": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796697453,
+   "code": "Dgq8o0ABaTe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq8jBMpvVn": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796697392,
+   "code": "Dgq8jBMpvVn",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgq8MT0JDco": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796697206,
+   "code": "Dgq8MT0JDco",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq8ATLMeZ3": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796697139,
+   "code": "Dgq8ATLMeZ3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq7rVpPXyj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796696945,
+   "code": "Dgq7rVpPXyj",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgq6LLMpI30": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796696148,
+   "code": "Dgq6LLMpI30",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq6BhtpkoZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796696098,
+   "code": "Dgq6BhtpkoZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq8kOCjY1q": {
+   "source": "thanthitv",
+   "createdUtc": 1796697431,
+   "code": "Dgq8kOCjY1q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq8R3YhEEI": {
+   "source": "thanthitv",
+   "createdUtc": 1796697252,
+   "code": "Dgq8R3YhEEI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq71TtB_sW": {
+   "source": "thanthitv",
+   "createdUtc": 1796697042,
+   "code": "Dgq71TtB_sW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq7oV5hlxe": {
+   "source": "thanthitv",
+   "createdUtc": 1796696911,
+   "code": "Dgq7oV5hlxe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq7VDAEaIF": {
+   "source": "thanthitv",
+   "createdUtc": 1796696808,
+   "code": "Dgq7VDAEaIF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq62rjkg2I": {
+   "source": "thanthitv",
+   "createdUtc": 1796696578,
+   "code": "Dgq62rjkg2I",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq6-Rahgzk": {
+   "source": "thanthitv",
+   "createdUtc": 1796696567,
+   "code": "Dgq6-Rahgzk",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgq601qBRSR": {
+   "source": "thanthitv",
+   "createdUtc": 1796696489,
+   "code": "Dgq601qBRSR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -13429,5 +13546,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
