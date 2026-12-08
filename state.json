@@ -16536,7 +16536,7 @@
    "createdUtc": 1796723065,
    "code": "DgrthUxH4U-",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "modi-punjab-drugs-vow",
    "scene": "politics",
@@ -16545,7 +16545,7 @@
    ],
    "sub": "Prime Minister speaks on drug menace in Punjab.",
    "photo": "political rally crowd India",
-   "caption": "🚨 A strong pledge against drugs in Punjab!\n\n📍 Prime Minister Narendra Modi vowed to end the drug menace in Punjab during his recent visit.\n\n🗣️ The Prime Minister stated his firm resolve to eliminate 'nashe ka khel' across the state.\n\nHow can drug issues be solved effectively? 👇",
+   "caption": "🚨 A strong pledge against drugs in Punjab!\n\n📍 Prime Minister Narendra Modi vowed to end the drug menace in Punjab during his recent visit.\n\n🗣️ The Prime Minister stated his firm resolve to eliminate 'nashe ka khel' across the state.\n\nHow can drug issues be solved effectively? 👇\n\n[Narendra Modi, Punjab news, India politics, Chennai news today, Tamil Nadu updates]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Narendra Modi",
     "Punjab news",
@@ -16558,7 +16558,12 @@
     "politics",
     "breaking",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrthUxH4U-.jpg",
+   "photoPage": "https://www.flickr.com/photos/64596147@N00/8473066531",
+   "credit": "Photo: dying regime · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796732293/fb0rtkk4tlydztbyug7f.jpg",
+   "publishingAt": 1796732153
   },
   "DgrrNtmuLGA": {
    "source": "hindustantimes",
@@ -16723,6 +16728,167 @@
     "politics",
     "major"
    ]
+  },
+  "Dgr68qzjXRK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796730131,
+   "code": "Dgr68qzjXRK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr3mKEDCAb": {
+   "source": "cnnnews18",
+   "createdUtc": 1796728347,
+   "code": "Dgr3mKEDCAb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr1e1Djr0E": {
+   "source": "cnnnews18",
+   "createdUtc": 1796727239,
+   "code": "Dgr1e1Djr0E",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrwwD3AkBo": {
+   "source": "cnnnews18",
+   "createdUtc": 1796724828,
+   "code": "DgrwwD3AkBo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgruS7ZNq7i": {
+   "source": "cnnnews18",
+   "createdUtc": 1796723475,
+   "code": "DgruS7ZNq7i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrtxzmJyoh": {
+   "source": "cnnnews18",
+   "createdUtc": 1796723245,
+   "code": "DgrtxzmJyoh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrtRnXFYbJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796722936,
+   "code": "DgrtRnXFYbJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr-ZO2CrvW": {
+   "source": "polimernews",
+   "createdUtc": 1796731972,
+   "code": "Dgr-ZO2CrvW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr9x72EgNO": {
+   "source": "polimernews",
+   "createdUtc": 1796731650,
+   "code": "Dgr9x72EgNO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr9sK4CS2p": {
+   "source": "polimernews",
+   "createdUtc": 1796731543,
+   "code": "Dgr9sK4CS2p",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr80KCP6f0": {
+   "source": "polimernews",
+   "createdUtc": 1796731178,
+   "code": "Dgr80KCP6f0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr83tWDyPN": {
+   "source": "polimernews",
+   "createdUtc": 1796731171,
+   "code": "Dgr83tWDyPN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr8OXDAp7j": {
+   "source": "polimernews",
+   "createdUtc": 1796730805,
+   "code": "Dgr8OXDAp7j",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr7kI7D-PW": {
+   "source": "polimernews",
+   "createdUtc": 1796730460,
+   "code": "Dgr7kI7D-PW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr7P-am6T1": {
+   "source": "polimernews",
+   "createdUtc": 1796730288,
+   "code": "Dgr7P-am6T1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr8gt7IgLR": {
+   "source": "sunnews",
+   "createdUtc": 1796730979,
+   "code": "Dgr8gt7IgLR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr7qKnk3Xn": {
+   "source": "sunnews",
+   "createdUtc": 1796730477,
+   "code": "Dgr7qKnk3Xn",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr57BYIvG3": {
+   "source": "sunnews",
+   "createdUtc": 1796729571,
+   "code": "Dgr57BYIvG3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr4Tu9owSq": {
+   "source": "sunnews",
+   "createdUtc": 1796728862,
+   "code": "Dgr4Tu9owSq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr3uLkKvS-": {
+   "source": "sunnews",
+   "createdUtc": 1796728449,
+   "code": "Dgr3uLkKvS-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr2_6zormM": {
+   "source": "sunnews",
+   "createdUtc": 1796728187,
+   "code": "Dgr2_6zormM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr2mZhjYFR": {
+   "source": "sunnews",
+   "createdUtc": 1796727826,
+   "code": "Dgr2mZhjYFR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr1wsIo7TT": {
+   "source": "sunnews",
+   "createdUtc": 1796727736,
+   "code": "Dgr1wsIo7TT",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -17313,5 +17479,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
