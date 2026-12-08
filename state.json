@@ -16469,6 +16469,260 @@
    "code": "DgrkeB0h9km",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dgr25NFnwNn": {
+   "source": "hindustantimes",
+   "createdUtc": 1796727979,
+   "code": "Dgr25NFnwNn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi-specific excise policy has no direct effect on Tamil Nadu daily life."
+  },
+  "Dgr19Zwn35V": {
+   "source": "hindustantimes",
+   "createdUtc": 1796727489,
+   "code": "Dgr19Zwn35V",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries and simple photo posts are skipped."
+  },
+  "Dgr0S3ADvx4": {
+   "source": "hindustantimes",
+   "createdUtc": 1796726617,
+   "code": "Dgr0S3ADvx4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "NSG Help Sought for Tiger"
+   ],
+   "sub": "Tamil Nadu seeks NSG to trace escaped zoo tiger.",
+   "photo": "dense forest wildlife tracker",
+   "caption": "🐅 Will the missing tiger be tracked down soon?\n\n📍 The Tamil Nadu government has sought the assistance of the National Security Guards (NSG) to trace a missing 12-year-old male tiger.\n\n🌳 The animal escaped from the Arignar Anna Zoological Park near Chennai last week.\n\nHave you heard about this search operation? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo tiger",
+    "Chennai updates",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgrwYdjn2nZ": {
+   "source": "hindustantimes",
+   "createdUtc": 1796724565,
+   "code": "DgrwYdjn2nZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "DgrvXaMH5yn": {
+   "source": "hindustantimes",
+   "createdUtc": 1796724032,
+   "code": "DgrvXaMH5yn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrthUxH4U-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796723065,
+   "code": "DgrthUxH4U-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-punjab-drugs-vow",
+   "scene": "politics",
+   "head": [
+    "PM Modi Vows to End Drugs"
+   ],
+   "sub": "Prime Minister speaks on drug menace in Punjab.",
+   "photo": "political rally crowd India",
+   "caption": "🚨 A strong pledge against drugs in Punjab!\n\n📍 Prime Minister Narendra Modi vowed to end the drug menace in Punjab during his recent visit.\n\n🗣️ The Prime Minister stated his firm resolve to eliminate 'nashe ka khel' across the state.\n\nHow can drug issues be solved effectively? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Punjab news",
+    "India politics",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgrrNtmuLGA": {
+   "source": "hindustantimes",
+   "createdUtc": 1796721972,
+   "code": "DgrrNtmuLGA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-moga-rally-punjab",
+   "scene": "politics",
+   "head": [
+    "Modi Arrives in Moga"
+   ],
+   "sub": "SAD president welcomes PM for joint rally.",
+   "photo": "politicians greeting handshake",
+   "caption": "🤝 Political leaders meet in Punjab!\n\n📍 Shiromani Akali Dal president Sukhbir Singh Badal welcomed and felicitated Prime Minister Narendra Modi upon his arrival in Moga, Punjab.\n\n🇮🇳 The leaders gathered for a joint BJP-SAD rally in the region.\n\nWhat are your thoughts on this alliance? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Sukhbir Singh Badal",
+    "Punjab politics",
+    "Chennai news",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgrqNKxn4D8": {
+   "source": "hindustantimes",
+   "createdUtc": 1796721301,
+   "code": "DgrqNKxn4D8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ladakh-lahdc-polls-turnout"
+  },
+  "Dgr2htikbIY": {
+   "source": "indianexpress",
+   "createdUtc": 1796727787,
+   "code": "Dgr2htikbIY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries and simple photo posts are skipped."
+  },
+  "DgrobJRCE8B": {
+   "source": "indianexpress",
+   "createdUtc": 1796725752,
+   "code": "DgrobJRCE8B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "lalu-prasad-z-plus-security"
+  },
+  "Dgrrj7Mih3-": {
+   "source": "indianexpress",
+   "createdUtc": 1796722084,
+   "code": "Dgrrj7Mih3-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "vincent-bollore-slapped-paris",
+   "scene": "general",
+   "head": [
+    "Bolloré Slapped in Paris"
+   ],
+   "sub": "French billionaire attacked outside court.",
+   "photo": "courthouse building exterior Paris",
+   "caption": "⚠️ A shocking incident outside a court in Paris!\n\n💶 French billionaire Vincent Bolloré was reportedly slapped outside a Paris court.\n\n⚖️ Further details regarding the confrontation are awaited.\n\nHave you been following this story? 👇",
+   "tags": [
+    "France news",
+    "Vincent Bollore",
+    "International news",
+    "Chennai updates",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgr60UtCB-f": {
+   "source": "timesnow",
+   "createdUtc": 1796730013,
+   "code": "Dgr60UtCB-f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensory and international crime topic not relevant to Chennai or Tamil Nadu daily life."
+  },
+  "Dgr6k7cCNiv": {
+   "source": "timesnow",
+   "createdUtc": 1796729910,
+   "code": "Dgr6k7cCNiv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "Dgr4Wxoz8Ks": {
+   "source": "timesnow",
+   "createdUtc": 1796728765,
+   "code": "Dgr4Wxoz8Ks",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, reviews, and promos are skipped."
+  },
+  "Dgr34qtCLk2": {
+   "source": "timesnow",
+   "createdUtc": 1796728526,
+   "code": "Dgr34qtCLk2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National art exhibition news without direct Chennai or Tamil Nadu daily impact."
+  },
+  "Dgr3kO8o6Qf": {
+   "source": "timesnow",
+   "createdUtc": 1796728332,
+   "code": "Dgr3kO8o6Qf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International entertainment news outside Chennai and Tamil Nadu."
+  },
+  "Dgr2z5wSNGS": {
+   "source": "timesnow",
+   "createdUtc": 1796727977,
+   "code": "Dgr2z5wSNGS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "Dgr2uitST4n": {
+   "source": "timesnow",
+   "createdUtc": 1796727895,
+   "code": "Dgr2uitST4n",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr1d9eo2zb": {
+   "source": "timesnow",
+   "createdUtc": 1796727232,
+   "code": "Dgr1d9eo2zb",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "akhilesh-yadav-up-2027",
+   "scene": "politics",
+   "head": [
+    "Akhilesh Yadav in Ayodhya"
+   ],
+   "sub": "SP chief visited Ram Lalla Temple to offer prayers.",
+   "photo": "Hindu temple shrine Ayodhya",
+   "caption": "🙏 A spiritual journey to Ayodhya for Akhilesh Yadav and Dimple Yadav!\n\n🕉️ Samajwadi Party national president Akhilesh Yadav, along with his wife and party MP Dimple Yadav, visited the Ram Lalla Temple in Ayodhya, Uttar Pradesh.\n\n💐 The couple offered prayers and sought the blessings of Lord Ram at the revered shrine during their visit.\n\nHave you ever visited this temple? 👇",
+   "tags": [
+    "Uttar Pradesh politics",
+    "Akhilesh Yadav",
+    "Ayodhya news",
+    "Tamil Nadu updates",
+    "Chennai headlines"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -17059,5 +17313,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
