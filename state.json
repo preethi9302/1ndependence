@@ -14571,6 +14571,241 @@
     "dailyLife",
     "major"
    ]
+  },
+  "DgrcCg7hGqO": {
+   "source": "news7tamil",
+   "createdUtc": 1796713917,
+   "code": "DgrcCg7hGqO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement or health update of a leader outside Tamil Nadu."
+  },
+  "Dgra0lBoelN": {
+   "source": "news7tamil",
+   "createdUtc": 1796713279,
+   "code": "Dgra0lBoelN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Actor statements and promotional event."
+  },
+  "DgraypxhKGG": {
+   "source": "news7tamil",
+   "createdUtc": 1796713247,
+   "code": "DgraypxhKGG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrakZih0VA": {
+   "source": "news7tamil",
+   "createdUtc": 1796713144,
+   "code": "DgrakZih0VA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Movie audio launch promotional statements."
+  },
+  "Dgrag-qhQnT": {
+   "source": "news7tamil",
+   "createdUtc": 1796713102,
+   "code": "Dgrag-qhQnT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgrab0vJjUW": {
+   "source": "news7tamil",
+   "createdUtc": 1796713099,
+   "code": "Dgrab0vJjUW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgraJbzBLlF": {
+   "source": "news7tamil",
+   "createdUtc": 1796712908,
+   "code": "DgraJbzBLlF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrZrrGhp-F": {
+   "source": "news7tamil",
+   "createdUtc": 1796712691,
+   "code": "DgrZrrGhp-F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrbmRhBKHc": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796713754,
+   "code": "DgrbmRhBKHc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiruvannamalai-bus-accident"
+  },
+  "DgrbWnfheQ5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796713543,
+   "code": "DgrbWnfheQ5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News outside Tamil Nadu with no direct local impact."
+  },
+  "DgrbCuaBebE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796713466,
+   "code": "DgrbCuaBebE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened without external context."
+  },
+  "DgraYNZB3Cl": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796713082,
+   "code": "DgraYNZB3Cl",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Minister Orders Tiger Safety"
+   ],
+   "sub": "Minister steps in to stop shooting tiger in Vandalur",
+   "photo": "forest trees wildlife",
+   "caption": "🐅 A last-minute ministerial order stopped authorities from shooting a tiger in Vandalur.\n\n forest department officials and NSG commandos are involved in the operation to capture the tiger in the Vandalur Zoo and Chengalpattu area.\n\nMinister Ranjithkumar issued the instruction not to shoot the tiger, creating a sudden twist in the ongoing rescue operation.\n\nDid you expect this twist in the rescue operation? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tiger rescue",
+    "Chengalpattu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "DgrZyw6hPXc": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796712784,
+   "code": "DgrZyw6hPXc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrY3FJBTUG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796712530,
+   "code": "DgrY3FJBTUG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "NSG Commandos Join Vandalur"
+   ],
+   "sub": "Commandos deployed inside forest to capture tiger",
+   "photo": "forest dense trees",
+   "caption": "🐅 NSG commandos are now scaling up the operation inside the forest to capture the tiger in Vandalur.\n\n The intense operation is underway in the Vandalur Zoo and Chengalpattu area as authorities track the animal under a high alert.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "NSG commandos",
+    "Chengalpattu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "DgrYKFyBQgf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796711868,
+   "code": "DgrYKFyBQgf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrWW3lhX0h": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796710953,
+   "code": "DgrWW3lhX0h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrbsKFybAK": {
+   "source": "indiatoday",
+   "createdUtc": 1796713746,
+   "code": "DgrbsKFybAK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News outside Tamil Nadu with no direct local impact."
+  },
+  "DgrbV4Kyawk": {
+   "source": "indiatoday",
+   "createdUtc": 1796713575,
+   "code": "DgrbV4Kyawk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Personal social media post and birthday remembrance."
+  },
+  "DgrZ2mOSGJG": {
+   "source": "indiatoday",
+   "createdUtc": 1796712862,
+   "code": "DgrZ2mOSGJG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "DgrYwAoDb5F": {
+   "source": "indiatoday",
+   "createdUtc": 1796712175,
+   "code": "DgrYwAoDb5F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "world-chess-championship-gukesh"
+  },
+  "DgrVQsrS5sv": {
+   "source": "indiatoday",
+   "createdUtc": 1796710396,
+   "code": "DgrVQsrS5sv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrUCQsSHvm": {
+   "source": "indiatoday",
+   "createdUtc": 1796709757,
+   "code": "DgrUCQsSHvm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrT6dFSphO": {
+   "source": "indiatoday",
+   "createdUtc": 1796709642,
+   "code": "DgrT6dFSphO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrQJOMyt6B": {
+   "source": "indiatoday",
+   "createdUtc": 1796707666,
+   "code": "DgrQJOMyt6B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -15123,5 +15358,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
