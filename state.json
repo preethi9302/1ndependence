@@ -17176,6 +17176,127 @@
    "code": "Dgr8JErCZvm",
    "rising": true,
    "status": "unjudged"
+  },
+  "DgsIif2BG_U": {
+   "source": "news7tamil",
+   "createdUtc": 1796737259,
+   "code": "DgsIif2BG_U",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes",
+   "story": "cuddalore-fire-accident"
+  },
+  "DgsH_o5BMS0": {
+   "source": "news7tamil",
+   "createdUtc": 1796736946,
+   "code": "DgsH_o5BMS0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsGUiFo11L": {
+   "source": "news7tamil",
+   "createdUtc": 1796736086,
+   "code": "DgsGUiFo11L",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsGOkCJLPz": {
+   "source": "news7tamil",
+   "createdUtc": 1796736050,
+   "code": "DgsGOkCJLPz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruparankundram-dargah-petition"
+  },
+  "DgsF8MCBHYL": {
+   "source": "news7tamil",
+   "createdUtc": 1796735869,
+   "code": "DgsF8MCBHYL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsFKtaybb-": {
+   "source": "news7tamil",
+   "createdUtc": 1796735482,
+   "code": "DgsFKtaybb-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsEdkvBKvH": {
+   "source": "news7tamil",
+   "createdUtc": 1796735151,
+   "code": "DgsEdkvBKvH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsEDImtiS4": {
+   "source": "news7tamil",
+   "createdUtc": 1796734909,
+   "code": "DgsEDImtiS4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsJEZbhTfV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796737699,
+   "code": "DgsJEZbhTfV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsGpGaBSDh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796737552,
+   "code": "DgsGpGaBSDh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsIhD0hN57": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796737323,
+   "code": "DgsIhD0hN57",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsHaECB6f5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796736736,
+   "code": "DgsHaECB6f5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsF7n6BeSY": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796735904,
+   "code": "DgsF7n6BeSY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsFT_ohyBw": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796735611,
+   "code": "DgsFT_ohyBw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsEmGeh3tn": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796735303,
+   "code": "DgsEmGeh3tn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsEVfohc1f": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796735029,
+   "code": "DgsEVfohc1f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -17785,5 +17906,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
