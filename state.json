@@ -19747,6 +19747,46 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "admk-leaders-relief"
+  },
+  "Dgswm1oB9Km": {
+   "source": "ndtv",
+   "createdUtc": 1796758203,
+   "code": "Dgswm1oB9Km",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local appeal"
+  },
+  "DgsrPWlBSt8": {
+   "source": "ndtv",
+   "createdUtc": 1796755385,
+   "code": "DgsrPWlBSt8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague human interest story without direct Chennai connection"
+  },
+  "DgsqvosMy_P": {
+   "source": "ndtv",
+   "createdUtc": 1796755224,
+   "code": "DgsqvosMy_P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National politics outside Tamil Nadu"
+  },
+  "DgsoWVDvVcF": {
+   "source": "ndtv",
+   "createdUtc": 1796754066,
+   "code": "DgsoWVDvVcF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Cinema interview without direct Chennai or Tamil Nadu relevance"
+  },
+  "DgsoP7OPDEF": {
+   "source": "ndtv",
+   "createdUtc": 1796753975,
+   "code": "DgsoP7OPDEF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Telangana business event without Chennai or Tamil Nadu relevance"
   }
  },
  "published": [
@@ -20394,5 +20434,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
