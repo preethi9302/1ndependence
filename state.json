@@ -13605,7 +13605,7 @@
    "createdUtc": 1796702670,
    "code": "DgrGnWpzlUU",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "world-chess-championship-gukesh",
    "scene": "cricket",
@@ -13614,7 +13614,7 @@
    ],
    "sub": "Defeats Javokhir Sindarov in Round 11",
    "photo": "chess board game pieces",
-   "caption": "🏆 Can anyone stop India's chess star right now?\n\n♟️ Indian chess player Gukesh secured a brilliant victory against Uzbekistan's Javokhir Sindarov in the 11th round of the World Chess Championship.\n\n📍 The high-stakes tournament match saw intense competition before the Indian contender emerged victorious.\n\n💬 Did you follow this exciting match? Tell us in the comments! 👇",
+   "caption": "🏆 Can anyone stop India's chess star right now?\n\n♟️ Indian chess player Gukesh secured a brilliant victory against Uzbekistan's Javokhir Sindarov in the 11th round of the World Chess Championship.\n\n📍 The high-stakes tournament match saw intense competition before the Indian contender emerged victorious.\n\n💬 Did you follow this exciting match? Tell us in the comments! 👇\n\n[Gukesh chess, World Chess Championship, Indian chess player, Chennai news today, Tamil Nadu sports news]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Gukesh chess",
     "World Chess Championship",
@@ -13625,7 +13625,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrGnWpzlUU.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796710624/dscf3obys8f6k5hzriwo.jpg",
+   "publishingAt": 1796710593
   },
   "DgrFb63TSR6": {
    "source": "jayaplusnews",
@@ -14154,6 +14159,185 @@
    "code": "DgrCvLxiKEI",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgrVnn3JlGe": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796710538,
+   "code": "DgrVnn3JlGe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrVfpdhSIi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796710491,
+   "code": "DgrVfpdhSIi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrUMVzpLpY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796709789,
+   "code": "DgrUMVzpLpY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrUDg0JFb1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796709766,
+   "code": "DgrUDg0JFb1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrUIxGprvA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796709760,
+   "code": "DgrUIxGprvA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrS0-KJzGM": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796709119,
+   "code": "DgrS0-KJzGM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine temple gathering without major impact or surprise."
+  },
+  "DgrSZbtC6nO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796708866,
+   "code": "DgrSZbtC6nO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Local political speech criticism, routine party friction."
+  },
+  "DgrRMHIPw72": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796708228,
+   "code": "DgrRMHIPw72",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrVPChPuu9": {
+   "source": "thanthitv",
+   "createdUtc": 1796710376,
+   "code": "DgrVPChPuu9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrVGC6AaFR": {
+   "source": "thanthitv",
+   "createdUtc": 1796710330,
+   "code": "DgrVGC6AaFR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrUo5UHMbd": {
+   "source": "thanthitv",
+   "createdUtc": 1796710043,
+   "code": "DgrUo5UHMbd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrUVrZByVj": {
+   "source": "thanthitv",
+   "createdUtc": 1796709866,
+   "code": "DgrUVrZByVj",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrUJU-Elkp": {
+   "source": "thanthitv",
+   "createdUtc": 1796709801,
+   "code": "DgrUJU-Elkp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrT-2xh-xS": {
+   "source": "thanthitv",
+   "createdUtc": 1796709720,
+   "code": "DgrT-2xh-xS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Hunt On"
+   ],
+   "sub": "NSG commandos and fire vehicles deployed near Vandalur.",
+   "photo": "dense forest jungle aerial view",
+   "caption": "🐅 Is the big cat still hiding near Vandalur?\n\n🔍 Giant fire and rescue vehicles along with NSG commandos armed with weapons have been deployed in a high-alert search operation in Vandalur and Chengalpattu areas.\n\n🚨 Authorities are using specialized tracking methods as the search intensifies to locate the escaped animal safely.\n\nHave you heard any updates in your neighborhood? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur tiger",
+    "Tamil Nadu forest department",
+    "Chengalpattu",
+    "Escaped Tiger Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrTv8ZRfK7": {
+   "source": "thanthitv",
+   "createdUtc": 1796709557,
+   "code": "DgrTv8ZRfK7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu and lacks local impact."
+  },
+  "DgrTsVeDWk4": {
+   "source": "thanthitv",
+   "createdUtc": 1796709550,
+   "code": "DgrTsVeDWk4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Operation"
+   ],
+   "sub": "Officials deploy new tactics in the ongoing search.",
+   "photo": "wildlife rescue operation forest",
+   "caption": "🐅 How long can the search for the Vandalur tiger continue?\n\n🔍 Officials are deploying new tactics and strategies on the ground as the search near Vandalur Zoo in Chennai enters a crucial phase.\n\n⚠️ Forest and wildlife teams are continuously tracking movements while keeping a close watch on the surrounding areas.\n\nWhat do you think about the safety measures being taken? 👇",
+   "tags": [
+    "Chennai news",
+    "Vandalur Zoo",
+    "Tiger search Chennai",
+    "Tamil Nadu wildlife",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgrNH03hU4E": {
+   "source": "newindianexpress",
+   "createdUtc": 1796706082,
+   "code": "DgrNH03hU4E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not about Chennai or Tamil Nadu and lacks direct local impact."
+  },
+  "DgrG16dBSe2": {
+   "source": "newindianexpress",
+   "createdUtc": 1796702789,
+   "code": "DgrG16dBSe2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National political alliance friction without direct Tamil Nadu local impact."
   }
  },
  "published": [
@@ -14687,5 +14871,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
