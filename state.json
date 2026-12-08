@@ -19529,6 +19529,76 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgspqE9Ofn9": {
+   "source": "thanthitv",
+   "createdUtc": 1796754620,
+   "code": "DgspqE9Ofn9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgskydomouv": {
+   "source": "thanthitv",
+   "createdUtc": 1796752042,
+   "code": "Dgskydomouv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgsgk_BxARS": {
+   "source": "thanthitv",
+   "createdUtc": 1796749836,
+   "code": "Dgsgk_BxARS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crimes"
+  },
+  "DgsgQJVv5UO": {
+   "source": "thanthitv",
+   "createdUtc": 1796749668,
+   "code": "DgsgQJVv5UO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgsd8r8hzXX": {
+   "source": "thanthitv",
+   "createdUtc": 1796748606,
+   "code": "Dgsd8r8hzXX",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsiUe9hy2K": {
+   "source": "newindianexpress",
+   "createdUtc": 1796750749,
+   "code": "DgsiUe9hy2K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgsfFvOgm88": {
+   "source": "newindianexpress",
+   "createdUtc": 1796749092,
+   "code": "DgsfFvOgm88",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgshrkyF0Cp": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796750420,
+   "code": "DgshrkyF0Cp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsgBl6DUYF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796749637,
+   "code": "DgsgBl6DUYF",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20176,5 +20246,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
