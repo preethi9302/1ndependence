@@ -15486,6 +15486,261 @@
    "code": "Dgrj5SpEp_0",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgropEjog9J": {
+   "source": "sunnews",
+   "createdUtc": 1796720511,
+   "code": "DgropEjog9J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgrlg0GI0p0": {
+   "source": "sunnews",
+   "createdUtc": 1796718871,
+   "code": "Dgrlg0GI0p0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgrlQ2BAIcN": {
+   "source": "sunnews",
+   "createdUtc": 1796718736,
+   "code": "DgrlQ2BAIcN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrkRuOIyyP": {
+   "source": "sunnews",
+   "createdUtc": 1796718358,
+   "code": "DgrkRuOIyyP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dgrj6o7IJbb": {
+   "source": "sunnews",
+   "createdUtc": 1796718074,
+   "code": "Dgrj6o7IJbb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgrjuDaJoe3": {
+   "source": "sunnews",
+   "createdUtc": 1796717952,
+   "code": "DgrjuDaJoe3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dgri8eLoEOH": {
+   "source": "sunnews",
+   "createdUtc": 1796717524,
+   "code": "Dgri8eLoEOH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgripRkoMtz": {
+   "source": "sunnews",
+   "createdUtc": 1796717367,
+   "code": "DgripRkoMtz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrjJXFCad9": {
+   "source": "the_hindu",
+   "createdUtc": 1796718436,
+   "code": "DgrjJXFCad9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Tiger Escapes Near Chennai"
+   ],
+   "sub": "Vandalur rescue centre tiger triggers lockdown.",
+   "photo": "forest thermal drone camera",
+   "caption": "🐅 A tiger that escaped from the Vandalur rescue and rehabilitation centre near Chennai has triggered heightened security measures across the locality.\n\n🏫 Educational institutions including schools and colleges in Vandalur taluk have been closed, and public transport has been temporarily suspended along the Vandalur-Kelambakkam route.\n\n🔍 The forest department has deployed sniffer dogs, thermal-sensor drones, and camera traps to track down the animal.\n\nHave you heard any updates about this in your neighbourhood? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur tiger escape",
+    "Tamil Nadu forest department",
+    "Chennai local news",
+    "Vandalur Kelambakkam road"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrdhxkDWXn": {
+   "source": "the_hindu",
+   "createdUtc": 1796714680,
+   "code": "DgrdhxkDWXn",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrbOo5CvpU": {
+   "source": "the_hindu",
+   "createdUtc": 1796713552,
+   "code": "DgrbOo5CvpU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgrZxhhCPtm": {
+   "source": "the_hindu",
+   "createdUtc": 1796712814,
+   "code": "DgrZxhhCPtm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrZEqjjckK": {
+   "source": "the_hindu",
+   "createdUtc": 1796712344,
+   "code": "DgrZEqjjckK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "DgrXhcICnXC": {
+   "source": "the_hindu",
+   "createdUtc": 1796711620,
+   "code": "DgrXhcICnXC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgro1oZpS1D": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796720686,
+   "code": "Dgro1oZpS1D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrmTzpJVqI": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796719317,
+   "code": "DgrmTzpJVqI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrlyChJTxx": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796719011,
+   "code": "DgrlyChJTxx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "selvaperundhagai-delimitation",
+   "scene": "politics",
+   "head": [
+    "EPS Calls TN Assembly Meet"
+   ],
+   "sub": "AIADMK leader demands session on delimitation.",
+   "photo": "Tamil Nadu assembly building",
+   "caption": "🏛️ AIADMK general secretary Edappadi K. Palaniswami has urged the Tamil Nadu government to immediately convene the State Assembly to pass a resolution approving the constituency delimitation.\n\n🗳️ The demand comes amid ongoing discussions concerning the delimitation process and its potential impact on Tamil Nadu and southern states.\n\n📋 The AIADMK leader stressed the need for a unified legislative stance on the matter.\n\nWhat are your thoughts on this demand? 👇",
+   "tags": [
+    "AIADMK",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Edappadi K Palaniswami",
+    "Delimitation Bill"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgrloRMpNb9": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796718931,
+   "code": "DgrloRMpNb9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Fishing Ban Due to Storm"
+   ],
+   "sub": "Depression in Bay of Bengal prompts ban.",
+   "photo": "rough sea fishing boats",
+   "caption": "⚠️ A ban on fishing has been implemented in Ramanathapuram as a weather depression develops over the Bay of Bengal.\n\n🌊 Authorities issued the restriction to ensure the safety of fishermen as sea conditions turn rough along the coast.\n\n⛵ Fishermen have been strictly advised not to venture into the sea until further notice.\n\nHave you noticed any weather changes in your area? 👇",
+   "tags": [
+    "Ramanathapuram",
+    "Tamil Nadu weather",
+    "Chennai news today",
+    "Fishing ban",
+    "Bay of Bengal depression"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dgrlb23puLg": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796718830,
+   "code": "Dgrlb23puLg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgrlWJ9oqtP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796718797,
+   "code": "DgrlWJ9oqtP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "viduthalai-rajendran-modi",
+   "scene": "politics",
+   "head": [
+    "Tamilisai Criticises Govt"
+   ],
+   "sub": "BJP leader slams governance in Tamil Nadu.",
+   "photo": "political meeting podium",
+   "caption": "🗣️ Senior BJP leader Tamilisai Soundararajan has strongly criticized the ruling administration, remarking that the tiger has become a brand ambassador for poor governance.\n\n💬 The comment was made in a political critique highlighting administrative challenges in the state.\n\nWhat is your take on this statement? 👇",
+   "tags": [
+    "Tamilisai Soundararajan",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "BJP Tamil Nadu",
+    "CM Vijay"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgrkpXpoIAh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796718431,
+   "code": "DgrkpXpoIAh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrkNgyknbO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796718184,
+   "code": "DgrkNgyknbO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -16057,5 +16312,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
