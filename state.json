@@ -18257,6 +18257,247 @@
    "code": "DgsLrgqiEQr",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgsdDkMnGJa": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747996,
+   "code": "DgsdDkMnGJa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and low local appeal"
+  },
+  "Dgscx-pFSui": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747897,
+   "code": "Dgscx-pFSui",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political reaction/statement with low appeal"
+  },
+  "DgscPJxhAcU": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747641,
+   "code": "DgscPJxhAcU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine viral video without major daily impact"
+  },
+  "DgscFthjz36": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747545,
+   "code": "DgscFthjz36",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Debate show topic with vague caption lacking specific facts"
+  },
+  "DgsbusJJ-pY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747373,
+   "code": "DgsbusJJ-pY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Out of state news (Bengaluru) with low local appeal"
+  },
+  "Dgsb0A2Gv8J": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796747368,
+   "code": "Dgsb0A2Gv8J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine festival preparations with low appeal"
+  },
+  "Dgsa81HGRz7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796746951,
+   "code": "Dgsa81HGRz7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Debate show topic with vague caption lacking specific facts"
+  },
+  "DgsaLnlhhDl": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796746574,
+   "code": "DgsaLnlhhDl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine cinema re-release fan reaction"
+  },
+  "DgsaE7ODaxJ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796746425,
+   "code": "DgsaE7ODaxJ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Kumki Elephant Sent"
+   ],
+   "sub": "Mudumalai elephant sent to catch escaped tiger.",
+   "photo": "elephant forest wildlife",
+   "caption": "🐘 A Kumki elephant named Giri has departed from the Mudumalai camp to catch the escaped tiger in Chennai.\n\n🐅 The elephant was dispatched from the Mudumalai elephant camp following an order to capture the big cat.\n\n📍 The operation takes place in Vandalur, Chennai.\n\nHave you heard about this tiger search operation? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur Tiger",
+    "Kumki Elephant",
+    "Mudumalai camp"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgsYpn7Daf5": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796745678,
+   "code": "DgsYpn7Daf5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: deaths of children",
+   "story": "bihar-boat-capssize-rohtas"
+  },
+  "DgsYgz0DZOC": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796745605,
+   "code": "DgsYgz0DZOC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandaloor Zoo Closed Again"
+   ],
+   "sub": "Zoo remains closed on Dec 9 due to safety reasons.",
+   "photo": "zoo entrance gate",
+   "caption": "🐅 Vandalur Zoo to remain closed tomorrow!\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n📅 December 9\n\n🛡️ The Arignar Anna Zoological Park in Vandalur has announced that it will remain closed for visitors tomorrow (December 9) as a precautionary safety measure.\n\n❓ Have you planned to visit the zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai zoo closed",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Escaped tiger Chennai"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgsRhcXlX3o": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796741970,
+   "code": "DgsRhcXlX3o",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgsRTbGiVY4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796741827,
+   "code": "DgsRTbGiVY4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "selvaperundhagai-delimitation",
+   "scene": "politics",
+   "head": [
+    "DMK Public Meetings"
+   ],
+   "sub": "DMK announces massive public meetings on delimitation.",
+   "photo": "political meeting crowd",
+   "caption": "📢 The DMK has announced massive public explanatory meetings regarding constituency delimitation.\n\n🏛️ The meetings will be held under the title 'Delimitation: The 59 Won for Us by Leader M.K. Stalin', as announced by the party.\n\n📍 The events are organized across Tamil Nadu by the DMK.\n\nWhat are your thoughts on this political announcement? 👇",
+   "tags": [
+    "Chennai seithigal",
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "DMK news",
+    "Delimitation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgsOSrwCrow": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796740287,
+   "code": "DgsOSrwCrow",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsM31diRvM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796739503,
+   "code": "DgsM31diRvM",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "admk-leaders-relief",
+   "scene": "politics",
+   "head": [
+    "ADMK Leaders Removed"
+   ],
+   "sub": "Natham Viswanathan and S.P. Velumani relieved.",
+   "photo": "political leaders press meet",
+   "caption": "⚖️ Natham Viswanathan and S.P. Velumani have been relieved from their positions as AIADMK deputy general secretaries.\n\n📝 The order was issued by AIADMK General Secretary Edappadi K. Palaniswami.\n\n📍 The changes were announced in Tamil Nadu.\n\nWhat do you think about these party changes? 👇\n\n[Chennai seithigal, Tamil Nadu politics, Edappadi Palanisamy, ADMK updates, SP Velumani]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Chennai seithigal",
+    "Tamil Nadu politics",
+    "Edappadi Palanisamy",
+    "ADMK updates",
+    "SP Velumani"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ],
+   "proof": null,
+   "photoPage": "https://www.flickr.com/photos/66261959@N08/13991053318",
+   "credit": "Photo: Policy Exchange · CC BY 2.0 · Flickr",
+   "publishingAt": 1796748322
+  },
+  "DgsMAqKCaVq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796739050,
+   "code": "DgsMAqKCaVq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay in Norway"
+   ],
+   "sub": "Chief Minister Vijay visits Norway, meeting officials.",
+   "photo": "airport arrival",
+   "caption": "✈️ Chief Minister Vijay arrives in Norway!\n\n📍 Norway\n\n🌍 Chief Minister Vijay is currently on a visit to Norway, where he met with Gloria Gangte and other officials during the trip.\n\n💬 Did you expect this international visit? 👇",
+   "tags": [
+    "CM Vijay",
+    "Norway visit",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Gloria Gangte"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgsOFiBN6x9": {
+   "source": "thenewsminute",
+   "createdUtc": 1796740163,
+   "code": "DgsOFiBN6x9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   }
  },
  "published": [
@@ -18885,5 +19126,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
