@@ -16889,6 +16889,139 @@
    "code": "Dgr1wsIo7TT",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgr9VGZiKPd": {
+   "source": "the_hindu",
+   "createdUtc": 1796731416,
+   "code": "Dgr9VGZiKPd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsBzk5xeE0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796733779,
+   "code": "DgsBzk5xeE0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgsBeh-JIEC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796733631,
+   "code": "DgsBeh-JIEC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsBjrKvbp_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796733585,
+   "code": "DgsBjrKvbp_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgsBb52SzVi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796733532,
+   "code": "DgsBb52SzVi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgsAeq3BXoQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796733006,
+   "code": "DgsAeq3BXoQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsAOSrh2Lc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796732894,
+   "code": "DgsAOSrh2Lc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsAKdnJ0PW": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796732843,
+   "code": "DgsAKdnJ0PW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgr_zFAJFow": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796732651,
+   "code": "Dgr_zFAJFow",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsB47BGxg3": {
+   "source": "thanthitv",
+   "createdUtc": 1796733783,
+   "code": "DgsB47BGxg3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgsB55EB1eo": {
+   "source": "thanthitv",
+   "createdUtc": 1796733756,
+   "code": "DgsB55EB1eo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "wishes, promos, show clips, memes"
+  },
+  "DgsBn76Bje2": {
+   "source": "thanthitv",
+   "createdUtc": 1796733645,
+   "code": "DgsBn76Bje2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsBkI7vCBR": {
+   "source": "thanthitv",
+   "createdUtc": 1796733577,
+   "code": "DgsBkI7vCBR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgsBUBdmnX4": {
+   "source": "thanthitv",
+   "createdUtc": 1796733442,
+   "code": "DgsBUBdmnX4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgsAzHhnL7Q": {
+   "source": "thanthitv",
+   "createdUtc": 1796733212,
+   "code": "DgsAzHhnL7Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsAtWzGp7A": {
+   "source": "thanthitv",
+   "createdUtc": 1796733126,
+   "code": "DgsAtWzGp7A",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsAjMXNMcN": {
+   "source": "thanthitv",
+   "createdUtc": 1796733045,
+   "code": "DgsAjMXNMcN",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -17498,5 +17631,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
