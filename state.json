@@ -12751,6 +12751,170 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dgq4e_KhCMf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796695300,
+   "code": "Dgq4e_KhCMf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgq26yZgrzR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796694858,
+   "code": "Dgq26yZgrzR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgq2_txjren": {
+   "source": "cnnnews18",
+   "createdUtc": 1796694479,
+   "code": "Dgq2_txjren",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq2fBJl30Y": {
+   "source": "cnnnews18",
+   "createdUtc": 1796694210,
+   "code": "Dgq2fBJl30Y",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgptpl5BCza": {
+   "source": "cnnnews18",
+   "createdUtc": 1796693857,
+   "code": "Dgptpl5BCza",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dgq5wi1l4Ez": {
+   "source": "polimernews",
+   "createdUtc": 1796695927,
+   "code": "Dgq5wi1l4Ez",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq5D50F5DP": {
+   "source": "polimernews",
+   "createdUtc": 1796695562,
+   "code": "Dgq5D50F5DP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq4JmCAJbb": {
+   "source": "polimernews",
+   "createdUtc": 1796695109,
+   "code": "Dgq4JmCAJbb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq3nVqCJLN": {
+   "source": "polimernews",
+   "createdUtc": 1796694839,
+   "code": "Dgq3nVqCJLN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq3KV6DBQi": {
+   "source": "polimernews",
+   "createdUtc": 1796694673,
+   "code": "Dgq3KV6DBQi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq2b7BI-27": {
+   "source": "polimernews",
+   "createdUtc": 1796694186,
+   "code": "Dgq2b7BI-27",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq13GTjeMF": {
+   "source": "polimernews",
+   "createdUtc": 1796693949,
+   "code": "Dgq13GTjeMF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq1tGTCI5B": {
+   "source": "polimernews",
+   "createdUtc": 1796693829,
+   "code": "Dgq1tGTCI5B",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgq51IPoepQ": {
+   "source": "sunnews",
+   "createdUtc": 1796695968,
+   "code": "Dgq51IPoepQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq4khRIeYQ": {
+   "source": "sunnews",
+   "createdUtc": 1796695349,
+   "code": "Dgq4khRIeYQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq4Maeovvt": {
+   "source": "sunnews",
+   "createdUtc": 1796695140,
+   "code": "Dgq4Maeovvt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq3kTGIm62": {
+   "source": "sunnews",
+   "createdUtc": 1796694824,
+   "code": "Dgq3kTGIm62",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq3DafItYK": {
+   "source": "sunnews",
+   "createdUtc": 1796694559,
+   "code": "Dgq3DafItYK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgq1VMegHz7": {
+   "source": "sunnews",
+   "createdUtc": 1796693605,
+   "code": "Dgq1VMegHz7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgq0qjYowwL": {
+   "source": "sunnews",
+   "createdUtc": 1796693339,
+   "code": "Dgq0qjYowwL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq0QnaonAQ": {
+   "source": "sunnews",
+   "createdUtc": 1796693048,
+   "code": "Dgq0QnaonAQ",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -13265,5 +13429,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
