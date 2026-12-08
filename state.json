@@ -17319,7 +17319,7 @@
    "createdUtc": 1796738067,
    "code": "DgsJ5TkS6MX",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "stree-3-release-update",
    "scene": "cinema",
@@ -17914,6 +17914,14 @@
    "source": "hindustantimes",
    "scene": "politics",
    "at": 1796732305
+  },
+  {
+   "id": "DgsJ5TkS6MX",
+   "mediaId": "18130402342857791",
+   "story": "stree-3-release-update",
+   "source": "indiatoday",
+   "scene": "cinema",
+   "at": 1796741208
   }
  ],
  "log": [
@@ -18367,6 +18375,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796732293/fb0rtkk4tlydztbyug7f.jpg",
    "permalink": "https://www.instagram.com/p/Dgr_IPUjMuI/",
    "synced": true
+  },
+  {
+   "number": 42,
+   "at": 1796741208,
+   "headline": "Stree 3 Update Revealed",
+   "caption": "🎬 Is Stree 3 going to be the biggest film in the franchise?\n\n📝 Producer Dinesh Vijan has revealed that the writing for Stree 3 is complete and expects the film to arrive soon.\n\n🎥 Director Amar Kaushik will begin work on the sequel after completing Mahavatar, while the lead character's name was revealed as Eetha.\n\n🍿 Are you excited for the third instalment? 👇\n\n[Stree 3, Shraddha Kapoor movie, Dinesh Vijan, Bollywood news Chennai, Tamil Nadu cinema fans]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "India Today",
+   "sourceUrl": "https://www.instagram.com/p/DgsJ5TkS6MX/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796741191/gxedw12hibxis7c4opxv.jpg",
+   "permalink": "https://www.instagram.com/p/DgsQGoHD5hn/",
+   "synced": false
   }
  ],
  "cursor": 17
