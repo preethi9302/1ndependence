@@ -17760,6 +17760,160 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgsOZ1WCAST": {
+   "source": "indianexpress",
+   "createdUtc": 1796740482,
+   "code": "DgsOZ1WCAST",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgsHc0DpxfA": {
+   "source": "indianexpress",
+   "createdUtc": 1796736195,
+   "code": "DgsHc0DpxfA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened in Noida, Uttar Pradesh, no Chennai or Tamil Nadu connection"
+  },
+  "Dgr_KEdiRGR": {
+   "source": "indianexpress",
+   "createdUtc": 1796732356,
+   "code": "Dgr_KEdiRGR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened in Bengaluru, Karnataka"
+  },
+  "DgsSuJ6I1af": {
+   "source": "timesnow",
+   "createdUtc": 1796742569,
+   "code": "DgsSuJ6I1af",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgsRsj5uCGK": {
+   "source": "timesnow",
+   "createdUtc": 1796742117,
+   "code": "DgsRsj5uCGK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DgsRI5qStvx": {
+   "source": "timesnow",
+   "createdUtc": 1796741743,
+   "code": "DgsRI5qStvx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgsQMsJSIF9": {
+   "source": "timesnow",
+   "createdUtc": 1796741321,
+   "code": "DgsQMsJSIF9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgsQHVdypMz": {
+   "source": "timesnow",
+   "createdUtc": 1796741205,
+   "code": "DgsQHVdypMz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-moga-rally-punjab"
+  },
+  "DgsOQTmhmVd": {
+   "source": "timesnow",
+   "createdUtc": 1796740227,
+   "code": "DgsOQTmhmVd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, international event"
+  },
+  "DgsMDH-I_tg": {
+   "source": "timesnow",
+   "createdUtc": 1796739070,
+   "code": "DgsMDH-I_tg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "General viral video without specific location or Chennai connection"
+  },
+  "DgsL-jPNago": {
+   "source": "timesnow",
+   "createdUtc": 1796739070,
+   "code": "DgsL-jPNago",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened in Uttar Pradesh, no Chennai or Tamil Nadu connection"
+  },
+  "DgsTD0zGfWC": {
+   "source": "cnnnews18",
+   "createdUtc": 1796742784,
+   "code": "DgsTD0zGfWC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks high enough regional or national appeal."
+  },
+  "DgsSFAkiOuR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796742232,
+   "code": "DgsSFAkiOuR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgsPRGiDNBw": {
+   "source": "cnnnews18",
+   "createdUtc": 1796740758,
+   "code": "DgsPRGiDNBw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsO9hVOVAc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796740639,
+   "code": "DgsO9hVOVAc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local appeal."
+  },
+  "DgsNAGMiIda": {
+   "source": "cnnnews18",
+   "createdUtc": 1796739646,
+   "code": "DgsNAGMiIda",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General report, no direct Chennai or Tamil Nadu daily impact"
+  },
+  "DgsJy_YDP3h": {
+   "source": "cnnnews18",
+   "createdUtc": 1796737890,
+   "code": "DgsJy_YDP3h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Happened in Maharashtra, no Chennai or Tamil Nadu connection"
+  },
+  "DgsH-N4jgc8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796736933,
+   "code": "DgsH-N4jgc8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National news regarding Delhi High Court and National Herald case"
+  },
+  "DgsHb8zkbK4": {
+   "source": "cnnnews18",
+   "createdUtc": 1796736652,
+   "code": "DgsHb8zkbK4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Happened in Gujarat, no Chennai or Tamil Nadu connection"
   }
  },
  "published": [
@@ -18388,5 +18542,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
