@@ -19787,6 +19787,22 @@
    "rising": false,
    "status": "skipped",
    "reason": "Telangana business event without Chennai or Tamil Nadu relevance"
+  },
+  "DgsSJD7iXOG": {
+   "source": "indianexpress",
+   "createdUtc": 1796765402,
+   "code": "DgsSJD7iXOG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime"
+  },
+  "Dgswl3rEXgn": {
+   "source": "indianexpress",
+   "createdUtc": 1796758201,
+   "code": "Dgswl3rEXgn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -20434,5 +20450,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
