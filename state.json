@@ -19599,6 +19599,104 @@
    "code": "DgsgBl6DUYF",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgst7dZA_vn": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796756895,
+   "code": "Dgst7dZA_vn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgsrb-AIMTG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796755566,
+   "code": "Dgsrb-AIMTG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsqSd8oJzK": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796754992,
+   "code": "DgsqSd8oJzK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgspEQTscGN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796754348,
+   "code": "DgspEQTscGN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgsn6N-tEET": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796753744,
+   "code": "Dgsn6N-tEET",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsiToViS3g": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796750740,
+   "code": "DgsiToViS3g",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "tiruchanur-brahmotsavam",
+   "scene": "general",
+   "head": [
+    "Tiruchanur Brahmotsavam"
+   ],
+   "sub": "Karthika Brahmotsavam begins at Padmavathi temple",
+   "photo": "Hindu temple festival lights",
+   "caption": "✨ Tiruchanur Padmavathi temple Karthika Brahmotsavam has begun with grand celebrations.\n\n🛕 The grand festival is taking place at the Tiruchanur Padmavathi temple, drawing numerous devotees to witness the sacred rituals and celebrations.\n\n🙏 Have you visited the temple for the festival? 👇",
+   "tags": [
+    "Tiruchanur temple",
+    "Tamil Nadu news",
+    "Karthika Brahmotsavam",
+    "Chennai updates",
+    "Padmavathi temple"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgsiMeWEWtu": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796750715,
+   "code": "DgsiMeWEWtu",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "srirangam-vaikunta-ekadasi",
+   "scene": "general",
+   "head": [
+    "Srirangam Vaikunta Ekadasi"
+   ],
+   "sub": "Temple Rajagopuram illuminated for festival",
+   "photo": "illuminated temple tower",
+   "caption": "✨ Srirangam temple is getting ready for the Vaikunta Ekadasi festival starting tomorrow.\n\n🏮 The iconic Rajagopuram of the temple has been illuminated with bright lights, glowing brilliantly ahead of the grand celebrations in Trichy.\n\n🙌 Are you planning to visit Srirangam this festival season? 👇",
+   "tags": [
+    "Srirangam temple",
+    "Tamil Nadu news",
+    "Vaikunta Ekadasi",
+    "Chennai spiritual",
+    "Trichy news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgsh25-jQMx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796750505,
+   "code": "Dgsh25-jQMx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
   }
  },
  "published": [
@@ -20246,5 +20344,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
