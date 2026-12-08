@@ -18862,6 +18862,198 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgsm5o9tpn9": {
+   "source": "ndtv",
+   "createdUtc": 1796753228,
+   "code": "Dgsm5o9tpn9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgslpQzs1U3": {
+   "source": "ndtv",
+   "createdUtc": 1796752637,
+   "code": "DgslpQzs1U3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgskGx_hQ8W": {
+   "source": "ndtv",
+   "createdUtc": 1796751833,
+   "code": "DgskGx_hQ8W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "cinema awards news not involving Chennai or Tamil Nadu"
+  },
+  "DgsiLiEOJFk": {
+   "source": "ndtv",
+   "createdUtc": 1796750818,
+   "code": "DgsiLiEOJFk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgshgE7EwBV": {
+   "source": "ndtv",
+   "createdUtc": 1796750318,
+   "code": "DgshgE7EwBV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "cinema awards news not involving Chennai or Tamil Nadu"
+  },
+  "DgsgXDMsUP3": {
+   "source": "ndtv",
+   "createdUtc": 1796749871,
+   "code": "DgsgXDMsUP3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgsdpzpBRCB": {
+   "source": "ndtv",
+   "createdUtc": 1796748450,
+   "code": "DgsdpzpBRCB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsbAB3kxlC": {
+   "source": "ndtv",
+   "createdUtc": 1796746909,
+   "code": "DgsbAB3kxlC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgskjNYnz_w": {
+   "source": "hindustantimes",
+   "createdUtc": 1796753701,
+   "code": "DgskjNYnz_w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsmTeekgk2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796752802,
+   "code": "DgsmTeekgk2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "national terrorism case not involving Chennai or Tamil Nadu"
+  },
+  "Dgq3FFVNzFM": {
+   "source": "hindustantimes",
+   "createdUtc": 1796751901,
+   "code": "Dgq3FFVNzFM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgskZRpkkd4": {
+   "source": "hindustantimes",
+   "createdUtc": 1796751835,
+   "code": "DgskZRpkkd4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "frank-miller-death"
+  },
+  "DgsgkpJEqV_": {
+   "source": "hindustantimes",
+   "createdUtc": 1796749831,
+   "code": "DgsgkpJEqV_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsVLdoH3zD": {
+   "source": "hindustantimes",
+   "createdUtc": 1796749201,
+   "code": "DgsVLdoH3zD",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "salman-khan-interview",
+   "scene": "cinema",
+   "head": [
+    "Salman Hits Back At Critics"
+   ],
+   "sub": "Actor defends his acting and Sikandar performance.",
+   "photo": "Bollywood cinema hall",
+   "caption": "🎬 Bollywood actor Salman Khan has hit back at critics over his recent box office struggles and acting skills!\n\n💬 In a new interview with Variety India, the actor addressed the underwhelming response to his previous films Sikandar and Kisi Ka Bhai Kisi Ki Jaan.\n\n🎭 He revealed that he had to play it down intentionally in AR Murugadoss's film.\n\n🍿 Fans are eagerly waiting to see how his upcoming projects perform after this candid revelation.\n\nWhat do you think of his recent movies? 👇",
+   "tags": [
+    "Salman Khan",
+    "Sikandar movie",
+    "Bollywood news",
+    "Chennai cinema",
+    "Tamil Nadu entertainment"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgsaS0HH-mu": {
+   "source": "hindustantimes",
+   "createdUtc": 1796747401,
+   "code": "DgsaS0HH-mu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsYjhdn4FW": {
+   "source": "hindustantimes",
+   "createdUtc": 1796745602,
+   "code": "DgsYjhdn4FW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "national diplomatic news not involving Chennai or Tamil Nadu"
+  },
+  "Dgsi33ZpMIT": {
+   "source": "indianexpress",
+   "createdUtc": 1796751005,
+   "code": "Dgsi33ZpMIT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-moga-rally-punjab"
+  },
+  "DgsYoXbiiy6": {
+   "source": "indianexpress",
+   "createdUtc": 1796745833,
+   "code": "DgsYoXbiiy6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "akhilesh-yadav-up-2027",
+   "scene": "politics",
+   "head": [
+    "SP To Continue PDA Strategy"
+   ],
+   "sub": "Akhilesh Yadav outlines alliance seat allocation plans.",
+   "photo": "election meeting India",
+   "caption": "🤝 SP Chief Akhilesh Yadav has announced that the INDIA alliance will continue with the PDA strategy for upcoming polls!\n\n🎯 Speaking on seat sharing, he stated that winnability alone is the sole criterion for allocation through mutual consultation.\n\n📍 The strategy aims to avoid vote division and jointly overpower opposition candidates across tough seats.\n\n📈 The alliance plans to contest maximum winnable seats rather than fighting to lose.\n\nWhat do you think of this alliance strategy? 👇",
+   "tags": [
+    "Akhilesh Yadav",
+    "INDIA alliance",
+    "Tamil Nadu politics",
+    "Chennai politics",
+    "SP news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgsHazXkV1v": {
+   "source": "indianexpress",
+   "createdUtc": 1796743866,
+   "code": "DgsHazXkV1v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -19509,5 +19701,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
