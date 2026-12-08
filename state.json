@@ -13032,6 +13032,173 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq8YjnnVjK": {
+   "source": "newindianexpress",
+   "createdUtc": 1796697305,
+   "code": "Dgq8YjnnVjK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrA0LfkT0o": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796699657,
+   "code": "DgrA0LfkT0o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, memes, or fictional/satirical content not representing real news events"
+  },
+  "DgrAnMuDvrB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796699549,
+   "code": "DgrAnMuDvrB",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger on Vandalur Road"
+   ],
+   "sub": "Tiger spotted on road, returns to forest area",
+   "photo": "forest road wildlife tree",
+   "caption": "🐅 A tiger ran on the road during the early hours today!\n\n🐯 The tiger, which came out onto the road in Vandalur, has reportedly gone back inside the forest area. Intensive searches are underway to catch it safely, and authorities confirmed that no animals were harmed.\n\nHave you been following this alert near Vandalur? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur tiger",
+    "Chennai seithigal",
+    "Tamil Nadu wildlife",
+    "Chennai zoo tiger"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dgq_7FVmXrn": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796699267,
+   "code": "Dgq_7FVmXrn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political debates and opinion shows"
+  },
+  "Dgq_3tijD3w": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796699140,
+   "code": "Dgq_3tijD3w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq_yhqDHcj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796699097,
+   "code": "Dgq_yhqDHcj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq_hFeDcGY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796698983,
+   "code": "Dgq_hFeDcGY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq_MfDgFFl": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796698810,
+   "code": "Dgq_MfDgFFl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq-uMbiQbp": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796698637,
+   "code": "Dgq-uMbiQbp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgq_SgyGa6h": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796698851,
+   "code": "Dgq_SgyGa6h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq-QJaiTTx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796698284,
+   "code": "Dgq-QJaiTTx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq8Q_yCY80": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796697242,
+   "code": "Dgq8Q_yCY80",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq7lLtjZ0l": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796696937,
+   "code": "Dgq7lLtjZ0l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq5BySCbZG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796695544,
+   "code": "Dgq5BySCbZG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq3c_Zk_QK": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796694740,
+   "code": "Dgq3c_Zk_QK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq16tQDIbo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796693931,
+   "code": "Dgq16tQDIbo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgqz8zNTlqN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796693071,
+   "code": "Dgqz8zNTlqN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
   }
  },
  "published": [
@@ -13546,5 +13713,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
