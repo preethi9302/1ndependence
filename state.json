@@ -19803,6 +19803,51 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgs-gJTjmmN": {
+   "source": "polimernews",
+   "createdUtc": 1796765619,
+   "code": "Dgs-gJTjmmN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgs9LHPDsnV": {
+   "source": "polimernews",
+   "createdUtc": 1796764899,
+   "code": "Dgs9LHPDsnV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgs7vryBT0Q": {
+   "source": "polimernews",
+   "createdUtc": 1796764152,
+   "code": "Dgs7vryBT0Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dgs6nOwgDqI": {
+   "source": "polimernews",
+   "createdUtc": 1796763522,
+   "code": "Dgs6nOwgDqI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgs3OWoinOE": {
+   "source": "polimernews",
+   "createdUtc": 1796761747,
+   "code": "Dgs3OWoinOE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgs0qtIySyh": {
+   "source": "polimernews",
+   "createdUtc": 1796760433,
+   "code": "Dgs0qtIySyh",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20450,5 +20495,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
