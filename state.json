@@ -13199,6 +13199,212 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tiger-escape-chennai"
+  },
+  "DgrBQLHhP-K": {
+   "source": "news7tamil",
+   "createdUtc": 1796699857,
+   "code": "DgrBQLHhP-K",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrAseaNnl8": {
+   "source": "news7tamil",
+   "createdUtc": 1796699599,
+   "code": "DgrAseaNnl8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgq_SBthyml": {
+   "source": "news7tamil",
+   "createdUtc": 1796698824,
+   "code": "Dgq_SBthyml",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq9om7hbnW": {
+   "source": "news7tamil",
+   "createdUtc": 1796697960,
+   "code": "Dgq9om7hbnW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq7wzzhrIL": {
+   "source": "news7tamil",
+   "createdUtc": 1796696979,
+   "code": "Dgq7wzzhrIL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq6OgkB6dV": {
+   "source": "news7tamil",
+   "createdUtc": 1796696173,
+   "code": "Dgq6OgkB6dV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manickam-tagore-congress-tvk",
+   "scene": "politics",
+   "head": [
+    "Manickam Tagore on DMK"
+   ],
+   "sub": "Congress leader speaks about respect and allies",
+   "photo": "political meeting podium",
+   "caption": "What is happening in Tamil Nadu politics today? 🏛️\n\n💬 Congress leader Manickam Tagore stated that Congress members only want respect, mentioning MK Stalin, DMK, and TVK.\n\n📍 The remarks were made in Tamil Nadu regarding current political dynamics.\n\n🤔 How do you view these political statements? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Manickam Tagore",
+    "Congress DMK",
+    "Chennai political news",
+    "TVK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgq6AAxBS0v": {
+   "source": "news7tamil",
+   "createdUtc": 1796696055,
+   "code": "Dgq6AAxBS0v",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq5GYghJdH": {
+   "source": "news7tamil",
+   "createdUtc": 1796695582,
+   "code": "Dgq5GYghJdH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manickam-tagore-congress-tvk",
+   "scene": "politics",
+   "head": [
+    "Congress on TVK Ties"
+   ],
+   "sub": "Manickam Tagore explains moving with TVK",
+   "photo": "politician speaking microphone",
+   "caption": "Why did the political discussions shift in Tamil Nadu? 🗳️\n\n🗣️ Congress leader Manickam Tagore stated that they went with TVK after informing everyone, mentioning MK Stalin and DMK.\n\n📍 The statement addresses political alignments involving Congress, DMK, and TVK.\n\n🤔 Will these alliances change the political landscape? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Congress TVK",
+    "Manickam Tagore",
+    "Chennai politics",
+    "DMK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgrB2cZB6t5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796700325,
+   "code": "DgrB2cZB6t5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrBC9XBjYL": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796699874,
+   "code": "DgrBC9XBjYL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrBRdThdK4": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796699869,
+   "code": "DgrBRdThdK4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "tiger-escape-chennai"
+  },
+  "Dgq__5EBUUh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796699287,
+   "code": "Dgq__5EBUUh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq-H56hLmL": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796698289,
+   "code": "Dgq-H56hLmL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq9StXh3ap": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796697782,
+   "code": "Dgq9StXh3ap",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgq8jjMBz2M": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796697588,
+   "code": "Dgq8jjMBz2M",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Forest Minister shares facts on the tiger returning",
+   "photo": "Vandalur zoo forest path",
+   "caption": "Have you heard about the tiger sighting near Vandalur? 🐅\n\n🌿 The Forest Minister has revealed the true facts about the tiger returning back into the forest area in Vandalur.\n\n📍 The incident involves the Vandalur forest area and the Forest Department.\n\n🤔 What are your thoughts on wildlife safety near the city? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Vandalur zoo",
+    "Chennai wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgq7O20haKp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796696892,
+   "code": "Dgq7O20haKp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger Spotted on Road"
+   ],
+   "sub": "Captured coming onto the road and heading to forest",
+   "photo": "forest road wildlife",
+   "caption": "Did you see the frightening video from Vandalur? 🐅\n\n🌳 A tiger was spotted coming onto the road near Vandalur Zoo before returning back into the forest area.\n\n📍 The incident took place near Vandalur in Chennai, captured by onlookers and monitored by the Forest Department.\n\n🤔 Have you ever encountered wild animals near your area? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news",
+    "Vandalur tiger escape",
+    "Tamil Nadu wildlife",
+    "Chennai local news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
   }
  },
  "published": [
@@ -13713,5 +13919,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
