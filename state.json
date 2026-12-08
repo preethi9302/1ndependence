@@ -13245,7 +13245,7 @@
    "createdUtc": 1796696173,
    "code": "Dgq6OgkB6dV",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "manickam-tagore-congress-tvk",
    "scene": "politics",
@@ -13254,7 +13254,7 @@
    ],
    "sub": "Congress leader speaks about respect and allies",
    "photo": "political meeting podium",
-   "caption": "What is happening in Tamil Nadu politics today? 🏛️\n\n💬 Congress leader Manickam Tagore stated that Congress members only want respect, mentioning MK Stalin, DMK, and TVK.\n\n📍 The remarks were made in Tamil Nadu regarding current political dynamics.\n\n🤔 How do you view these political statements? 👇",
+   "caption": "What is happening in Tamil Nadu politics today? 🏛️\n\n💬 Congress leader Manickam Tagore stated that Congress members only want respect, mentioning MK Stalin, DMK, and TVK.\n\n📍 The remarks were made in Tamil Nadu regarding current political dynamics.\n\n🤔 How do you view these political statements? 👇\n\n[Tamil Nadu politics, Manickam Tagore, Congress DMK, Chennai political news, TVK news]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Tamil Nadu politics",
     "Manickam Tagore",
@@ -13265,7 +13265,12 @@
    "urgent": false,
    "flags": [
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgq6OgkB6dV.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796703352/ittmllj4sn0o5sdyo9zf.jpg",
+   "publishingAt": 1796703318
   },
   "Dgq6AAxBS0v": {
    "source": "news7tamil",
@@ -13404,6 +13409,324 @@
    "flags": [
     "chennai",
     "breaking"
+   ]
+  },
+  "DgrF08TiWgm": {
+   "source": "indiatoday",
+   "createdUtc": 1796702292,
+   "code": "DgrF08TiWgm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgrDzbDy-yy": {
+   "source": "indiatoday",
+   "createdUtc": 1796701244,
+   "code": "DgrDzbDy-yy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgq-nPny73J": {
+   "source": "indiatoday",
+   "createdUtc": 1796698475,
+   "code": "Dgq-nPny73J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgq9KxUy27z": {
+   "source": "indiatoday",
+   "createdUtc": 1796697825,
+   "code": "Dgq9KxUy27z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgq3QHxy7bF": {
+   "source": "indiatoday",
+   "createdUtc": 1796694618,
+   "code": "Dgq3QHxy7bF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dgq1GthCnd4": {
+   "source": "indiatoday",
+   "createdUtc": 1796693493,
+   "code": "Dgq1GthCnd4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgrGCoCp6M0": {
+   "source": "abpnadu",
+   "createdUtc": 1796702368,
+   "code": "DgrGCoCp6M0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrESA5To4v": {
+   "source": "abpnadu",
+   "createdUtc": 1796701446,
+   "code": "DgrESA5To4v",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Returns"
+   ],
+   "sub": "T37 tiger back after roaming public roads",
+   "photo": "zoo enclosure fence outdoor",
+   "caption": "🐾 Is the missing Vandalur tiger finally back?\n\n🐅 The T37 tiger that caused panic after escaping onto public roads has returned.\n\n📍 The wild animal had earlier triggered massive panic among the public near Vandalur before making its way back.\n\n💬 Were you worried about this incident? Tell us in the comments! 👇",
+   "tags": [
+    "Vandalur zoo tiger escape",
+    "Chennai news today",
+    "T37 tiger",
+    "Tamil Nadu wildlife",
+    "Tiger returns Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrDWgaRwRv": {
+   "source": "abpnadu",
+   "createdUtc": 1796700905,
+   "code": "DgrDWgaRwRv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrCHFLhvjo": {
+   "source": "abpnadu",
+   "createdUtc": 1796700306,
+   "code": "DgrCHFLhvjo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrA42blcI2": {
+   "source": "abpnadu",
+   "createdUtc": 1796699694,
+   "code": "DgrA42blcI2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgrAD8rpDPE": {
+   "source": "abpnadu",
+   "createdUtc": 1796699233,
+   "code": "DgrAD8rpDPE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgq-Dv8mQtQ": {
+   "source": "abpnadu",
+   "createdUtc": 1796698212,
+   "code": "Dgq-Dv8mQtQ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger CCTV Footage"
+   ],
+   "sub": "Forest department releases camera footage.",
+   "photo": "CCTV camera security device",
+   "caption": "📹 CCTV footage captures the tiger movement near Vandalur!\n\n🌲 The Forest Department has officially released video evidence showing the animal caught on camera.\n\n📍 The sighting has prompted heightened monitoring by forest officials in the Vandalur region.\n\nHave you seen the latest updates on this search? 👇",
+   "tags": [
+    "Vandalur tiger CCTV",
+    "Chennai forest department",
+    "Wildlife rescue Vandalur",
+    "Chennai animal sighting",
+    "Tamil Nadu forest news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dgq6_L4pcz9": {
+   "source": "abpnadu",
+   "createdUtc": 1796696572,
+   "code": "Dgq6_L4pcz9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrHjgszady": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796703252,
+   "code": "DgrHjgszady",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrG8FKTKpJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796702840,
+   "code": "DgrG8FKTKpJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Cyclone Alert By IMD"
+   ],
+   "sub": "Low pressure area to intensify into a cyclone",
+   "photo": "dark storm clouds over ocean",
+   "caption": "⚠️ Will the upcoming cyclone affect your district tomorrow?\n\n🌧️ The Indian Meteorological Department has announced that a low-pressure system is expected to intensify into a cyclone tomorrow in the Bay of Bengal.\n\n📍 The weather system is currently being monitored closely across Tamil Nadu and coastal regions by IMD authorities.\n\n💬 Are you prepared for the heavy rains? Let us know below! 👇",
+   "tags": [
+    "Tamil Nadu weather",
+    "Chennai news today",
+    "IMD cyclone alert",
+    "Bay of Bengal low pressure",
+    "Weather update Tamil Nadu"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrGnWpzlUU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796702670,
+   "code": "DgrGnWpzlUU",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "world-chess-championship-gukesh",
+   "scene": "cricket",
+   "head": [
+    "Gukesh Wins Chess Match"
+   ],
+   "sub": "Defeats Javokhir Sindarov in Round 11",
+   "photo": "chess board game pieces",
+   "caption": "🏆 Can anyone stop India's chess star right now?\n\n♟️ Indian chess player Gukesh secured a brilliant victory against Uzbekistan's Javokhir Sindarov in the 11th round of the World Chess Championship.\n\n📍 The high-stakes tournament match saw intense competition before the Indian contender emerged victorious.\n\n💬 Did you follow this exciting match? Tell us in the comments! 👇",
+   "tags": [
+    "Gukesh chess",
+    "World Chess Championship",
+    "Indian chess player",
+    "Chennai news today",
+    "Tamil Nadu sports news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgrFb63TSR6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796702052,
+   "code": "DgrFb63TSR6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger EscapeMeet"
+   ],
+   "sub": "Forest Minister Ranjith Kumar leads emergency meet",
+   "photo": "dense forest wildlife trees",
+   "caption": "🐅 What is being done after the Vandalur tiger incident?\n\n📋 Forest Minister Ranjith Kumar is leading a high-level consultative meeting starting at 11 AM today following the tiger escape incident in Vandalur.\n\n📍 The meeting focuses on wildlife rescue operations and safety measures at the wildlife rehabilitation center.\n\n💬 Are you following updates on this situation? Share your thoughts below! 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Chennai news today",
+    "Tamil Nadu wildlife rescue",
+    "Forest Minister Ranjith Kumar",
+    "Tiger alert Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgrEu1RT-UW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796701683,
+   "code": "DgrEu1RT-UW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Tiger Spotted On Road"
+   ],
+   "sub": "Authorities confirm tiger ran on Kelambakkam road",
+   "photo": "empty asphalt road street",
+   "caption": "🚨 Have you heard about the tiger spotted moving near the road?\n\n🐅 Officials have officially confirmed that a tiger was seen running on the road near Kelambakkam, close to Vandalur.\n\n📍 The sighting has sparked widespread concern among residents in the area, prompting immediate wildlife rescue actions.\n\n💬 Did you see any alerts about this in your neighbourhood? Let us know below! 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Kelambakkam tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife alert",
+    "Tiger running on road"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrCrXszcv-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796700605,
+   "code": "DgrCrXszcv-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gingee-missing-girl-cbcid"
+  },
+  "DgrA-YbzODn": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796699713,
+   "code": "DgrA-YbzODn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrAlrUTBB0": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796699512,
+   "code": "DgrAlrUTBB0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger on Road"
+   ],
+   "sub": "Exclusive video captures wildlife search operation.",
+   "photo": "forest road wildlife area",
+   "caption": "🐅 A tiger spotted moving along a road near Vandalur!\n\n📹 An exclusive video has emerged showing the search operation as authorities track the animal's movement.\n\n📍 The incident took place near Vandalur in the wildlife rehabilitation zone, drawing intensive search teams to the area.\n\nHave you heard about this sighting? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai wildlife",
+    "Tiger alert Chennai",
+    "Vandalur reserve news",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
    ]
   }
  },
@@ -13919,5 +14242,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
