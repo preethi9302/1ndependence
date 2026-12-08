@@ -17319,7 +17319,7 @@
    "createdUtc": 1796738067,
    "code": "DgsJ5TkS6MX",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "stree-3-release-update",
    "scene": "cinema",
@@ -17328,7 +17328,7 @@
    ],
    "sub": "Producer Dinesh Vijan shares major sequel details.",
    "photo": "cinema film clapperboard",
-   "caption": "🎬 Is Stree 3 going to be the biggest film in the franchise?\n\n📝 Producer Dinesh Vijan has revealed that the writing for Stree 3 is complete and expects the film to arrive soon.\n\n🎥 Director Amar Kaushik will begin work on the sequel after completing Mahavatar, while the lead character's name was revealed as Eetha.\n\n🍿 Are you excited for the third instalment? 👇",
+   "caption": "🎬 Is Stree 3 going to be the biggest film in the franchise?\n\n📝 Producer Dinesh Vijan has revealed that the writing for Stree 3 is complete and expects the film to arrive soon.\n\n🎥 Director Amar Kaushik will begin work on the sequel after completing Mahavatar, while the lead character's name was revealed as Eetha.\n\n🍿 Are you excited for the third instalment? 👇\n\n[Stree 3, Shraddha Kapoor movie, Dinesh Vijan, Bollywood news Chennai, Tamil Nadu cinema fans]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Stree 3",
     "Shraddha Kapoor movie",
@@ -17339,7 +17339,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgsJ5TkS6MX.jpg",
+   "photoPage": "https://www.rawpixel.com/image/6039525/photo-image-desktop-wallpaper-public-domain-white",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796741191/gxedw12hibxis7c4opxv.jpg",
+   "publishingAt": 1796741096
   },
   "DgsJi9oStGh": {
    "source": "indiatoday",
@@ -17565,6 +17570,196 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsKyUbEuaf": {
+   "source": "timesofindia",
+   "createdUtc": 1796738400,
+   "code": "DgsKyUbEuaf",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-moga-rally-punjab",
+   "scene": "politics",
+   "head": [
+    "Modi At Moga Rally"
+   ],
+   "sub": "PM Modi shared photos from the Sadbhavna Rally in Moga.",
+   "photo": "political rally crowd",
+   "caption": "🇮🇳 Prime Minister Narendra Modi addressed a gathering at the Sadbhavna Rally in Moga on Tuesday.\n\n🤝 He shared pictures from the event on social media, where he appeared alongside SAD chief Sukhbir Singh Badal.\n\n📍 The rally marked notable political engagements in Punjab.\n\nHave you been following these political updates? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Punjab politics",
+    "Moga rally",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgsHWzjBy9b": {
+   "source": "timesofindia",
+   "createdUtc": 1796736606,
+   "code": "DgsHWzjBy9b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DgsAfbPhSZp": {
+   "source": "timesofindia",
+   "createdUtc": 1796733005,
+   "code": "DgsAfbPhSZp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "photo galleries"
+  },
+  "DgrYniSgZGM": {
+   "source": "timesofindia",
+   "createdUtc": 1796731201,
+   "code": "DgrYniSgZGM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bhagirathpura-girl-crime"
+  },
+  "Dgr8daNHC3w": {
+   "source": "timesofindia",
+   "createdUtc": 1796730906,
+   "code": "Dgr8daNHC3w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos, show clips, memes"
+  },
+  "DgsNpZdu3jp": {
+   "source": "ndtv",
+   "createdUtc": 1796739986,
+   "code": "DgsNpZdu3jp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsL_9CJTr8": {
+   "source": "ndtv",
+   "createdUtc": 1796739147,
+   "code": "DgsL_9CJTr8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DgsJtFhE7eJ": {
+   "source": "ndtv",
+   "createdUtc": 1796737841,
+   "code": "DgsJtFhE7eJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsHb6QB5bc": {
+   "source": "ndtv",
+   "createdUtc": 1796736604,
+   "code": "DgsHb6QB5bc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgsE6Tqz5ZH": {
+   "source": "ndtv",
+   "createdUtc": 1796735468,
+   "code": "DgsE6Tqz5ZH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgsBvKOzoEW": {
+   "source": "ndtv",
+   "createdUtc": 1796734092,
+   "code": "DgsBvKOzoEW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "DgsAl64h1G4": {
+   "source": "ndtv",
+   "createdUtc": 1796732606,
+   "code": "DgsAl64h1G4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dgr-LxnhRYw": {
+   "source": "ndtv",
+   "createdUtc": 1796732009,
+   "code": "Dgr-LxnhRYw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgsPhBejRsr": {
+   "source": "hindustantimes",
+   "createdUtc": 1796740942,
+   "code": "DgsPhBejRsr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgsOVU5n0AV": {
+   "source": "hindustantimes",
+   "createdUtc": 1796740268,
+   "code": "DgsOVU5n0AV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgsGhish9iO": {
+   "source": "hindustantimes",
+   "createdUtc": 1796739303,
+   "code": "DgsGhish9iO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsKziIH6Qa": {
+   "source": "hindustantimes",
+   "createdUtc": 1796738401,
+   "code": "DgsKziIH6Qa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsIaGCn3Y-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796737161,
+   "code": "DgsIaGCn3Y-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgsIX3vH6x4": {
+   "source": "hindustantimes",
+   "createdUtc": 1796737143,
+   "code": "DgsIX3vH6x4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrvYvVH1nh": {
+   "source": "hindustantimes",
+   "createdUtc": 1796735702,
+   "code": "DgrvYvVH1nh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "Dgr-0PHH8gJ": {
+   "source": "hindustantimes",
+   "createdUtc": 1796733002,
+   "code": "Dgr-0PHH8gJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
   }
  },
  "published": [
@@ -18174,5 +18369,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
