@@ -15301,6 +15301,191 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgrlatsNy5T": {
+   "source": "timesnow",
+   "createdUtc": 1796718838,
+   "code": "DgrlatsNy5T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National judiciary matter regarding civic bodies in other states with no direct connection to Tamil Nadu."
+  },
+  "DgrlFnQxvNM": {
+   "source": "timesnow",
+   "createdUtc": 1796718644,
+   "code": "DgrlFnQxvNM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrkfydsfOY": {
+   "source": "timesnow",
+   "createdUtc": 1796718334,
+   "code": "DgrkfydsfOY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrkOHEswN_": {
+   "source": "timesnow",
+   "createdUtc": 1796718190,
+   "code": "DgrkOHEswN_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensory-sensitive or personal health updates do not meet the local news criteria for Chennai."
+  },
+  "DgrjzJtTyhn": {
+   "source": "timesnow",
+   "createdUtc": 1796718018,
+   "code": "DgrjzJtTyhn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "Dgrh3yuSG2z": {
+   "source": "timesnow",
+   "createdUtc": 1796716961,
+   "code": "Dgrh3yuSG2z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life."
+  },
+  "Dgrh393hTtl": {
+   "source": "timesnow",
+   "createdUtc": 1796716959,
+   "code": "Dgrh393hTtl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global news outside Tamil Nadu."
+  },
+  "Dgrhq-ltYAL": {
+   "source": "timesnow",
+   "createdUtc": 1796716853,
+   "code": "Dgrhq-ltYAL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life."
+  },
+  "DgrmioulQ90": {
+   "source": "cnnnews18",
+   "createdUtc": 1796719406,
+   "code": "DgrmioulQ90",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensory-heavy or sensitive tragic road accident outside Tamil Nadu without direct local daily life impact."
+  },
+  "DgrlGADObH3": {
+   "source": "cnnnews18",
+   "createdUtc": 1796718651,
+   "code": "DgrlGADObH3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrjvlMoFMP": {
+   "source": "cnnnews18",
+   "createdUtc": 1796717939,
+   "code": "DgrjvlMoFMP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
+   "story": "akhilesh-yadav-up-2027"
+  },
+  "DgrfI-LBLg-": {
+   "source": "cnnnews18",
+   "createdUtc": 1796715588,
+   "code": "DgrfI-LBLg-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Broad international commentary without direct local Chennai impact."
+  },
+  "Dgre-_tCGgr": {
+   "source": "cnnnews18",
+   "createdUtc": 1796715444,
+   "code": "Dgre-_tCGgr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "DgreCIroPXo": {
+   "source": "cnnnews18",
+   "createdUtc": 1796714945,
+   "code": "DgreCIroPXo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "DgrbfIBPflL": {
+   "source": "cnnnews18",
+   "createdUtc": 1796713746,
+   "code": "DgrbfIBPflL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "DgraOLziGN3": {
+   "source": "cnnnews18",
+   "createdUtc": 1796712947,
+   "code": "DgraOLziGN3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrlm2sCY2g": {
+   "source": "polimernews",
+   "createdUtc": 1796718992,
+   "code": "Dgrlm2sCY2g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague consumer grievance post without enough verified official facts or wide enough impact."
+  },
+  "DgrlFO3jA3J": {
+   "source": "polimernews",
+   "createdUtc": 1796718663,
+   "code": "DgrlFO3jA3J",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrkvszme0I": {
+   "source": "polimernews",
+   "createdUtc": 1796718503,
+   "code": "Dgrkvszme0I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgrkbjmAnso": {
+   "source": "polimernews",
+   "createdUtc": 1796718335,
+   "code": "DgrkbjmAnso",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrkXIflYGb": {
+   "source": "polimernews",
+   "createdUtc": 1796718299,
+   "code": "DgrkXIflYGb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrkPhjgMVf": {
+   "source": "polimernews",
+   "createdUtc": 1796718240,
+   "code": "DgrkPhjgMVf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgrj_BjGXZo": {
+   "source": "polimernews",
+   "createdUtc": 1796718105,
+   "code": "Dgrj_BjGXZo",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgrj5SpEp_0": {
+   "source": "polimernews",
+   "createdUtc": 1796718042,
+   "code": "Dgrj5SpEp_0",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -15872,5 +16057,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
