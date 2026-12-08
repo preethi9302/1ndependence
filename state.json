@@ -15668,7 +15668,7 @@
    "createdUtc": 1796718931,
    "code": "DgrloRMpNb9",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "weather-depression-formation",
    "scene": "weather",
@@ -15677,7 +15677,7 @@
    ],
    "sub": "Depression in Bay of Bengal prompts ban.",
    "photo": "rough sea fishing boats",
-   "caption": "⚠️ A ban on fishing has been implemented in Ramanathapuram as a weather depression develops over the Bay of Bengal.\n\n🌊 Authorities issued the restriction to ensure the safety of fishermen as sea conditions turn rough along the coast.\n\n⛵ Fishermen have been strictly advised not to venture into the sea until further notice.\n\nHave you noticed any weather changes in your area? 👇",
+   "caption": "⚠️ A ban on fishing has been implemented in Ramanathapuram as a weather depression develops over the Bay of Bengal.\n\n🌊 Authorities issued the restriction to ensure the safety of fishermen as sea conditions turn rough along the coast.\n\n⛵ Fishermen have been strictly advised not to venture into the sea until further notice.\n\nHave you noticed any weather changes in your area? 👇\n\n[Ramanathapuram, Tamil Nadu weather, Chennai news today, Fishing ban, Bay of Bengal depression]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Ramanathapuram",
     "Tamil Nadu weather",
@@ -15690,7 +15690,12 @@
     "chennai",
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrloRMpNb9.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796724898/sgqxcjkev4fjjtkr0t4b.jpg",
+   "publishingAt": 1796724883
   },
   "Dgrlb23puLg": {
    "source": "puthiyathalaimurai",
@@ -15948,6 +15953,207 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "avadi-drug-raid-thirumullaivoyal"
+  },
+  "DgrwS3ZCQDh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796724520,
+   "code": "DgrwS3ZCQDh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrwDLkCSg0": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796724392,
+   "code": "DgrwDLkCSg0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgrvgiUifTs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796724128,
+   "code": "DgrvgiUifTs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgrvXreCUzE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796724035,
+   "code": "DgrvXreCUzE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrvDYFiVW6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796723869,
+   "code": "DgrvDYFiVW6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "cuddalore-fire-accident"
+  },
+  "Dgru5ywk4zd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796723816,
+   "code": "Dgru5ywk4zd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgruyA3jgSy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796723749,
+   "code": "DgruyA3jgSy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague"
+  },
+  "DgrrNcIiY2d": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796721854,
+   "code": "DgrrNcIiY2d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague"
+  },
+  "Dgrs6bkBz-a": {
+   "source": "thenewsminute",
+   "createdUtc": 1796722746,
+   "code": "Dgrs6bkBz-a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague"
+  },
+  "DgrwwHwhGSf": {
+   "source": "news7tamil",
+   "createdUtc": 1796724760,
+   "code": "DgrwwHwhGSf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgrwESKpB4A": {
+   "source": "news7tamil",
+   "createdUtc": 1796724417,
+   "code": "DgrwESKpB4A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrwDa8hl1D": {
+   "source": "news7tamil",
+   "createdUtc": 1796724395,
+   "code": "DgrwDa8hl1D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgru3zMBW4C": {
+   "source": "news7tamil",
+   "createdUtc": 1796723775,
+   "code": "Dgru3zMBW4C",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Escape"
+   ],
+   "sub": "Authorities advise caution after tiger escapes.",
+   "photo": "zoo enclosure cage",
+   "caption": "⚠️ Caution advised as a tiger escapes near Vandalur!\n\n🐅 Authorities have issued strict warnings following an incident involving a tiger escaping its enclosure in the Vandalur area.\n\n📍 The search and rescue operation is currently underway at the Vandalur Zoo and Vandalur Rescue Centre.\n\n📢 Officials have urged the public to stay alert and avoid panic while rescue teams work on the ground.\n\nHave you heard about this incident? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgruU2DBapl": {
+   "source": "news7tamil",
+   "createdUtc": 1796723488,
+   "code": "DgruU2DBapl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague"
+  },
+  "DgrtxkrBvKi": {
+   "source": "news7tamil",
+   "createdUtc": 1796723199,
+   "code": "DgrtxkrBvKi",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "No Need to Panic: Minister"
+   ],
+   "sub": "Minister Ranjith Kumar assures public safety.",
+   "photo": "forest rescue team",
+   "caption": "🚨 Public told not to panic over Vandalur tiger situation!\n\n🐅 Minister Ranjith Kumar has assured residents that there is no need to worry as authorities are handling the situation.\n\n📍 The operations are centered around the Vandalur Zoo and Vandalur Rescue Centre.\n\n🔍 Search efforts by rescue teams are actively continuing to secure the area.\n\nWhat are your thoughts on the safety measures? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Chennai news today",
+    "Minister Ranjith Kumar",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrtIuHBBnk": {
+   "source": "news7tamil",
+   "createdUtc": 1796722865,
+   "code": "DgrtIuHBBnk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrsiU7hAWH": {
+   "source": "news7tamil",
+   "createdUtc": 1796722551,
+   "code": "DgrsiU7hAWH",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Kumki Elephants for Tiger"
+   ],
+   "sub": "Trained elephants deployed for Vandalur search.",
+   "photo": "elephant forest rescue",
+   "caption": "🐘 Kumki elephants deployed to track the escaped tiger!\n\n🐅 Authorities have arranged for Kumki elephants to assist in the rescue operation and safely capture the animal.\n\n📍 The search is ongoing at the Vandalur Zoo and Vandalur Rescue Centre.\n\n🔍 Teams are utilizing all available resources to locate the tiger.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Kumki elephants",
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
   }
  },
  "published": [
@@ -16519,5 +16725,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
