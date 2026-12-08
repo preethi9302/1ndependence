@@ -18498,6 +18498,174 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsdlyNhzSf": {
+   "source": "news7tamil",
+   "createdUtc": 1796748269,
+   "code": "DgsdlyNhzSf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsdHQVBVEq": {
+   "source": "news7tamil",
+   "createdUtc": 1796748018,
+   "code": "DgsdHQVBVEq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgsc0kdhzEF": {
+   "source": "news7tamil",
+   "createdUtc": 1796747866,
+   "code": "Dgsc0kdhzEF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgscMs8hv-d": {
+   "source": "news7tamil",
+   "createdUtc": 1796747539,
+   "code": "DgscMs8hv-d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgscAx5BE_7": {
+   "source": "news7tamil",
+   "createdUtc": 1796747441,
+   "code": "DgscAx5BE_7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsbyIJh1Ca": {
+   "source": "news7tamil",
+   "createdUtc": 1796747321,
+   "code": "DgsbyIJh1Ca",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsYDp1BcSi": {
+   "source": "news7tamil",
+   "createdUtc": 1796745367,
+   "code": "DgsYDp1BcSi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsWWmAB7Ma": {
+   "source": "news7tamil",
+   "createdUtc": 1796744474,
+   "code": "DgsWWmAB7Ma",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsY9KEhMw2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796745974,
+   "code": "DgsY9KEhMw2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsNsuYhO6n": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796739938,
+   "code": "DgsNsuYhO6n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsNZgvBSg-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796739875,
+   "code": "DgsNZgvBSg-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsM-3TBFZ9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796739650,
+   "code": "DgsM-3TBFZ9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgsMmIPhhnC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796739360,
+   "code": "DgsMmIPhhnC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsfutOyvw6": {
+   "source": "indiatoday",
+   "createdUtc": 1796749422,
+   "code": "DgsfutOyvw6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgsdRc9xQtJ": {
+   "source": "indiatoday",
+   "createdUtc": 1796748165,
+   "code": "DgsdRc9xQtJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgsbGptSRPa": {
+   "source": "indiatoday",
+   "createdUtc": 1796747014,
+   "code": "DgsbGptSRPa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgsaW4KyYWD": {
+   "source": "indiatoday",
+   "createdUtc": 1796746605,
+   "code": "DgsaW4KyYWD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgsZEBzy_Am": {
+   "source": "indiatoday",
+   "createdUtc": 1796745896,
+   "code": "DgsZEBzy_Am",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsYVZnGERn": {
+   "source": "indiatoday",
+   "createdUtc": 1796745512,
+   "code": "DgsYVZnGERn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bihar-boat-capssize-rohtas"
+  },
+  "DgsXn6KxPW2": {
+   "source": "indiatoday",
+   "createdUtc": 1796745198,
+   "code": "DgsXn6KxPW2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgsVnfYDaKc": {
+   "source": "indiatoday",
+   "createdUtc": 1796744087,
+   "code": "DgsVnfYDaKc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -19145,5 +19313,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
