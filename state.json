@@ -14014,6 +14014,146 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgrR9mLHBh3": {
+   "source": "polimernews",
+   "createdUtc": 1796708643,
+   "code": "DgrR9mLHBh3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrRSlYlAA2": {
+   "source": "polimernews",
+   "createdUtc": 1796708292,
+   "code": "DgrRSlYlAA2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrRT0uiUHY": {
+   "source": "polimernews",
+   "createdUtc": 1796708275,
+   "code": "DgrRT0uiUHY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrRRbAidAV": {
+   "source": "polimernews",
+   "createdUtc": 1796708255,
+   "code": "DgrRRbAidAV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrQtoZDTGR": {
+   "source": "polimernews",
+   "createdUtc": 1796707988,
+   "code": "DgrQtoZDTGR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrQpblDQDf": {
+   "source": "polimernews",
+   "createdUtc": 1796707967,
+   "code": "DgrQpblDQDf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrP2iLAsYT": {
+   "source": "polimernews",
+   "createdUtc": 1796707551,
+   "code": "DgrP2iLAsYT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrPB3KCWU5": {
+   "source": "polimernews",
+   "createdUtc": 1796707079,
+   "code": "DgrPB3KCWU5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrRzauIaVs": {
+   "source": "sunnews",
+   "createdUtc": 1796708608,
+   "code": "DgrRzauIaVs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrQprBITWN": {
+   "source": "sunnews",
+   "createdUtc": 1796707984,
+   "code": "DgrQprBITWN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrPiV8I8lT": {
+   "source": "sunnews",
+   "createdUtc": 1796707391,
+   "code": "DgrPiV8I8lT",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrPTFaITL7": {
+   "source": "sunnews",
+   "createdUtc": 1796707383,
+   "code": "DgrPTFaITL7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrO4oSHQax": {
+   "source": "sunnews",
+   "createdUtc": 1796707021,
+   "code": "DgrO4oSHQax",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrNrUDo6yE": {
+   "source": "sunnews",
+   "createdUtc": 1796706375,
+   "code": "DgrNrUDo6yE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrNgixoXoR": {
+   "source": "sunnews",
+   "createdUtc": 1796706359,
+   "code": "DgrNgixoXoR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrNkfqoQ6i": {
+   "source": "sunnews",
+   "createdUtc": 1796706318,
+   "code": "DgrNkfqoQ6i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrRGWvCYp8": {
+   "source": "the_hindu",
+   "createdUtc": 1796708211,
+   "code": "DgrRGWvCYp8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrK-H7iSSz": {
+   "source": "the_hindu",
+   "createdUtc": 1796705002,
+   "code": "DgrK-H7iSSz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgrImB_DV01": {
+   "source": "the_hindu",
+   "createdUtc": 1796703705,
+   "code": "DgrImB_DV01",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgrCvLxiKEI": {
+   "source": "the_hindu",
+   "createdUtc": 1796701633,
+   "code": "DgrCvLxiKEI",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -14547,5 +14687,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
