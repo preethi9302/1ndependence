@@ -14338,6 +14338,239 @@
    "rising": false,
    "status": "skipped",
    "reason": "National political alliance friction without direct Tamil Nadu local impact."
+  },
+  "DgrY11tkiQe": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796712260,
+   "code": "DgrY11tkiQe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgrYvS2kZGF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796712208,
+   "code": "DgrYvS2kZGF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrYTssufFS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796712019,
+   "code": "DgrYTssufFS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-anganwadi-ponniammanmedu",
+   "scene": "chennai",
+   "head": [
+    "New Anganwadi in Chennai"
+   ],
+   "sub": "Mayor Priya opens centers in Ponniammanmedu.",
+   "photo": "Chennai corporation school building",
+   "caption": "🏫 New Anganwadi centers opened in Chennai today!\n\n📍 Chennai Mayor Priya inaugurated the newly opened Anganwadi centers by cutting a ribbon in Ponniammanmedu.\n\nWhat do you think of this facility? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu news",
+    "Mayor Priya",
+    "Ponniammanmedu",
+    "Chennai Corporation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgrX20uF8ds": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796711715,
+   "code": "DgrX20uF8ds",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-dargah-petition",
+   "scene": "politics",
+   "head": [
+    "Dargah Moves SC"
+   ],
+   "sub": "Petition filed for Sandhanakoodu festival.",
+   "photo": "Supreme Court of India building",
+   "caption": "🏛️ Supreme Court approached over temple town festival dispute!\n\n⚖️ The Thiruparankundram Sikandar Dargah has filed a petition in the Supreme Court seeking permission to conduct the Sandhanakoodu festival in Thiruparankundram.\n\nWill permission be granted? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Thiruparankundram",
+    "Sikandar Dargah",
+    "Supreme Court"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgrXCx3FDkp": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796711354,
+   "code": "DgrXCx3FDkp",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Catch Man-Eater Alive"
+   ],
+   "sub": "TN Forest Minister orders officials for operation.",
+   "photo": "forest wildlife rescue",
+   "caption": "⚠️ Forest Minister orders officials to capture man-eater tiger alive!\n\n🐅 Tamil Nadu Forest Minister Ranjithkumar has issued strict directions to authorities to capture the man-eating tiger alive. The operation is currently underway with full effort to ensure safety.\n\n🌿 Officials have been instructed to execute the rescue safely without harming any animals during the search process.\n\nHave you been following this wildlife alert in your area? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tiger search",
+    "Wildlife alert"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgrWE26jQNH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796710812,
+   "code": "DgrWE26jQNH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgrVlwpEnAm": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796710543,
+   "code": "DgrVlwpEnAm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgrVSElGR6j": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796710388,
+   "code": "DgrVSElGR6j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgrYzdXFFTq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796712224,
+   "code": "DgrYzdXFFTq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "puducherry-jellyfish",
+   "scene": "general",
+   "head": [
+    "Jellyfish in Puducherry"
+   ],
+   "sub": "Locals spot jellyfish in Sankarabarani river.",
+   "photo": "jellyfish in river water",
+   "caption": "🪼 Are jellyfish found in Puducherry rivers now?\n\n🌊 Public gathered to watch jellyfish spotted in the Sankarabarani river near Idayarpalayam in Puducherry from the river bridge with great interest.\n\nHave you ever seen this before? 👇",
+   "tags": [
+    "Puducherry news",
+    "Tamil Nadu news",
+    "Puducherry jellyfish",
+    "Sankarabarani river",
+    "News18 TamilNadu"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgrXjCyDl25": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796711573,
+   "code": "DgrXjCyDl25",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgrWzwMGj5M": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796711158,
+   "code": "DgrWzwMGj5M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgrWQTyD7U_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796710868,
+   "code": "DgrWQTyD7U_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgrWDn8DcZc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796710799,
+   "code": "DgrWDn8DcZc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgrV-gGGai8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796710743,
+   "code": "DgrV-gGGai8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgrV7Mxknr_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796710717,
+   "code": "DgrV7Mxknr_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgrV7-1oBI4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796710701,
+   "code": "DgrV7-1oBI4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Involves elections, political actors, or restricted entities"
+  },
+  "DgrQzVoByQ0": {
+   "source": "thenewsminute",
+   "createdUtc": 1796708010,
+   "code": "DgrQzVoByQ0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Fear Grip Near Vandalur"
+   ],
+   "sub": "12-year-old tiger escapes from rescue centre.",
+   "photo": "dense forest village path",
+   "caption": "🚨 Fear grips villages near Vandalur as a tiger remains on the loose!\n\n🐾 A 12-year-old tiger escaped from its enclosure at the Wildlife Rescue and Rehabilitation Centre near Arignar Anna Zoological Park in Chennai's Vandalur, leaving residents terrified.\n\n🏡 Families in neighbouring villages, including Karanaipuducheri, are too scared to step out of their homes, send children to school, or go to work since the incident.\n\nHave you heard about this security concern in your neighbourhood? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu",
+    "Vandalur Zoo",
+    "Tiger escape",
+    "Chennai local news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
   }
  },
  "published": [
@@ -14890,5 +15123,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
