@@ -13245,7 +13245,7 @@
    "createdUtc": 1796696173,
    "code": "Dgq6OgkB6dV",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "manickam-tagore-congress-tvk",
    "scene": "politics",
@@ -13842,6 +13842,14 @@
    "source": "polimernews",
    "scene": "chennai",
    "at": 1796664175
+  },
+  {
+   "id": "Dgq6OgkB6dV",
+   "mediaId": "18121377071015815",
+   "story": "manickam-tagore-congress-tvk",
+   "source": "news7tamil",
+   "scene": "politics",
+   "at": 1796703366
   }
  ],
  "log": [
@@ -14240,6 +14248,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796664160/q5l0dafni0pysbeekkus.jpg",
    "permalink": "https://www.instagram.com/p/Dgp9LQID1rQ/",
    "synced": true
+  },
+  {
+   "number": 37,
+   "at": 1796703366,
+   "headline": "Manickam Tagore on DMK",
+   "caption": "What is happening in Tamil Nadu politics today? 🏛️\n\n💬 Congress leader Manickam Tagore stated that Congress members only want respect, mentioning MK Stalin, DMK, and TVK.\n\n📍 The remarks were made in Tamil Nadu regarding current political dynamics.\n\n🤔 How do you view these political statements? 👇\n\n[Tamil Nadu politics, Manickam Tagore, Congress DMK, Chennai political news, TVK news]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "News7 Tamil",
+   "sourceUrl": "https://www.instagram.com/p/Dgq6OgkB6dV/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796703352/ittmllj4sn0o5sdyo9zf.jpg",
+   "permalink": "https://www.instagram.com/p/DgrH7dMIZYq/",
+   "synced": false
   }
  ],
  "cursor": 14
