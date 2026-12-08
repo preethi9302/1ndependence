@@ -17022,6 +17022,160 @@
    "code": "DgsAjMXNMcN",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgsFIm0BnKe": {
+   "source": "newindianexpress",
+   "createdUtc": 1796735449,
+   "code": "DgsFIm0BnKe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr_SfVDM3y": {
+   "source": "newindianexpress",
+   "createdUtc": 1796732407,
+   "code": "Dgr_SfVDM3y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgr8RCIANMD": {
+   "source": "newindianexpress",
+   "createdUtc": 1796730835,
+   "code": "Dgr8RCIANMD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr4UfcCaQJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796728782,
+   "code": "Dgr4UfcCaQJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr35QXk-_M": {
+   "source": "newindianexpress",
+   "createdUtc": 1796728504,
+   "code": "Dgr35QXk-_M",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgryzMNhqVe": {
+   "source": "newindianexpress",
+   "createdUtc": 1796725835,
+   "code": "DgryzMNhqVe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsFfxiHAeM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796735644,
+   "code": "DgsFfxiHAeM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsFUfWHN3Y": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796735561,
+   "code": "DgsFUfWHN3Y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsElyDtK5F": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796735222,
+   "code": "DgsElyDtK5F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsDRFxHFZB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796734476,
+   "code": "DgsDRFxHFZB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsCaQFHJWI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796734026,
+   "code": "DgsCaQFHJWI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsBHXjhq8W": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796733473,
+   "code": "DgsBHXjhq8W",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsBGiOHF9g": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796733340,
+   "code": "DgsBGiOHF9g",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsAW3oDG0D": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796733001,
+   "code": "DgsAW3oDG0D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsDGhuCRoD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796734380,
+   "code": "DgsDGhuCRoD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsC6yaiSHj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796734284,
+   "code": "DgsC6yaiSHj",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgsBOZ-ifLX": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796733396,
+   "code": "DgsBOZ-ifLX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsAUpZgSZj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796732952,
+   "code": "DgsAUpZgSZj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsAP0XTtyb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796732886,
+   "code": "DgsAP0XTtyb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgsAIFiiUai": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796732820,
+   "code": "DgsAIFiiUai",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr_IRYjlXy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796732364,
+   "code": "Dgr_IRYjlXy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgr8JErCZvm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796730731,
+   "code": "Dgr8JErCZvm",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -17631,5 +17785,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
