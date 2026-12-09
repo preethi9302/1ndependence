@@ -1,154 +1,5 @@
 {
  "posts": {
-  "Dgm7ozAI-fR": {
-   "source": "timesnow",
-   "createdUtc": 1796562694,
-   "code": "Dgm7ozAI-fR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Chennai focus"
-  },
-  "Dgm5Bd0yExN": {
-   "source": "timesnow",
-   "createdUtc": 1796561379,
-   "code": "Dgm5Bd0yExN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm7s7ICHI4": {
-   "source": "cnnnews18",
-   "createdUtc": 1796562728,
-   "code": "Dgm7s7ICHI4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm7HswiFxp": {
-   "source": "cnnnews18",
-   "createdUtc": 1796562423,
-   "code": "Dgm7HswiFxp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "Dgm70yuCp2-": {
-   "source": "polimernews",
-   "createdUtc": 1796562833,
-   "code": "Dgm70yuCp2-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm7fG2EYcu": {
-   "source": "polimernews",
-   "createdUtc": 1796562641,
-   "code": "Dgm7fG2EYcu",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "BJP Welcomes PM Modi"
-   ],
-   "sub": "Mahila Morcha presents Meenakshi idol to PM.",
-   "photo": "Madurai Meenakshi Amman temple",
-   "caption": "🎁 How was Prime Minister Narendra Modi welcomed in Madurai?\n\n📍 BJP women wing members welcomed Prime Minister Narendra Modi in Madurai, Tamil Nadu, by presenting him with a Meenakshi Amman idol.\n\n🤝 The event was part of his visit to the district for a public meeting.\n\nWhat do you think of this traditional welcome? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "BJP women wing",
-    "Madurai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgm7IBAEcK-": {
-   "source": "polimernews",
-   "createdUtc": 1796562485,
-   "code": "Dgm7IBAEcK-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Nainar Nagendran Warns TVK"
-   ],
-   "sub": "Nainar Nagendran speaks at Madurai BJP meet.",
-   "photo": "political rally stage crowd",
-   "caption": "⚠️ What warning did Nainar Nagendran issue in Madurai?\n\n📍 Speaking at a political event in Madurai, Tamil Nadu, BJP leader Nainar Nagendran stated that Modi built the Ram Mandir in Ayodhya and resolved the dispute.\n\n🔥 He issued a warning to the TVK government, stating that people can play with anyone but should not play with Lord Murugan.\n\nHave you been following these political developments? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Nainar Nagendran",
-    "Madurai BJP",
-    "TVK news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgm7A7LoBp0": {
-   "source": "polimernews",
-   "createdUtc": 1796562368,
-   "code": "Dgm7A7LoBp0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm7AiqCZJL": {
-   "source": "polimernews",
-   "createdUtc": 1796562365,
-   "code": "Dgm7AiqCZJL",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Greets Women on Bill"
-   ],
-   "sub": "PM highlights women's reservation bill in Madurai.",
-   "photo": "women empowerment gathering India",
-   "caption": "👩‍⚖️ What did PM Modi say about women's reservation in Madurai?\n\n📍 During his public meeting in Madurai, Tamil Nadu, Prime Minister Narendra Modi extended his wishes to women following the passage of the Women's Reservation Bill.\n\n🎉 The announcement was part of his address highlighting key legislative milestones.\n\nWhat are your thoughts on this milestone? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Women Reservation Bill",
-    "BJP meeting"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking"
-   ]
-  },
-  "Dgm6tOtCeGr": {
-   "source": "polimernews",
-   "createdUtc": 1796562207,
-   "code": "Dgm6tOtCeGr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate of Dgm70yuCp2-"
-  },
-  "Dgm6WzvFT2s": {
-   "source": "polimernews",
-   "createdUtc": 1796562053,
-   "code": "Dgm6WzvFT2s",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm5_h4DuZ3": {
-   "source": "polimernews",
-   "createdUtc": 1796561861,
-   "code": "Dgm5_h4DuZ3",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgm_MqVE8Vu": {
    "source": "sunnews",
    "createdUtc": 1796564561,
@@ -177,38 +28,6 @@
    "source": "sunnews",
    "createdUtc": 1796562992,
    "code": "Dgm8HM-IOxI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm7lAfoJ-O": {
-   "source": "sunnews",
-   "createdUtc": 1796562735,
-   "code": "Dgm7lAfoJ-O",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm6ug6Ew2p": {
-   "source": "sunnews",
-   "createdUtc": 1796562217,
-   "code": "Dgm6ug6Ew2p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm6Hn4IJ-h": {
-   "source": "sunnews",
-   "createdUtc": 1796562029,
-   "code": "Dgm6Hn4IJ-h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm6Ad8o16U": {
-   "source": "sunnews",
-   "createdUtc": 1796561916,
-   "code": "Dgm6Ad8o16U",
    "rising": false,
    "status": "skipped",
    "reason": "Duplicate of pm-modi-madurai-visit"
@@ -581,34 +400,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
   },
-  "Dgm73l0Jxgm": {
-   "source": "thenewsminute",
-   "createdUtc": 1796562817,
-   "code": "Dgm73l0Jxgm",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Visits Madurai"
-   ],
-   "sub": "Prime Minister visits Thiruparankundram temple",
-   "photo": "temple tower architecture Tamil Nadu",
-   "caption": "🏛️ Prime Minister Narendra Modi visited the Arulmigu Subrahmanya Swamy temple in Madurai on Sunday, December 6.\n\n📍 The visit took place at the Thiruparankundram hill temple in Tamil Nadu, following a week after Karthigai Deepam was lit at the contested stone pillar.\n\n🚁 Before arriving at the temple, Modi's helicopter flew over the hill and showered 20 kilograms of flowers on it. He also offered prayers, attended devotional performances, and addressed a public gathering.\n\nWhat do you think about this visit? 👇",
-   "tags": [
-    "PM Modi",
-    "Madurai news",
-    "Tamil Nadu politics",
-    "Thiruparankundram",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "DgnEKHMB2AX": {
    "source": "news7tamil",
    "createdUtc": 1796567163,
@@ -737,41 +528,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796571979/cggisuoeeubatlrdhkmd.jpg",
    "publishingAt": 1796571903
   },
-  "Dgm7PRWhnJq": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796562570,
-   "code": "Dgm7PRWhnJq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "prakash-raj-car-attack-bjp",
-   "scene": "cinema",
-   "head": [
-    "Prakash Raj Car Attacked"
-   ],
-   "sub": "Eggs thrown at actor Prakash Raj's car in Telangana",
-   "photo": "damaged car windshield",
-   "caption": "🚗 Actor Prakash Raj's car was targeted in an unexpected attack!\n\n🥚 Unidentified individuals threw eggs at the car of well-known actor Prakash Raj.\n\n📍 The incident occurred in Telangana.\n\n💬 Have you heard about this incident? 👇",
-   "tags": [
-    "Tamil Nadu cinema",
-    "Chennai news",
-    "Prakash Raj",
-    "car attack",
-    "Telangana news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dgm5vxDB1j5": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796561959,
-   "code": "Dgm5vxDB1j5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgnIEccBdAP": {
    "source": "indiatoday",
    "createdUtc": 1796569205,
@@ -848,42 +604,6 @@
    "urgent": false,
    "flags": [
     "politics"
-   ]
-  },
-  "Dgm7nO7BAAf": {
-   "source": "indiatoday",
-   "createdUtc": 1796562681,
-   "code": "Dgm7nO7BAAf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgm4uVCR1gq": {
-   "source": "indiatoday",
-   "createdUtc": 1796561203,
-   "code": "Dgm4uVCR1gq",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "PM Modi visited Thiruparankundram Hill.",
-   "photo": "ancient stone pillar hill temple",
-   "caption": "Did you know PM Modi visited this sacred site in Tamil Nadu? 🏛️\n\n🙏 Prime Minister Narendra Modi paid reverence to the sacred Deepathoon stone pillar located atop Thiruparankundram Hill in Tamil Nadu.\n\n📍 The visit took place at the famous Arulmigu Subramaniya Swamy Temple area, honoring the historical and spiritual landmark.\n\nHave you ever visited this ancient temple? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Narendra Modi",
-    "Thiruparankundram",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
    ]
   },
   "DgnJgtkDuwk": {
@@ -1144,50 +864,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dgm7dkSklze": {
-   "source": "timesofindia",
-   "createdUtc": 1796562602,
-   "code": "Dgm7dkSklze",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Visits Madurai"
-   ],
-   "sub": "Offered prayers at Thirupparankundram Temple",
-   "photo": "ancient stone temple hill Madurai",
-   "caption": "🏛️ Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple atop Thirupparankundram Hill in Madurai, Tamil Nadu, on Sunday.\n\n🚁 During his visit, he also showered flower petals from a helicopter over the sacred Deepathoon pillar, where the traditional lamp was recently lit following a Supreme Court order.\n\nHave you visited this historic temple in Madurai? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Thirupparankundram temple",
-    "Tamil Nadu news",
-    "Chennai news today",
-    "Lord Murugan temple"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm6X3ZkgVn": {
-   "source": "timesofindia",
-   "createdUtc": 1796562001,
-   "code": "Dgm6X3ZkgVn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai news and does not affect daily life in Tamil Nadu"
-  },
-  "Dgm5kNcghqC": {
-   "source": "timesofindia",
-   "createdUtc": 1796561648,
-   "code": "Dgm5kNcghqC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai news and does not affect daily life in Tamil Nadu"
-  },
   "DgnLtbXhAGI": {
    "source": "ndtv",
    "createdUtc": 1796571190,
@@ -1261,14 +937,6 @@
    "code": "Dgm9MImvQym",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgm7NsMTdbx": {
-   "source": "ndtv",
-   "createdUtc": 1796562520,
-   "code": "Dgm7NsMTdbx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgnEuNFH2tr": {
    "source": "hindustantimes",
@@ -20132,6 +19800,190 @@
     "chennai",
     "dailyLife"
    ]
+  },
+  "DguWkaZB8KB": {
+   "source": "thenewsminute",
+   "createdUtc": 1796811821,
+   "code": "DguWkaZB8KB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bidar-rti-activist-murder"
+  },
+  "DgupnmzBglF": {
+   "source": "news7tamil",
+   "createdUtc": 1796821684,
+   "code": "DgupnmzBglF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguo1c5hn1t": {
+   "source": "news7tamil",
+   "createdUtc": 1796821273,
+   "code": "Dguo1c5hn1t",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguoR4jhucY": {
+   "source": "news7tamil",
+   "createdUtc": 1796820982,
+   "code": "DguoR4jhucY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgunNVBhZxA": {
+   "source": "news7tamil",
+   "createdUtc": 1796820420,
+   "code": "DgunNVBhZxA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgum9F0h94r": {
+   "source": "news7tamil",
+   "createdUtc": 1796820287,
+   "code": "Dgum9F0h94r",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgumdSlh4CS": {
+   "source": "news7tamil",
+   "createdUtc": 1796820026,
+   "code": "DgumdSlh4CS",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgumP5IhVLX": {
+   "source": "news7tamil",
+   "createdUtc": 1796819916,
+   "code": "DgumP5IhVLX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Traced"
+   ],
+   "sub": "Officials say the tiger has not left the forest.",
+   "photo": "dense forest wildlife trees",
+   "caption": "🐅 Has the tiger finally been found?\n\n🌲 Forest officials report that the tiger has not stepped out of the forest area in Vandalur.\n\n🔍 Monitoring operations are currently underway with teams keeping a close watch on its movements.\n\nHave you been following this wildlife search? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo",
+    "Tiger monitoring"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgulkBzhuIS": {
+   "source": "news7tamil",
+   "createdUtc": 1796819557,
+   "code": "DgulkBzhuIS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguoqrFBGwz": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796821359,
+   "code": "DguoqrFBGwz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgunOy1h1Y-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796820556,
+   "code": "DgunOy1h1Y-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgumyzhB_6x": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796820258,
+   "code": "DgumyzhB_6x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgumZUvhU4I": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796820028,
+   "code": "DgumZUvhU4I",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgul0EdB2qd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796819788,
+   "code": "Dgul0EdB2qd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgukpwqBejd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796819255,
+   "code": "DgukpwqBejd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "The tiger continues to evade forest teams in Vandalur.",
+   "photo": "forest search operation trees",
+   "caption": "🐅 Is the Vandalur tiger playing hide and seek?\n\n🌲 Search teams face fresh challenges as the tiger keeps changing its location in the Vandalur region, according to exclusive reports.\n\n🔍 Forest department personnel are continuously tracking the animal to ensure safety and secure a rescue.\n\nHave you heard any updates on this search in your area? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Tiger rescue",
+    "Vandalur Zoo"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgukD-xh7zC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796818772,
+   "code": "DgukD-xh7zC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "new-secretariat-building",
+   "scene": "politics",
+   "head": [
+    "New Secretariat Decision"
+   ],
+   "sub": "Ministers announce a good decision is coming soon.",
+   "photo": "government building architecture Chennai",
+   "caption": "🏛️ What is next for the New Secretariat building?\n\n📍 Ministers in Pattinapakkam announced following a meeting that a favourable and proper decision regarding the new secretariat issue will be finalized soon.\n\n💬 Discussions concluded with officials assuring a clear way forward.\n\nWhat do you think should be done with the building? 👇",
+   "tags": [
+    "New Secretariat Chennai",
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Pattinapakkam news",
+    "TN ministers"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dguj2oIBZA_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796818763,
+   "code": "Dguj2oIBZA_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "dindigul-weed-killer-tragedy"
   }
  },
  "published": [
@@ -20842,5 +20694,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
