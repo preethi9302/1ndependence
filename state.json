@@ -19467,7 +19467,7 @@
    "createdUtc": 1796816260,
    "code": "DgufOSJjuBo",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chathiram-bsf-fisherwoman-welcome",
    "scene": "general",
@@ -19958,22 +19958,6 @@
  },
  "published": [
   {
-   "id": "DgmXRsOG_oz",
-   "mediaId": "18084698096399552",
-   "story": "legend-saravanan-chennai",
-   "source": "newstamil24x7digital",
-   "scene": "chennai",
-   "at": 1796550307
-  },
-  {
-   "id": "DgmnbWykk8J",
-   "mediaId": "18076835087490400",
-   "story": "google-search-cm-vijay",
-   "source": "puthiyathalaimurai",
-   "scene": "general",
-   "at": 1796557592
-  },
-  {
    "id": "Dgm0rDTJldZ",
    "mediaId": "18203352508388772",
    "story": "pm-modi-spotify-wrapped",
@@ -20140,6 +20124,14 @@
    "source": "jayaplusnews",
    "scene": "general",
    "at": 1796807784
+  },
+  {
+   "id": "DgufOSJjuBo",
+   "mediaId": "18102765926409216",
+   "story": "chathiram-bsf-fisherwoman-welcome",
+   "source": "polimernews",
+   "scene": "general",
+   "at": 1796818560
   }
  ],
  "log": [
@@ -20659,6 +20651,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796807768/om7mdyy7lxfdrtufdbu1.jpg",
    "permalink": "https://www.instagram.com/p/DguPFgPD8XU/",
    "synced": true
+  },
+  {
+   "number": 48,
+   "at": 1796818560,
+   "headline": "Fisherwoman Joins BSF",
+   "caption": "🎉 Fisherwoman gets grand military welcome in Tamil Nadu!\n\n📍 Residents of Sathurangapattinam in Chengalpattu district gave an enthusiastic welcome to a local fisherwoman selected as a soldier in the Border Security Force.\n\n🎆 The celebration featured band music, firecrackers, and flower garlands to honor her achievement.\n\n🇮🇳 Family and locals gathered in large numbers to celebrate her selection into the armed forces.\n\nHave you witnessed such a proud local celebration? 👇\n\n[Chennai news today, Tamil Nadu updates, Chengalpattu news, BSF fisherwoman, Army women India]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/DgufOSJjuBo/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796818546/m90wwyghvksfudbth1eb.jpg",
+   "permalink": "https://www.instagram.com/p/DgujpPTj5oh/",
+   "synced": false
   }
  ],
  "cursor": 5
