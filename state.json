@@ -18875,7 +18875,7 @@
    "createdUtc": 1796823027,
    "code": "DgusLZ0ular",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "love-and-war-trailer",
    "scene": "cinema",
@@ -19686,14 +19686,6 @@
  },
  "published": [
   {
-   "id": "Dgm8SW3hLqA",
-   "mediaId": "17927451837445974",
-   "story": "karaikudi-tractor-subsidy",
-   "source": "sathiyamnews",
-   "scene": "general",
-   "at": 1796571994
-  },
-  {
    "id": "Dgoal4fErFo",
    "mediaId": "18087182069339458",
    "story": "vande-bharat-food-rule",
@@ -19860,6 +19852,14 @@
    "source": "news18tamilnadu",
    "scene": "general",
    "at": 1796825805
+  },
+  {
+   "id": "DgusLZ0ular",
+   "mediaId": "18102984125234966",
+   "story": "love-and-war-trailer",
+   "source": "abpnadu",
+   "scene": "cinema",
+   "at": 1796831359
   }
  ],
  "log": [
@@ -20401,6 +20401,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796825790/yaefczbq8ir1zdyyitda.jpg",
    "permalink": "https://www.instagram.com/p/Dguxdeoj48Y/",
    "synced": true
+  },
+  {
+   "number": 50,
+   "at": 1796831359,
+   "headline": "Love and War Trailer Out",
+   "caption": "🎬 Sanjay Leela Bhansali's highly anticipated film 'Love and War' is gearing up for a major update!\n\n⏰ The official trailer for the movie is scheduled to release tomorrow afternoon at 1 PM.\n\nAre you excited to watch this upcoming Bollywood movie? 👇\n\n[Love and War trailer, Sanjay Leela Bhansali, Bollywood news, Tamil Nadu cinema, Chennai entertainment]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgusLZ0ular/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796831343/jbrfkhbwxtclj6yyltmp.jpg",
+   "permalink": "https://www.instagram.com/p/Dgu8DafjtsO/",
+   "synced": false
   }
  ],
  "cursor": 6
