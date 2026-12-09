@@ -1,275 +1,5 @@
 {
  "posts": {
-  "DgmcNfHh6Y6": {
-   "source": "news7tamil",
-   "createdUtc": 1796546219,
-   "code": "DgmcNfHh6Y6",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tn-private-bus-speed-governor",
-   "scene": "traffic",
-   "head": [
-    "Speed Governors",
-    "Made Mandatory"
-   ],
-   "sub": "New transport safety rules implemented in Tamil Nadu.",
-   "caption": "Speed control devices have been made mandatory for private buses in Tamil Nadu. 🚌🔒",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai transport",
-    "TN Transport",
-    "Private Bus",
-    "Tamilnadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ]
-  },
-  "DgmcHp6IVUk": {
-   "source": "news7tamil",
-   "createdUtc": 1796546191,
-   "code": "DgmcHp6IVUk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Religious or caste conflict / Sensitive topic"
-  },
-  "Dgmb607B2dk": {
-   "source": "news7tamil",
-   "createdUtc": 1796546092,
-   "code": "Dgmb607B2dk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Low local appeal"
-  },
-  "DgmbvDWBwjF": {
-   "source": "news7tamil",
-   "createdUtc": 1796545990,
-   "code": "DgmbvDWBwjF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Low local appeal"
-  },
-  "DgmbW6ztU8g": {
-   "source": "news7tamil",
-   "createdUtc": 1796545808,
-   "code": "DgmbW6ztU8g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Low local appeal"
-  },
-  "Dgma-7_hupI": {
-   "source": "news7tamil",
-   "createdUtc": 1796545624,
-   "code": "Dgma-7_hupI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine event / Low appeal"
-  },
-  "Dgma_jmBUVJ": {
-   "source": "news7tamil",
-   "createdUtc": 1796545581,
-   "code": "Dgma_jmBUVJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
-  },
-  "DgmZ3vNhhGP": {
-   "source": "news7tamil",
-   "createdUtc": 1796544992,
-   "code": "DgmZ3vNhhGP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine event / Low appeal"
-  },
-  "DgmaeBCEdJf": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796545304,
-   "code": "DgmaeBCEdJf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgmd-h8yrY7": {
-   "source": "indiatoday",
-   "createdUtc": 1796547177,
-   "code": "Dgmd-h8yrY7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmcyWlDVfb": {
-   "source": "indiatoday",
-   "createdUtc": 1796546519,
-   "code": "DgmcyWlDVfb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udhayanidhi-stalin-bjp-congress-alliance"
-  },
-  "Dgmbk1kys9x": {
-   "source": "indiatoday",
-   "createdUtc": 1796545909,
-   "code": "Dgmbk1kys9x",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmbSIeGMTU": {
-   "source": "indiatoday",
-   "createdUtc": 1796545731,
-   "code": "DgmbSIeGMTU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmZ9WmjRzp": {
-   "source": "indiatoday",
-   "createdUtc": 1796545037,
-   "code": "DgmZ9WmjRzp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmdJ3uJnog": {
-   "source": "abpnadu",
-   "createdUtc": 1796546713,
-   "code": "DgmdJ3uJnog",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmcAcSEvzk": {
-   "source": "abpnadu",
-   "createdUtc": 1796546129,
-   "code": "DgmcAcSEvzk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmbWxoDDrz": {
-   "source": "abpnadu",
-   "createdUtc": 1796545796,
-   "code": "DgmbWxoDDrz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-car-attack-bjp"
-  },
-  "Dgma-XrpN6P": {
-   "source": "abpnadu",
-   "createdUtc": 1796545570,
-   "code": "Dgma-XrpN6P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgmct-Tk4g2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796546484,
-   "code": "Dgmct-Tk4g2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmcdVFE2Hb": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796546347,
-   "code": "DgmcdVFE2Hb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "dindigul-bus-accident"
-  },
-  "Dgmb1wSE4bO": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796546023,
-   "code": "Dgmb1wSE4bO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "DgmexEjgpw_": {
-   "source": "timesofindia",
-   "createdUtc": 1796547606,
-   "code": "DgmexEjgpw_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Does not affect Tamil Nadu and lacks local relevance to Chennai"
-  },
-  "DgmbBS-AbTL": {
-   "source": "timesofindia",
-   "createdUtc": 1796545632,
-   "code": "DgmbBS-AbTL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National political figures meeting at a national event"
-  },
-  "DgmgBBGk2Xt": {
-   "source": "ndtv",
-   "createdUtc": 1796548212,
-   "code": "DgmgBBGk2Xt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmd0fuMMY_": {
-   "source": "ndtv",
-   "createdUtc": 1796547117,
-   "code": "Dgmd0fuMMY_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Viral video from Kenya with no direct local impact on Chennai or Tamil Nadu"
-  },
-  "Dgmdzu-Bn-Z": {
-   "source": "ndtv",
-   "createdUtc": 1796547004,
-   "code": "Dgmdzu-Bn-Z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National political allegation without direct connection to Chennai"
-  },
-  "DgmcMa_E7CE": {
-   "source": "ndtv",
-   "createdUtc": 1796546209,
-   "code": "DgmcMa_E7CE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Procedural felicitation event with low general appeal"
-  },
-  "DgmbbZGBXh4": {
-   "source": "ndtv",
-   "createdUtc": 1796545805,
-   "code": "DgmbbZGBXh4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interview snippet with a singer, routine content"
-  },
-  "DgmZwtMB4Wy": {
-   "source": "ndtv",
-   "createdUtc": 1796544904,
-   "code": "DgmZwtMB4Wy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic involving crime and assault",
-   "story": "uttar-pradesh-bhadohi-incident"
-  },
-  "DgmgkZqnw2K": {
-   "source": "hindustantimes",
-   "createdUtc": 1796547601,
-   "code": "DgmgkZqnw2K",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Cricket opinion and controversy not relevant to Chennai daily life"
-  },
-  "DgmBv2CEqGa": {
-   "source": "hindustantimes",
-   "createdUtc": 1796545801,
-   "code": "DgmBv2CEqGa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Global tech industry opinion piece not relevant to local daily life"
-  },
   "DgmiSSoEUi7": {
    "source": "indianexpress",
    "createdUtc": 1796549401,
@@ -277,14 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu and lacks sufficient daily life impact."
-  },
-  "DgmbbT-JlAm": {
-   "source": "indianexpress",
-   "createdUtc": 1796545805,
-   "code": "DgmbbT-JlAm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened outside Tamil Nadu"
   },
   "DgmjDoTOuQW": {
    "source": "timesnow",
@@ -302,55 +24,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
   },
-  "Dgmgfych4fW": {
-   "source": "timesnow",
-   "createdUtc": 1796548489,
-   "code": "Dgmgfych4fW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "Dgmf3tAB_6x": {
-   "source": "timesnow",
-   "createdUtc": 1796548136,
-   "code": "Dgmf3tAB_6x",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmfsJbBgNk": {
-   "source": "timesnow",
-   "createdUtc": 1796548043,
-   "code": "DgmfsJbBgNk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmfTB7BeFx": {
-   "source": "timesnow",
-   "createdUtc": 1796547881,
-   "code": "DgmfTB7BeFx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-car-attack-bjp"
-  },
-  "Dgme1UOB8sN": {
-   "source": "timesnow",
-   "createdUtc": 1796547593,
-   "code": "Dgme1UOB8sN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened outside Tamil Nadu"
-  },
-  "DgmddqZRizV": {
-   "source": "timesnow",
-   "createdUtc": 1796546874,
-   "code": "DgmddqZRizV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Happened outside Tamil Nadu"
-  },
   "DgmiM-YiLma": {
    "source": "cnnnews18",
    "createdUtc": 1796549359,
@@ -366,39 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmgYM2iDfo": {
-   "source": "cnnnews18",
-   "createdUtc": 1796548402,
-   "code": "DgmgYM2iDfo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmfTKUiEFa": {
-   "source": "cnnnews18",
-   "createdUtc": 1796547837,
-   "code": "DgmfTKUiEFa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International event outside Tamil Nadu and India"
-  },
-  "DgmctR6CFJ7": {
-   "source": "cnnnews18",
-   "createdUtc": 1796546478,
-   "code": "DgmctR6CFJ7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "Dgma_HOiEFu": {
-   "source": "cnnnews18",
-   "createdUtc": 1796545575,
-   "code": "Dgma_HOiEFu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu"
   },
   "DgmmBL4D3pK": {
    "source": "polimernews",
@@ -500,53 +140,10 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgmgCcGkxqi": {
-   "source": "sunnews",
-   "createdUtc": 1796548224,
-   "code": "DgmgCcGkxqi",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgmdxrMAIAH": {
-   "source": "sunnews",
-   "createdUtc": 1796547038,
-   "code": "DgmdxrMAIAH",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgmmeNOivCS": {
    "source": "the_hindu",
    "createdUtc": 1796551769,
    "code": "DgmmeNOivCS",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgme8dyjgHk": {
-   "source": "the_hindu",
-   "createdUtc": 1796547686,
-   "code": "Dgme8dyjgHk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmd7nICb2F": {
-   "source": "the_hindu",
-   "createdUtc": 1796547215,
-   "code": "Dgmd7nICb2F",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgmcP3uj_vO": {
-   "source": "the_hindu",
-   "createdUtc": 1796546276,
-   "code": "DgmcP3uj_vO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, children, crime accusations"
-  },
-  "Dgmaaisgt7K": {
-   "source": "the_hindu",
-   "createdUtc": 1796545306,
-   "code": "Dgmaaisgt7K",
    "rising": false,
    "status": "unjudged"
   },
@@ -780,44 +377,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgmeLohzQyl": {
-   "source": "newindianexpress",
-   "createdUtc": 1796547281,
-   "code": "DgmeLohzQyl",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Modi's Madurai tour"
-   ],
-   "sub": "Helicopter tour over Thiruparankundram",
-   "photo": "helicopter in sky",
-   "caption": "🚁 Prime Minister Narendra Modi will take a helicopter tour of the Thiruparankundram Hill.\n\n📍 BJP State President Nainar Nagenthran announced the aerial tour schedule in Tamil Nadu.\n\n🏛️ Local authorities have made extensive arrangements for the high-profile visit.\n\nWill you be visiting Madurai this week? 👇",
-   "tags": [
-    "Thiruparankundram",
-    "Narendra Modi",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "Madurai visit"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "DgmbaKSSwH9": {
-   "source": "newindianexpress",
-   "createdUtc": 1796545800,
-   "code": "DgmbaKSSwH9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rajasthan-sarpanch-literacy"
   },
   "DgmuDN5vAB7": {
    "source": "newstamil24x7digital",
@@ -20798,6 +20357,226 @@
    ],
    "urgent": false,
    "flags": []
+  },
+  "DguLpqIz3aU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796806017,
+   "code": "DguLpqIz3aU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salem-school-student-attack"
+  },
+  "DguKnHKTfJo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796805429,
+   "code": "DguKnHKTfJo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguKSKmz72U": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796805257,
+   "code": "DguKSKmz72U",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sikandardharghah-sandanakoodu",
+   "scene": "politics",
+   "head": [
+    "Stalin Slams TVK Govt"
+   ],
+   "sub": "MK Stalin criticises over the Sikandar Dargah issue.",
+   "photo": "historic Dargah gateway dome",
+   "caption": "🏛️ DMK President MK Stalin has hit out at the TVK government over the Sikandar Dargah Chandanakoodu festival case!\n\n📜 The criticism comes amid an ongoing legal dispute and public debate surrounding the festival arrangements and permissions.\n\n⚖️ The remarks have sparked fresh political discussions across the state regarding the handling of religious events by the administration.\n\nWhat are your thoughts on this political row? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "MK Stalin",
+    "TVK government",
+    "Sikandar Dargah",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DguI0TczLjv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796804703,
+   "code": "DguI0TczLjv",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tamil Nadu Tiger Hunt"
+   ],
+   "sub": "Forest department searches for a tiger in the state.",
+   "photo": "dense forest green trees",
+   "caption": "🐅 A massive search for a tiger has become the most trending topic across Tamil Nadu!\n\n🌳 Forest department officials are actively tracking the animal following alerts and sightings linked to the Vandalur area.\n\n🔍 Authorities have urged residents to stay alert while teams work to locate and secure the animal safely.\n\nHave you heard any updates in your neighborhood? 👇\n\n[Tamil Nadu news, Vandalur tiger, Tamil Nadu forest department, Chennai animal rescue, Tiger alert Tamil Nadu]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Tamil Nadu news",
+    "Vandalur tiger",
+    "Tamil Nadu forest department",
+    "Chennai animal rescue",
+    "Tiger alert Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DguI0TczLjv.jpg",
+   "photoPage": "https://stocksnap.io/photo/winding-road-CKBWHDZT4F",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796807768/om7mdyy7lxfdrtufdbu1.jpg",
+   "publishingAt": 1796807717
+  },
+  "DguJHIBzyrA": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796804642,
+   "code": "DguJHIBzyrA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-police-case-tragedy"
+  },
+  "DguICWRT9qY": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796804102,
+   "code": "DguICWRT9qY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: children"
+  },
+  "DguGPZoT9VU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796803185,
+   "code": "DguGPZoT9VU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensory-heavy regional incident without major statewide impact or high appeal rating."
+  },
+  "DguF70_zgb2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796803064,
+   "code": "DguF70_zgb2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption is too vague and lacks details about what happened."
+  },
+  "DguJq5kg01e": {
+   "source": "timesofindia",
+   "createdUtc": 1796805534,
+   "code": "DguJq5kg01e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgtzKyIgeYW": {
+   "source": "timesofindia",
+   "createdUtc": 1796804401,
+   "code": "DgtzKyIgeYW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguAJueklOU": {
+   "source": "timesofindia",
+   "createdUtc": 1796799901,
+   "code": "DguAJueklOU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgt_B7eETjg": {
+   "source": "timesofindia",
+   "createdUtc": 1796799383,
+   "code": "Dgt_B7eETjg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgt-4cUkZQG": {
+   "source": "timesofindia",
+   "createdUtc": 1796799300,
+   "code": "Dgt-4cUkZQG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgt4sOwEvfw": {
+   "source": "timesofindia",
+   "createdUtc": 1796797801,
+   "code": "Dgt4sOwEvfw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, outside target region."
+  },
+  "DguLAfLh-vS": {
+   "source": "ndtv",
+   "createdUtc": 1796806801,
+   "code": "DguLAfLh-vS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguKaBxhj4a": {
+   "source": "ndtv",
+   "createdUtc": 1796805411,
+   "code": "DguKaBxhj4a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguKDXdh8ac": {
+   "source": "ndtv",
+   "createdUtc": 1796805176,
+   "code": "DguKDXdh8ac",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguGaYhh-cU": {
+   "source": "ndtv",
+   "createdUtc": 1796803205,
+   "code": "DguGaYhh-cU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Kerala temple news, not directly affecting daily life in Chennai or Tamil Nadu."
+  },
+  "DguF0L2Pd6T": {
+   "source": "ndtv",
+   "createdUtc": 1796803169,
+   "code": "DguF0L2Pd6T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgt-8xODrQB": {
+   "source": "ndtv",
+   "createdUtc": 1796800801,
+   "code": "Dgt-8xODrQB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International entertainment news, not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgt_jKBBnBK": {
+   "source": "ndtv",
+   "createdUtc": 1796799603,
+   "code": "Dgt_jKBBnBK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgt9haNBpKz": {
+   "source": "ndtv",
+   "createdUtc": 1796798649,
+   "code": "Dgt9haNBpKz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, outside target region."
   }
  },
  "published": [
@@ -21494,5 +21273,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
