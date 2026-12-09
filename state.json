@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dgn0sRCkU7F": {
-   "source": "indianexpress",
-   "createdUtc": 1796585401,
-   "code": "Dgn0sRCkU7F",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
-  },
   "Dgn0sD3woTb": {
    "source": "indiatoday",
    "createdUtc": 1796592605,
@@ -42,14 +34,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu / India general news not affecting Chennai"
-  },
-  "Dgnm8l0jRLY": {
-   "source": "indiatoday",
-   "createdUtc": 1796585401,
-   "code": "Dgnm8l0jRLY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International news not related to Chennai or Tamil Nadu"
   },
   "Dgnq71vDI2n": {
    "source": "timesofindia",
@@ -19705,6 +19689,75 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgvKSBjtB7_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796838871,
+   "code": "DgvKSBjtB7_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvJrXSmU0v": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796838529,
+   "code": "DgvJrXSmU0v",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvIz9At3-E": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796838093,
+   "code": "DgvIz9At3-E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvICXVKEUY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796837700,
+   "code": "DgvICXVKEUY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvHLuaBSGD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796837247,
+   "code": "DgvHLuaBSGD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvF7CFOzw3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796836590,
+   "code": "DgvF7CFOzw3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvEQc3CRom": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796835649,
+   "code": "DgvEQc3CRom",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvEygzhyfn": {
+   "source": "news7tamil",
+   "createdUtc": 1796835969,
+   "code": "DgvEygzhyfn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvEvh6wI6P": {
+   "source": "news7tamil",
+   "createdUtc": 1796835939,
+   "code": "DgvEvh6wI6P",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20437,5 +20490,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
