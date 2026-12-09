@@ -115,13 +115,6 @@
    "status": "skipped",
    "reason": "Crime accusations are skipped per safety rules"
   },
-  "DgoCbCoJUTz": {
-   "source": "indiatoday",
-   "createdUtc": 1796599806,
-   "code": "DgoCbCoJUTz",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgoRYLMk3AS": {
    "source": "jayaplusnews",
    "createdUtc": 1796607647,
@@ -224,14 +217,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Parliamentary statistics on women MPs without local Chennai or Tamil Nadu context."
-  },
-  "DgoCektESdR": {
-   "source": "indianexpress",
-   "createdUtc": 1796599801,
-   "code": "DgoCektESdR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Multi-state medical fraud case without specific details regarding Chennai or Tamil Nadu."
   },
   "DgoUu8aq1ic": {
    "source": "timesnow",
@@ -19809,6 +19794,58 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgvwzmuHYui": {
+   "source": "indiatoday",
+   "createdUtc": 1796859005,
+   "code": "DgvwzmuHYui",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine official meeting without direct local impact or urgency"
+  },
+  "DgvqBvRD_T6": {
+   "source": "indiatoday",
+   "createdUtc": 1796855479,
+   "code": "DgvqBvRD_T6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine national railway incident outside Tamil Nadu"
+  },
+  "DgvjE2Bx88q": {
+   "source": "indiatoday",
+   "createdUtc": 1796851806,
+   "code": "DgvjE2Bx88q",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Visits Norway"
+   ],
+   "sub": "Tamil Nadu CM visits the Norwegian Parliament in Oslo.",
+   "photo": "Norwegian Parliament building Oslo",
+   "caption": "🏛️ Tamil Nadu Chief Minister C. Joseph Vijay visited the Norwegian Parliament (Storting) in Oslo on Wednesday.\n\n🤝 During his visit, he met Storting President Masud Gharahkhani at the parliament.\n\n📱 Crowds of people also gathered around to catch a glimpse of the Chief Minister and take selfies with him during the official visit.\n\nHave you been following this visit? 👇",
+   "tags": [
+    "CM Vijay Norway visit",
+    "Tamil Nadu politics",
+    "Joseph Vijay Oslo",
+    "Norwegian Parliament",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgvjJZ4hzxF": {
+   "source": "indiatoday",
+   "createdUtc": 1796851805,
+   "code": "DgvjJZ4hzxF",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20541,5 +20578,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
