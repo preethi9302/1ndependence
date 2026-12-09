@@ -20548,6 +20548,253 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu and lacks local daily impact"
+  },
+  "DgtogfaBoNs": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796787620,
+   "code": "DgtogfaBoNs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "Dgtn1gLBXnX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796787258,
+   "code": "Dgtn1gLBXnX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news"
+  },
+  "DgtnjDVF8ID": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796787051,
+   "code": "DgtnjDVF8ID",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political wishes"
+  },
+  "Dgtm-FrgRCx": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796786909,
+   "code": "Dgtm-FrgRCx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtnG_vF77e": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796786821,
+   "code": "DgtnG_vF77e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "DgtmghtpXXq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796786519,
+   "code": "DgtmghtpXXq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagapattinam-kidnap-investigation"
+  },
+  "DgtmKoeiLmT": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796786456,
+   "code": "DgtmKoeiLmT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political debate"
+  },
+  "DgtmU3ZjpD5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796786439,
+   "code": "DgtmU3ZjpD5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "dindigul-anti-drugs-cycle-rally",
+   "scene": "general",
+   "head": [
+    "Anti-Drugs Cycle Rally"
+   ],
+   "sub": "3700 km journey gets grand welcome in Dindigul",
+   "photo": "cyclists on road",
+   "caption": "🚲 A massive 3,700 km cycle rally spreading the message 'Say No To Drugs' for a healthy India received a warm welcome.\n\n📍 Youths participating in the campaign from Kashmir to Kanyakumari were given an enthusiastic reception in Dindigul.\n\n🌟 The rally aims to create awareness against substance abuse among the younger generation across the country.\n\nDid you spot the rally passing through your town? 👇",
+   "tags": [
+    "Dindigul news",
+    "Tamil Nadu news",
+    "Say No To Drugs",
+    "Cycle rally Tamil Nadu",
+    "Dindigul updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgtnZ0JCWxY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796786967,
+   "code": "DgtnZ0JCWxY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Escape"
+   ],
+   "sub": "4-member special team formed to catch the tiger",
+   "photo": "zoo tiger forest",
+   "caption": "🐅 A tiger has reportedly escaped in Vandalur, triggering urgent security measures in the area.\n\n🔍 A special team consisting of 4 members has been formed to track down and secure the animal safely, according to reports from Vandalur.\n\n⚠️ Authorities are active on the ground as search operations continue to locate the escaped tiger.\n\nHave you heard about this in your area? 👇",
+   "tags": [
+    "Vandalur news",
+    "Chennai tiger escape",
+    "Tamil Nadu wildlife",
+    "Chennai news today",
+    "Vandalur zoo"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgtkjxxifnJ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796785480,
+   "code": "DgtkjxxifnJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political wishes"
+  },
+  "DgtkLL7ieZ3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796785274,
+   "code": "DgtkLL7ieZ3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgtj8PgDs6z": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796785187,
+   "code": "Dgtj8PgDs6z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtgO7-jZpD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796783245,
+   "code": "DgtgO7-jZpD",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "melmalaiyanur-oonjal-utsavam",
+   "scene": "general",
+   "head": [
+    "Melmalaiyanur Utsavam"
+   ],
+   "sub": "Thousands of devotees gathered for the temple festival.",
+   "photo": "Hindu temple crowd festival",
+   "caption": "🙏 Thousands of devotees gather for a grand temple festival!\n\n🏛️ Devotees thronged the Angalammai Temple in Melmalaiyanur, Villupuram district, to witness and take part in the Oonjal Utsavam.\n\n✨ Thousands of worshippers offered prayers during the special rituals held as part of the festival.\n\nHave you ever attended this temple festival? 👇",
+   "tags": [
+    "Melmalaiyanur temple",
+    "Villupuram news",
+    "Tamil Nadu temples",
+    "Angalammai temple",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "breaking"
+   ]
+  },
+  "Dgtf1ReTxpw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796783001,
+   "code": "Dgtf1ReTxpw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kabaleeswarar-temple-tharpanam-fee",
+   "scene": "general",
+   "head": [
+    "Kabaleeswarar Fee Clarified"
+   ],
+   "sub": "HR&CE department clarifies Rs 150 fee is not new.",
+   "photo": "Chennai Kapaleeswarar temple",
+   "caption": "🏛️ Is the Rs 150 Tharpanam fee at Mylapore temple really a new rule?\n\n🛕 The HR&CE department has issued an official statement clarifying that the Rs 150 fee collected for performing Tharpanam near the Kapaleeswarar Temple in Chennai is not a new practice.\n\n📋 The clarification comes in response to discussions surrounding the charges near the Mylapore temple.\n\nDid you know about this rule? 👇",
+   "tags": [
+    "Kabaleeswarar Temple",
+    "Chennai news today",
+    "Mylapore Chennai",
+    "TN HRCE",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "Dgtfa09iTEf": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796782782,
+   "code": "Dgtfa09iTEf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Kumki Elephants for Tiger"
+   ],
+   "sub": "Bomman and Giri arrive at Vandalur zoo today.",
+   "photo": "elephant in forest",
+   "caption": "🐅 Kumki elephants arrive to help capture the tiger!\n\n🐘 Bomman and Giri, the kumki elephants that helped capture the T37 tiger in Gudalur, are being brought to Vandalur Zoo today, December 9.\n\n📍 The elephants are brought to assist in the operations regarding the tiger.\n\nHave you heard about this operation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Tiger escaped Chennai",
+    "Kumki elephants",
+    "Chennai news",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgtbdfoCUTU": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796780706,
+   "code": "DgtbdfoCUTU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "kharge-traitor-statement",
+   "scene": "politics",
+   "head": [
+    "Kharge Denies Traitor Tag"
+   ],
+   "sub": "Congress chief says no one was told to call names.",
+   "photo": "Mallikarjun Kharge speech",
+   "caption": "🗣️ \"I have never called anyone a traitor,\" says Mallikarjun Kharge!\n\n🏛️ Congress National President Mallikarjun Kharge stated that he has never called anyone a traitor and does not wish to do so either.\n\n📝 He further clarified that they have not instructed anyone to call others traitors or write such words on walls.\n\nWhat do you think about this statement? 👇",
+   "tags": [
+    "Mallikarjun Kharge",
+    "Congress Tamil Nadu",
+    "DMK politics",
+    "Tamil Nadu politics",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -21214,5 +21461,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
