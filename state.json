@@ -1,231 +1,5 @@
 {
  "posts": {
-  "Dgm0_vwEber": {
-   "source": "abpnadu",
-   "createdUtc": 1796559249,
-   "code": "Dgm0_vwEber",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgm09rqAFbP": {
-   "source": "abpnadu",
-   "createdUtc": 1796559222,
-   "code": "Dgm09rqAFbP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgm0zpgiuh3": {
-   "source": "abpnadu",
-   "createdUtc": 1796559153,
-   "code": "Dgm0zpgiuh3",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "Raju Murugan on Ambedkar"
-   ],
-   "sub": "Director Raju Murugan speaks on Ambedkar's name",
-   "photo": "cinema film reel",
-   "caption": "🎬 \"Even in today's environment where Ambedkar's name is muted...\" Director Raju Murugan made a striking remark.\n\n🗣️ The statement was made regarding current censorship and social scenarios surrounding the revered leader's name.\n\n🎥 The discussion highlights ongoing debates about cinematic representation and freedom of expression.\n\nWhat are your thoughts on this issue? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Raju Murugan",
-    "Dr Ambedkar",
-    "Kollywood news"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgm0rDTJldZ": {
-   "source": "abpnadu",
-   "createdUtc": 1796559044,
-   "code": "Dgm0rDTJldZ",
-   "rising": true,
-   "status": "published",
-   "appeal": 2,
-   "story": "pm-modi-spotify-wrapped",
-   "scene": "cinema",
-   "head": [
-    "Sai Abhyankkar's Post"
-   ],
-   "sub": "Sai Abhyankkar shares PM Modi's post on Instagram",
-   "photo": "smartphone social media app",
-   "caption": "📱 Music composer Sai Abhyankkar shared Prime Minister Narendra Modi's photo post on his Instagram story!\n\n🎶 The post featured visuals connected to the Om song during the Madurai Thiruparankundram visit.\n\n✨ The young composer reposted the update, drawing attention from fans across social media.\n\nHave you heard this viral track yet? 👇\n\n[Chennai news today, Tamil Nadu cinema, Sai Abhyankkar, PM Modi Madurai, Kollywood updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Sai Abhyankkar",
-    "PM Modi Madurai",
-    "Kollywood updates"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgm0rDTJldZ.jpg",
-   "photoPage": "https://www.rawpixel.com/image/6112103/photo-image-instagram-phone-public-domain",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796564743/ctgubbkggbhmisnpmbx0.jpg",
-   "publishingAt": 1796564698
-  },
-  "DgmzJf2p115": {
-   "source": "abpnadu",
-   "createdUtc": 1796558245,
-   "code": "DgmzJf2p115",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgmym67pQgb": {
-   "source": "abpnadu",
-   "createdUtc": 1796557961,
-   "code": "Dgmym67pQgb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
-  },
-  "Dgmx1yBJ4a4": {
-   "source": "abpnadu",
-   "createdUtc": 1796557559,
-   "code": "Dgmx1yBJ4a4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm06zKTcrk": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796559219,
-   "code": "Dgm06zKTcrk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Arohara chants welcome PM Modi to Madurai",
-   "photo": "Madurai Meenakshi Temple tower",
-   "caption": "🙏 Arohara chants echoed as Prime Minister Narendra Modi received an enthusiastic welcome during his visit!\n\n🏛️ The event took place in Madurai, where devotees and public members gathered in large numbers to greet the Prime Minister.\n\n✨ Murugan devotees raised traditional chants as the leader arrived, creating a festive atmosphere in the region.\n\nHave you witnessed this grand welcome in Madurai? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Thiruparankundram",
-    "Madurai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm05bcE9VF": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796559160,
-   "code": "Dgm05bcE9VF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgm0s-UTeSK": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796559111,
-   "code": "Dgm0s-UTeSK",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Waves in Madurai"
-   ],
-   "sub": "PM Modi waves to public on way to Thiruparankundram",
-   "photo": "crowd waving hands street",
-   "caption": "👋 Prime Minister Narendra Modi waved to the gathered crowds on his way to the Thiruparankundram temple!\n\n📍 The roadshow took place in Madurai as huge numbers of people lined up along the streets to catch a glimpse of the leader.\n\n🚗 The Prime Minister acknowledged the cheering supporters during his transit to the temple.\n\nDid you catch the roadshow in your area? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Madurai roadshow",
-    "Thiruparankundram"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm0uQ6k0KA": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796559069,
-   "code": "Dgm0uQ6k0KA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Temple Visit"
-   ],
-   "sub": "Poorana Kumbam welcome for PM Modi in Madurai",
-   "photo": "traditional temple entrance south india",
-   "caption": "🛕 Prime Minister Narendra Modi received a traditional Poorana Kumbam welcome at the temple!\n\n📍 The ceremony was held at the Thiruparankundram temple in Madurai during the Prime Minister's visit.\n\n✨ Temple authorities and priests greeted the leader with full traditional honours upon his arrival.\n\nHave you visited this historic temple? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Thiruparankundram temple",
-    "Madurai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm0AlxTRqv": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796558738,
-   "code": "Dgm0AlxTRqv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgmziajk-7T": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796558447,
-   "code": "Dgmziajk-7T",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgmylc_zCX3": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796557998,
-   "code": "Dgmylc_zCX3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgmx2ajzNJ_": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796557609,
-   "code": "Dgmx2ajzNJ_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmsnjwklSn": {
-   "source": "timesofindia",
-   "createdUtc": 1796558401,
-   "code": "DgmsnjwklSn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dgm3W_fB1l3": {
    "source": "ndtv",
    "createdUtc": 1796560495,
@@ -240,14 +14,6 @@
    "code": "Dgm2oBjTolo",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgmzN2-tTQ3": {
-   "source": "ndtv",
-   "createdUtc": 1796558418,
-   "code": "DgmzN2-tTQ3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
   },
   "Dgm2Fa5zEuD": {
    "source": "hindustantimes",
@@ -301,13 +67,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "mathura-kar-seva-incident"
-  },
-  "Dgm08fmQV25": {
-   "source": "timesnow",
-   "createdUtc": 1796559244,
-   "code": "Dgm08fmQV25",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgm7s7ICHI4": {
    "source": "cnnnews18",
@@ -389,62 +148,6 @@
     "Thiruparankundram temple",
     "Madurai news",
     "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm0_UdiA2k": {
-   "source": "cnnnews18",
-   "createdUtc": 1796559208,
-   "code": "Dgm0_UdiA2k",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi's Madurai Visit"
-   ],
-   "sub": "Aerial darshan of Thirupparankundram Deepathoon",
-   "photo": "ancient stone temple tower hill",
-   "caption": "🙏 A deeply moving spiritual experience in Madurai!\n\nPrime Minister Narendra Modi shared glimpses of his aerial darshan of the sacred Deepathoon atop Thirupparankundram Hill in Madurai, Tamil Nadu.\n\n✨ Highlighting the spiritual splendour of Thirupparankundram and the devotion of the Tamil people, PM Modi offered prayers and expressed his wishes for Lord Murugan's divine light.\n\nHave you visited this temple? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Thirupparankundram",
-    "Lord Murugan"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm0uACpZ7X": {
-   "source": "cnnnews18",
-   "createdUtc": 1796559151,
-   "code": "Dgm0uACpZ7X",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Visits Madurai"
-   ],
-   "sub": "Prays at Thiruparankundram temple",
-   "photo": "traditional indian temple entrance",
-   "caption": "🛕 Prayers offered at the sacred Murugan temple!\n\nPrime Minister Narendra Modi arrived at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu, to offer prayers.\n\n🎵 He was welcomed by a young girl named Diya, who sang Thiruppugazh hymns composed by Saint Arunagirinathar in praise of Lord Murugan.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Thiruparankundram Temple",
-    "Lord Murugan"
    ],
    "urgent": false,
    "flags": [
@@ -666,14 +369,6 @@
    "status": "skipped",
    "reason": "Duplicate of prakash-raj-car-attack-bjp"
   },
-  "Dgm0cUdDT1T": {
-   "source": "the_hindu",
-   "createdUtc": 1796558922,
-   "code": "Dgm0cUdDT1T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Delhi High Court ruling on an unauthorized temple is not related to Chennai or Tamil Nadu daily life and does not meet the local interest threshold."
-  },
   "Dgm_U3kvMaj": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796564642,
@@ -843,14 +538,6 @@
     "politics",
     "major"
    ]
-  },
-  "DgmzBzbBnmU": {
-   "source": "newindianexpress",
-   "createdUtc": 1796558219,
-   "code": "DgmzBzbBnmU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "DgnCtXljPR0": {
    "source": "newstamil24x7digital",
@@ -19780,7 +19467,7 @@
    "createdUtc": 1796816260,
    "code": "DgufOSJjuBo",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "chathiram-bsf-fisherwoman-welcome",
    "scene": "general",
@@ -19789,7 +19476,7 @@
    ],
    "sub": "Grand welcome given to BSF recruit in Chengalpattu.",
    "photo": "festive celebration crowd",
-   "caption": "🎉 Fisherwoman gets grand military welcome in Tamil Nadu!\n\n📍 Residents of Sathurangapattinam in Chengalpattu district gave an enthusiastic welcome to a local fisherwoman selected as a soldier in the Border Security Force.\n\n🎆 The celebration featured band music, firecrackers, and flower garlands to honor her achievement.\n\n🇮🇳 Family and locals gathered in large numbers to celebrate her selection into the armed forces.\n\nHave you witnessed such a proud local celebration? 👇",
+   "caption": "🎉 Fisherwoman gets grand military welcome in Tamil Nadu!\n\n📍 Residents of Sathurangapattinam in Chengalpattu district gave an enthusiastic welcome to a local fisherwoman selected as a soldier in the Border Security Force.\n\n🎆 The celebration featured band music, firecrackers, and flower garlands to honor her achievement.\n\n🇮🇳 Family and locals gathered in large numbers to celebrate her selection into the armed forces.\n\nHave you witnessed such a proud local celebration? 👇\n\n[Chennai news today, Tamil Nadu updates, Chengalpattu news, BSF fisherwoman, Army women India]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu updates",
@@ -19801,7 +19488,12 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgufOSJjuBo.jpg",
+   "photoPage": "https://stocksnap.io/photo/balloons-people-79A4E09475",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796818546/m90wwyghvksfudbth1eb.jpg",
+   "publishingAt": 1796818500
   },
   "DgueyCkMxhi": {
    "source": "polimernews",
@@ -19974,6 +19666,292 @@
    "source": "sunnews",
    "createdUtc": 1796812869,
    "code": "DguYthMIloi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguhzENC16w": {
+   "source": "the_hindu",
+   "createdUtc": 1796817679,
+   "code": "DguhzENC16w",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DguYzRYCu31": {
+   "source": "the_hindu",
+   "createdUtc": 1796813060,
+   "code": "DguYzRYCu31",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International crime news unrelated to Tamil Nadu or Chennai"
+  },
+  "DguUJiciFkL": {
+   "source": "the_hindu",
+   "createdUtc": 1796810489,
+   "code": "DguUJiciFkL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgujCy0BUpe": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796818251,
+   "code": "DgujCy0BUpe",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Kumki Elephants Deployed"
+   ],
+   "sub": "Kumki elephants brought to catch the tiger",
+   "photo": "elephant in forest",
+   "caption": "🐅 Kumki elephants have been deployed in the search operation!\n\n🐘 Authorities have brought in trained elephants named Giri and Bomman to aid the ongoing search and capture operation.\n\n📍 The operation is underway in Vandalur, Chennai.\n\n👇 Have you been following this rescue effort? Let us know your thoughts!",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news",
+    "Tiger escaped",
+    "Kumki elephant",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgui69lFygp": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796818190,
+   "code": "Dgui69lFygp",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Kumki Elephants Enter"
+   ],
+   "sub": "Kumki elephants deployed in Vandalur",
+   "photo": "elephant jungle",
+   "caption": "🐅 Kumki elephants make their entry into Vandalur!\n\n🐘 Trained elephants have arrived to assist forest teams in locating and securing the escaped animal.\n\n📍 The search operation is active in Vandalur, Chennai.\n\n👇 Will this help trace the tiger quickly? Share below!",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news",
+    "Tiger escaped",
+    "Kumki elephant",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dguiu57vNaD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796818086,
+   "code": "Dguiu57vNaD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Giri and Bomman Arrive"
+   ],
+   "sub": "Kumki elephants Giri and Bomman arrive",
+   "photo": "elephant rescue",
+   "caption": "🐅 Kumki elephants Giri and Bomman have arrived in Vandalur!\n\n🐘 The trained elephants were brought in to help safely track and capture the escaped tiger.\n\n📍 The operation is taking place at the Vandalur zoo area in Chennai.\n\n👇 Have you been keeping up with these updates? Share your thoughts below!",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news",
+    "Tiger escaped",
+    "Kumki elephant",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dguim9rpUFA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796818011,
+   "code": "Dguim9rpUFA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguimKlJdT_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796818004,
+   "code": "DguimKlJdT_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dguh03xpYNY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796817600,
+   "code": "Dguh03xpYNY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive or international topics not affecting Tamil Nadu daily life"
+  },
+  "DguhqKPIAzQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796817530,
+   "code": "DguhqKPIAzQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine event with low public appeal"
+  },
+  "DguhUA3JGz4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796817366,
+   "code": "DguhUA3JGz4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgui-lWRDyC": {
+   "source": "thanthitv",
+   "createdUtc": 1796818203,
+   "code": "Dgui-lWRDyC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vasantham-karthikeyan-court-case",
+   "scene": "politics",
+   "head": [
+    "Madurai HC Warning on Rent"
+   ],
+   "sub": "Madurai bench warns officials over temple rents",
+   "photo": "Madurai High Court building",
+   "caption": "⚖️ Madras High Court Madurai Bench issues a stern warning over temple rents!\n\n🏛️ The court questioned who the officials were that undervalued building rents on temple lands and stated that money could be recovered directly from those officials. It noted that withdrawing the Government Order that fixed lower rents would be better for the government.\n\n📍 The case was heard at the Madras High Court Madurai Bench in Madurai.\n\n👇 What do you think about this court observation? Tell us below!",
+   "tags": [
+    "Madurai High Court",
+    "Tamil Nadu news",
+    "HRCE Tamil Nadu",
+    "TN Govt",
+    "Chennai legal news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dguia3MDWlN": {
+   "source": "thanthitv",
+   "createdUtc": 1796817944,
+   "code": "Dguia3MDWlN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "Vijay 2027 Pongal Plan"
+   ],
+   "sub": "Reports suggest mega plans for Pongal in Madurai",
+   "photo": "Madurai city street",
+   "caption": "🎉 Are there mega plans for Pongal 2027 in Madurai?\n\n📢 Reports indicate discussions surrounding a grand Pongal event and political moves involving actor-politician Vijay.\n\n📍 The reported events are centered around Madurai, Tamil Nadu.\n\n👇 Do you think this will change the political landscape? Let us know!",
+   "tags": [
+    "CM Vijay",
+    "Madurai news",
+    "Tamil Nadu politics",
+    "Pongal 2027",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DguiM-4h_of": {
+   "source": "thanthitv",
+   "createdUtc": 1796817798,
+   "code": "DguiM-4h_of",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "big-bash-league-chennai",
+   "scene": "cricket",
+   "head": [
+    "Free BBL Tickets in Chennai"
+   ],
+   "sub": "Win free tickets for Melbourne vs Perth at Chepauk",
+   "photo": "MA Chidambaram Stadium Chennai",
+   "caption": "🏏 Ready to watch a Big Bash League match live at Chepauk?\n\n🎟️ A free ticket contest has been announced for the Melbourne vs Perth BBL match scheduled for December 12th at 2:40 PM.\n\n📍 The screening and event activities are linked to the MA Chidambaram Stadium in Chennai.\n\n👇 Are you planning to watch the match? Tell us in the comments!",
+   "tags": [
+    "Chennai cricket",
+    "MA Chidambaram Stadium",
+    "Big Bash League",
+    "Chennai events",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dguh5sPuiIf": {
+   "source": "thanthitv",
+   "createdUtc": 1796817639,
+   "code": "Dguh5sPuiIf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Minister Denies Tiger Exit"
+   ],
+   "sub": "Minister Ranjith Kumar says tiger has not left forest",
+   "photo": "forest area trees",
+   "caption": "🐅 Has the tiger stepped outside the forest area?\n\n📢 Minister Ranjith Kumar clarified that while some reports claimed the tiger was spotted outside, it has not left the Vandalur forest area. Additional cages have been placed, multi-layered security has been set up around the location, and its movements are being continuously monitored.\n\n📍 The search and monitoring operations are taking place in Vandalur, Chennai.\n\n👇 Are you following these updates closely? Let us know below!",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news",
+    "Tiger escaped",
+    "Tamil Nadu news",
+    "Vandalur tiger update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DguhQqXDH1R": {
+   "source": "thanthitv",
+   "createdUtc": 1796817338,
+   "code": "DguhQqXDH1R",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgugcepCIzj": {
+   "source": "thanthitv",
+   "createdUtc": 1796816908,
+   "code": "DgugcepCIzj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Political statements and challenges"
+  },
+  "Dgufp1XikXF": {
+   "source": "thanthitv",
+   "createdUtc": 1796816498,
+   "code": "Dgufp1XikXF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine court warnings and legal notices"
+  },
+  "DgufFG3DnX-": {
+   "source": "thanthitv",
+   "createdUtc": 1796816189,
+   "code": "DgufFG3DnX-",
    "rising": false,
    "status": "unjudged"
   }
@@ -20683,5 +20661,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
