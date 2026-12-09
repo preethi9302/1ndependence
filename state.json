@@ -19848,6 +19848,79 @@
    "code": "Dgs0qtIySyh",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgtS-O1E9rt": {
+   "source": "indiatoday",
+   "createdUtc": 1796776202,
+   "code": "DgtS-O1E9rt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "uttar-pradesh-gold-seizure"
+  },
+  "Dgs3hm4y7eh": {
+   "source": "indiatoday",
+   "createdUtc": 1796772603,
+   "code": "Dgs3hm4y7eh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mumbai-bmc-banner-removal"
+  },
+  "DgtFKPpk9gm": {
+   "source": "indiatoday",
+   "createdUtc": 1796769001,
+   "code": "DgtFKPpk9gm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-moga-rally-punjab"
+  },
+  "DgtXc-MsRG6": {
+   "source": "abpnadu",
+   "createdUtc": 1796778605,
+   "code": "DgtXc-MsRG6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgtVKT5BitF": {
+   "source": "abpnadu",
+   "createdUtc": 1796777404,
+   "code": "DgtVKT5BitF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "DgtXk6sz1fG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796778695,
+   "code": "DgtXk6sz1fG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement, low appeal and no daily life impact"
+  },
+  "DgtWFCiTs6c": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796777937,
+   "code": "DgtWFCiTs6c",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgtVAo6z8-G": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796777415,
+   "code": "DgtVAo6z8-G",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Local minor incident, low appeal"
+  },
+  "DgtSWXOzDTU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796775906,
+   "code": "DgtSWXOzDTU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20495,5 +20568,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
