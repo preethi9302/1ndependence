@@ -1,60 +1,5 @@
 {
  "posts": {
-  "DgmwiPQBNU5": {
-   "source": "news7tamil",
-   "createdUtc": 1796556874,
-   "code": "DgmwiPQBNU5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmvzagyrhO": {
-   "source": "news7tamil",
-   "createdUtc": 1796556533,
-   "code": "DgmvzagyrhO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmvNtOBRfg": {
-   "source": "news7tamil",
-   "createdUtc": 1796556182,
-   "code": "DgmvNtOBRfg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmwKUAhCzh": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796556811,
-   "code": "DgmwKUAhCzh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tirunelveli-digital-arrest-scam"
-  },
-  "DgmxEZpRs0N": {
-   "source": "indiatoday",
-   "createdUtc": 1796557217,
-   "code": "DgmxEZpRs0N",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgmu5nwBgQU": {
-   "source": "indiatoday",
-   "createdUtc": 1796557141,
-   "code": "Dgmu5nwBgQU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mathura-kar-seva-incident"
-  },
-  "Dgmvj7ORF43": {
-   "source": "indiatoday",
-   "createdUtc": 1796556389,
-   "code": "Dgmvj7ORF43",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgm0_vwEber": {
    "source": "abpnadu",
    "createdUtc": 1796559249,
@@ -149,14 +94,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgmxJz8ipZC": {
-   "source": "abpnadu",
-   "createdUtc": 1796557237,
-   "code": "DgmxJz8ipZC",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
   },
   "Dgm06zKTcrk": {
    "source": "jayaplusnews",
@@ -289,13 +226,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "DgmxGytEi_6": {
-   "source": "timesofindia",
-   "createdUtc": 1796557173,
-   "code": "DgmxGytEi_6",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgm3W_fB1l3": {
    "source": "ndtv",
    "createdUtc": 1796560495,
@@ -319,14 +249,6 @@
    "status": "skipped",
    "reason": "crime accusations"
   },
-  "DgmvjZkk1ar": {
-   "source": "ndtv",
-   "createdUtc": 1796556358,
-   "code": "DgmvjZkk1ar",
-   "rising": true,
-   "status": "skipped",
-   "reason": "captions too vague to tell what happened"
-  },
   "Dgm2Fa5zEuD": {
    "source": "hindustantimes",
    "createdUtc": 1796559785,
@@ -334,55 +256,12 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgmxWyMH1Pp": {
-   "source": "hindustantimes",
-   "createdUtc": 1796557304,
-   "code": "DgmxWyMH1Pp",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Arrives In TN"
-   ],
-   "sub": "PM Modi arrives for temple visit and rally.",
-   "photo": "political rally crowd Tamil Nadu",
-   "caption": "🚁 Prime Minister Narendra Modi has arrived in Tamil Nadu for a major temple visit and public rally!\n\n🏛️ PM Modi arrived ahead of his scheduled visit to the Thirupparankundram temple and a political rally in the state.\n\n📍 The events are taking place in Tamil Nadu's temple town of Thirupparankundram.\n\nAre you following the political updates? 👇",
-   "tags": [
-    "PM Modi Tamil Nadu",
-    "Thirupparankundram temple",
-    "Tamil Nadu politics",
-    "Madurai news",
-    "PM Modi rally"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmwHVeEp0O": {
-   "source": "hindustantimes",
-   "createdUtc": 1796556601,
-   "code": "DgmwHVeEp0O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "opinion"
-  },
   "Dgm3F7tCbO8": {
    "source": "indianexpress",
    "createdUtc": 1796560450,
    "code": "Dgm3F7tCbO8",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgmwDZTEZSy": {
-   "source": "indianexpress",
-   "createdUtc": 1796556601,
-   "code": "DgmwDZTEZSy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries"
   },
   "Dgm7ozAI-fR": {
    "source": "timesnow",
@@ -429,61 +308,6 @@
    "code": "Dgm08fmQV25",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgmxl6pIw6w": {
-   "source": "timesnow",
-   "createdUtc": 1796557428,
-   "code": "Dgmxl6pIw6w",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Flowers showered on Thirupparankundram pillar",
-   "photo": "hilltop temple pillar aerial view",
-   "caption": "🌸 Flowers showered on the sacred pillar in Madurai!\n\nPrime Minister Narendra Modi showered flowers on the sacred pillar atop Thirupparankundram hill in Madurai, Tamil Nadu, where the traditional Karthigai Deepam was lit.\n\n🌿 The visit took place at one of the six sacred abodes of Lord Murugan, a site holding deep religious and cultural significance for devotees across the state.\n\nHave you witnessed Karthigai Deepam here? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Karthigai Deepam",
-    "Lord Murugan"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmvrKMyg17": {
-   "source": "timesnow",
-   "createdUtc": 1796556498,
-   "code": "DgmvrKMyg17",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Preparations in Madurai"
-   ],
-   "sub": "Arrangements for PM Modi temple visit",
-   "photo": "decorated temple corridor exterior",
-   "caption": "🏛️ Preparations underway for a high-profile temple visit!\n\nPreparations were put in place at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, ahead of Prime Minister Narendra Modi's arrival.\n\n🙏 The Prime Minister scheduled a special pooja and darshan at the ancient temple dedicated to Lord Murugan.\n\nDid you visit any temple today? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Madurai temple visit",
-    "Thiruparankundram",
-    "Lord Murugan"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dgm7s7ICHI4": {
    "source": "cnnnews18",
@@ -849,42 +673,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Delhi High Court ruling on an unauthorized temple is not related to Chennai or Tamil Nadu daily life and does not meet the local interest threshold."
-  },
-  "DgmxNJjjeiH": {
-   "source": "the_hindu",
-   "createdUtc": 1796557225,
-   "code": "DgmxNJjjeiH",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Visiting Thirupparankundram temple and meeting public",
-   "photo": "Hindu temple Gopuram Madurai",
-   "caption": "🏛️ PM Modi arrives in Madurai today!\n\n📍 Prime Minister Narendra Modi has arrived in Madurai to visit the historic Thirupparankundram temple to offer prayers and address a public meeting.\n\n🚁 During his arrival, he is expected to shower flowers from a chopper on the Thirupparankundram hill, where the stone pillar was recently used to light the traditional Karthigai Deepam.\n\nHave you spotted the security arrangements in your area? 👇",
-   "tags": [
-    "Madurai news",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "Thirupparankundram",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgmu8MZgZO1": {
-   "source": "the_hindu",
-   "createdUtc": 1796556100,
-   "code": "Dgmu8MZgZO1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Union Minister Ramdas Athawale's statements regarding Jammu and Kashmir statehood and delimitation do not affect Chennai or Tamil Nadu."
   },
   "Dgm_U3kvMaj": {
    "source": "puthiyathalaimurai",
@@ -19913,6 +19701,281 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgufxmlIMZb": {
+   "source": "cnnnews18",
+   "createdUtc": 1796816522,
+   "code": "DgufxmlIMZb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguesGphjhk": {
+   "source": "cnnnews18",
+   "createdUtc": 1796815993,
+   "code": "DguesGphjhk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bolivia-clinic-prison-break"
+  },
+  "DgueB6cDkSU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796815641,
+   "code": "DgueB6cDkSU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DguXaVgiHLt": {
+   "source": "cnnnews18",
+   "createdUtc": 1796812137,
+   "code": "DguXaVgiHLt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguW9SYDHcv": {
+   "source": "cnnnews18",
+   "createdUtc": 1796811899,
+   "code": "DguW9SYDHcv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu news focus"
+  },
+  "DguV9DRCNhu": {
+   "source": "cnnnews18",
+   "createdUtc": 1796811372,
+   "code": "DguV9DRCNhu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DguT_ZqR6-b": {
+   "source": "cnnnews18",
+   "createdUtc": 1796810347,
+   "code": "DguT_ZqR6-b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu news focus"
+  },
+  "DguTGLniL-A": {
+   "source": "cnnnews18",
+   "createdUtc": 1796809874,
+   "code": "DguTGLniL-A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu news focus"
+  },
+  "Dguf30xmdj3": {
+   "source": "polimernews",
+   "createdUtc": 1796816596,
+   "code": "Dguf30xmdj3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgufOSJjuBo": {
+   "source": "polimernews",
+   "createdUtc": 1796816260,
+   "code": "DgufOSJjuBo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chathiram-bsf-fisherwoman-welcome",
+   "scene": "general",
+   "head": [
+    "Fisherwoman Joins BSF"
+   ],
+   "sub": "Grand welcome given to BSF recruit in Chengalpattu.",
+   "photo": "festive celebration crowd",
+   "caption": "🎉 Fisherwoman gets grand military welcome in Tamil Nadu!\n\n📍 Residents of Sathurangapattinam in Chengalpattu district gave an enthusiastic welcome to a local fisherwoman selected as a soldier in the Border Security Force.\n\n🎆 The celebration featured band music, firecrackers, and flower garlands to honor her achievement.\n\n🇮🇳 Family and locals gathered in large numbers to celebrate her selection into the armed forces.\n\nHave you witnessed such a proud local celebration? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Chengalpattu news",
+    "BSF fisherwoman",
+    "Army women India"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgueyCkMxhi": {
+   "source": "polimernews",
+   "createdUtc": 1796816144,
+   "code": "DgueyCkMxhi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vasantham-karthikeyan-court-case"
+  },
+  "Dguei_TG5Ug": {
+   "source": "polimernews",
+   "createdUtc": 1796815937,
+   "code": "Dguei_TG5Ug",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Behaviour"
+   ],
+   "sub": "Wildlife expert shares insights on escaped T37 tiger.",
+   "photo": "wild tiger in forest",
+   "caption": "🐅 Is the escaped Vandalur tiger a man-eater?\n\n📍 Wildlife experts have shared new insights regarding the behavior of the T37 tiger currently being tracked near Vandalur Zoo in Chengalpattu district.\n\n🌿 Experts note that a tiger's natural instinct is to hide and hunt silently.\n\n🔍 Search and rescue operations continue in the area with heightened precautions.\n\nHave you been following updates on the tiger search? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo tiger",
+    "Chengalpattu forest",
+    "Tiger missing Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgueYsEhdCO": {
+   "source": "polimernews",
+   "createdUtc": 1796815796,
+   "code": "DgueYsEhdCO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "dindigul-weed-killer-tragedy"
+  },
+  "DgueFrrAhlZ": {
+   "source": "polimernews",
+   "createdUtc": 1796815698,
+   "code": "DgueFrrAhlZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "admk-sengottaiyan-edappadi-clash",
+   "scene": "politics",
+   "head": [
+    "Sengottaiyan Slams EPS"
+   ],
+   "sub": "ADMK leader hits back at Edappadi Palaniswami.",
+   "photo": "political meeting podium",
+   "caption": "🗣️ Is internal friction growing within ADMK?\n\n📍 Speaking in Tiruppur, senior leader Sengottaiyan criticized Edappadi Palaniswami, stating that he does not even know how to run a party.\n\n⚡ He retorted that instead of offering advice, EPS should look at where his own party's influence is shrinking.\n\n🏛️ The remarks have added fuel to ongoing political discussions across Tamil Nadu.\n\nWhat do you make of these political exchanges? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "ADMK updates",
+    "Edappadi Palaniswami",
+    "Sengottaiyan speech"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgud1W8ia7l": {
+   "source": "polimernews",
+   "createdUtc": 1796815504,
+   "code": "Dgud1W8ia7l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgudLV1Eotz": {
+   "source": "polimernews",
+   "createdUtc": 1796815184,
+   "code": "DgudLV1Eotz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgufbmPIVWG": {
+   "source": "sunnews",
+   "createdUtc": 1796816489,
+   "code": "DgufbmPIVWG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "coimbatore-gold-rhenium-adulteration",
+   "scene": "business",
+   "head": [
+    "Gold Adulteration Shock"
+   ],
+   "sub": "Tests confirm rhenim mixed in gold in Coimbatore.",
+   "photo": "gold jewellery store",
+   "caption": "🪙 Are you sure about the purity of the gold you buy?\n\n📍 Tests in Coimbatore have confirmed that rhenium is being mixed into gold, causing widespread shock among buyers.\n\n🔍 The finding highlights serious concerns for customers purchasing 22-carat gold in the region.\n\n⚠️ Experts advise buyers to be extremely cautious and verify purity testing methods before making purchases.\n\nDid you know about this new adulteration trick? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu gold rate",
+    "Coimbatore news",
+    "22 Carat gold purity",
+    "Gold testing Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgueGiZoA3L": {
+   "source": "sunnews",
+   "createdUtc": 1796815649,
+   "code": "DgueGiZoA3L",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgucKkKIIPm": {
+   "source": "sunnews",
+   "createdUtc": 1796814635,
+   "code": "DgucKkKIIPm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgubJfFoYRf": {
+   "source": "sunnews",
+   "createdUtc": 1796814147,
+   "code": "DgubJfFoYRf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguayf9IaVE": {
+   "source": "sunnews",
+   "createdUtc": 1796813912,
+   "code": "Dguayf9IaVE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguaeYXIu5N": {
+   "source": "sunnews",
+   "createdUtc": 1796813747,
+   "code": "DguaeYXIu5N",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DguZjxvoJNG": {
+   "source": "sunnews",
+   "createdUtc": 1796813266,
+   "code": "DguZjxvoJNG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DguYthMIloi": {
+   "source": "sunnews",
+   "createdUtc": 1796812869,
+   "code": "DguYthMIloi",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20620,5 +20683,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
