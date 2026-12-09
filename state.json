@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
   },
-  "DgnjuJ6HB49": {
-   "source": "thanthitv",
-   "createdUtc": 1796583746,
-   "code": "DgnjuJ6HB49",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgn0sD3woTb": {
    "source": "indiatoday",
    "createdUtc": 1796592605,
@@ -19562,6 +19554,157 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgvQsG7CEiP": {
+   "source": "thanthitv",
+   "createdUtc": 1796842200,
+   "code": "DgvQsG7CEiP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgvQcKLAUA0": {
+   "source": "thanthitv",
+   "createdUtc": 1796842037,
+   "code": "DgvQcKLAUA0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgvOGVTmVsE": {
+   "source": "thanthitv",
+   "createdUtc": 1796840836,
+   "code": "DgvOGVTmVsE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgvNh52CSv5": {
+   "source": "thanthitv",
+   "createdUtc": 1796840532,
+   "code": "DgvNh52CSv5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "DgvILJjmuDd": {
+   "source": "thanthitv",
+   "createdUtc": 1796837703,
+   "code": "DgvILJjmuDd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgvG8OWGkkN": {
+   "source": "thanthitv",
+   "createdUtc": 1796837056,
+   "code": "DgvG8OWGkkN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "DgvCax7mnSH": {
+   "source": "thanthitv",
+   "createdUtc": 1796834685,
+   "code": "DgvCax7mnSH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgvAxjXghVl": {
+   "source": "thanthitv",
+   "createdUtc": 1796833858,
+   "code": "DgvAxjXghVl",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvRU8ozhTQ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796842654,
+   "code": "DgvRU8ozhTQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvKP3sh9gz": {
+   "source": "newindianexpress",
+   "createdUtc": 1796838792,
+   "code": "DgvKP3sh9gz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes",
+   "story": "delhi-boy-murder"
+  },
+  "DgvCaS3BzrN": {
+   "source": "newindianexpress",
+   "createdUtc": 1796834684,
+   "code": "DgvCaS3BzrN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "delhi-boy-murder"
+  },
+  "DgvB4KcE82g": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834498,
+   "code": "DgvB4KcE82g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvB4M7D3iW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834459,
+   "code": "DgvB4M7D3iW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvBlgXCQmS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834321,
+   "code": "DgvBlgXCQmS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvBK2bjc6A": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834067,
+   "code": "DgvBK2bjc6A",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvBLDUl_Zc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834049,
+   "code": "DgvBLDUl_Zc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvBCvviNAg": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796834039,
+   "code": "DgvBCvviNAg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvAtMcjU5Q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796833816,
+   "code": "DgvAtMcjU5Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvAaRrDveA": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796833760,
+   "code": "DgvAaRrDveA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20294,5 +20437,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
