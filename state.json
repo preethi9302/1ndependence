@@ -20037,6 +20037,279 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive topics"
+  },
+  "Dgthx1jnJPf": {
+   "source": "polimernews",
+   "createdUtc": 1796784039,
+   "code": "Dgthx1jnJPf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgthURfCIyz": {
+   "source": "polimernews",
+   "createdUtc": 1796783811,
+   "code": "DgthURfCIyz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Hunt"
+   ],
+   "sub": "Commandos search for T37 for 5th day",
+   "photo": "dense forest trees",
+   "caption": "🐅 Where is the elusive T37 hiding?\n\n📍 Vandalur Zoo and Chengalpattu area\n\n🕒 5th day of search operations\n\n👤 Commando teams and forest personnel\n\n🔍 Commandos continue intensive searches as the tiger evades capture for the fifth consecutive day\n\nWhat are your thoughts on this search operation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Chengalpattu",
+    "Tiger missing"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgthQ_2Dqyi": {
+   "source": "polimernews",
+   "createdUtc": 1796783779,
+   "code": "DgthQ_2Dqyi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtgnIIkuUZ": {
+   "source": "polimernews",
+   "createdUtc": 1796783444,
+   "code": "DgtgnIIkuUZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Resident Fear"
+   ],
+   "sub": "Public demands urgent capture of the tiger",
+   "photo": "residential street india",
+   "caption": "😰 How long can we stay locked inside our homes?\n\n📍 Vandalur surrounding areas, Chengalpattu\n\n👤 Local residents\n\n🗣️ Residents express fear as they step outside, stating that children's education is affected and demanding the tiger be caught swiftly\n\nHave you heard about these safety concerns? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu residents",
+    "Chengalpattu",
+    "Tiger missing"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgtgG-DkrOF": {
+   "source": "polimernews",
+   "createdUtc": 1796783172,
+   "code": "DgtgG-DkrOF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtfttolJag": {
+   "source": "polimernews",
+   "createdUtc": 1796782964,
+   "code": "DgtfttolJag",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Expert Advice On Tiger"
+   ],
+   "sub": "Call to deploy tribal trackers in Anamalai",
+   "photo": "forest tracker india",
+   "caption": "🐘 Can experienced trackers speed up the rescue?\n\n📍 Pollachi Anamalai Tiger Reserve and Chengalpattu\n\n👤 Wildlife activist\n\n💡 An expert suggests that utilizing experienced anti-poaching watchers and tribal people from Anamalai is essential to catch the tiger immediately\n\nDo you think local trackers will help find it? 👇",
+   "tags": [
+    "Coimbatore",
+    "Chennai news today",
+    "Tamil Nadu forest",
+    "Chengalpattu",
+    "Tiger missing"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgte-qpjdJ4": {
+   "source": "polimernews",
+   "createdUtc": 1796782614,
+   "code": "Dgte-qpjdJ4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Thermal cameras and new strategies deployed",
+   "photo": "dense forest drone view",
+   "caption": "🔍 Where is the tiger hiding in the 3-layer canopy?\n\n📍 Vandalur forest area, Chengalpattu\n\n👤 Forest department\n\n📋 Officials review the current status, deployment of thermal cameras, planning for kumki elephants, and tackling challenges in the dense three-layer tree branches\n\nHave you been following this massive search? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu forest",
+    "Chengalpattu",
+    "Tiger missing"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgtfE25GBRt": {
+   "source": "polimernews",
+   "createdUtc": 1796782601,
+   "code": "DgtfE25GBRt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgthFJjjSzR": {
+   "source": "sunnews",
+   "createdUtc": 1796783652,
+   "code": "DgthFJjjSzR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dgtg5rAIiAt": {
+   "source": "sunnews",
+   "createdUtc": 1796783607,
+   "code": "Dgtg5rAIiAt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Chennai Water Update"
+   ],
+   "sub": "TN govt announces plan amid monsoon deficit",
+   "photo": "water reservoir lake",
+   "caption": "💧 How will Chennai manage its drinking water needs?\n\n📍 Chennai\n\n🕒 Current monsoon season\n\n👤 Tamil Nadu government\n\n📋 The state government has announced a major update for Chennai residents following a northeast monsoon deficit\n\nHave you noticed any water supply changes in your area? 👇",
+   "tags": [
+    "Chennai news today",
+    "Chennai lakes",
+    "Tamil Nadu government",
+    "Drinking water",
+    "Chennai water supply"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgtfVnkhHLb": {
+   "source": "sunnews",
+   "createdUtc": 1796782765,
+   "code": "DgtfVnkhHLb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
+  },
+  "Dgte-4_oJmZ": {
+   "source": "sunnews",
+   "createdUtc": 1796782556,
+   "code": "Dgte-4_oJmZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgteVIio-nI": {
+   "source": "sunnews",
+   "createdUtc": 1796782283,
+   "code": "DgteVIio-nI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Raises Walls"
+   ],
+   "sub": "Zoo builds barriers after tiger movement reported.",
+   "photo": "zoo entrance wall",
+   "caption": "🐯 Vandalur zoo administration has increased the height of the boundary wall near the wildlife rehabilitation center entrance after tiger movement was reported nearby. \n\n🏗️ Intensive work to install fences and barriers is underway in areas surrounding the forest where the compound wall height is low.\n\nHave you visited the Vandalur zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tiger T37",
+    "Chennai wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgtc83SITaP": {
+   "source": "sunnews",
+   "createdUtc": 1796781487,
+   "code": "Dgtc83SITaP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: children"
+  },
+  "DgtcdeiIkgT": {
+   "source": "sunnews",
+   "createdUtc": 1796781234,
+   "code": "DgtcdeiIkgT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtbOl5FKxl": {
+   "source": "sunnews",
+   "createdUtc": 1796780583,
+   "code": "DgtbOl5FKxl",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Chennai Water Cut"
+   ],
+   "sub": "Alternate day water supply starting tomorrow.",
+   "photo": "water tap street",
+   "caption": "💧 Water storage levels in Chennai's drinking water reservoirs are continuing to see a steady decline.\n\n🚰 In response to the falling levels, the water board has announced that drinking water supply in the Chennai Corporation will shift to alternate days starting tomorrow.\n\nHow is the water supply in your area? 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu water, Chennai Lakes, Chennai Corporation]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Chennai water supply",
+    "Chennai news today",
+    "Tamil Nadu water",
+    "Chennai Lakes",
+    "Chennai Corporation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgtbOl5FKxl.jpg",
+   "photoPage": "https://www.flickr.com/photos/28478778@N05/5729013960",
+   "credit": "Photo: espensorvik · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796784351/cdipwpggvknulebg8dob.jpg",
+   "publishingAt": 1796784289
   }
  },
  "published": [
@@ -20684,5 +20957,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
