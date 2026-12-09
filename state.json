@@ -1,146 +1,5 @@
 {
  "posts": {
-  "DgnCeSun2D6": {
-   "source": "thanthitv",
-   "createdUtc": 1796566278,
-   "code": "DgnCeSun2D6",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ambasamudram-byelection-aiadmk"
-  },
-  "DgnBWm5n06B": {
-   "source": "thanthitv",
-   "createdUtc": 1796565691,
-   "code": "DgnBWm5n06B",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnA05DHQdl": {
-   "source": "thanthitv",
-   "createdUtc": 1796565467,
-   "code": "DgnA05DHQdl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnA3jWnzrL": {
-   "source": "thanthitv",
-   "createdUtc": 1796565436,
-   "code": "DgnA3jWnzrL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgnAMvJkiUH": {
-   "source": "thanthitv",
-   "createdUtc": 1796565152,
-   "code": "DgnAMvJkiUH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm_SqNnH4G": {
-   "source": "thanthitv",
-   "createdUtc": 1796564681,
-   "code": "Dgm_SqNnH4G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnBm8lk5Ua": {
-   "source": "newindianexpress",
-   "createdUtc": 1796565825,
-   "code": "DgnBm8lk5Ua",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgm_4JzBvxr": {
-   "source": "newindianexpress",
-   "createdUtc": 1796564964,
-   "code": "Dgm_4JzBvxr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgnCtXljPR0": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796566411,
-   "code": "DgnCtXljPR0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnCXF6FWkk": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796566291,
-   "code": "DgnCXF6FWkk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnCSLNFew0": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796566233,
-   "code": "DgnCSLNFew0",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnB1njjLRc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796565953,
-   "code": "DgnB1njjLRc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnBpAelf96": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796565905,
-   "code": "DgnBpAelf96",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnBJQgiXHD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796565648,
-   "code": "DgnBJQgiXHD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnAoUjjAZ4": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796565320,
-   "code": "DgnAoUjjAZ4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "20 women MPs and 100 MLAs will emerge from TN.",
-   "photo": "Madurai Meenakshi Amman temple Gopuram",
-   "caption": "🎯 Will Tamil Nadu see over 100 women MLAs soon?\n\n📍 Prime Minister Narendra Modi addressed a gathering in Madurai, stating that former Chief Minister Jayalalithaa won continuous public support due to her unwavering affection for the people of Tamil Nadu.\n\n🏛️ PM Modi remarked that the opportunities once given to Jayalalithaa will now be available to many women across the state.\n\n🗳️ He predicted that Tamil Nadu will soon produce 20 women Parliament members and more than 100 women Legislative Assembly members.\n\nHave you heard about this political milestone? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Tamil Nadu politics",
-    "Madurai news today",
-    "Womens Reservation",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking",
-    "major"
-   ]
-  },
-  "DgnAiJxkVdP": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796565317,
-   "code": "DgnAiJxkVdP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgnGKe8iclw": {
    "source": "news18tamilnadu",
    "createdUtc": 1796568214,
@@ -178,31 +37,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgnCzMBCfxw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796566450,
-   "code": "DgnCzMBCfxw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgnAZGtCWkK": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796565188,
-   "code": "DgnAZGtCWkK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm_hEtiWBq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796564729,
-   "code": "Dgm_hEtiWBq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "DgnEKHMB2AX": {
    "source": "news7tamil",
    "createdUtc": 1796567163,
@@ -226,46 +60,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgnCvoMh-PW": {
-   "source": "news7tamil",
-   "createdUtc": 1796566421,
-   "code": "DgnCvoMh-PW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnBENaBBfy": {
-   "source": "news7tamil",
-   "createdUtc": 1796565542,
-   "code": "DgnBENaBBfy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnA2hqh18p": {
-   "source": "news7tamil",
-   "createdUtc": 1796565429,
-   "code": "DgnA2hqh18p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm_wQDhLwo": {
-   "source": "news7tamil",
-   "createdUtc": 1796564887,
-   "code": "Dgm_wQDhLwo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgm_huYBhUM": {
-   "source": "news7tamil",
-   "createdUtc": 1796564734,
-   "code": "Dgm_huYBhUM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
   },
   "DgnEaKMhnkP": {
    "source": "sathiyamnews",
@@ -298,34 +92,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgnCzbTyKkP": {
-   "source": "indiatoday",
-   "createdUtc": 1796566496,
-   "code": "DgnCzbTyKkP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Madurai Visit"
-   ],
-   "sub": "Prime Minister holds roadshow in Madurai",
-   "photo": "crowd street roadshow",
-   "caption": "👋 Did you know PM Modi is currently visiting Madurai?\n\n📍 Prime Minister Narendra Modi held a roadshow in Madurai, Tamil Nadu, greeting crowds gathered along the route.\n\n👇 Have you seen a roadshow in your area?",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai updates",
-    "PM Modi",
-    "Madurai",
-    "Narendra Modi"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "DgnJgtkDuwk": {
    "source": "abpnadu",
@@ -561,15 +327,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgnAaZrEhCf": {
-   "source": "timesofindia",
-   "createdUtc": 1796565198,
-   "code": "DgnAaZrEhCf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
   "DgnLtbXhAGI": {
    "source": "ndtv",
    "createdUtc": 1796571190,
@@ -600,42 +357,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgnBfHqhKtv": {
-   "source": "ndtv",
-   "createdUtc": 1796565880,
-   "code": "DgnBfHqhKtv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgnAgSnE4_O": {
-   "source": "ndtv",
-   "createdUtc": 1796565246,
-   "code": "DgnAgSnE4_O",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Visits Madurai"
-   ],
-   "sub": "Offers prayers at Thiruparankundram temple.",
-   "photo": "helicopter flying sky",
-   "caption": "🚁 Prime Minister Narendra Modi visited Madurai amid the ongoing Deepam Pillar controversy.\n\n🌸 During his visit, he showered flower petals on the Deepam Pillar from a helicopter.\n\n🛕 He also offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram.\n\nHave you visited this temple? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Tamil Nadu news",
-    "Chennai seithigal",
-    "Madurai temple",
-    "Deepam controversy"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "DgnEuNFH2tr": {
    "source": "hindustantimes",
@@ -683,21 +404,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgnBchThACK": {
-   "source": "hindustantimes",
-   "createdUtc": 1796565783,
-   "code": "DgnBchThACK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgm_h5DuFVs": {
-   "source": "hindustantimes",
-   "createdUtc": 1796564818,
-   "code": "Dgm_h5DuFVs",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgnLjv0pjJZ": {
    "source": "indianexpress",
@@ -19377,7 +19083,7 @@
    "createdUtc": 1796819625,
    "code": "Dgulsa1CSIa",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "madras-high-court-microplastic",
    "scene": "general",
@@ -19386,7 +19092,7 @@
    ],
    "sub": "Madras High Court issues directive for bottles",
    "photo": "plastic water bottle",
-   "caption": "⚠️ Should water bottles carry microplastic warnings?\n\n⚖️ The Madras High Court has issued a strict directive to companies making water bottles, salt, and sugar packets that microplastic warning messages must be printed on them.\n\n👇 Do you check product packaging labels before buying?",
+   "caption": "⚠️ Should water bottles carry microplastic warnings?\n\n⚖️ The Madras High Court has issued a strict directive to companies making water bottles, salt, and sugar packets that microplastic warning messages must be printed on them.\n\n👇 Do you check product packaging labels before buying?\n\n[Madras High Court, Microplastic warning, Chennai court news, Tamil Nadu high court, Chennai health]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Madras High Court",
     "Microplastic warning",
@@ -19398,7 +19104,12 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgulsa1CSIa.jpg",
+   "photoPage": "https://stocksnap.io/photo/water-bottle-EBUJNKRBLV",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796825790/yaefczbq8ir1zdyyitda.jpg",
+   "publishingAt": 1796825727
   },
   "DgulU5NCcdw": {
    "source": "news18tamilnadu",
@@ -19898,6 +19609,167 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dguw2_igF-j": {
+   "source": "timesofindia",
+   "createdUtc": 1796825483,
+   "code": "Dguw2_igF-j",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgutlfdh68-": {
+   "source": "timesofindia",
+   "createdUtc": 1796823742,
+   "code": "Dgutlfdh68-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DguqhuuA71r": {
+   "source": "timesofindia",
+   "createdUtc": 1796822307,
+   "code": "DguqhuuA71r",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgunJRcAoGg": {
+   "source": "timesofindia",
+   "createdUtc": 1796820388,
+   "code": "DgunJRcAoGg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguefiQSQMt": {
+   "source": "timesofindia",
+   "createdUtc": 1796815929,
+   "code": "DguefiQSQMt",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DguUJGlhXe9": {
+   "source": "timesofindia",
+   "createdUtc": 1796815200,
+   "code": "DguUJGlhXe9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgudEWFABZR": {
+   "source": "timesofindia",
+   "createdUtc": 1796815105,
+   "code": "DgudEWFABZR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguwJCNh2Ar": {
+   "source": "ndtv",
+   "createdUtc": 1796825154,
+   "code": "DguwJCNh2Ar",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguv1roPUAe": {
+   "source": "ndtv",
+   "createdUtc": 1796824947,
+   "code": "Dguv1roPUAe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgutO2Bp7im": {
+   "source": "ndtv",
+   "createdUtc": 1796823667,
+   "code": "DgutO2Bp7im",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguoz8jHKee": {
+   "source": "ndtv",
+   "createdUtc": 1796821202,
+   "code": "Dguoz8jHKee",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgumRG9hH2j": {
+   "source": "ndtv",
+   "createdUtc": 1796819966,
+   "code": "DgumRG9hH2j",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgukD7NHPP8": {
+   "source": "ndtv",
+   "createdUtc": 1796818769,
+   "code": "DgukD7NHPP8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DguiPBEOko-": {
+   "source": "ndtv",
+   "createdUtc": 1796817886,
+   "code": "DguiPBEOko-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguexXBBjna": {
+   "source": "ndtv",
+   "createdUtc": 1796815949,
+   "code": "DguexXBBjna",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguwiwTnwh5": {
+   "source": "hindustantimes",
+   "createdUtc": 1796825313,
+   "code": "DguwiwTnwh5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgut4kQnxcO": {
+   "source": "hindustantimes",
+   "createdUtc": 1796823901,
+   "code": "Dgut4kQnxcO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguqXnAn8oN": {
+   "source": "hindustantimes",
+   "createdUtc": 1796822076,
+   "code": "DguqXnAn8oN",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DguZVBun8ig": {
+   "source": "hindustantimes",
+   "createdUtc": 1796821202,
+   "code": "DguZVBun8ig",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgunuIRHzj9": {
+   "source": "hindustantimes",
+   "createdUtc": 1796820687,
+   "code": "DgunuIRHzj9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguecVQn8BT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796819401,
+   "code": "DguecVQn8BT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguh8d4H4hB": {
+   "source": "hindustantimes",
+   "createdUtc": 1796817602,
+   "code": "Dguh8d4H4hB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgufw3aHx47": {
+   "source": "hindustantimes",
+   "createdUtc": 1796816515,
+   "code": "Dgufw3aHx47",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20608,5 +20480,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
