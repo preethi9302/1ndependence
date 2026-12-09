@@ -1,125 +1,5 @@
 {
  "posts": {
-  "Dgm_MqVE8Vu": {
-   "source": "sunnews",
-   "createdUtc": 1796564561,
-   "code": "Dgm_MqVE8Vu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-z_CIT2Z": {
-   "source": "sunnews",
-   "createdUtc": 1796564403,
-   "code": "Dgm-z_CIT2Z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm9CfME5Zm": {
-   "source": "sunnews",
-   "createdUtc": 1796563429,
-   "code": "Dgm9CfME5Zm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm8HM-IOxI": {
-   "source": "sunnews",
-   "createdUtc": 1796562992,
-   "code": "Dgm8HM-IOxI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm_B-0ie7f": {
-   "source": "the_hindu",
-   "createdUtc": 1796564570,
-   "code": "Dgm_B-0ie7f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm9qhdkh4y": {
-   "source": "the_hindu",
-   "createdUtc": 1796563757,
-   "code": "Dgm9qhdkh4y",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgm75oLmaxr": {
-   "source": "the_hindu",
-   "createdUtc": 1796562902,
-   "code": "Dgm75oLmaxr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "us-military-execution"
-  },
-  "Dgm_U3kvMaj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796564642,
-   "code": "Dgm_U3kvMaj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-iuNkpqi": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796564217,
-   "code": "Dgm-iuNkpqi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-Y6LkvOD": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796564137,
-   "code": "Dgm-Y6LkvOD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-TyBEqcK": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796564095,
-   "code": "Dgm-TyBEqcK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-DTVEluu": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796563960,
-   "code": "Dgm-DTVEluu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm8ksPp00B": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796563260,
-   "code": "Dgm8ksPp00B",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm8hqykpxS": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796563160,
-   "code": "Dgm8hqykpxS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
-  "Dgm8NDtkt4f": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796562991,
-   "code": "Dgm8NDtkt4f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of pm-modi-madurai-visit"
-  },
   "DgnCeSun2D6": {
    "source": "thanthitv",
    "createdUtc": 1796566278,
@@ -167,22 +47,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgm_UnSH7B8": {
-   "source": "thanthitv",
-   "createdUtc": 1796564626,
-   "code": "Dgm_UnSH7B8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-jMIEsHQ": {
-   "source": "thanthitv",
-   "createdUtc": 1796564282,
-   "code": "Dgm-jMIEsHQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgnBm8lk5Ua": {
    "source": "newindianexpress",
    "createdUtc": 1796565825,
@@ -197,34 +61,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgm9tSJBKY_": {
-   "source": "newindianexpress",
-   "createdUtc": 1796564055,
-   "code": "Dgm9tSJBKY_",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Aerial Prayers"
-   ],
-   "sub": "PM Modi offered prayers to the Deepathoon.",
-   "photo": "Thiruparankundram hill Madurai",
-   "caption": "🚁 Did you know PM Modi offered prayers from a helicopter?\n\n📍 Prime Minister Narendra Modi offered prayers to the Deepathoon atop the Thirupparankundram hill during his visit.\n\n🚁 The prayers were offered from a helicopter flying over the historic site in Madurai.\n\nHave you ever seen this aerial view? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Thirupparankundram",
-    "Madurai news today",
-    "Tamil Nadu news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "DgnCtXljPR0": {
    "source": "newstamil24x7digital",
@@ -367,39 +203,6 @@
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
   },
-  "Dgm-j5MCZHZ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796564227,
-   "code": "Dgm-j5MCZHZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgm9kjsCNhG": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796563738,
-   "code": "Dgm9kjsCNhG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgm9nuNCU0h": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796563735,
-   "code": "Dgm9nuNCU0h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgm93tPptiP": {
-   "source": "thenewsminute",
-   "createdUtc": 1796563867,
-   "code": "Dgm93tPptiP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
   "DgnEKHMB2AX": {
    "source": "news7tamil",
    "createdUtc": 1796567163,
@@ -480,54 +283,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgm-7GuhI9r": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796564512,
-   "code": "Dgm-7GuhI9r",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm9nzZBgLd": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796563868,
-   "code": "Dgm9nzZBgLd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics or political statements without sufficient daily impact appeal."
-  },
-  "Dgm8SW3hLqA": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796563082,
-   "code": "Dgm8SW3hLqA",
-   "rising": true,
-   "status": "published",
-   "appeal": 2,
-   "story": "karaikudi-tractor-subsidy",
-   "scene": "general",
-   "head": [
-    "Tractors at 50% Subsidy"
-   ],
-   "sub": "New agricultural subsidy scheme launched",
-   "photo": "tractor farming field",
-   "caption": "🚜 Did you know about the new 50% subsidy scheme for farmers?\n\n📍 Minister Prabhu launched a scheme offering tractors at a 50% subsidy for farmers in Karaikudi and Sivaganga, Tamil Nadu.\n\n🌱 The initiative aims to aid local agricultural development.\n\n👇 Are you a farmer benefiting from this? 👇\n\n[Tamil Nadu news, Chennai agriculture, Karaikudi, Sivaganga, Subsidy scheme]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai agriculture",
-    "Karaikudi",
-    "Sivaganga",
-    "Subsidy scheme"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgm8SW3hLqA.jpg",
-   "photoPage": "https://stocksnap.io/photo/tractor-field-OYF2RHMKWN",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796571979/cggisuoeeubatlrdhkmd.jpg",
-   "publishingAt": 1796571903
-  },
   "DgnIEccBdAP": {
    "source": "indiatoday",
    "createdUtc": 1796569205,
@@ -570,40 +325,6 @@
    "flags": [
     "politics",
     "major"
-   ]
-  },
-  "Dgm_U2bGUJo": {
-   "source": "indiatoday",
-   "createdUtc": 1796564665,
-   "code": "Dgm_U2bGUJo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm9w8ixav4": {
-   "source": "indiatoday",
-   "createdUtc": 1796563888,
-   "code": "Dgm9w8ixav4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Diya Meets PM Modi"
-   ],
-   "sub": "Young singer performs at Thiruparankundram",
-   "photo": "young singer microphone",
-   "caption": "🎶 Have you heard about young Diya's special meeting with PM Modi?\n\n📍 Diya welcomed Prime Minister Narendra Modi by singing Thiruppugazh hymns at the Thiruparankundram temple in Madurai, Tamil Nadu.\n\n🤝 PM Modi praised her divine voice, invited her to his residence, and accepted a hug after hearing her performance.\n\n👇 Have you visited this temple? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai updates",
-    "Narendra Modi",
-    "Thiruparankundram",
-    "Thiruppugazh"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
    ]
   },
   "DgnJgtkDuwk": {
@@ -849,21 +570,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
   },
-  "Dgm9W0oAicE": {
-   "source": "timesofindia",
-   "createdUtc": 1796563641,
-   "code": "Dgm9W0oAicE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm9MNUkvJw": {
-   "source": "timesofindia",
-   "createdUtc": 1796563508,
-   "code": "Dgm9MNUkvJw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgnLtbXhAGI": {
    "source": "ndtv",
    "createdUtc": 1796571190,
@@ -930,13 +636,6 @@
     "politics",
     "major"
    ]
-  },
-  "Dgm9MImvQym": {
-   "source": "ndtv",
-   "createdUtc": 1796563549,
-   "code": "Dgm9MImvQym",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgnEuNFH2tr": {
    "source": "hindustantimes",
@@ -1015,15 +714,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgm-3FJi4Ts": {
-   "source": "indianexpress",
-   "createdUtc": 1796564513,
-   "code": "Dgm-3FJi4Ts",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
   },
   "DgnPr9SyBMX": {
    "source": "timesnow",
@@ -19984,6 +19674,230 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "dindigul-weed-killer-tragedy"
+  },
+  "DgusWvAFTnY": {
+   "source": "indiatoday",
+   "createdUtc": 1796823154,
+   "code": "DgusWvAFTnY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Does not involve Chennai or Tamil Nadu"
+  },
+  "DguqT2jtzpf": {
+   "source": "indiatoday",
+   "createdUtc": 1796822045,
+   "code": "DguqT2jtzpf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-nipah-outbreak"
+  },
+  "DgunSQUMH7a": {
+   "source": "indiatoday",
+   "createdUtc": 1796820459,
+   "code": "DgunSQUMH7a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgukyN4NBkZ": {
+   "source": "indiatoday",
+   "createdUtc": 1796819176,
+   "code": "DgukyN4NBkZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DguftcFRonD": {
+   "source": "indiatoday",
+   "createdUtc": 1796816554,
+   "code": "DguftcFRonD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic / outside core Chennai focus"
+  },
+  "DgueUBDxj1j": {
+   "source": "indiatoday",
+   "createdUtc": 1796815795,
+   "code": "DgueUBDxj1j",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside core Chennai focus"
+  },
+  "DguctB9yAC4": {
+   "source": "indiatoday",
+   "createdUtc": 1796815044,
+   "code": "DguctB9yAC4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo / show clip"
+  },
+  "Dgub8cYBYjN": {
+   "source": "indiatoday",
+   "createdUtc": 1796814513,
+   "code": "Dgub8cYBYjN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity wishes / photo gallery"
+  },
+  "DgutZBApNc-": {
+   "source": "abpnadu",
+   "createdUtc": 1796823661,
+   "code": "DgutZBApNc-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgusDzimozU": {
+   "source": "abpnadu",
+   "createdUtc": 1796823058,
+   "code": "DgusDzimozU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgusLZ0ular": {
+   "source": "abpnadu",
+   "createdUtc": 1796823027,
+   "code": "DgusLZ0ular",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "love-and-war-trailer",
+   "scene": "cinema",
+   "head": [
+    "Love and War Trailer Out"
+   ],
+   "sub": "Sanjay Leela Bhansali's film trailer drops tomorrow.",
+   "photo": "cinema film clapperboard",
+   "caption": "🎬 Sanjay Leela Bhansali's highly anticipated film 'Love and War' is gearing up for a major update!\n\n⏰ The official trailer for the movie is scheduled to release tomorrow afternoon at 1 PM.\n\nAre you excited to watch this upcoming Bollywood movie? 👇",
+   "tags": [
+    "Love and War trailer",
+    "Sanjay Leela Bhansali",
+    "Bollywood news",
+    "Tamil Nadu cinema",
+    "Chennai entertainment"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgur9l5gVrd": {
+   "source": "abpnadu",
+   "createdUtc": 1796822937,
+   "code": "Dgur9l5gVrd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguqjeGJ9K4": {
+   "source": "abpnadu",
+   "createdUtc": 1796822174,
+   "code": "DguqjeGJ9K4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguqiMzOV2L": {
+   "source": "abpnadu",
+   "createdUtc": 1796822166,
+   "code": "DguqiMzOV2L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguqVUGiiCd": {
+   "source": "abpnadu",
+   "createdUtc": 1796822082,
+   "code": "DguqVUGiiCd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguoGwfAO8B": {
+   "source": "abpnadu",
+   "createdUtc": 1796820911,
+   "code": "DguoGwfAO8B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgusaHTT1nz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796823148,
+   "code": "DgusaHTT1nz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "Dgur_Idz6zI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796822927,
+   "code": "Dgur_Idz6zI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "angaali-second-look",
+   "scene": "cinema",
+   "head": [
+    "Angaali Second Look Out"
+   ],
+   "sub": "Shruti Haasan starrer releases second look poster.",
+   "photo": "kollywood film poster",
+   "caption": "✨ The makers of 'Angaali' have officially released the second look poster for the film!\n\n🖼️ The upcoming Kollywood project features Shruti Haasan and is directed by Tarun Teja.\n\nAre you looking forward to watching this movie in theatres? 👇",
+   "tags": [
+    "Shruti Haasan",
+    "Angaali second look",
+    "Kollywood news",
+    "Chennai cinema",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dguq6tGTCc-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796822438,
+   "code": "Dguq6tGTCc-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Does not involve Chennai or Tamil Nadu"
+  },
+  "DguqzM_zCh0": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796822305,
+   "code": "DguqzM_zCh0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguowACzBNr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796821373,
+   "code": "DguowACzBNr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgun98HzAKB": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796821140,
+   "code": "Dgun98HzAKB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgunPNRzC-m": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796820437,
+   "code": "DgunPNRzC-m",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgum6FOzZdG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796820264,
+   "code": "Dgum6FOzZdG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20694,5 +20608,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
