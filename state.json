@@ -1,21 +1,5 @@
 {
  "posts": {
-  "Dgne0B0xoQD": {
-   "source": "indiatoday",
-   "createdUtc": 1796581184,
-   "code": "Dgne0B0xoQD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgkxDeckqlB": {
-   "source": "hindustantimes",
-   "createdUtc": 1796580961,
-   "code": "DgkxDeckqlB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgn0sRCkU7F": {
    "source": "indianexpress",
    "createdUtc": 1796585401,
@@ -23,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
-  },
-  "Dgne2UeCHW1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796581155,
-   "code": "Dgne2UeCHW1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity appearance at a Formula One race, lacks local connection and high appeal."
   },
   "DgnjuJ6HB49": {
    "source": "thanthitv",
@@ -19423,6 +19399,169 @@
    "code": "DgvAGGGOWAk",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgvCrPTInQQ": {
+   "source": "sunnews",
+   "createdUtc": 1796834824,
+   "code": "DgvCrPTInQQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvB1WME47H": {
+   "source": "sunnews",
+   "createdUtc": 1796834378,
+   "code": "DgvB1WME47H",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu_Od4oKa9": {
+   "source": "sunnews",
+   "createdUtc": 1796833016,
+   "code": "Dgu_Od4oKa9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu-ePBo8Dd": {
+   "source": "sunnews",
+   "createdUtc": 1796832664,
+   "code": "Dgu-ePBo8Dd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu9PI8oZq7": {
+   "source": "sunnews",
+   "createdUtc": 1796832018,
+   "code": "Dgu9PI8oZq7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu81I3I0uN": {
+   "source": "sunnews",
+   "createdUtc": 1796831759,
+   "code": "Dgu81I3I0uN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu7y2hE4Zx": {
+   "source": "sunnews",
+   "createdUtc": 1796831212,
+   "code": "Dgu7y2hE4Zx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political/leader appearance with no significant actionable news or impact on daily life."
+  },
+  "DgvKQPwCNGr": {
+   "source": "the_hindu",
+   "createdUtc": 1796839051,
+   "code": "DgvKQPwCNGr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvJix5CXlQ": {
+   "source": "the_hindu",
+   "createdUtc": 1796838468,
+   "code": "DgvJix5CXlQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact."
+  },
+  "DgvGVqUC28d": {
+   "source": "the_hindu",
+   "createdUtc": 1796837163,
+   "code": "DgvGVqUC28d",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvFsnTix1L": {
+   "source": "the_hindu",
+   "createdUtc": 1796836509,
+   "code": "DgvFsnTix1L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgvB6Fpi1h6": {
+   "source": "the_hindu",
+   "createdUtc": 1796834780,
+   "code": "DgvB6Fpi1h6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dgu_aD2iHQp": {
+   "source": "the_hindu",
+   "createdUtc": 1796833484,
+   "code": "Dgu_aD2iHQp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DgvH-7EpfrA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796837605,
+   "code": "DgvH-7EpfrA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption is too vague to tell what happened."
+  },
+  "DgvH4LrJzVF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796837550,
+   "code": "DgvH4LrJzVF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption is too vague to tell what happened."
+  },
+  "DgvG9Iop4bp": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796837066,
+   "code": "DgvG9Iop4bp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic involving a child."
+  },
+  "DgvF_QWzgN4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796836576,
+   "code": "DgvF_QWzgN4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement or reaction without sufficient new factual events."
+  },
+  "DgvF0XNpf-2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796836471,
+   "code": "DgvF0XNpf-2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvFQpfpI9A": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796836263,
+   "code": "DgvFQpfpI9A",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvFXSXp4t1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796836232,
+   "code": "DgvFXSXp4t1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgvFKqUhNA_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796836146,
+   "code": "DgvFKqUhNA_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20155,5 +20294,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
