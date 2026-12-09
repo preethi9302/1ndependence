@@ -35,30 +35,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu / India general news not affecting Chennai"
   },
-  "Dgnq71vDI2n": {
-   "source": "timesofindia",
-   "createdUtc": 1796587525,
-   "code": "Dgnq71vDI2n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgnqdbWAdV_": {
-   "source": "timesofindia",
-   "createdUtc": 1796587281,
-   "code": "DgnqdbWAdV_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgnpQGKkxPm": {
-   "source": "timesofindia",
-   "createdUtc": 1796586644,
-   "code": "DgnpQGKkxPm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
   "Dgn0tjuJV-q": {
    "source": "indianexpress",
    "createdUtc": 1796592605,
@@ -19758,6 +19734,40 @@
    "code": "DgvEvh6wI6P",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgvOczLSN60": {
+   "source": "indiatoday",
+   "createdUtc": 1796841024,
+   "code": "DgvOczLSN60",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "DgvJu1ojKbK": {
+   "source": "indiatoday",
+   "createdUtc": 1796838541,
+   "code": "DgvJu1ojKbK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgvJFvcy7y0": {
+   "source": "indiatoday",
+   "createdUtc": 1796838186,
+   "code": "DgvJFvcy7y0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-nipah-outbreak"
+  },
+  "DgvHik9Eec3": {
+   "source": "indiatoday",
+   "createdUtc": 1796837390,
+   "code": "DgvHik9Eec3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20490,5 +20500,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
