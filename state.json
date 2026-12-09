@@ -1,12 +1,5 @@
 {
  "posts": {
-  "DgnYg6vCbpP": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796577834,
-   "code": "DgnYg6vCbpP",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgne0B0xoQD": {
    "source": "indiatoday",
    "createdUtc": 1796581184,
@@ -39,21 +32,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgnaGr9ggIf": {
-   "source": "timesofindia",
-   "createdUtc": 1796578712,
-   "code": "DgnaGr9ggIf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnZQQIEk9r": {
-   "source": "timesofindia",
-   "createdUtc": 1796578202,
-   "code": "DgnZQQIEk9r",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgnd4qRspJr": {
    "source": "ndtv",
    "createdUtc": 1796580834,
@@ -78,14 +56,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgnUJa9H-89": {
-   "source": "hindustantimes",
-   "createdUtc": 1796578202,
-   "code": "DgnUJa9H-89",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgn0sRCkU7F": {
    "source": "indianexpress",
    "createdUtc": 1796585401,
@@ -93,14 +63,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
-  },
-  "DgnZOyxkZwL": {
-   "source": "indianexpress",
-   "createdUtc": 1796578202,
-   "code": "DgnZOyxkZwL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Feature article on family political divisions in Punjab, lacks appeal and local connection."
   },
   "DgncucdzNoi": {
    "source": "timesnow",
@@ -117,34 +79,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Political opinions and statements on a leader's visit, falls under routine statements."
-  },
-  "DgnZ3z4J556": {
-   "source": "timesnow",
-   "createdUtc": 1796578571,
-   "code": "DgnZ3z4J556",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Women's Reservation Bill will boost leadership.",
-   "photo": "Madurai temple Gopuram",
-   "caption": "📢 PM Modi says women will get more seats in the state.\n\n📍 Speaking at a public meeting in Madurai, Tamil Nadu, Prime Minister Narendra Modi stated that the Women’s Reservation Bill will create new political opportunities for thousands of women.\n\n🏛️ He referred to former Chief Minister Jayalalithaa and highlighted that the state will have around 20 women MPs and over 100 women MLAs in the coming years due to the legislation.\n\n💬 Do you think this will change state politics? 👇",
-   "tags": [
-    "Chennai politics",
-    "Tamil Nadu news",
-    "PM Modi",
-    "Madurai",
-    "Womens Reservation Bill"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dgne2UeCHW1": {
    "source": "cnnnews18",
@@ -177,30 +111,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International drone strike in Saudi Arabia, lacks direct connection to Chennai."
-  },
-  "DgnYC6sNJVZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796577764,
-   "code": "DgnYC6sNJVZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Teaser or promo for an Indian Navy report or show."
-  },
-  "DgnXyCAhrZz": {
-   "source": "cnnnews18",
-   "createdUtc": 1796577616,
-   "code": "DgnXyCAhrZz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "DgnXVdTv-Ht": {
-   "source": "cnnnews18",
-   "createdUtc": 1796577314,
-   "code": "DgnXVdTv-Ht",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos, show clips, memes"
   },
   "DgnjuJ6HB49": {
    "source": "thanthitv",
@@ -19288,6 +19198,143 @@
    "code": "DguyQf-gF77",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgvIrKgucuq": {
+   "source": "ndtv",
+   "createdUtc": 1796838046,
+   "code": "DgvIrKgucuq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption"
+  },
+  "DgvFrYLOo3h": {
+   "source": "ndtv",
+   "createdUtc": 1796836539,
+   "code": "DgvFrYLOo3h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths",
+   "story": "job-aspirant-death"
+  },
+  "DgvFQChT3ig": {
+   "source": "ndtv",
+   "createdUtc": 1796836211,
+   "code": "DgvFQChT3ig",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague caption"
+  },
+  "DgvEKiYJJpf": {
+   "source": "ndtv",
+   "createdUtc": 1796835792,
+   "code": "DgvEKiYJJpf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvCB7BsWmb": {
+   "source": "ndtv",
+   "createdUtc": 1796834639,
+   "code": "DgvCB7BsWmb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics outside Tamil Nadu/Chennai"
+  },
+  "DgvAYEnxJg3": {
+   "source": "ndtv",
+   "createdUtc": 1796833658,
+   "code": "DgvAYEnxJg3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgu_EehN9d-": {
+   "source": "ndtv",
+   "createdUtc": 1796833152,
+   "code": "Dgu_EehN9d-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgu_Fqhh-nj": {
+   "source": "ndtv",
+   "createdUtc": 1796832905,
+   "code": "Dgu_Fqhh-nj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgvHoW4n5Ds": {
+   "source": "hindustantimes",
+   "createdUtc": 1796837400,
+   "code": "DgvHoW4n5Ds",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Politics outside Tamil Nadu/Chennai"
+  },
+  "DgvFyJ1ErP2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796836449,
+   "code": "DgvFyJ1ErP2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgujp_Bn0BF": {
+   "source": "hindustantimes",
+   "createdUtc": 1796835601,
+   "code": "Dgujp_Bn0BF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, crime accusations",
+   "story": "delhi-boy-murder"
+  },
+  "DgvDt2cEvgv": {
+   "source": "hindustantimes",
+   "createdUtc": 1796835365,
+   "code": "DgvDt2cEvgv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvCgwbkm35": {
+   "source": "hindustantimes",
+   "createdUtc": 1796834702,
+   "code": "DgvCgwbkm35",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption"
+  },
+  "Dgu5-X_H8IR": {
+   "source": "hindustantimes",
+   "createdUtc": 1796832901,
+   "code": "Dgu5-X_H8IR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgu-Mbckjn-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796832470,
+   "code": "Dgu-Mbckjn-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgu8k0qH6KV": {
+   "source": "hindustantimes",
+   "createdUtc": 1796831621,
+   "code": "Dgu8k0qH6KV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DgvOiPiEXH3": {
+   "source": "indianexpress",
+   "createdUtc": 1796833801,
+   "code": "DgvOiPiEXH3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20020,5 +20067,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
