@@ -1,28 +1,5 @@
 {
  "posts": {
-  "DgnEuNFH2tr": {
-   "source": "hindustantimes",
-   "createdUtc": 1796572802,
-   "code": "DgnEuNFH2tr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensational political internal rift without direct daily impact on Chennai readers"
-  },
-  "DgnPr9SyBMX": {
-   "source": "timesnow",
-   "createdUtc": 1796573255,
-   "code": "DgnPr9SyBMX",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnOipaowSK": {
-   "source": "timesnow",
-   "createdUtc": 1796572605,
-   "code": "DgnOipaowSK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Protest in Chhattisgarh outside Tamil Nadu"
-  },
   "DgnSTfTCM1x": {
    "source": "cnnnews18",
    "createdUtc": 1796574578,
@@ -39,22 +16,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "DgnOaGajQkU": {
-   "source": "cnnnews18",
-   "createdUtc": 1796572535,
-   "code": "DgnOaGajQkU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive"
-  },
-  "DgnNKaECLwD": {
-   "source": "cnnnews18",
-   "createdUtc": 1796571882,
-   "code": "DgnNKaECLwD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive"
-  },
   "DgnREoZgJuc": {
    "source": "polimernews",
    "createdUtc": 1796573971,
@@ -62,83 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgnP2UMleCQ": {
-   "source": "polimernews",
-   "createdUtc": 1796573316,
-   "code": "DgnP2UMleCQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnP1T5CSvR": {
-   "source": "polimernews",
-   "createdUtc": 1796573283,
-   "code": "DgnP1T5CSvR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgnOU8ajHqg": {
-   "source": "polimernews",
-   "createdUtc": 1796572531,
-   "code": "DgnOU8ajHqg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Tiruparankundram"
-   ],
-   "sub": "Prime Minister visits and worships at Madurai",
-   "photo": "ancient south indian temple",
-   "caption": "🛕 Prime Minister Narendra Modi visits and worships at Tiruparankundram in Madurai!\n\n🙏 The Prime Minister offered prayers at the famous temple, drawing remarks and reactions from leaders including Manickam Tagore.\n\n📍 The visit took place in Madurai district, marking a notable stop on the leader's itinerary.\n\nHave you visited this historic temple? 👇",
-   "tags": [
-    "PM Modi Madurai",
-    "Thiruparankundram temple",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Manickam Tagore"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgnNh8TmQK9": {
-   "source": "polimernews",
-   "createdUtc": 1796572145,
-   "code": "DgnNh8TmQK9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgnNUbeDR1i": {
-   "source": "polimernews",
-   "createdUtc": 1796572026,
-   "code": "DgnNUbeDR1i",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "judge-victoria-gowri-bharathiyar",
-   "scene": "general",
-   "head": [
-    "Justice Victoria Gowri"
-   ],
-   "sub": "Speaks on historical clarity at Bharathiyar house",
-   "photo": "historic heritage library room",
-   "caption": "⚖️ High Court Judge Victoria Gowri emphasizes clarity when discussing historical figures!\n\n🏛️ Speaking after visiting the house, photographs, statue, and belongings of Mahakavi Bharathiyar in Tuticorin, she stressed the need for factual backing and clear context.\n\n📜 She noted that speakers must have absolute clarity on who, which era, and what evidence forms the basis of terms like 'Ettappan'.\n\nWhat are your thoughts on this statement? 👇",
-   "tags": [
-    "Justice Victoria Gowri",
-    "Tuticorin news",
-    "Bharathiyar house",
-    "Tamil Nadu high court",
-    "Chennai legal news"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "DgnSknsIcsS": {
    "source": "sunnews",
@@ -164,73 +48,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "DgnQenRoTrC": {
-   "source": "sunnews",
-   "createdUtc": 1796573656,
-   "code": "DgnQenRoTrC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgnPJPQoNzE": {
-   "source": "sunnews",
-   "createdUtc": 1796573009,
-   "code": "DgnPJPQoNzE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnOj76gPob": {
-   "source": "sunnews",
-   "createdUtc": 1796572616,
-   "code": "DgnOj76gPob",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "railway-protection-force-women-commando",
-   "scene": "general",
-   "head": [
-    "RPF Women Commando Force"
-   ],
-   "sub": "First time in history, 7 women commandos created",
-   "photo": "railway station security guards",
-   "caption": "💪 Railway Protection Force creates history with its first-ever all-women commando unit!\n\n🛡️ Seven women personnel have been inducted into a special commando team for the first time in the history of the Railway Protection Force.\n\n✨ Further details about their deployment and training are awaited as the milestone announcement garners widespread attention.\n\nWhat do you think of this inspiring step? 👇",
-   "tags": [
-    "RPF commando",
-    "Tamil Nadu news",
-    "Chennai women safety",
-    "Indian Railways",
-    "women achievers"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgnNPGJAEoh": {
-   "source": "sunnews",
-   "createdUtc": 1796571921,
-   "code": "DgnNPGJAEoh",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Temple Visit"
-   ],
-   "sub": "Glimpses of Prime Minister at Tiruparankundram",
-   "photo": "traditional indian temple gopuram",
-   "caption": "📸 Catch the glimpses of Prime Minister Narendra Modi's visit to the Tiruparankundram temple!\n\n🛕 The Prime Minister offered prayers during his visit to the temple located in Madurai district.\n\n✨ Photographs capturing the moments have been released, showcasing the high-profile religious visit.\n\nDid you follow these updates live? 👇",
-   "tags": [
-    "PM Modi Tiruparankundram",
-    "Madurai temple visit",
-    "Tamil Nadu politics",
-    "Chennai updates",
-    "BJP news Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgnWWSJi_Cl": {
    "source": "the_hindu",
    "createdUtc": 1796576787,
@@ -244,15 +61,6 @@
    "code": "DgnTji7COx6",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgnOS1OCI8x": {
-   "source": "the_hindu",
-   "createdUtc": 1796572705,
-   "code": "DgnOS1OCI8x",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ladakh-elections-congress-win"
   },
   "DgnXTHFp1iX": {
    "source": "puthiyathalaimurai",
@@ -523,21 +331,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgnPMs2idrz": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796572950,
-   "code": "DgnPMs2idrz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnO4dKCJt-": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796572824,
-   "code": "DgnO4dKCJt-",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgnT8XkhTRQ": {
    "source": "news7tamil",
    "createdUtc": 1796575439,
@@ -582,22 +375,6 @@
    "source": "news7tamil",
    "createdUtc": 1796574151,
    "code": "DgnRfM0BkaK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnQZilh6Gs": {
-   "source": "news7tamil",
-   "createdUtc": 1796573581,
-   "code": "DgnQZilh6Gs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnP7-ehIUa": {
-   "source": "news7tamil",
-   "createdUtc": 1796573338,
-   "code": "DgnP7-ehIUa",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -649,92 +426,12 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu and Chennai"
   },
-  "DgnN7GtGLM-": {
-   "source": "indiatoday",
-   "createdUtc": 1796572281,
-   "code": "DgnN7GtGLM-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgnNR32hN14": {
-   "source": "indiatoday",
-   "createdUtc": 1796571906,
-   "code": "DgnNR32hN14",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and does not affect daily life there"
-  },
   "DgnRQC6pDJJ": {
    "source": "abpnadu",
    "createdUtc": 1796574027,
    "code": "DgnRQC6pDJJ",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgnQOHLkVsc": {
-   "source": "abpnadu",
-   "createdUtc": 1796573518,
-   "code": "DgnQOHLkVsc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kotagiri-leopard-attack"
-  },
-  "DgnQAtnpE4s": {
-   "source": "abpnadu",
-   "createdUtc": 1796573376,
-   "code": "DgnQAtnpE4s",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnPjcECpeg": {
-   "source": "abpnadu",
-   "createdUtc": 1796573176,
-   "code": "DgnPjcECpeg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnOxQopO52": {
-   "source": "abpnadu",
-   "createdUtc": 1796572727,
-   "code": "DgnOxQopO52",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnOSgWEbRz": {
-   "source": "abpnadu",
-   "createdUtc": 1796572545,
-   "code": "DgnOSgWEbRz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnNa57J1RY": {
-   "source": "abpnadu",
-   "createdUtc": 1796572019,
-   "code": "DgnNa57J1RY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "nagai-green-ammonia-plant",
-   "scene": "business",
-   "head": [
-    "IOCL Green Ammonia Plant"
-   ],
-   "sub": "IOCL approves Rs 10,071 cr plant in Nagai district.",
-   "photo": "green ammonia plant industrial",
-   "caption": "🌿 A massive green investment is coming up in Tamil Nadu!\n\n🏢 Indian Oil (IOCL) has granted preliminary approval to set up a green ammonia plant in the Nagai district with an estimated investment of Rs 10,071 crore.\n\n📍 The project will be established in Nagai district, marking a major industrial development for the region.\n\n⚡ The initiative aims to boost sustainable energy production through the green ammonia project.\n\nWhat are your thoughts on this new industrial project? 👇",
-   "tags": [
-    "Nagai green ammonia",
-    "IOCL Tamil Nadu",
-    "Tamil Nadu business",
-    "Chennai news today",
-    "Indian Oil project"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "DgnUDF0TkJ-": {
    "source": "jayaplusnews",
@@ -780,22 +477,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine diplomatic statement"
-  },
-  "DgnQedtzEtN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796573651,
-   "code": "DgnQedtzEtN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai"
-  },
-  "DgnP7WgzpIU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796573378,
-   "code": "DgnP7WgzpIU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai"
   },
   "DgncrvMEmXn": {
    "source": "timesofindia",
@@ -19682,6 +19363,140 @@
    "code": "DguqUHoia-r",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgu-DnKF_Gm": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796832406,
+   "code": "Dgu-DnKF_Gm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine product launch without major local impact"
+  },
+  "Dgu91-pgYWo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796832318,
+   "code": "Dgu91-pgYWo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "Dgu9Y0JDWd8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796832086,
+   "code": "Dgu9Y0JDWd8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity casual remarks without significant news value"
+  },
+  "Dgu9Cs8Ew_r": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796831932,
+   "code": "Dgu9Cs8Ew_r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political analysis and debate without new official decisions"
+  },
+  "Dgu82lMidt1": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796831891,
+   "code": "Dgu82lMidt1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political analysis without a concrete event"
+  },
+  "Dgu8i6gF6cF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796831614,
+   "code": "Dgu8i6gF6cF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dgu8IGuD5An": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796831425,
+   "code": "Dgu8IGuD5An",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu8ERwExX-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796831396,
+   "code": "Dgu8ERwExX-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu94W2j4rM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796832329,
+   "code": "Dgu94W2j4rM",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu92P-EaLt": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796832311,
+   "code": "Dgu92P-EaLt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgu9ejulVHc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796832115,
+   "code": "Dgu9ejulVHc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu85xtCcs9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796831793,
+   "code": "Dgu85xtCcs9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgu5o5Ck14N": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796830107,
+   "code": "Dgu5o5Ck14N",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu1BSdiZh5": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796827661,
+   "code": "Dgu1BSdiZh5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguz0pliYoK": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796827033,
+   "code": "Dguz0pliYoK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguzxARCSa3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796827003,
+   "code": "DguzxARCSa3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dguv37qILQl": {
+   "source": "thenewsminute",
+   "createdUtc": 1796825117,
+   "code": "Dguv37qILQl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -20414,5 +20229,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
