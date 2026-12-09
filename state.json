@@ -122,14 +122,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgn7n7rBU71": {
-   "source": "indiatoday",
-   "createdUtc": 1796596206,
-   "code": "Dgn7n7rBU71",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and robberies are skipped per safety rules"
-  },
   "DgoRYLMk3AS": {
    "source": "jayaplusnews",
    "createdUtc": 1796607647,
@@ -20549,5 +20541,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
