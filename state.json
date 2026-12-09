@@ -1,40 +1,5 @@
 {
  "posts": {
-  "Dgn0sD3woTb": {
-   "source": "indiatoday",
-   "createdUtc": 1796592605,
-   "code": "Dgn0sD3woTb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Madurai Meet"
-   ],
-   "sub": "BJP supporters gather in Thiruparankundram.",
-   "photo": "political rally crowd India",
-   "caption": " BJP supporters gather to attend Prime Minister Narendra Modi’s public meeting in Thiruparankundram! 🏛️\n\n📌 The public meeting took place in Thiruparankundram, Madurai, Tamil Nadu, on Sunday, drawing a large gathering of BJP supporters.\n\n🔍 What are your thoughts on this political visit? 👇",
-   "tags": [
-    "Madurai news",
-    "Tamil Nadu politics",
-    "PM Modi Madurai",
-    "BJP Tamil Nadu",
-    "Thiruparankundram"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgn0tjuJV-q": {
-   "source": "indianexpress",
-   "createdUtc": 1796592605,
-   "code": "Dgn0tjuJV-q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgoKW5MhvUA": {
    "source": "news7tamil",
    "createdUtc": 1796603967,
@@ -19817,6 +19782,41 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "telangana-nipah-outbreak"
+  },
+  "DgvjTr8kuaP": {
+   "source": "polimernews",
+   "createdUtc": 1796851962,
+   "code": "DgvjTr8kuaP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "minister-arun-raj-accident-help",
+   "scene": "politics",
+   "head": [
+    "Minister Arunraj Inspects"
+   ],
+   "sub": "Minister Arunraj checks Dharapuram hospital facilities.",
+   "photo": "government hospital building",
+   "caption": "🏥 Minister Arunraj inspects Dharapuram government hospital!\n\n📋 Minister Arunraj visited the Dharapuram government hospital along with Dharapuram Member of Legislative Assembly Sathyabhama to inspect medical infrastructure and patient care.\n\n🩺 During the visit, the minister inquired about the health of pregnant women, mothers, and patients, and reviewed dengue testing facilities while advising people to seek immediate treatment for fever symptoms.\n\nHave you visited this hospital recently? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Dharapuram hospital",
+    "Minister Arunraj",
+    "Tamil Nadu health"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgvZtinDKSw": {
+   "source": "polimernews",
+   "createdUtc": 1796846924,
+   "code": "DgvZtinDKSw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20549,5 +20549,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
