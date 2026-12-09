@@ -20283,7 +20283,7 @@
    "createdUtc": 1796780583,
    "code": "DgtbOl5FKxl",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-water-supply",
    "scene": "chennai",
@@ -20480,6 +20480,14 @@
    "source": "news18tamilnadu",
    "scene": "politics",
    "at": 1796748394
+  },
+  {
+   "id": "DgtbOl5FKxl",
+   "mediaId": "18027199019940684",
+   "story": "chennai-water-supply",
+   "source": "sunnews",
+   "scene": "chennai",
+   "at": 1796784365
   }
  ],
  "log": [
@@ -20955,6 +20963,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/Dgsd0CyF0g0/",
    "synced": true
+  },
+  {
+   "number": 44,
+   "at": 1796784365,
+   "headline": "Chennai Water Cut",
+   "caption": "💧 Water storage levels in Chennai's drinking water reservoirs are continuing to see a steady decline.\n\n🚰 In response to the falling levels, the water board has announced that drinking water supply in the Chennai Corporation will shift to alternate days starting tomorrow.\n\nHow is the water supply in your area? 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu water, Chennai Lakes, Chennai Corporation]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/DgtbOl5FKxl/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796784351/cdipwpggvknulebg8dob.jpg",
+   "permalink": "https://www.instagram.com/p/DgtibFOmgnE/",
+   "synced": false
   }
  ],
  "cursor": 3
