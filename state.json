@@ -16,30 +16,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgmN9fZkh9D": {
-   "source": "hindustantimes",
-   "createdUtc": 1796538785,
-   "code": "DgmN9fZkh9D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmG5u_ElvK": {
-   "source": "hindustantimes",
-   "createdUtc": 1796537701,
-   "code": "DgmG5u_ElvK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmNszwEbx8": {
-   "source": "indianexpress",
-   "createdUtc": 1796538610,
-   "code": "DgmNszwEbx8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgmQADbKxEl": {
    "source": "timesnow",
    "createdUtc": 1796539816,
@@ -47,38 +23,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgmOfwxo36E": {
-   "source": "timesnow",
-   "createdUtc": 1796539027,
-   "code": "DgmOfwxo36E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmOF7VI6EZ": {
-   "source": "timesnow",
-   "createdUtc": 1796538815,
-   "code": "DgmOF7VI6EZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgmNsr7o8VN": {
-   "source": "timesnow",
-   "createdUtc": 1796538609,
-   "code": "DgmNsr7o8VN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgmMSDdB-yF": {
-   "source": "timesnow",
-   "createdUtc": 1796537867,
-   "code": "DgmMSDdB-yF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local audience"
   },
   "DgmSm4TCHe1": {
    "source": "cnnnews18",
@@ -130,14 +74,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "DgmOSMKCEtl": {
-   "source": "cnnnews18",
-   "createdUtc": 1796538916,
-   "code": "DgmOSMKCEtl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
   },
   "DgmSO0qAY98": {
    "source": "polimernews",
@@ -255,15 +191,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgmPL18CDs6": {
-   "source": "polimernews",
-   "createdUtc": 1796539428,
-   "code": "DgmPL18CDs6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
-  },
   "DgmRTeRIWl1": {
    "source": "sunnews",
    "createdUtc": 1796540550,
@@ -281,50 +208,6 @@
    "reason": "Same story from several channels is posted once",
    "story": "pm-modi-madurai-visit"
   },
-  "DgmOr_4iXup": {
-   "source": "sunnews",
-   "createdUtc": 1796539128,
-   "code": "DgmOr_4iXup",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "DgmONrbIZHx": {
-   "source": "sunnews",
-   "createdUtc": 1796538966,
-   "code": "DgmONrbIZHx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
-  },
-  "DgmMMjbI1Vs": {
-   "source": "sunnews",
-   "createdUtc": 1796537894,
-   "code": "DgmMMjbI1Vs",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "Minister Rajmohan",
-    "On Film Censor"
-   ],
-   "sub": "Censoring Ambedkar's name is painful, says Rajmohan",
-   "caption": "Minister Rajmohan expressed sadness over censoring Dr Ambedkar's name in the film Makkal Kavalan. 🎬⚖️",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "MakkalKavalan",
-    "Rajmohan",
-    "SunNews"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "DgmV7qdi3PB": {
    "source": "the_hindu",
    "createdUtc": 1796542970,
@@ -338,22 +221,6 @@
    "createdUtc": 1796540038,
    "code": "DgmQSVeCMW-",
    "rising": false,
-   "status": "skipped",
-   "reason": "foreign-news"
-  },
-  "DgmNkUEj1_l": {
-   "source": "the_hindu",
-   "createdUtc": 1796538580,
-   "code": "DgmNkUEj1_l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "foreign-news"
-  },
-  "DgmMbcOtXK6": {
-   "source": "the_hindu",
-   "createdUtc": 1796537943,
-   "code": "DgmMbcOtXK6",
-   "rising": true,
    "status": "skipped",
    "reason": "foreign-news"
   },
@@ -1254,30 +1121,6 @@
     "chennai",
     "politics"
    ]
-  },
-  "DgmPJFBh2N2": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796539411,
-   "code": "DgmPJFBh2N2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmOhoGhu8R": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796539093,
-   "code": "DgmOhoGhu8R",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmNtJlhQMQ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796538676,
-   "code": "DgmNtJlhQMQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgmd-h8yrY7": {
    "source": "indiatoday",
@@ -21585,6 +21428,232 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgt9n5InAet": {
+   "source": "thanthitv",
+   "createdUtc": 1796798643,
+   "code": "Dgt9n5InAet",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime involving a child",
+   "story": "erode-child-kidnap-attempt"
+  },
+  "Dgt9Fv_My3T": {
+   "source": "thanthitv",
+   "createdUtc": 1796798340,
+   "code": "Dgt9Fv_My3T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine international novelty, appeal below 2"
+  },
+  "Dgt87h3hnO-": {
+   "source": "thanthitv",
+   "createdUtc": 1796798293,
+   "code": "Dgt87h3hnO-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "Dgt8pn7jw8m": {
+   "source": "thanthitv",
+   "createdUtc": 1796798142,
+   "code": "Dgt8pn7jw8m",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: religious site dispute",
+   "story": "thiruparankundram-dargah-petition"
+  },
+  "Dgt8W58M2a8": {
+   "source": "thanthitv",
+   "createdUtc": 1796797956,
+   "code": "Dgt8W58M2a8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine court observation citing past ruling, appeal below 2"
+  },
+  "Dgt8LwotL_5": {
+   "source": "thanthitv",
+   "createdUtc": 1796797865,
+   "code": "Dgt8LwotL_5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgt7mmxspLY": {
+   "source": "thanthitv",
+   "createdUtc": 1796797560,
+   "code": "Dgt7mmxspLY",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "admk-leaders-relief",
+   "scene": "politics",
+   "head": [
+    "Sengottaiyan Slams EPS"
+   ],
+   "sub": "Minister Sengottaiyan hits back over party expulsions.",
+   "photo": "political meeting podium banner",
+   "caption": "🗣️ \"First remove Edappadi Palaniswami from AIADMK!\" — Minister Sengottaiyan\n\n🏛️ Minister Sengottaiyan has strongly criticized AIADMK General Secretary Edappadi Palaniswami, stating that if individuals must be removed for speaking with them, EPS should be the first to be expelled from the party.\n\n💬 The remarks come amidst ongoing political friction and expulsions within the AIADMK ranks in Tamil Nadu.\n\nWhat do you think of this political tussle? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "AIADMK",
+    "Sengottaiyan",
+    "Edappadi Palaniswami",
+    "Chennai political news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgt6_QNh4_a": {
+   "source": "thanthitv",
+   "createdUtc": 1796797239,
+   "code": "Dgt6_QNh4_a",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sikandardharghah-sandanakoodu",
+   "scene": "general",
+   "head": [
+    "Supreme Court Upholds Urus"
+   ],
+   "sub": "Interim order allows Sandanakoodu festival at dargah.",
+   "photo": "historic shrine dome arch",
+   "caption": "🏛️ Supreme Court rules in favor of Sandanakoodu festival permission!\n\n⚖️ The Supreme Court has stated that permission is being granted for the Urus Sandanakoodu festival at the dargah, emphasizing that there is an interim order ensuring visits to the dargah should not be blocked.\n\n📜 The decision was delivered during hearings concerning the conduct of the traditional festival at the Sikandar Dargah.\n\nWhat are your thoughts on this court order? 👇",
+   "tags": [
+    "Supreme Court India",
+    "Sandanakoodu festival",
+    "Sikandar Dargah",
+    "Tamil Nadu legal news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgt9kUaB7I9": {
+   "source": "newindianexpress",
+   "createdUtc": 1796798590,
+   "code": "Dgt9kUaB7I9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine memoir retrospective, appeal below 2"
+  },
+  "Dgt1lRihqhd": {
+   "source": "newindianexpress",
+   "createdUtc": 1796794427,
+   "code": "Dgt1lRihqhd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgt1KNvhN8f": {
+   "source": "newindianexpress",
+   "createdUtc": 1796794206,
+   "code": "Dgt1KNvhN8f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-moga-rally-punjab"
+  },
+  "Dgt0fhVhygr": {
+   "source": "newindianexpress",
+   "createdUtc": 1796793832,
+   "code": "Dgt0fhVhygr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtrnAIBOFh": {
+   "source": "newindianexpress",
+   "createdUtc": 1796789175,
+   "code": "DgtrnAIBOFh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results), and political party internal disagreements falling under general national politics without direct daily Tamil Nadu impact."
+  },
+  "Dgt9lrNCFC1": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796798638,
+   "code": "Dgt9lrNCFC1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine weather alert outside Tamil Nadu, appeal below 2"
+  },
+  "Dgt9d4QCY5_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796798594,
+   "code": "Dgt9d4QCY5_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine court criticism without an order, appeal below 2"
+  },
+  "Dgt9AwciNQM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796798331,
+   "code": "Dgt9AwciNQM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine local allegation, appeal below 2"
+  },
+  "Dgt80XOFyqM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796798203,
+   "code": "Dgt80XOFyqM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: religious site dispute",
+   "story": "thiruparankundram-dargah-petition"
+  },
+  "Dgt8J2Yjx2y": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796797878,
+   "code": "Dgt8J2Yjx2y",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgt7-MzMP74": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796797834,
+   "code": "Dgt7-MzMP74",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgt7CUBnDap": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796797295,
+   "code": "Dgt7CUBnDap",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgt63jMl_J5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796797180,
+   "code": "Dgt63jMl_J5",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "admk-leaders-relief",
+   "scene": "politics",
+   "head": [
+    "Sengottaiyan Criticises EPS"
+   ],
+   "sub": "AIADMK leadership lacks forgiveness, says Sengottaiyan.",
+   "photo": "political speech microphone",
+   "caption": "⚠️ \"EPS should have been expelled!\" — Sengottaiyan lashes out\n\n🗳️ Senior leader Sengottaiyan has criticized AIADMK General Secretary Edappadi Palaniswami, stating that those who talk with individuals rejected by MGR and Jayalalithaa should have been collectively removed by everyone.\n\n📉 He remarked that some do not realize how much a party weakens with each expulsion, adding that a leader in a top position must first possess the quality of forgiveness following the removal of SP Velumani and others.\n\nWill this impact the party's future? 👇",
+   "tags": [
+    "AIADMK",
+    "Sengottaiyan",
+    "Edappadi Palaniswami",
+    "Tamil Nadu politics",
+    "Chennai political updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -22270,5 +22339,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
