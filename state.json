@@ -19083,7 +19083,7 @@
    "createdUtc": 1796819625,
    "code": "Dgulsa1CSIa",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "madras-high-court-microplastic",
    "scene": "general",
@@ -19774,14 +19774,6 @@
  },
  "published": [
   {
-   "id": "Dgm0rDTJldZ",
-   "mediaId": "18203352508388772",
-   "story": "pm-modi-spotify-wrapped",
-   "source": "abpnadu",
-   "scene": "cinema",
-   "at": 1796564756
-  },
-  {
    "id": "Dgm8SW3hLqA",
    "mediaId": "17927451837445974",
    "story": "karaikudi-tractor-subsidy",
@@ -19948,6 +19940,14 @@
    "source": "polimernews",
    "scene": "general",
    "at": 1796818560
+  },
+  {
+   "id": "Dgulsa1CSIa",
+   "mediaId": "18136494946772176",
+   "story": "madras-high-court-microplastic",
+   "source": "news18tamilnadu",
+   "scene": "general",
+   "at": 1796825805
   }
  ],
  "log": [
@@ -20478,6 +20478,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796818546/m90wwyghvksfudbth1eb.jpg",
    "permalink": "https://www.instagram.com/p/DgujpPTj5oh/",
    "synced": true
+  },
+  {
+   "number": 49,
+   "at": 1796825805,
+   "headline": "Microplastic Warning Ordered",
+   "caption": "⚠️ Should water bottles carry microplastic warnings?\n\n⚖️ The Madras High Court has issued a strict directive to companies making water bottles, salt, and sugar packets that microplastic warning messages must be printed on them.\n\n👇 Do you check product packaging labels before buying?\n\n[Madras High Court, Microplastic warning, Chennai court news, Tamil Nadu high court, Chennai health]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "News18 Tamil Nadu",
+   "sourceUrl": "https://www.instagram.com/p/Dgulsa1CSIa/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796825790/yaefczbq8ir1zdyyitda.jpg",
+   "permalink": "https://www.instagram.com/p/Dguxdeoj48Y/",
+   "synced": false
   }
  ],
  "cursor": 17
