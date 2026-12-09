@@ -48,38 +48,6 @@
    "status": "skipped",
    "reason": "deaths"
   },
-  "DgmD47OH7Sm": {
-   "source": "hindustantimes",
-   "createdUtc": 1796533466,
-   "code": "DgmD47OH7Sm",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Tiger Spotted",
-    "Near Chennai"
-   ],
-   "sub": "12-year-old tiger tracked near Vandalur zoo.",
-   "caption": "A tiger that escaped from the Vandalur zoo was spotted inside a rescue center campus. 🐅🔍\n\n[Chennai news today, Tamil Nadu wildlife, Vandalur zoo, Tiger escape, Chennai updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo",
-    "Tiger escape",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmD47OH7Sm.jpg",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796540571/qqt8m5cooxspxcvlkoiu.jpg",
-   "publishingAt": 1796540558
-  },
   "DgmNszwEbx8": {
    "source": "indianexpress",
    "createdUtc": 1796538610,
@@ -226,14 +194,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "International news not relevant to Chennai"
-  },
-  "DgmDXrIIPdZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796533194,
-   "code": "DgmDXrIIPdZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Involves children and school education"
   },
   "DgmSO0qAY98": {
    "source": "polimernews",
@@ -500,22 +460,6 @@
    "source": "the_hindu",
    "createdUtc": 1796534682,
    "code": "DgmGJqjiAMa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmEzSKkpB_": {
-   "source": "the_hindu",
-   "createdUtc": 1796533944,
-   "code": "DgmEzSKkpB_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmCdzaipoM": {
-   "source": "the_hindu",
-   "createdUtc": 1796532820,
-   "code": "DgmCdzaipoM",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -21243,6 +21187,134 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "bhagirathpura-girl-crime"
+  },
+  "DgtxzCXBHc_": {
+   "source": "ndtv",
+   "createdUtc": 1796792403,
+   "code": "DgtxzCXBHc_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and child involvement are restricted under skip rules."
+  },
+  "DgtwvPuMi6Z": {
+   "source": "ndtv",
+   "createdUtc": 1796792079,
+   "code": "DgtwvPuMi6Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, promos, and vague captions are excluded."
+  },
+  "DgtuV62B0wm": {
+   "source": "ndtv",
+   "createdUtc": 1796790605,
+   "code": "DgtuV62B0wm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu; routine incident outside the region."
+  },
+  "Dgtq7CMnMmP": {
+   "source": "ndtv",
+   "createdUtc": 1796788801,
+   "code": "Dgtq7CMnMmP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Distant event in Gulmarg with no direct connection to Tamil Nadu or Chennai."
+  },
+  "Dgti_MaBwvJ": {
+   "source": "ndtv",
+   "createdUtc": 1796787002,
+   "code": "Dgti_MaBwvJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime and sensitive incidents involving minors are excluded under skip rules."
+  },
+  "DgtkIilBygS": {
+   "source": "ndtv",
+   "createdUtc": 1796785203,
+   "code": "DgtkIilBygS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Cricket coach Jonty Rhodes speaking at an investment summit in Telangana, lacks local impact for Chennai"
+  },
+  "DgtgrARhTkQ": {
+   "source": "ndtv",
+   "createdUtc": 1796783405,
+   "code": "DgtgrARhTkQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview about the film RRR and its global success, does not meet appeal criteria or affect daily life"
+  },
+  "DgtwHUin1Yh": {
+   "source": "hindustantimes",
+   "createdUtc": 1796791502,
+   "code": "DgtwHUin1Yh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, appeal is too low."
+  },
+  "Dgtvt5Zn15M": {
+   "source": "hindustantimes",
+   "createdUtc": 1796791325,
+   "code": "Dgtvt5Zn15M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos and channel requests are excluded under skip rules."
+  },
+  "Dgtq88Kn-kc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796788801,
+   "code": "Dgtq88Kn-kc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity wedding photos do not meet the appeal threshold for Chennai news."
+  },
+  "DgtlwjBEhTA": {
+   "source": "hindustantimes",
+   "createdUtc": 1796786102,
+   "code": "DgtlwjBEhTA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Opinion piece about international diplomacy, does not affect daily life in Chennai or Tamil Nadu"
+  },
+  "DgtdlnUB9Gx": {
+   "source": "hindustantimes",
+   "createdUtc": 1796783402,
+   "code": "DgtdlnUB9Gx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Roundup of multiple national and international stories, too broad and vague to cover as a single specific news item"
+  },
+  "DgtcnkKBda2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796782509,
+   "code": "DgtcnkKBda2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Web series review of a German drama, not relevant to local news or daily life in Chennai"
+  },
+  "DgsRHmZi1Uc": {
+   "source": "indianexpress",
+   "createdUtc": 1796792403,
+   "code": "DgsRHmZi1Uc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations are excluded under skip rules."
+  },
+  "DgtsERCEYWa": {
+   "source": "indianexpress",
+   "createdUtc": 1796788820,
+   "code": "DgtsERCEYWa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Procedural and distant news (Mumbai BMC) with low local appeal for Chennai."
+  },
+  "DgtkMgqpcug": {
+   "source": "indianexpress",
+   "createdUtc": 1796785285,
+   "code": "DgtkMgqpcug",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Civic fund allocations based on political affiliations in Mumbai wards, not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -21928,5 +22000,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
