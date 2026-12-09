@@ -1,704 +1,5 @@
 {
  "posts": {
-  "DgmV7qdi3PB": {
-   "source": "the_hindu",
-   "createdUtc": 1796542970,
-   "code": "DgmV7qdi3PB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Kochi restaurant fire is outside Tamil Nadu and does not affect Chennai."
-  },
-  "DgmV4pVEvH5": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796542901,
-   "code": "DgmV4pVEvH5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Birthdays and wishes are not posted."
-  },
-  "DgmVXp_BdC4": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796542643,
-   "code": "DgmVXp_BdC4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
-  },
-  "DgmUrUCBEbC": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796542287,
-   "code": "DgmUrUCBEbC",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine statements and debates on sports coaches are not posted."
-  },
-  "DgmTjkzphIb": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796541760,
-   "code": "DgmTjkzphIb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "thangkabalu-dmk-congress",
-   "scene": "politics",
-   "head": [
-    "Thangkabalu Slams",
-    "DMK Critics"
-   ],
-   "sub": "Congress leader responds to criticism.",
-   "caption": "Former TNCC chief Thangkabalu says the DMK has no eligibility to call Congress traitors. 🗣️🏛️",
-   "tags": [
-    "Tamil Nadu politics",
-    "Thangkabalu",
-    "Congress",
-    "DMK news",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmTg8UylZW": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796541680,
-   "code": "DgmTg8UylZW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "selvaperundhagai-delimitation",
-   "scene": "politics",
-   "head": [
-    "Selvaperundhagai",
-    "Explains Stand"
-   ],
-   "sub": "Congress leader clarifies party position on DMK.",
-   "caption": "Selvaperundhagai clarifies why he speaks for the DMK while remaining in the Congress party. 🎙️🤝",
-   "tags": [
-    "Selvaperundhagai",
-    "Tamil Nadu politics",
-    "Congress",
-    "DMK",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmTbIiksv6": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796541611,
-   "code": "DgmTbIiksv6",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Depression To",
-    "Form Tomorrow"
-   ],
-   "sub": "Weather system expected to form soon.",
-   "caption": "A new weather depression is expected to form tomorrow across the region. 🌧️⚠️\n\n[Chennai weather, Tamil Nadu weather, Weather update, Depression, Chennai news today]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Chennai weather",
-    "Tamil Nadu weather",
-    "Weather update",
-    "Depression",
-    "Chennai news today"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmTbIiksv6.jpg",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796543076/c7i0oazh3edt8sqgznpk.jpg",
-   "publishingAt": 1796543063
-  },
-  "DgmTMu8J6M2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796541553,
-   "code": "DgmTMu8J6M2",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "Mano Thangaraj",
-    "Hits BJP Over Film"
-   ],
-   "sub": "Ambedkar's name removal criticized.",
-   "caption": "Mano Thangaraj criticizes the removal of Ambedkar's name from 'Makkal Kaavalan'. 🎬📚",
-   "tags": [
-    "Makkal Kaavalan",
-    "Mano Thangaraj",
-    "Ambedkar",
-    "Tamil Nadu cinema",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgmSzpcJ_PC": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796541396,
-   "code": "DgmSzpcJ_PC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "thangkabalu-ambedkar-legacy",
-   "scene": "politics",
-   "head": [
-    "Thangkabalu On",
-    "Ambedkar Laws"
-   ],
-   "sub": "Congress leader hails constitution architect.",
-   "caption": "Thangkabalu states that laws framed by Ambedkar continue to guide India's freedom and democracy. 📜⚖️",
-   "tags": [
-    "Thangkabalu",
-    "Ambedkar",
-    "Congress",
-    "Tamil Nadu politics",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmWD0NAFb3": {
-   "source": "thanthitv",
-   "createdUtc": 1796542992,
-   "code": "DgmWD0NAFb3",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-spotify-wrapped",
-   "scene": "national",
-   "head": [
-    "PM Modi Shares",
-    "India 2026 Wrapped"
-   ],
-   "sub": "Prime Minister releases a Spotify-style 2026 review",
-   "caption": "PM Modi shared a Spotify-style 2026 Wrapped overview highlighting India's achievements. 📱📊",
-   "tags": [
-    "PM Modi",
-    "India 2026",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "Spotify Wrapped"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmVoV_MU2M": {
-   "source": "thanthitv",
-   "createdUtc": 1796542815,
-   "code": "DgmVoV_MU2M",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Madurai Gears Up",
-    "For PM Modi Visit"
-   ],
-   "sub": "Heavy security and clean-up work underway in Madurai",
-   "caption": "Madurai sees heavy security, barricades, and clean-up drives ahead of PM Modi's visit to Thiruparankundram. 🏛️🚓",
-   "tags": [
-    "PM Modi Madurai",
-    "Tamil Nadu politics",
-    "Madurai news",
-    "Chennai updates",
-    "Thiruparankundram"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmUvGVBkvL": {
-   "source": "thanthitv",
-   "createdUtc": 1796542372,
-   "code": "DgmUvGVBkvL",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "CPM Shanmugam",
-    "On PM Modi Visit"
-   ],
-   "sub": "CPM state secretary speaks on the Madurai visit timing",
-   "caption": "CPM state secretary Shanmugam questioned the timing of PM Modi's visit to Thiruparankundram. 🎙️⚠️",
-   "tags": [
-    "PM Modi visit",
-    "Tamil Nadu politics",
-    "CPM Shanmugam",
-    "Chennai updates",
-    "Madurai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmUhpqgFdA": {
-   "source": "thanthitv",
-   "createdUtc": 1796542188,
-   "code": "DgmUhpqgFdA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "selvaperundhagai-caste-discrimination",
-   "scene": "politics",
-   "head": [
-    "Selvaperunthagai",
-    "Questions Congress"
-   ],
-   "sub": "TN Congress former chief raises discrimination issue",
-   "caption": "TN Congress former chief Selvaperunthagai questions if untouchability exists in the party. 🛑🗳️",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Selvaperunthagai",
-    "Congress",
-    "Ambedkar"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmUBcFgC9n": {
-   "source": "thanthitv",
-   "createdUtc": 1796541924,
-   "code": "DgmUBcFgC9n",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgmT8ZemnBN": {
-   "source": "thanthitv",
-   "createdUtc": 1796541884,
-   "code": "DgmT8ZemnBN",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "whatsapp-sim-binding",
-   "scene": "business",
-   "head": [
-    "SIM Binding",
-    "Mandatory For Apps"
-   ],
-   "sub": "New rule for WhatsApp and Telegram from Jan 1",
-   "caption": "SIM binding becomes mandatory for WhatsApp, Telegram and 6 other apps from Jan 1. 📱🔒",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu tech",
-    "WhatsApp SIM binding",
-    "Telegram",
-    "Tech news"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgmT3pYCr8v": {
-   "source": "thanthitv",
-   "createdUtc": 1796541879,
-   "code": "DgmT3pYCr8v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgmS4IItqDL": {
-   "source": "thanthitv",
-   "createdUtc": 1796541371,
-   "code": "DgmS4IItqDL",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "STF Deployed For",
-    "Escaped Tiger"
-   ],
-   "sub": "Special forces arrive to catch Vandalur tiger.",
-   "caption": "Special Task Force personnel arrive with special training to safely capture the escaped Vandalur zoo tiger. 🐅🌲",
-   "tags": [
-    "Tiger escape Chennai",
-    "Vandalur Zoo",
-    "STF",
-    "Chennai news today",
-    "Tamil Nadu wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgmWltMSJ6h": {
-   "source": "newindianexpress",
-   "createdUtc": 1796543272,
-   "code": "DgmWltMSJ6h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgmTzEoM4gt": {
-   "source": "newindianexpress",
-   "createdUtc": 1796541810,
-   "code": "DgmTzEoM4gt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgmTN8hE-U5": {
-   "source": "newindianexpress",
-   "createdUtc": 1796541503,
-   "code": "DgmTN8hE-U5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgmZS11DvYL": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796544711,
-   "code": "DgmZS11DvYL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption about an incident in another state"
-  },
-  "DgmZKuPhXV8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796544675,
-   "code": "DgmZKuPhXV8",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Visit",
-    "Temple Inspected"
-   ],
-   "sub": "Former judges committee inspects temple in Madurai.",
-   "caption": "Former judges committee inspects the Tirupparankundram temple ahead of PM Modi's visit. 🛕🏛️",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi",
-    "Thiruparankundram",
-    "BJP"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmY3ajAlMR": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796544502,
-   "code": "DgmY3ajAlMR",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Nainar Nagendran",
-    "On PM Modi Visit"
-   ],
-   "sub": "BJP leader gives interview on Madurai visit.",
-   "caption": "BJP state leader Nainar Nagendran speaks about PM Modi's upcoming Tirupparankundram visit. 🎙️🇮🇳",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Nainar Nagendran",
-    "PM Modi",
-    "BJP"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmYmIPhdyN": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796544413,
-   "code": "DgmYmIPhdyN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgmYMZhAlnK": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796544153,
-   "code": "DgmYMZhAlnK",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Vinoj P. Selvam",
-    "Slams Opponents"
-   ],
-   "sub": "BJP state secretary comments on politics and harmony.",
-   "caption": "BJP state secretary Vinoj P. Selvam states that those spoiling religious harmony will see their politics fail. 🗣️🏛️",
-   "tags": [
-    "Tamil Nadu politics",
-    "Chennai news",
-    "Vinoj P Selvam",
-    "BJP",
-    "Madurai"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgmXVWqPTNL": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796543721,
-   "code": "DgmXVWqPTNL",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Man-Eater Tiger",
-    "Search Using Drones"
-   ],
-   "sub": "Forest department uses drones to search for tiger.",
-   "caption": "Forest department deploys drones in dense forest areas to search for the man-eater tiger. 🐅🚁",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu news",
-    "TigerSearchOperation",
-    "ForestDepartment",
-    "WildlifeAlert"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgmXRsOG_oz": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796543660,
-   "code": "DgmXRsOG_oz",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "legend-saravanan-chennai",
-   "scene": "chennai",
-   "head": [
-    "Legend Saravanan",
-    "In Padi"
-   ],
-   "sub": "Actor warmly welcomed by fans at a students festival.",
-   "caption": "Actor Legend Saravanan receives a grand welcome with crackers and drums at a students festival in Padi, Chennai. 🎉✨\n\n[Chennai news today, Tamil Nadu cinema, Legend Saravanan, Padi Chennai, Students Festival]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Legend Saravanan",
-    "Padi Chennai",
-    "Students Festival"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmXRsOG_oz.jpg",
-   "photoPage": "",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796550294/ktk7b1n4jl9xx1tyiiyo.jpg",
-   "publishingAt": 1796550280
-  },
-  "DgmW9B-kyr-": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796543461,
-   "code": "DgmW9B-kyr-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmYUKpAdKo": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796544209,
-   "code": "DgmYUKpAdKo",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Tiger Inside",
-    "Rescue Center"
-   ],
-   "sub": "Oonamancheri administration urges public not to panic.",
-   "caption": "Oonamancheri administration announces that the tiger is within the rescue center complex and urges the public not to panic. 🐅📢",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Oonamancheri",
-    "Tiger search",
-    "Vandalur Zoo"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgmYOl_iTwQ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796544130,
-   "code": "DgmYOl_iTwQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "State politics outside Tamil Nadu"
-  },
-  "DgmXWt5iWX9": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796543672,
-   "code": "DgmXWt5iWX9",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "Ambedkar Name",
-    "Muted In Film"
-   ],
-   "sub": "Manickam Tagore condemns muting Ambedkar's name.",
-   "caption": "Manickam Tagore condemns muting Ambedkar's name in the movie Makkal Kaavalan. 🎬📢",
-   "tags": [
-    "Tamil Nadu cinema",
-    "Chennai news",
-    "Manickam Tagore",
-    "Makkal Kaavalan",
-    "Ambedkar"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmVxTnAezb": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796542863,
-   "code": "DgmVxTnAezb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo",
-    "Tiger Search"
-   ],
-   "sub": "Thick bushes delay the search for the tiger",
-   "caption": "Forest department uses 2.5ft camera trapping devices near the Vandalur Zoo rehabilitation center due to thick bushes. 🐅🌿",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "tiger search",
-    "forest department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgmVmLnj0Ga": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796542770,
-   "code": "DgmVmLnj0Ga",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo",
-    "Tiger Search"
-   ],
-   "sub": "Thick bushes delay the search for the tiger",
-   "caption": "Forest department uses 2.5ft camera trapping devices near the Vandalur Zoo rehabilitation center due to thick bushes. 🐅🌿",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "tiger search",
-    "forest department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgmTvwqDuup": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796541811,
-   "code": "DgmTvwqDuup",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi",
-    "Tiruparangundram"
-   ],
-   "sub": "Former judges inspect Tiruparangundram temple",
-   "caption": "Retired judges Vaithiyanathan and Parthiban inspected the Tiruparangundram temple ahead of PM Modi's visit this evening. 🏛️",
-   "tags": [
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "PM Modi",
-    "Tiruparangundram",
-    "Madurai visit"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmTvkyNSPS": {
-   "source": "thenewsminute",
-   "createdUtc": 1796541872,
-   "code": "DgmTvkyNSPS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague or opinion piece"
-  },
   "DgmcNfHh6Y6": {
    "source": "news7tamil",
    "createdUtc": 1796546219,
@@ -790,15 +91,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgmVYSoBf4P": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796542723,
-   "code": "DgmVYSoBf4P",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
   "Dgmd-h8yrY7": {
    "source": "indiatoday",
    "createdUtc": 1796547177,
@@ -840,22 +132,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgmYqnOGIop": {
-   "source": "indiatoday",
-   "createdUtc": 1796544359,
-   "code": "DgmYqnOGIop",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmTzZtDdqZ": {
-   "source": "indiatoday",
-   "createdUtc": 1796541809,
-   "code": "DgmTzZtDdqZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Happens in Hyderabad, not relevant to Chennai or Tamil Nadu daily life"
-  },
   "DgmdJ3uJnog": {
    "source": "abpnadu",
    "createdUtc": 1796546713,
@@ -889,37 +165,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgmZgjsGW3K": {
-   "source": "abpnadu",
-   "createdUtc": 1796544830,
-   "code": "DgmZgjsGW3K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmZPnyCYV0": {
-   "source": "abpnadu",
-   "createdUtc": 1796544684,
-   "code": "DgmZPnyCYV0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmY9yKjRVn": {
-   "source": "abpnadu",
-   "createdUtc": 1796544536,
-   "code": "DgmY9yKjRVn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmX-bPBduy": {
-   "source": "abpnadu",
-   "createdUtc": 1796543998,
-   "code": "DgmX-bPBduy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgmct-Tk4g2": {
    "source": "jayaplusnews",
    "createdUtc": 1796546484,
@@ -945,38 +190,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
   },
-  "DgmXtKeE39k": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796543855,
-   "code": "DgmXtKeE39k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmWiFhk3iG": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796543240,
-   "code": "DgmWiFhk3iG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmU3j0E5vy": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796542368,
-   "code": "DgmU3j0E5vy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmTLw_k_KB": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796541485,
-   "code": "DgmTLw_k_KB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgmexEjgpw_": {
    "source": "timesofindia",
    "createdUtc": 1796547606,
@@ -992,55 +205,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "National political figures meeting at a national event"
-  },
-  "DgmXSxOkpN7": {
-   "source": "timesofindia",
-   "createdUtc": 1796543639,
-   "code": "DgmXSxOkpN7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "makkal-kavalan-ambedkar"
-  },
-  "DgmVO2jFoFQ": {
-   "source": "timesofindia",
-   "createdUtc": 1796542562,
-   "code": "DgmVO2jFoFQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmUwRXkZsZ": {
-   "source": "timesofindia",
-   "createdUtc": 1796542312,
-   "code": "DgmUwRXkZsZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmUkUGkW0H": {
-   "source": "timesofindia",
-   "createdUtc": 1796542217,
-   "code": "DgmUkUGkW0H",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmUORcERhZ": {
-   "source": "timesofindia",
-   "createdUtc": 1796542034,
-   "code": "DgmUORcERhZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmTcQFEdr6": {
-   "source": "timesofindia",
-   "createdUtc": 1796541624,
-   "code": "DgmTcQFEdr6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgmgBBGk2Xt": {
    "source": "ndtv",
@@ -1090,22 +254,6 @@
    "reason": "Sensitive topic involving crime and assault",
    "story": "uttar-pradesh-bhadohi-incident"
   },
-  "DgmXkfPxIxn": {
-   "source": "ndtv",
-   "createdUtc": 1796543929,
-   "code": "DgmXkfPxIxn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmXKN3hCit": {
-   "source": "ndtv",
-   "createdUtc": 1796543523,
-   "code": "DgmXKN3hCit",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgmgkZqnw2K": {
    "source": "hindustantimes",
    "createdUtc": 1796547601,
@@ -1122,38 +270,6 @@
    "status": "skipped",
    "reason": "Global tech industry opinion piece not relevant to local daily life"
   },
-  "DgmWT5oEh6O": {
-   "source": "hindustantimes",
-   "createdUtc": 1796543101,
-   "code": "DgmWT5oEh6O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmV3lGnytB": {
-   "source": "hindustantimes",
-   "createdUtc": 1796542892,
-   "code": "DgmV3lGnytB",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgmUySgH_SS": {
-   "source": "hindustantimes",
-   "createdUtc": 1796542325,
-   "code": "DgmUySgH_SS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmTE6OHxXS": {
-   "source": "hindustantimes",
-   "createdUtc": 1796541428,
-   "code": "DgmTE6OHxXS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-car-attack-bjp"
-  },
   "DgmiSSoEUi7": {
    "source": "indianexpress",
    "createdUtc": 1796549401,
@@ -1169,13 +285,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Happened outside Tamil Nadu"
-  },
-  "DgmUnkEEVgr": {
-   "source": "indianexpress",
-   "createdUtc": 1796542218,
-   "code": "DgmUnkEEVgr",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgmjDoTOuQW": {
    "source": "timesnow",
@@ -1290,22 +399,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not related to Chennai or Tamil Nadu"
-  },
-  "DgmZCOojrE0": {
-   "source": "cnnnews18",
-   "createdUtc": 1796544552,
-   "code": "DgmZCOojrE0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news"
-  },
-  "DgmXMaviMyf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796543587,
-   "code": "DgmXMaviMyf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened outside Tamil Nadu"
   },
   "DgmmBL4D3pK": {
    "source": "polimernews",
@@ -21440,6 +20533,271 @@
    "code": "Dgt9WAfhEHD",
    "rising": false,
    "status": "unjudged"
+  },
+  "DguG_P1hMU9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796803716,
+   "code": "DguG_P1hMU9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguGNYLBrDk": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796803162,
+   "code": "DguGNYLBrDk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguFUdLBfD6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796802735,
+   "code": "DguFUdLBfD6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DguEvp_ByN5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796802436,
+   "code": "DguEvp_ByN5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DguD1lnBqiR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796802130,
+   "code": "DguD1lnBqiR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguELxJhrhW": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796802059,
+   "code": "DguELxJhrhW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "dmk-delimitation-meetings",
+   "scene": "politics",
+   "head": [
+    "DMK Delimitation Meetings"
+   ],
+   "sub": "DMK announces explanatory meetings on delimitation.",
+   "photo": "political meeting hall",
+   "caption": "🗳️ DMK announces public meetings on delimitation!\n\nThe DMK has announced that explanatory meetings regarding the constituency delimitation issue will be held on December 12 and 13.\n\nWhat are your thoughts on constituency delimitation? 👇",
+   "tags": [
+    "DMK news",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Delimitation issue",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DguCeqkhacP": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796801246,
+   "code": "DguCeqkhacP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-dargah-petition",
+   "scene": "general",
+   "head": [
+    "Thiruparankundram Verdict"
+   ],
+   "sub": "Supreme Court verdict on Thiruparankundram Dargah.",
+   "photo": "Madurai temple tower",
+   "caption": "⚖️ Supreme Court verdict on Thiruparankundram Dargah!\n\nThe Supreme Court is set to deliver its verdict tomorrow regarding the flag hoisting and Kandoori festival at the Thiruparankundram Sikandar Dargah in Madurai.\n\nHave you visited Thiruparankundram? 👇",
+   "tags": [
+    "Madurai news",
+    "Thiruparankundram",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Supreme Court verdict"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DguCoiQBKel": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796801246,
+   "code": "DguCoiQBKel",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "DguH0aajVPl": {
+   "source": "indiatoday",
+   "createdUtc": 1796803962,
+   "code": "DguH0aajVPl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguGDgtyDVG": {
+   "source": "indiatoday",
+   "createdUtc": 1796803040,
+   "code": "DguGDgtyDVG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguFItGy7ZA": {
+   "source": "indiatoday",
+   "createdUtc": 1796802603,
+   "code": "DguFItGy7ZA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Gorakhpur, Uttar Pradesh is outside Chennai and Tamil Nadu and does not affect daily life there"
+  },
+  "DguDohEGJWN": {
+   "source": "indiatoday",
+   "createdUtc": 1796801767,
+   "code": "DguDohEGJWN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Supreme Court ruling on an IAS officer in Delhi does not affect Chennai or Tamil Nadu"
+  },
+  "DguBY--DQtt": {
+   "source": "indiatoday",
+   "createdUtc": 1796800591,
+   "code": "DguBY--DQtt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, international politics"
+  },
+  "DguANzJy5j1": {
+   "source": "indiatoday",
+   "createdUtc": 1796800076,
+   "code": "DguANzJy5j1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, national politics"
+  },
+  "Dgt9VB5SM96": {
+   "source": "indiatoday",
+   "createdUtc": 1796798467,
+   "code": "Dgt9VB5SM96",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, Delhi air quality"
+  },
+  "Dgt7uENyLUx": {
+   "source": "indiatoday",
+   "createdUtc": 1796797642,
+   "code": "Dgt7uENyLUx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, entertainment/sports viral"
+  },
+  "DguH-hPpq1V": {
+   "source": "abpnadu",
+   "createdUtc": 1796804046,
+   "code": "DguH-hPpq1V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguHnNDparY": {
+   "source": "abpnadu",
+   "createdUtc": 1796803855,
+   "code": "DguHnNDparY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguHNeiplWm": {
+   "source": "abpnadu",
+   "createdUtc": 1796803644,
+   "code": "DguHNeiplWm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguG2UaCfyO": {
+   "source": "abpnadu",
+   "createdUtc": 1796803478,
+   "code": "DguG2UaCfyO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguGi25jPi0": {
+   "source": "abpnadu",
+   "createdUtc": 1796803321,
+   "code": "DguGi25jPi0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Spotted"
+   ],
+   "sub": "A tiger at Vandalur Zoo was caught on camera.",
+   "photo": "zoo tiger enclosure",
+   "caption": "🐅 A tiger at Vandalur Zoo has been caught on camera again, with a video going viral.\n\n📍 The incident was reported at Vandalur Zoo in Tamil Nadu.\n\n📹 The animal was spotted by a camera, sparking widespread interest and viral circulation of the footage.\n\nWhat do you think about this wild sighting? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Vandalur Zoo",
+    "Tiger sighting",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DguGHokACdw": {
+   "source": "abpnadu",
+   "createdUtc": 1796803107,
+   "code": "DguGHokACdw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguFdL-juSU": {
+   "source": "abpnadu",
+   "createdUtc": 1796802763,
+   "code": "DguFdL-juSU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DguEedinEZY": {
+   "source": "abpnadu",
+   "createdUtc": 1796802234,
+   "code": "DguEedinEZY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiruchendur-aragaja-sale",
+   "scene": "general",
+   "head": [
+    "Aragaja Sold As Prasadam"
+   ],
+   "sub": "Young woman sells aragaja as Tiruchendur prasadam.",
+   "photo": "temple prashad offering",
+   "caption": "😲 Aragaja was sold as Tiruchendur prasadam!\n\nA young woman in Tamil Nadu was caught selling aragaja, claiming it was sacred prasadam from the Tiruchendur temple, shocking the temple administration.\n\nHave you ever encountered fake prasadam at temples? 👇",
+   "tags": [
+    "Tiruchendur news",
+    "Tamil Nadu news",
+    "Chennai news",
+    "Temple news",
+    "Tamil Nadu temples"
+   ],
+   "urgent": false,
+   "flags": []
   }
  },
  "published": [
@@ -22136,5 +21494,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
