@@ -1,133 +1,11 @@
 {
  "posts": {
-  "DgnWWSJi_Cl": {
-   "source": "the_hindu",
-   "createdUtc": 1796576787,
-   "code": "DgnWWSJi_Cl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnXTHFp1iX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796577261,
-   "code": "DgnXTHFp1iX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnWnWIEudv": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796576838,
-   "code": "DgnWnWIEudv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnWeoYkpHb": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796576766,
-   "code": "DgnWeoYkpHb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnV4fdhoTK": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796576464,
-   "code": "DgnV4fdhoTK",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnUD82pNBN": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796575572,
-   "code": "DgnUD82pNBN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnUMylBEYW": {
-   "source": "thanthitv",
-   "createdUtc": 1796575715,
-   "code": "DgnUMylBEYW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "edappadi-palaniswami-law-and-order"
-  },
-  "DgnUDDABJn2": {
-   "source": "thanthitv",
-   "createdUtc": 1796575519,
-   "code": "DgnUDDABJn2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnT6sjBt-g": {
-   "source": "thanthitv",
-   "createdUtc": 1796575503,
-   "code": "DgnT6sjBt-g",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnT-sLuvfP": {
-   "source": "thanthitv",
-   "createdUtc": 1796575482,
-   "code": "DgnT-sLuvfP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnT54fhSAc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796575618,
-   "code": "DgnT54fhSAc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgnUEvOjSoO": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796575533,
-   "code": "DgnUEvOjSoO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgnYg6vCbpP": {
    "source": "news18tamilnadu",
    "createdUtc": 1796577834,
    "code": "DgnYg6vCbpP",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgnW65AjlWf": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796577024,
-   "code": "DgnW65AjlWf",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi meets L Murugan"
-   ],
-   "sub": "PM interacts with former Union Minister in Madurai.",
-   "photo": "Indian politicians meeting",
-   "caption": "🤝 Prime Minister Narendra Modi warmly interacted with former Union Minister L. Murugan.\n\n📍 The interaction took place in Madurai while L. Murugan was observing a fast wearing a sacred garland.\n\n💬 What are your thoughts on this visit? 👇",
-   "tags": [
-    "PM Modi",
-    "L Murugan",
-    "Madurai news",
-    "Tamil Nadu politics",
-    "BJP Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dgne0B0xoQD": {
    "source": "indiatoday",
@@ -149,21 +27,6 @@
    "source": "indiatoday",
    "createdUtc": 1796579405,
    "code": "DgnblC6h3ZA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgnWjhJS_cW": {
-   "source": "indiatoday",
-   "createdUtc": 1796576881,
-   "code": "DgnWjhJS_cW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnUDF0TkJ-": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796575656,
-   "code": "DgnUDF0TkJ-",
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
@@ -191,14 +54,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgnIF1SEvvv": {
-   "source": "timesofindia",
-   "createdUtc": 1796576402,
-   "code": "DgnIF1SEvvv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgnd4qRspJr": {
    "source": "ndtv",
    "createdUtc": 1796580834,
@@ -211,14 +66,6 @@
    "source": "ndtv",
    "createdUtc": 1796579108,
    "code": "DgncrqShBEo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnWedChuRE": {
-   "source": "ndtv",
-   "createdUtc": 1796576769,
-   "code": "DgnWedChuRE",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -239,14 +86,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgnIHmRn-N8": {
-   "source": "hindustantimes",
-   "createdUtc": 1796575500,
-   "code": "DgnIHmRn-N8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgn0sRCkU7F": {
    "source": "indianexpress",
    "createdUtc": 1796585401,
@@ -262,14 +101,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Feature article on family political divisions in Punjab, lacks appeal and local connection."
-  },
-  "Dgm9x72kWW-": {
-   "source": "indianexpress",
-   "createdUtc": 1796576404,
-   "code": "Dgm9x72kWW-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgncucdzNoi": {
    "source": "timesnow",
@@ -312,41 +143,6 @@
    "urgent": false,
    "flags": [
     "politics",
-    "major"
-   ]
-  },
-  "DgnW9XBBPGw": {
-   "source": "timesnow",
-   "createdUtc": 1796577046,
-   "code": "DgnW9XBBPGw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Religious ceremony"
-  },
-  "DgnUpH9B0Rd": {
-   "source": "timesnow",
-   "createdUtc": 1796575805,
-   "code": "DgnUpH9B0Rd",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "CBFC Defends Mute"
-   ],
-   "sub": "Makers agreed to mute Ambedkar's name.",
-   "photo": "film censor board office",
-   "caption": "🎬 CBFC defends muting name in Tamil film.\n\n📍 The Central Board of Film Certification stated that filmmakers agreed to mute the name 'Ambedkar' in the Tamil film Makkal Kaavalan.\n\n🗣️ The decision involving protagonist Manikandan has sparked criticism and a debate over artistic freedom.\n\nWhat are your thoughts on this decision? 👇",
-   "tags": [
-    "Chennai cinema",
-    "Tamil Nadu news",
-    "Makkal Kaavalan",
-    "CBFC",
-    "BR Ambedkar"
-   ],
-   "urgent": false,
-   "flags": [
     "major"
    ]
   },
@@ -405,14 +201,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promos, show clips, memes"
-  },
-  "DgnVye-CKfZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796576405,
-   "code": "DgnVye-CKfZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgnjuJ6HB49": {
    "source": "thanthitv",
@@ -19336,6 +19124,170 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgvB9dNnV5y": {
+   "source": "abpnadu",
+   "createdUtc": 1796834471,
+   "code": "DgvB9dNnV5y",
+   "rising": true,
+   "status": "skipped",
+   "reason": "One leader criticising another or routine political statements without major direct policy impact."
+  },
+  "Dgu_1oHuEbv": {
+   "source": "abpnadu",
+   "createdUtc": 1796833335,
+   "code": "Dgu_1oHuEbv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague; lacks specific area, district, or reason."
+  },
+  "Dgu_YUCuRSE": {
+   "source": "abpnadu",
+   "createdUtc": 1796833095,
+   "code": "Dgu_YUCuRSE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dgu-_PkkfJS": {
+   "source": "abpnadu",
+   "createdUtc": 1796832909,
+   "code": "Dgu-_PkkfJS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: US space mining plan is not relevant to Chennai or Tamil Nadu daily life and does not meet the appeal threshold."
+  },
+  "Dgu-zdBHyBz": {
+   "source": "abpnadu",
+   "createdUtc": 1796832812,
+   "code": "Dgu-zdBHyBz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political criticism between Annamalai and Kanimozhi is routine political statement with low appeal."
+  },
+  "Dgu9LaWkyiE": {
+   "source": "abpnadu",
+   "createdUtc": 1796831937,
+   "code": "Dgu9LaWkyiE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu9FBrE8fS": {
+   "source": "abpnadu",
+   "createdUtc": 1796831905,
+   "code": "Dgu9FBrE8fS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes. Actor Simbu photo session is not newsworthy enough."
+  },
+  "Dgu8b0ju8rm": {
+   "source": "abpnadu",
+   "createdUtc": 1796831550,
+   "code": "Dgu8b0ju8rm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvCelszh-R": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796834719,
+   "code": "DgvCelszh-R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened."
+  },
+  "DgvCEH3z_lK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796834502,
+   "code": "DgvCEH3z_lK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and crime news violate skip rules."
+  },
+  "DgvBMxlTZUP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796834049,
+   "code": "DgvBMxlTZUP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political opinion/statement without significant policy decision."
+  },
+  "DgvAFGNz-Ei": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796833462,
+   "code": "DgvAFGNz-Ei",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu_5Qdz-AQ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796833365,
+   "code": "Dgu_5Qdz-AQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened."
+  },
+  "Dgu8MyVTv_y": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796831427,
+   "code": "Dgu8MyVTv_y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes. Fan moment of Simbu in Bengaluru is routine."
+  },
+  "Dgu6ZkSzYhS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796830484,
+   "code": "Dgu6ZkSzYhS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths."
+  },
+  "Dgu5O6vTsmN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796829872,
+   "code": "Dgu5O6vTsmN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvEPN9Eue-": {
+   "source": "timesofindia",
+   "createdUtc": 1796835601,
+   "code": "DgvEPN9Eue-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu and lacks local relevance."
+  },
+  "Dgu9rBUAEzD": {
+   "source": "timesofindia",
+   "createdUtc": 1796833803,
+   "code": "Dgu9rBUAEzD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National appointment not specific to Chennai or Tamil Nadu daily life."
+  },
+  "Dgu8kk5AT8H": {
+   "source": "timesofindia",
+   "createdUtc": 1796831622,
+   "code": "Dgu8kk5AT8H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: animal cruelty, crime accusations, violence."
+  },
+  "Dgu4gbYAPKB": {
+   "source": "timesofindia",
+   "createdUtc": 1796829491,
+   "code": "Dgu4gbYAPKB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political speculation and routine statements by leaders without local impact."
+  },
+  "DguyQf-gF77": {
+   "source": "timesofindia",
+   "createdUtc": 1796826214,
+   "code": "DguyQf-gF77",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20068,5 +20020,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
