@@ -1,34 +1,5 @@
 {
  "posts": {
-  "Dgm3W_fB1l3": {
-   "source": "ndtv",
-   "createdUtc": 1796560495,
-   "code": "Dgm3W_fB1l3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgm2oBjTolo": {
-   "source": "ndtv",
-   "createdUtc": 1796560125,
-   "code": "Dgm2oBjTolo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm2Fa5zEuD": {
-   "source": "hindustantimes",
-   "createdUtc": 1796559785,
-   "code": "Dgm2Fa5zEuD",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgm3F7tCbO8": {
-   "source": "indianexpress",
-   "createdUtc": 1796560450,
-   "code": "Dgm3F7tCbO8",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgm7ozAI-fR": {
    "source": "timesnow",
    "createdUtc": 1796562694,
@@ -43,30 +14,6 @@
    "code": "Dgm5Bd0yExN",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgm26l1o8au": {
-   "source": "timesnow",
-   "createdUtc": 1796560201,
-   "code": "Dgm26l1o8au",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgm2cV9o-iI": {
-   "source": "timesnow",
-   "createdUtc": 1796559971,
-   "code": "Dgm2cV9o-iI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgm1a60yzes": {
-   "source": "timesnow",
-   "createdUtc": 1796559546,
-   "code": "Dgm1a60yzes",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mathura-kar-seva-incident"
   },
   "Dgm7s7ICHI4": {
    "source": "cnnnews18",
@@ -83,77 +30,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
-  },
-  "Dgm4ebgIBT1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796561036,
-   "code": "Dgm4ebgIBT1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgm35XZiK-6": {
-   "source": "cnnnews18",
-   "createdUtc": 1796560733,
-   "code": "Dgm35XZiK-6",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgm3AOFsqDE": {
-   "source": "cnnnews18",
-   "createdUtc": 1796560343,
-   "code": "Dgm3AOFsqDE",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Prime Minister offers prayers at temple",
-   "photo": "ancient stone temple pillars",
-   "caption": "🛕 Prime Minister Narendra Modi offers prayers in Madurai!\n\n🙏 Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu, and paid obeisance with a 'Sashtang Dandvat Pranam'.\n\n📍 The visit drew attention as part of his schedule in the temple town.\n\n💬 Have you visited this historic temple? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Tamil Nadu news",
-    "Thiruparankundram temple",
-    "Madurai updates",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm1wUeCHOl": {
-   "source": "cnnnews18",
-   "createdUtc": 1796559610,
-   "code": "Dgm1wUeCHOl",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Temple Visit"
-   ],
-   "sub": "Prime Minister offers prayers in Madurai",
-   "photo": "traditional temple corridor",
-   "caption": "🛕 Prime Minister Narendra Modi visits Madurai temple!\n\n🙏 Prime Minister Narendra Modi offered prayers at the Arulmigu Subramaniya Swamy Temple in Thiruparankundram, Madurai, Tamil Nadu.\n\n📍 The visit took place during his official engagements in the southern district.\n\n💬 Have you visited Thiruparankundram recently? 👇",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Tamil Nadu politics",
-    "Thiruparankundram temple",
-    "Madurai news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dgm70yuCp2-": {
    "source": "polimernews",
@@ -360,14 +236,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "us-military-execution"
-  },
-  "Dgm1gp5jZDK": {
-   "source": "the_hindu",
-   "createdUtc": 1796559554,
-   "code": "Dgm1gp5jZDK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of prakash-raj-car-attack-bjp"
   },
   "Dgm_U3kvMaj": {
    "source": "puthiyathalaimurai",
@@ -904,35 +772,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgm3nI4B7qV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796560671,
-   "code": "Dgm3nI4B7qV",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "New Twist in Vandalur Zoo"
-   ],
-   "sub": "Fresh complications arise in tracing the escaped tiger.",
-   "photo": "forest trees wildlife path",
-   "caption": "Is the search for the escaped tiger hitting major roadblocks? 🐅\n\n🔍 New complications have emerged in the ongoing efforts to locate and capture the tiger near the Vandalur Zoo area in Chennai.\n\n🌳 Forest Department teams are facing fresh hurdles on the ground as the search operation enters a critical phase.\n\nHave you heard any updates about this in your neighborhood? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Chennai tiger escape",
-    "Tamil Nadu news",
-    "Forest Department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "DgnIEccBdAP": {
    "source": "indiatoday",
    "createdUtc": 1796569205,
@@ -1039,34 +878,6 @@
     "Tamil Nadu politics",
     "Narendra Modi",
     "Thiruparankundram",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgm3lOhRxRw": {
-   "source": "indiatoday",
-   "createdUtc": 1796560625,
-   "code": "Dgm3lOhRxRw",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Temple Visit"
-   ],
-   "sub": "PM Modi prayed at Thiruparankundram Temple.",
-   "photo": "historic hindu temple gopuram",
-   "caption": "Did you catch updates on PM Modi's temple visit in Tamil Nadu? 🛕\n\n🙏 Prime Minister Narendra Modi offered prayers at the revered Arulmigu Subramaniya Swamy Temple.\n\n📍 The sacred event took place at Thiruparankundram, drawing attention to the historic Lord Murugan temple.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Narendra Modi",
-    "Subramaniya Swamy Temple",
     "Tamil Nadu news"
    ],
    "urgent": false,
@@ -19954,6 +19765,373 @@
    "code": "DgufFG3DnX-",
    "rising": false,
    "status": "unjudged"
+  },
+  "DguehNRDxsU": {
+   "source": "newindianexpress",
+   "createdUtc": 1796815890,
+   "code": "DguehNRDxsU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations, stunts involving safety risks"
+  },
+  "DguafFijdfR": {
+   "source": "newindianexpress",
+   "createdUtc": 1796813775,
+   "code": "DguafFijdfR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DguW7s2Byy6": {
+   "source": "newindianexpress",
+   "createdUtc": 1796811889,
+   "code": "DguW7s2Byy6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion pieces, blog posts"
+  },
+  "DguVAOKBTXk": {
+   "source": "newindianexpress",
+   "createdUtc": 1796810917,
+   "code": "DguVAOKBTXk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion commentary and analysis post without direct local news update"
+  },
+  "DgumPi2E6qB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796820016,
+   "code": "DgumPi2E6qB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgul4-RjSdh": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796819736,
+   "code": "Dgul4-RjSdh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgulyFPF9c7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796819680,
+   "code": "DgulyFPF9c7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "traffic",
+   "head": [
+    "Chennai Water Supply Alert"
+   ],
+   "sub": "Alternate day tanker booking details released",
+   "photo": "water tanker lorry",
+   "caption": "💧 How can you book water tankers in Chennai starting tomorrow?\n\n🚚 Chennai Metro Water has announced that water will be supplied on alternate days starting tomorrow, releasing booking charges and details.\n\n📱 Residents needing extra water can book daily between 7:00 AM and 3:00 PM via official websites.\n\n👇 Have you faced water supply changes in your area?",
+   "tags": [
+    "Chennai water supply",
+    "Water tanker booking",
+    "Chennai Metro Water",
+    "Chennai news",
+    "Tamil Nadu daily life"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgulcmAgrAQ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796819536,
+   "code": "DgulcmAgrAQ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-dengue-prevention",
+   "scene": "general",
+   "head": [
+    "Dengue Control Measures On"
+   ],
+   "sub": "7 day mosquito eradication drive across TN",
+   "photo": "mosquito repellent spray",
+   "caption": "🦟 How is Tamil Nadu tackling dengue prevention across the state?\n\n🏥 Minister Arunraj has stated that dengue is completely under control in Tamil Nadu and announced a 7-day intensive mosquito larvae eradication drive across the state.\n\n🏡 Residents have been advised not to let water stagnate in household items to prevent mosquito breeding.\n\n👇 Are municipal workers checking for stagnant water in your neighborhood?",
+   "tags": [
+    "Dengue prevention",
+    "Minister Arunraj",
+    "Tamil Nadu health",
+    "Chennai news",
+    "Aedes mosquito"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dguk9XWjCgv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796819269,
+   "code": "Dguk9XWjCgv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "show clips, memes"
+  },
+  "DgukSvEl2Hu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796818899,
+   "code": "DgukSvEl2Hu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, show guides"
+  },
+  "Dguj7aoGZfS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796818737,
+   "code": "Dguj7aoGZfS",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "srilanka-baby-elephant-rescue",
+   "scene": "general",
+   "head": [
+    "Baby Elephant Rescued"
+   ],
+   "sub": "Stuck calf reunited with mother safely",
+   "photo": "baby elephant in forest",
+   "caption": "🐘 A rescued baby elephant is back with its mother!\n\n🌿 A one-year-old elephant calf that got stuck in a pool in Sri Lanka has been rescued safely by a rescue team.\n\n❤️ After a long time, the mother and calf were successfully reunited in the wild following the rescue operation.\n\nHave you ever witnessed a wildlife rescue? 👇",
+   "tags": [
+    "BabyElephant",
+    "AnimalRescue",
+    "SriLanka",
+    "Chennai news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dguj2hOl1Lv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796818668,
+   "code": "Dguj2hOl1Lv",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "imdb-top-web-series-2026",
+   "scene": "cinema",
+   "head": [
+    "The Boys Tops IMDB 2026"
+   ],
+   "sub": "Top web series list released by IMDB",
+   "photo": "streaming television screen",
+   "caption": "📺 Which web series topped IMDB's list for 2026?\n\n⭐ IMDB has released its top web series rankings for 2026, with 'The Boys' securing the number one spot.\n\n🎬 Other shows following in the top positions include 'A Knight of the Seven Kingdoms', 'The Pitt', 'Stranger Things', and 'I Will Find You'.\n\n👇 Which of these web series have you watched?",
+   "tags": [
+    "IMDB",
+    "The Boys",
+    "Top web series",
+    "Chennai entertainment",
+    "Tamil Nadu streaming"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgumrdkHICd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796820170,
+   "code": "DgumrdkHICd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "world-chess-championship-gukesh",
+   "scene": "general",
+   "head": [
+    "Gukesh Faces Must-Win Match"
+   ],
+   "sub": "World Chess Championship title defence at stake",
+   "photo": "chess board pieces",
+   "caption": "♟️ Can Gukesh defend his World Chess Championship title in the next match?\n\n🇮🇳 India's chess star Gukesh has been pushed to a must-win situation in the upcoming game to retain his World Chess Championship title.\n\n👇 Are you following the championship matches closely?",
+   "tags": [
+    "World Chess Championship",
+    "Gukesh",
+    "Tamil Nadu news",
+    "Chess news",
+    "Chennai sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgumpxWCV90": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796820128,
+   "code": "DgumpxWCV90",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "No Sign Of Tiger Hunt"
+   ],
+   "sub": "Principal Chief Conservator Rajkumar states",
+   "photo": "forest trees wildlife",
+   "caption": "🐅 Has the tiger hunted any animals during its movement?\n\n🌳 Principal Chief Conservator of Forests Rajkumar has stated that there is no evidence of the tiger having hunted any animals so far.\n\n👇 Have you been following updates on this search operation?",
+   "tags": [
+    "Tiger search",
+    "Forest Department",
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Rajkumar"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgumSMRgAyp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796819961,
+   "code": "DgumSMRgAyp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "dindigul-basketball-gold",
+   "scene": "general",
+   "head": [
+    "Dindigul Girls Win Gold"
+   ],
+   "sub": "State level basketball victory celebration",
+   "photo": "basketball hoop court",
+   "caption": "🏀 How were the state-level basketball champions welcomed in Dindigul?\n\n🏆 School students from Pattiveeranpatti in Dindigul district won gold medals in the state-level basketball tournament and received a grand welcome with traditional drums.\n\n👇 Do you play basketball in your school or college?",
+   "tags": [
+    "Dindigul",
+    "Basketball",
+    "Tamil Nadu sports",
+    "Pattiveeranpatti",
+    "Chennai sports"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgulsa1CSIa": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796819625,
+   "code": "Dgulsa1CSIa",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "madras-high-court-microplastic",
+   "scene": "general",
+   "head": [
+    "Microplastic Warning Ordered"
+   ],
+   "sub": "Madras High Court issues directive for bottles",
+   "photo": "plastic water bottle",
+   "caption": "⚠️ Should water bottles carry microplastic warnings?\n\n⚖️ The Madras High Court has issued a strict directive to companies making water bottles, salt, and sugar packets that microplastic warning messages must be printed on them.\n\n👇 Do you check product packaging labels before buying?",
+   "tags": [
+    "Madras High Court",
+    "Microplastic warning",
+    "Chennai court news",
+    "Tamil Nadu high court",
+    "Chennai health"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgulU5NCcdw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796819433,
+   "code": "DgulU5NCcdw",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-madurai-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay To Visit Madurai?"
+   ],
+   "sub": "Reports indicate upcoming political travel",
+   "photo": "government car convoy",
+   "caption": "✈️ Is Chief Minister Vijay scheduled to visit Madurai?\n\n🏛️ Reports indicate that Chief Minister Vijay is likely to travel to Madurai for official engagements.\n\n👇 What local issues do you think need attention during this visit?",
+   "tags": [
+    "CM Vijay",
+    "Madurai visit",
+    "Tamil Nadu politics",
+    "Chennai politicians",
+    "DMK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dguk4EtCREd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796819197,
+   "code": "Dguk4EtCREd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgukrqNjZd0": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796819122,
+   "code": "DgukrqNjZd0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Kanimozhi Somu on Tiger"
+   ],
+   "sub": "DMK ex-MP blames govt apathy for escape",
+   "photo": "tiger in forest",
+   "caption": "🐅 Is government apathy to blame for the tiger escape?\n\n💬 Former DMK MP Kanimozhi Somu has blamed government apathy for the tiger escaping in Tamil Nadu, raising serious questions over the situation.\n\n🔍 The statement comes as authorities continue monitoring and handling reports regarding the animal's movement.\n\nWhat are your thoughts on this situation? 👇",
+   "tags": [
+    "TigerEscape",
+    "KanimozhiSomu",
+    "DMK news",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DguhhJYCaF8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796817436,
+   "code": "DguhhJYCaF8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Minister Denies Tiger"
+   ],
+   "sub": "Says tiger hasn't entered residential areas",
+   "photo": "forest wildlife monitoring",
+   "caption": "🐅 Has the tiger really entered residential areas?\n\n💬 Minister Ranjith Kumar has clarified that the tiger has not left the forest area, amid public claims that a tiger had entered a town.\n\n🔍 He stated that the animal's movement is being continuously monitored and preventive barricades are being set up to stop it from leaving the forest.\n\nHave you heard about this situation in your area? 👇",
+   "tags": [
+    "MinisterRanjithKumar",
+    "TigerEscape",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Wildlife news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
   }
  },
  "published": [
@@ -20664,5 +20842,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
