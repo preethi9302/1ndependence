@@ -80,31 +80,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796540571/qqt8m5cooxspxcvlkoiu.jpg",
    "publishingAt": 1796540558
   },
-  "Dgl8l9EEsVK": {
-   "source": "hindustantimes",
-   "createdUtc": 1796531402,
-   "code": "Dgl8l9EEsVK",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sitharaman-profit-sharing",
-   "scene": "business",
-   "head": [
-    "Nirmala Sitharaman",
-    "On Profit Sharing"
-   ],
-   "sub": "FM backs sharing company profits with workers.",
-   "caption": "Finance Minister Nirmala Sitharaman urged companies to share profits with workers instead of just shareholders. 💼📈",
-   "tags": [
-    "Tamil Nadu business",
-    "Chennai news today",
-    "Nirmala Sitharaman",
-    "Corporate profits",
-    "Indian economy"
-   ],
-   "urgent": false,
-   "flags": []
-  },
   "DgmNszwEbx8": {
    "source": "indianexpress",
    "createdUtc": 1796538610,
@@ -120,14 +95,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promos"
-  },
-  "DgmAXuUke2-": {
-   "source": "indianexpress",
-   "createdUtc": 1796531612,
-   "code": "DgmAXuUke2-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topics"
   },
   "DgmQADbKxEl": {
    "source": "timesnow",
@@ -267,14 +234,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Involves children and school education"
-  },
-  "DgmARM2CM5U": {
-   "source": "cnnnews18",
-   "createdUtc": 1796531568,
-   "code": "DgmARM2CM5U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened in Hyderabad and Andhra Pradesh, unrelated to Chennai"
   },
   "DgmSO0qAY98": {
    "source": "polimernews",
@@ -21032,6 +20991,258 @@
    "rising": false,
    "status": "skipped",
    "reason": "Event took place in Telangana, not relevant to Chennai or Tamil Nadu daily life."
+  },
+  "DgtvJ1kJVWa": {
+   "source": "abpnadu",
+   "createdUtc": 1796791031,
+   "code": "DgtvJ1kJVWa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgtpk9yiJoJ": {
+   "source": "abpnadu",
+   "createdUtc": 1796788205,
+   "code": "Dgtpk9yiJoJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Hunt Update"
+   ],
+   "sub": "Intense forest department search operations underway.",
+   "photo": "dense forest aerial view",
+   "caption": "🐅 What is happening in Vandalur right now?\n\n🌲 Forest department teams and specialized forces are actively conducting search operations following reports regarding a tiger in the Vandalur area.\n\n📍 The operations are centered around Vandalur and surrounding zones in Chengalpattu district, with authorities deploying advanced monitoring equipment including drones.\n\n❓ Have you heard about these search operations in your neighborhood? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur tiger",
+    "Chengalpattu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgtogR8BnvQ": {
+   "source": "abpnadu",
+   "createdUtc": 1796787545,
+   "code": "DgtogR8BnvQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtnebjI0Pu": {
+   "source": "abpnadu",
+   "createdUtc": 1796787007,
+   "code": "DgtnebjI0Pu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "admk-leaders-relief"
+  },
+  "Dgtm_LfjJ3S": {
+   "source": "abpnadu",
+   "createdUtc": 1796786806,
+   "code": "Dgtm_LfjJ3S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgtl30QFPoF": {
+   "source": "abpnadu",
+   "createdUtc": 1796786164,
+   "code": "Dgtl30QFPoF",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "gingee-missing-girl-cbcid",
+   "scene": "general",
+   "head": [
+    "Gingee Missing Girl Case 59"
+   ],
+   "sub": "CBCID investigation continues in Villupuram district.",
+   "photo": "police investigation files",
+   "caption": "🔍 What is the latest update in the Gingee missing case?\n\n📅 The investigation into the disappearance of Hemalatha has reached its 59th day with CBCID officials actively pursuing leads.\n\n📍 The case is being handled in Villupuram district, where authorities continue their efforts to locate the missing child.\n\n❓ Do you have any information regarding this ongoing investigation? 👇",
+   "tags": [
+    "Gingee missing girl",
+    "Villupuram news",
+    "Tamil Nadu police",
+    "CBCID investigation",
+    "Chennai headlines"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgtlx9qDovD": {
+   "source": "abpnadu",
+   "createdUtc": 1796786147,
+   "code": "Dgtlx9qDovD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgtjbF_JwY0": {
+   "source": "abpnadu",
+   "createdUtc": 1796784881,
+   "code": "DgtjbF_JwY0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgtvAvezdZM": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796791043,
+   "code": "DgtvAvezdZM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtuXPMzutR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796790751,
+   "code": "DgtuXPMzutR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgtt_EVzLdA": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796790493,
+   "code": "Dgtt_EVzLdA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Drinking Water Restriction"
+   ],
+   "sub": "Water supply restrictions announced ahead of summer.",
+   "photo": "water tap municipal supply",
+   "caption": "🚰 Drinking water supply restrictions have been announced four months ahead of summer!\n\n⚠️ Concerns are rising as authorities implement control measures over water distribution early due to seasonal expectations.\n\n💧 Residents across the affected regions are advised to use water judiciously to avoid shortages in the coming months.\n\nHave you noticed any change in your water supply? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Water crisis Tamil Nadu",
+    "Chennai news today",
+    "Drinking water restriction",
+    "Chennai local news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgtuGvnzaZ4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796790484,
+   "code": "DgtuGvnzaZ4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Kumki Elephants for Tiger"
+   ],
+   "sub": "Giri and Bomman brought from Mudumalai to catch tiger.",
+   "photo": "elephant in forest wildlife",
+   "caption": "🐘 Kumki elephants Giri and Bomman have arrived from Mudumalai to join the operation!\n\n🌳 The trained elephants were brought in from the Theppakadu camp to assist forest department teams in tracking and capturing the escaped tiger.\n\n🔍 Special teams and veterinary experts are continuously deployed on the ground to handle the search operation safely.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Chennai news today",
+    "Kumki elephants",
+    "Mudumalai forest",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dgtti9nz-KF": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796790190,
+   "code": "Dgtti9nz-KF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgtsoXiTsbX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796789710,
+   "code": "DgtsoXiTsbX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgtsXALTqvO": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796789568,
+   "code": "DgtsXALTqvO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "DgtsQ3rzzLQ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796789542,
+   "code": "DgtsQ3rzzLQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgtuVvKkmYR": {
+   "source": "timesofindia",
+   "createdUtc": 1796790600,
+   "code": "DgtuVvKkmYR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgtq9qThIye": {
+   "source": "timesofindia",
+   "createdUtc": 1796788805,
+   "code": "Dgtq9qThIye",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtkH5Ggr60": {
+   "source": "timesofindia",
+   "createdUtc": 1796787002,
+   "code": "DgtkH5Ggr60",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgsPD3eAT2k": {
+   "source": "timesofindia",
+   "createdUtc": 1796785203,
+   "code": "DgsPD3eAT2k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgthL3_A7M7": {
+   "source": "timesofindia",
+   "createdUtc": 1796783750,
+   "code": "DgthL3_A7M7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine spiritual gathering outside Chennai with low local impact and appeal score below threshold."
+  },
+  "Dgr6vKog8YX": {
+   "source": "timesofindia",
+   "createdUtc": 1796781603,
+   "code": "Dgr6vKog8YX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bhagirathpura-girl-crime"
   }
  },
  "published": [
@@ -21717,5 +21928,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
