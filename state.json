@@ -20396,7 +20396,7 @@
    "createdUtc": 1796783713,
    "code": "DgthDEPpRlI",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "big-bash-league-chennai",
    "scene": "cricket",
@@ -21210,6 +21210,14 @@
    "source": "sunnews",
    "scene": "chennai",
    "at": 1796784365
+  },
+  {
+   "id": "DgthDEPpRlI",
+   "mediaId": "18038665421907123",
+   "story": "big-bash-league-chennai",
+   "source": "puthiyathalaimurai",
+   "scene": "cricket",
+   "at": 1796789900
   }
  ],
  "log": [
@@ -21696,6 +21704,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796784351/cdipwpggvknulebg8dob.jpg",
    "permalink": "https://www.instagram.com/p/DgtibFOmgnE/",
    "synced": true
+  },
+  {
+   "number": 45,
+   "at": 1796789900,
+   "headline": "Big Bash Stars In City",
+   "caption": "🏏 International cricketers have just landed in our city!\n\n🏏 Players from the Melbourne Renegades and Perth Scorchers teams have arrived in Chennai to participate in the Big Bash Premier T20 League matches taking place at the Chepauk stadium.\n\n🏏 Fans are excited to witness the international action unfold locally.\n\nAre you planning to watch the matches at Chepauk? 👇\n\n[Chennai cricket news, Big Bash League Chennai, Chepauk stadium, Tamil Nadu sports, Melbourne Renegades]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/DgthDEPpRlI/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796789888/yzhlef5k19t7tsmwnko3.jpg",
+   "permalink": "https://www.instagram.com/p/Dgts-52DrVY/",
+   "synced": false
   }
  ],
  "cursor": 12
