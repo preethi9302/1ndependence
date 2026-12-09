@@ -19973,6 +19973,70 @@
     "dailyLife",
     "major"
    ]
+  },
+  "Dgp3MY4EZGz": {
+   "source": "indianexpress",
+   "createdUtc": 1796779800,
+   "code": "Dgp3MY4EZGz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgtS-ubDW3w": {
+   "source": "indianexpress",
+   "createdUtc": 1796776202,
+   "code": "DgtS-ubDW3w",
+   "rising": true,
+   "status": "skipped",
+   "reason": "deaths"
+  },
+  "DgswlXuEeJV": {
+   "source": "indianexpress",
+   "createdUtc": 1796772601,
+   "code": "DgswlXuEeJV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "Dgtea-rCwTK": {
+   "source": "timesnow",
+   "createdUtc": 1796782282,
+   "code": "Dgtea-rCwTK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dgtb5npoDqX": {
+   "source": "timesnow",
+   "createdUtc": 1796780938,
+   "code": "Dgtb5npoDqX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dgta40jhi_v": {
+   "source": "timesnow",
+   "createdUtc": 1796780413,
+   "code": "Dgta40jhi_v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "DgteK2jhyi2": {
+   "source": "cnnnews18",
+   "createdUtc": 1796782129,
+   "code": "DgteK2jhyi2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dgtc8iLBX3j": {
+   "source": "cnnnews18",
+   "createdUtc": 1796781487,
+   "code": "Dgtc8iLBX3j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics"
   }
  },
  "published": [
@@ -20620,5 +20684,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
