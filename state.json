@@ -27,14 +27,6 @@
     "politics"
    ]
   },
-  "Dgnt7JshRM3": {
-   "source": "indiatoday",
-   "createdUtc": 1796589007,
-   "code": "Dgnt7JshRM3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / India general news not affecting Chennai"
-  },
   "Dgn0tjuJV-q": {
    "source": "indianexpress",
    "createdUtc": 1796592605,
@@ -19768,6 +19760,38 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgvVZ7Jh-FM": {
+   "source": "ndtv",
+   "createdUtc": 1796844604,
+   "code": "DgvVZ7Jh-FM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgvPZL2OfXw": {
+   "source": "ndtv",
+   "createdUtc": 1796841530,
+   "code": "DgvPZL2OfXw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old or routine global celebrity news"
+  },
+  "DgvLteIhk--": {
+   "source": "ndtv",
+   "createdUtc": 1796839695,
+   "code": "DgvLteIhk--",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not a Chennai or Tamil Nadu news story"
+  },
+  "DgvLcNoThOG": {
+   "source": "ndtv",
+   "createdUtc": 1796839468,
+   "code": "DgvLcNoThOG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu focus"
   }
  },
  "published": [
@@ -20500,5 +20524,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
