@@ -19921,6 +19921,58 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgtZyvUBFWT": {
+   "source": "ndtv",
+   "createdUtc": 1796779805,
+   "code": "DgtZyvUBFWT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtMAgphkJz": {
+   "source": "ndtv",
+   "createdUtc": 1796772604,
+   "code": "DgtMAgphkJz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgtWZVqEuqz": {
+   "source": "hindustantimes",
+   "createdUtc": 1796779800,
+   "code": "DgtWZVqEuqz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgtV-9gkjlU": {
+   "source": "hindustantimes",
+   "createdUtc": 1796777834,
+   "code": "DgtV-9gkjlU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Cyclone Kaani Forms"
+   ],
+   "sub": "IMD says severe storm expected by Wednesday evening.",
+   "photo": "heavy rain street",
+   "caption": "🌀 Cyclone Kaani has formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal! 🌊\n\n📌 The India Meteorological Department (IMD) announced on Tuesday that the new weather system developed over the region.\n\n⚠️ Officials stated that the system is likely to intensify further into a severe cyclonic storm by the evening of Wednesday.\n\nHave you prepared for the weather changes in your area? 👇",
+   "tags": [
+    "Chennai weather",
+    "Tamil Nadu news",
+    "Cyclone Kaani",
+    "IMD weather update",
+    "Bay of Bengal"
+   ],
+   "urgent": true,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
   }
  },
  "published": [
@@ -20568,5 +20620,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
