@@ -1,511 +1,5 @@
 {
  "posts": {
-  "DgmiSSoEUi7": {
-   "source": "indianexpress",
-   "createdUtc": 1796549401,
-   "code": "DgmiSSoEUi7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks sufficient daily life impact."
-  },
-  "DgmjDoTOuQW": {
-   "source": "timesnow",
-   "createdUtc": 1796549807,
-   "code": "DgmjDoTOuQW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life and does not meet the high appeal threshold for general news."
-  },
-  "DgmhfkPhreO": {
-   "source": "timesnow",
-   "createdUtc": 1796548988,
-   "code": "DgmhfkPhreO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmiM-YiLma": {
-   "source": "cnnnews18",
-   "createdUtc": 1796549359,
-   "code": "DgmiM-YiLma",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmhHz2CCq8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796548792,
-   "code": "DgmhHz2CCq8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgmmBL4D3pK": {
-   "source": "polimernews",
-   "createdUtc": 1796551380,
-   "code": "DgmmBL4D3pK",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmlxl7jLIH": {
-   "source": "polimernews",
-   "createdUtc": 1796551260,
-   "code": "Dgmlxl7jLIH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmlv5LlM7X": {
-   "source": "polimernews",
-   "createdUtc": 1796551239,
-   "code": "Dgmlv5LlM7X",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmlswFjufW": {
-   "source": "polimernews",
-   "createdUtc": 1796551223,
-   "code": "DgmlswFjufW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmk9JZDm8b": {
-   "source": "polimernews",
-   "createdUtc": 1796550830,
-   "code": "Dgmk9JZDm8b",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmjmjqgiMl": {
-   "source": "polimernews",
-   "createdUtc": 1796550125,
-   "code": "DgmjmjqgiMl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmiMHCEVwN": {
-   "source": "polimernews",
-   "createdUtc": 1796549382,
-   "code": "DgmiMHCEVwN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "Dgmg5rgSpFX": {
-   "source": "polimernews",
-   "createdUtc": 1796548771,
-   "code": "Dgmg5rgSpFX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmnIpBIHza": {
-   "source": "sunnews",
-   "createdUtc": 1796551995,
-   "code": "DgmnIpBIHza",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmkoP8E4Pt": {
-   "source": "sunnews",
-   "createdUtc": 1796550631,
-   "code": "DgmkoP8E4Pt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmjwHJgLCc": {
-   "source": "sunnews",
-   "createdUtc": 1796550171,
-   "code": "DgmjwHJgLCc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmi434Im43": {
-   "source": "sunnews",
-   "createdUtc": 1796549762,
-   "code": "Dgmi434Im43",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "DgmiXXZIdzA": {
-   "source": "sunnews",
-   "createdUtc": 1796549503,
-   "code": "DgmiXXZIdzA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmhYy-kyZP": {
-   "source": "sunnews",
-   "createdUtc": 1796548931,
-   "code": "DgmhYy-kyZP",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmmeNOivCS": {
-   "source": "the_hindu",
-   "createdUtc": 1796551769,
-   "code": "DgmmeNOivCS",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmqgNHEmmc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796553711,
-   "code": "DgmqgNHEmmc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmoGjxkgZV": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796552452,
-   "code": "DgmoGjxkgZV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmnjzREv8_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796552167,
-   "code": "DgmnjzREv8_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmnbWykk8J": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796552098,
-   "code": "DgmnbWykk8J",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "google-search-cm-vijay",
-   "scene": "general",
-   "head": [
-    "CM Vijay ranks 14th"
-   ],
-   "sub": "Globally in Google searches",
-   "photo": "smartphone google search",
-   "caption": "📱 Actor and leader Vijay has secured the 14th spot globally in Google search trends.\n\n🔍 The data reflects widespread public interest and global search queries surrounding the Tamil Nadu leader.\n\n📈 The ranking highlights the growing international curiosity and digital footprint of the political figure.\n\nWhat are you searching for online today? 👇\n\n[CM Vijay, Tamil Nadu news, Google search, Chennai updates, Vijay trend]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "CM Vijay",
-    "Tamil Nadu news",
-    "Google search",
-    "Chennai updates",
-    "Vijay trend"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgmnbWykk8J.jpg",
-   "photoPage": "https://stocksnap.io/photo/writing-paper-GS53C70S0A",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796557575/mkuh0834urc46om4zzaf.jpg",
-   "publishingAt": 1796557523
-  },
-  "Dgmm4YSkpN2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796551812,
-   "code": "Dgmm4YSkpN2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ladakh-elections-congress-win"
-  },
-  "DgmmjhdEvyr": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796551641,
-   "code": "DgmmjhdEvyr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgmmg_Nh1SX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796551638,
-   "code": "Dgmmg_Nh1SX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgmmfkokjoU": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796551608,
-   "code": "DgmmfkokjoU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmqxRyH0SR": {
-   "source": "thanthitv",
-   "createdUtc": 1796553851,
-   "code": "DgmqxRyH0SR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmqhSmHxnQ": {
-   "source": "thanthitv",
-   "createdUtc": 1796553720,
-   "code": "DgmqhSmHxnQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgmp8erJPqo": {
-   "source": "thanthitv",
-   "createdUtc": 1796553490,
-   "code": "Dgmp8erJPqo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmpycJBD-M": {
-   "source": "thanthitv",
-   "createdUtc": 1796553381,
-   "code": "DgmpycJBD-M",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Arrives in Madurai"
-   ],
-   "sub": "Prime Minister Narendra Modi arrived in Madurai.",
-   "photo": "Madurai airport runway airplane",
-   "caption": "✈️ Prime Minister Narendra Modi reaches Madurai via a special flight!\n\n📍 The Prime Minister landed safely at the Madurai airport using a special flight coming directly from Tirupati.\n\n🏛️ The visit has drawn significant attention from political circles and party cadres across the region.\n\n👇 Have you spotted any VIP movement in your area today?",
-   "tags": [
-    "PM Modi Madurai visit",
-    "Tamil Nadu politics",
-    "Madurai news",
-    "Narendra Modi",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgmpq2mhrwZ": {
-   "source": "thanthitv",
-   "createdUtc": 1796553320,
-   "code": "Dgmpq2mhrwZ",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "EPS Travels to Madurai"
-   ],
-   "sub": "AIADMK General Secretary EPS heads to Madurai airport.",
-   "photo": "car convoy road travel",
-   "caption": "🚗 AIADMK General Secretary Edappadi K. Palaniswami leaves from a private hotel!\n\n📍 The opposition leader travelled from a private lodging to the Madurai airport.\n\n🤝 The trip is to welcome Prime Minister Narendra Modi during his visit to Madurai.\n\n👇 Are you following political updates from Madurai today?",
-   "tags": [
-    "AIADMK EPS",
-    "Tamil Nadu politics",
-    "Madurai airport",
-    "PM Modi visit",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgmpthmnyqa": {
-   "source": "thanthitv",
-   "createdUtc": 1796553296,
-   "code": "Dgmpthmnyqa",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Search Continues for Tiger"
-   ],
-   "sub": "Forest officials try to track the escaped tiger.",
-   "photo": "dense forest bushes",
-   "caption": "🐅 The tense search for the escaped tiger near Vandalur continues with new challenges!\n\n📍 The animal was spotted moving around a 2-meter boundary wall overnight, with its location confirmed about 500 meters away from where it escaped.\n\n🌳 Forest department teams are trying to lure the animal using meat, while veterinary doctors remain on standby with tranquilizer darts.\n\n👇 Have you heard any updates about this search in your area?",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Chennai seithigal",
-    "forest department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgmpcVJhqJx": {
-   "source": "thanthitv",
-   "createdUtc": 1796553202,
-   "code": "DgmpcVJhqJx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgmpBf2hYsh": {
-   "source": "thanthitv",
-   "createdUtc": 1796552976,
-   "code": "DgmpBf2hYsh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgmp5Yas7bb": {
-   "source": "newindianexpress",
-   "createdUtc": 1796553396,
-   "code": "Dgmp5Yas7bb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgmlo1VMIDY": {
-   "source": "newindianexpress",
-   "createdUtc": 1796551164,
-   "code": "Dgmlo1VMIDY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmuDN5vAB7": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555636,
-   "code": "DgmuDN5vAB7",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmtmVDSFJJ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555446,
-   "code": "DgmtmVDSFJJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmtePtnSNY": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555433,
-   "code": "DgmtePtnSNY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmtngNFkdD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555414,
-   "code": "DgmtngNFkdD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmtObNjN2d": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555161,
-   "code": "DgmtObNjN2d",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmtJYADkxH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555132,
-   "code": "DgmtJYADkxH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgmtDGiDKg8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555067,
-   "code": "DgmtDGiDKg8",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgms4DCRbzE": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796555043,
-   "code": "Dgms4DCRbzE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgmuFg0jbWC": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796555590,
-   "code": "DgmuFg0jbWC",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgms0HjAsBY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796554962,
-   "code": "Dgms0HjAsBY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmsv8CjT1e": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796554888,
-   "code": "Dgmsv8CjT1e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmsKCejepI": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796554578,
-   "code": "DgmsKCejepI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmpzlalPqK": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796553366,
-   "code": "DgmpzlalPqK",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmpv8ukp96": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796553349,
-   "code": "Dgmpv8ukp96",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmpTZWnOQm": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796553104,
-   "code": "DgmpTZWnOQm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgmpO_hHDNJ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796553072,
-   "code": "DgmpO_hHDNJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmjp3hpeMN": {
-   "source": "thenewsminute",
-   "createdUtc": 1796550122,
-   "code": "Dgmjp3hpeMN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-car-attack-bjp"
-  },
   "DgmwiPQBNU5": {
    "source": "news7tamil",
    "createdUtc": 1796556874,
@@ -528,63 +22,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgmt8WwBMUt": {
-   "source": "news7tamil",
-   "createdUtc": 1796555516,
-   "code": "Dgmt8WwBMUt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgmt2HVhW_y": {
-   "source": "news7tamil",
-   "createdUtc": 1796555465,
-   "code": "Dgmt2HVhW_y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmtTwQMfKZ": {
-   "source": "news7tamil",
-   "createdUtc": 1796555224,
-   "code": "DgmtTwQMfKZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmtJS0hbzQ": {
-   "source": "news7tamil",
-   "createdUtc": 1796555096,
-   "code": "DgmtJS0hbzQ",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Arrives In Madurai"
-   ],
-   "sub": "Prime Minister visits Madurai and Thiruparankundram.",
-   "photo": "Madurai temple Gopuram",
-   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Madurai.\n\n📍 The visit includes stops in Madurai and Thiruparankundram for a temple visit and political events.\n\n👇 Are you following the Prime Minister's visit in Tamil Nadu?",
-   "tags": [
-    "PM Modi Madurai",
-    "Tamil Nadu politics",
-    "Madurai news",
-    "Thiruparankundram temple",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmrsVepJch": {
-   "source": "news7tamil",
-   "createdUtc": 1796554349,
-   "code": "DgmrsVepJch",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgmwKUAhCzh": {
    "source": "sathiyamnews",
    "createdUtc": 1796556811,
@@ -593,82 +30,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tirunelveli-digital-arrest-scam"
-  },
-  "Dgms87uBfOK": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796555037,
-   "code": "Dgms87uBfOK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Politics protest against visitor without major policy impact, low appeal."
-  },
-  "DgmrywgB76v": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796554483,
-   "code": "DgmrywgB76v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and press meet, appeal 1."
-  },
-  "DgmqntYhIS7": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796553948,
-   "code": "DgmqntYhIS7",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Arrives In Madurai"
-   ],
-   "sub": "Prime Minister reaches Madurai for roadshow and events.",
-   "photo": "Madurai temple Gopuram",
-   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Madurai for his scheduled engagements.\n\n📍 The visit features a roadshow and a visit to Thiruparankundram in Madurai, Tamil Nadu.\n\n👇 Did you catch the roadshow in Madurai?",
-   "tags": [
-    "PM Modi Madurai",
-    "Madurai roadshow",
-    "Tamil Nadu politics",
-    "Thiruparankundram",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking",
-    "major"
-   ]
-  },
-  "DgmnjshBUF6": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796552288,
-   "code": "DgmnjshBUF6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "School event about sharing day, routine and low appeal."
-  },
-  "DgmlHyABYVd": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796550974,
-   "code": "DgmlHyABYVd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgmkN7ohpsV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796550535,
-   "code": "DgmkN7ohpsV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmjW8vh-fX": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796550022,
-   "code": "DgmjW8vh-fX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgmxEZpRs0N": {
    "source": "indiatoday",
@@ -693,65 +54,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgmtMlGmCIj": {
-   "source": "indiatoday",
-   "createdUtc": 1796555123,
-   "code": "DgmtMlGmCIj",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Arrives In Madurai"
-   ],
-   "sub": "Prime Minister arrives in Tamil Nadu for temple visit.",
-   "photo": "Madurai temple Gopuram",
-   "caption": "🏛️ Prime Minister Narendra Modi has arrived in Tamil Nadu ahead of his scheduled visit to the Thirupparankundram temple and a political rally.\n\n📍 The events take place in Tamil Nadu with a specific focus on Thirupparankundram.\n\n👇 Will you be attending the political rally?",
-   "tags": [
-    "PM Modi Tamil Nadu",
-    "Thirupparankundram temple",
-    "Tamil Nadu politics",
-    "Madurai news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgmqFAeyz8w": {
-   "source": "indiatoday",
-   "createdUtc": 1796553564,
-   "code": "DgmqFAeyz8w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Uttar Pradesh state politics, outside Tamil Nadu and Chennai scope."
-  },
-  "DgmoY3Bx9_w": {
-   "source": "indiatoday",
-   "createdUtc": 1796552639,
-   "code": "DgmoY3Bx9_w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Maharashtra politics, outside Tamil Nadu and Chennai scope."
-  },
-  "Dgmi_jtSs1V": {
-   "source": "indiatoday",
-   "createdUtc": 1796549820,
-   "code": "Dgmi_jtSs1V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgmh_EyjUvy": {
-   "source": "indiatoday",
-   "createdUtc": 1796549245,
-   "code": "Dgmh_EyjUvy",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgm0_vwEber": {
    "source": "abpnadu",
@@ -994,45 +296,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgmpQdjhYEt": {
-   "source": "timesofindia",
-   "createdUtc": 1796553005,
-   "code": "DgmpQdjhYEt",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgmlx-BklxV": {
-   "source": "timesofindia",
-   "createdUtc": 1796551201,
-   "code": "Dgmlx-BklxV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgmi7Deig74": {
-   "source": "timesofindia",
-   "createdUtc": 1796549776,
-   "code": "Dgmi7Deig74",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgmixOiCh23": {
-   "source": "timesofindia",
-   "createdUtc": 1796549694,
-   "code": "DgmixOiCh23",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgmglB1kiMi": {
-   "source": "timesofindia",
-   "createdUtc": 1796548507,
-   "code": "DgmglB1kiMi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "Dgm3W_fB1l3": {
    "source": "ndtv",
    "createdUtc": 1796560495,
@@ -1063,21 +326,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "captions too vague to tell what happened"
-  },
-  "DgmtFDgE6FR": {
-   "source": "ndtv",
-   "createdUtc": 1796555061,
-   "code": "DgmtFDgE6FR",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgmiZOMBPYl": {
-   "source": "ndtv",
-   "createdUtc": 1796550601,
-   "code": "DgmiZOMBPYl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Event promo and creator talk, lacks local news appeal."
   },
   "Dgm2Fa5zEuD": {
    "source": "hindustantimes",
@@ -1121,22 +369,6 @@
    "status": "skipped",
    "reason": "opinion"
   },
-  "DgmrOygn2It": {
-   "source": "hindustantimes",
-   "createdUtc": 1796554092,
-   "code": "DgmrOygn2It",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and appeal is low for local audience."
-  },
-  "Dgmq8iNkokp": {
-   "source": "hindustantimes",
-   "createdUtc": 1796551202,
-   "code": "Dgmq8iNkokp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion and survey piece with low local appeal."
-  },
   "Dgm3F7tCbO8": {
    "source": "indianexpress",
    "createdUtc": 1796560450,
@@ -1151,14 +383,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "photo galleries"
-  },
-  "DgmiSrOESKz": {
-   "source": "indianexpress",
-   "createdUtc": 1796553001,
-   "code": "DgmiSrOESKz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
   },
   "Dgm7ozAI-fR": {
    "source": "timesnow",
@@ -20577,6 +19801,118 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, outside target region."
+  },
+  "DguZWyYn51a": {
+   "source": "hindustantimes",
+   "createdUtc": 1796813100,
+   "code": "DguZWyYn51a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguT5X_n2f7": {
+   "source": "hindustantimes",
+   "createdUtc": 1796810294,
+   "code": "DguT5X_n2f7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgtZS_KBDJT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796807703,
+   "code": "DgtZS_KBDJT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece without local or breaking news impact"
+  },
+  "DguJ6PdH1oF": {
+   "source": "hindustantimes",
+   "createdUtc": 1796805001,
+   "code": "DguJ6PdH1oF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Canada visit does not affect daily life or local news in Chennai or Tamil Nadu to a degree required for high appeal, and falls outside local relevance."
+  },
+  "DguIFxjMvUd": {
+   "source": "hindustantimes",
+   "createdUtc": 1796804107,
+   "code": "DguIFxjMvUd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Partnered promotional masterclass"
+  },
+  "DguOPchJSfn": {
+   "source": "indianexpress",
+   "createdUtc": 1796807329,
+   "code": "DguOPchJSfn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promotional event announcement for awards ceremony"
+  },
+  "DgucGt8S4hz": {
+   "source": "timesnow",
+   "createdUtc": 1796814641,
+   "code": "DgucGt8S4hz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DgubC73yhIN": {
+   "source": "timesnow",
+   "createdUtc": 1796814051,
+   "code": "DgubC73yhIN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguahR-y8U8": {
+   "source": "timesnow",
+   "createdUtc": 1796813769,
+   "code": "DguahR-y8U8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguZh0wI-pH": {
+   "source": "timesnow",
+   "createdUtc": 1796813247,
+   "code": "DguZh0wI-pH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguZXZBF7KS": {
+   "source": "timesnow",
+   "createdUtc": 1796813195,
+   "code": "DguZXZBF7KS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguYAmIo3Z8": {
+   "source": "timesnow",
+   "createdUtc": 1796812450,
+   "code": "DguYAmIo3Z8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguWG9HyOnp": {
+   "source": "timesnow",
+   "createdUtc": 1796811493,
+   "code": "DguWG9HyOnp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "DguWAvoBz29": {
+   "source": "timesnow",
+   "createdUtc": 1796811450,
+   "code": "DguWAvoBz29",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
   }
  },
  "published": [
@@ -21284,5 +20620,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
