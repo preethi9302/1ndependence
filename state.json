@@ -19792,6 +19792,31 @@
    "rising": true,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu focus"
+  },
+  "DgwAUrSn6EX": {
+   "source": "hindustantimes",
+   "createdUtc": 1796840101,
+   "code": "DgwAUrSn6EX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries and celebrity style posts are not covered."
+  },
+  "Dgv3trMDeOr": {
+   "source": "indianexpress",
+   "createdUtc": 1796844601,
+   "code": "Dgv3trMDeOr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and out-of-state incidents are not covered."
+  },
+  "DgvQW04yUGp": {
+   "source": "timesnow",
+   "createdUtc": 1796841995,
+   "code": "DgvQW04yUGp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-nipah-outbreak"
   }
  },
  "published": [
@@ -20524,5 +20549,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
