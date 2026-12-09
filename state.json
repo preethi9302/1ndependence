@@ -1,171 +1,5 @@
 {
  "posts": {
-  "DgnIEccBdAP": {
-   "source": "indiatoday",
-   "createdUtc": 1796569205,
-   "code": "DgnIEccBdAP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgnJgtkDuwk": {
-   "source": "abpnadu",
-   "createdUtc": 1796570008,
-   "code": "DgnJgtkDuwk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnJWi9nNIC": {
-   "source": "abpnadu",
-   "createdUtc": 1796569922,
-   "code": "DgnJWi9nNIC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "cinema",
-   "head": [
-    "Rajmohan on Makkal Kavalan"
-   ],
-   "sub": "Minister gives reply over Ambedkar name controversy",
-   "photo": "cinema film clapperboard",
-   "caption": "🎬 What is the controversy surrounding the title Makkal Kavalan?\n\n💬 Rajmohan has spoken out regarding the Ambedkar name controversy involving Makkal Kavalan, while a minister has given a reply on the issue.\n\n🎥 The discussion centers around Manikandan, Pa Ranjith, and Tamil cinema news developments.\n\nHave you been following this film update? 👇",
-   "tags": [
-    "Chennai cinema news",
-    "Tamil Nadu film updates",
-    "Makkal Kavalan",
-    "Pa Ranjith",
-    "TamilCinemaNews"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgnJJLBFS7y": {
-   "source": "abpnadu",
-   "createdUtc": 1796569812,
-   "code": "DgnJJLBFS7y",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Meets Family"
-   ],
-   "sub": "Prime Minister meets Poornachandran's family",
-   "photo": "Madurai Meenakshi temple tower",
-   "caption": "🏛️ Prime Minister Narendra Modi meets local family during visit!\n\n🤝 PM Narendra Modi met Poornachandran and his family members during his visit to Thiruparankundram.\n\n📍 The meeting took place as part of the Prime Minister's official schedule in the region.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi",
-    "Thiruparankundram",
-    "BJP"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgnJATVlHt9": {
-   "source": "abpnadu",
-   "createdUtc": 1796569770,
-   "code": "DgnJATVlHt9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnI3_wDzTE": {
-   "source": "abpnadu",
-   "createdUtc": 1796569709,
-   "code": "DgnI3_wDzTE",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "Thiruparankundram priest talks about PM's visit",
-   "photo": "Hindu temple Gopuram India",
-   "caption": "🛕 Prime Minister Narendra Modi experiences spiritual fervor in Tamil Nadu!\n\n🙏 The priest of the Thiruparankundram Murugan Temple has shared details about PM Modi's visit, describing him as being filled with devotion.\n\n📍 The event took place at the historic temple during the Prime Minister's trip to Madurai.\n\nHave you visited this temple recently? 👇",
-   "tags": [
-    "Chennai news updates",
-    "Tamil Nadu temple news",
-    "PM Modi",
-    "Thiruparankundram",
-    "Murugan Temple"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgnIvhJjxmR": {
-   "source": "abpnadu",
-   "createdUtc": 1796569597,
-   "code": "DgnIvhJjxmR",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "Singer Diya on PM Modi"
-   ],
-   "sub": "Singer shares emotional words about Modi's visit",
-   "photo": "microphone on stage",
-   "caption": "🎶 What did the Prime Minister say during his visit?\n\n🎤 Singer Diya has shared emotional remarks about what PM Modi told her during his Madurai visit.\n\n📍 The interaction happened during the Prime Minister's trip in Tamil Nadu.\n\nDid you catch any updates from this visit? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu celebrity news",
-    "PM Modi",
-    "Singer Diya",
-    "Modi Madurai Visit"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgnIhXbAmtV": {
-   "source": "abpnadu",
-   "createdUtc": 1796569505,
-   "code": "DgnIhXbAmtV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnH0dlpL47": {
-   "source": "abpnadu",
-   "createdUtc": 1796569082,
-   "code": "DgnH0dlpL47",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Criticises Congress"
-   ],
-   "sub": "Prime Minister points out Congress electoral defeats",
-   "photo": "Indian Parliament building Delhi",
-   "caption": "🗳️ Prime Minister Narendra Modi targets the opposition in Madurai!\n\n🗣️ PM Narendra Modi criticized the Congress party during his visit, pointing out that they have faced three defeats.\n\n📍 The remarks were made during his public engagement in Thiruparankundram and Madurai.\n\nWhat do you make of these political comments? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Narendra Modi",
-    "Congress",
-    "Madurai"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "DgnLuBgk8Fa": {
    "source": "jayaplusnews",
    "createdUtc": 1796571125,
@@ -204,50 +38,12 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgnIsirzirz": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796569614,
-   "code": "DgnIsirzirz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnIWaRE5Ub": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796569359,
-   "code": "DgnIWaRE5Ub",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnH73Ek3i1": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796569142,
-   "code": "DgnH73Ek3i1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "aranthangi-bus-driver-attack"
-  },
-  "DgnIDhMkiqP": {
-   "source": "timesofindia",
-   "createdUtc": 1796569202,
-   "code": "DgnIDhMkiqP",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgnLtbXhAGI": {
    "source": "ndtv",
    "createdUtc": 1796571190,
    "code": "DgnLtbXhAGI",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgnHAxbkyI_": {
-   "source": "ndtv",
-   "createdUtc": 1796568658,
-   "code": "DgnHAxbkyI_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgnEuNFH2tr": {
    "source": "hindustantimes",
@@ -319,30 +115,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
   },
-  "DgnI91UI9hL": {
-   "source": "timesnow",
-   "createdUtc": 1796569682,
-   "code": "DgnI91UI9hL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Ladakh election results, outside Tamil Nadu"
-  },
-  "DgnIQRVo1mK": {
-   "source": "timesnow",
-   "createdUtc": 1796569309,
-   "code": "DgnIQRVo1mK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgnHqJho1wK": {
-   "source": "timesnow",
-   "createdUtc": 1796568997,
-   "code": "DgnHqJho1wK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
   "DgnSTfTCM1x": {
    "source": "cnnnews18",
    "createdUtc": 1796574578,
@@ -407,14 +179,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive"
-  },
-  "DgnIHdxCFHJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796569237,
-   "code": "DgnIHdxCFHJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensational or out-of-state incident without local relevance"
   },
   "DgnREoZgJuc": {
    "source": "polimernews",
@@ -787,36 +551,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgnJjzPBKdb": {
-   "source": "newindianexpress",
-   "createdUtc": 1796570063,
-   "code": "DgnJjzPBKdb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnJCTihIlp": {
-   "source": "newindianexpress",
-   "createdUtc": 1796569815,
-   "code": "DgnJCTihIlp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnIwrAh54w": {
-   "source": "newindianexpress",
-   "createdUtc": 1796569614,
-   "code": "DgnIwrAh54w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnIBS3k9Wl": {
-   "source": "newindianexpress",
-   "createdUtc": 1796569186,
-   "code": "DgnIBS3k9Wl",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgnT54fhSAc": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796575618,
@@ -977,14 +711,6 @@
    "code": "DgnO4dKCJt-",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgnH8kPnH45": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796569186,
-   "code": "DgnH8kPnH45",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgnT8XkhTRQ": {
    "source": "news7tamil",
@@ -19774,6 +19500,153 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgu2vwkGmcB": {
+   "source": "polimernews",
+   "createdUtc": 1796828592,
+   "code": "Dgu2vwkGmcB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu2M0_ipck": {
+   "source": "polimernews",
+   "createdUtc": 1796828310,
+   "code": "Dgu2M0_ipck",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu165YCQIR": {
+   "source": "polimernews",
+   "createdUtc": 1796828133,
+   "code": "Dgu165YCQIR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu1kAOEfAO": {
+   "source": "polimernews",
+   "createdUtc": 1796827968,
+   "code": "Dgu1kAOEfAO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu04SPlPg6": {
+   "source": "polimernews",
+   "createdUtc": 1796827648,
+   "code": "Dgu04SPlPg6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguz7TVClaG": {
+   "source": "polimernews",
+   "createdUtc": 1796827120,
+   "code": "Dguz7TVClaG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dguz4u5j0Nr": {
+   "source": "polimernews",
+   "createdUtc": 1796827099,
+   "code": "Dguz4u5j0Nr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguzfMNkfr3": {
+   "source": "polimernews",
+   "createdUtc": 1796826883,
+   "code": "DguzfMNkfr3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu3D9rIXx7": {
+   "source": "sunnews",
+   "createdUtc": 1796828735,
+   "code": "Dgu3D9rIXx7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu2tqeoNny": {
+   "source": "sunnews",
+   "createdUtc": 1796828620,
+   "code": "Dgu2tqeoNny",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu0Xf5ILRY": {
+   "source": "sunnews",
+   "createdUtc": 1796827323,
+   "code": "Dgu0Xf5ILRY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguyW_KISD1": {
+   "source": "sunnews",
+   "createdUtc": 1796826269,
+   "code": "DguyW_KISD1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguxL29o0il": {
+   "source": "sunnews",
+   "createdUtc": 1796825654,
+   "code": "DguxL29o0il",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguvKvAo973": {
+   "source": "sunnews",
+   "createdUtc": 1796824677,
+   "code": "DguvKvAo973",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguu957oT4U": {
+   "source": "sunnews",
+   "createdUtc": 1796824492,
+   "code": "Dguu957oT4U",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgutTK1oRyN": {
+   "source": "sunnews",
+   "createdUtc": 1796823617,
+   "code": "DgutTK1oRyN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguzDF6CnHg": {
+   "source": "the_hindu",
+   "createdUtc": 1796826961,
+   "code": "DguzDF6CnHg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DguwD8dCMho": {
+   "source": "the_hindu",
+   "createdUtc": 1796825491,
+   "code": "DguwD8dCMho",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgusjaMjZJo": {
+   "source": "the_hindu",
+   "createdUtc": 1796823221,
+   "code": "DgusjaMjZJo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgupppHCFOW": {
+   "source": "the_hindu",
+   "createdUtc": 1796821800,
+   "code": "DgupppHCFOW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgulhRhEtgf": {
+   "source": "the_hindu",
+   "createdUtc": 1796819533,
+   "code": "DgulhRhEtgf",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20495,5 +20368,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
