@@ -20396,7 +20396,7 @@
    "createdUtc": 1796783713,
    "code": "DgthDEPpRlI",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "big-bash-league-chennai",
    "scene": "cricket",
@@ -20405,7 +20405,7 @@
    ],
    "sub": "Melbourne and Perth players arrive at Chepauk stadium.",
    "photo": "cricket stadium Chennai",
-   "caption": "🏏 International cricketers have just landed in our city!\n\n🏏 Players from the Melbourne Renegades and Perth Scorchers teams have arrived in Chennai to participate in the Big Bash Premier T20 League matches taking place at the Chepauk stadium.\n\n🏏 Fans are excited to witness the international action unfold locally.\n\nAre you planning to watch the matches at Chepauk? 👇",
+   "caption": "🏏 International cricketers have just landed in our city!\n\n🏏 Players from the Melbourne Renegades and Perth Scorchers teams have arrived in Chennai to participate in the Big Bash Premier T20 League matches taking place at the Chepauk stadium.\n\n🏏 Fans are excited to witness the international action unfold locally.\n\nAre you planning to watch the matches at Chepauk? 👇\n\n[Chennai cricket news, Big Bash League Chennai, Chepauk stadium, Tamil Nadu sports, Melbourne Renegades]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Chennai cricket news",
     "Big Bash League Chennai",
@@ -20417,7 +20417,12 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgthDEPpRlI.jpg",
+   "photoPage": "https://www.flickr.com/photos/17381269@N00/258237637",
+   "credit": "Photo: Srini G · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796789888/yzhlef5k19t7tsmwnko3.jpg",
+   "publishingAt": 1796789816
   },
   "Dgtg1iupRzZ": {
    "source": "puthiyathalaimurai",
@@ -20795,6 +20800,238 @@
    "flags": [
     "politics"
    ]
+  },
+  "DgtsxYiB5nd": {
+   "source": "news7tamil",
+   "createdUtc": 1796789782,
+   "code": "DgtsxYiB5nd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtsjADhedN": {
+   "source": "news7tamil",
+   "createdUtc": 1796789664,
+   "code": "DgtsjADhedN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtoAgMBeoM": {
+   "source": "news7tamil",
+   "createdUtc": 1796787285,
+   "code": "DgtoAgMBeoM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtmUypBPwB": {
+   "source": "news7tamil",
+   "createdUtc": 1796786402,
+   "code": "DgtmUypBPwB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Seeman on Vandalur Tiger"
+   ],
+   "sub": "NTK leader demands safe capture of the animal",
+   "photo": "wildlife rescue operation forest",
+   "caption": "🐅 Should the tiger be captured alive?\n\n📢 NTK leader Seeman has made a statement regarding the tiger spotted near Vandalur, insisting that the animal must be caught alive safely.\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n🔍 What are your thoughts on this rescue effort? 👇",
+   "tags": [
+    "Seeman news",
+    "Vandalur Tiger",
+    "Chennai news today",
+    "NTK Tamil Nadu",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dgtljd6hPlN": {
+   "source": "news7tamil",
+   "createdUtc": 1796785999,
+   "code": "Dgtljd6hPlN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgtk9RaB0Hg": {
+   "source": "news7tamil",
+   "createdUtc": 1796785686,
+   "code": "Dgtk9RaB0Hg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtkReABBvl": {
+   "source": "news7tamil",
+   "createdUtc": 1796785327,
+   "code": "DgtkReABBvl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtjvoEhzKd": {
+   "source": "news7tamil",
+   "createdUtc": 1796785049,
+   "code": "DgtjvoEhzKd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtrlGABFGT": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796789221,
+   "code": "DgtrlGABFGT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political party internal actions"
+  },
+  "DgtogzvBR4C": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796787648,
+   "code": "DgtogzvBR4C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtoHyWhb4A": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796787452,
+   "code": "DgtoHyWhb4A",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtnmRsh0p4": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796787154,
+   "code": "DgtnmRsh0p4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtmyvahV7H": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796786832,
+   "code": "DgtmyvahV7H",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Alert"
+   ],
+   "sub": "Kumki elephants deployed for rescue operations",
+   "photo": "dense forest zoo enclosure",
+   "caption": "🐅 Is a tiger spotted near Vandalur zoo?\n\n🌲 Forest Department teams are active in Vandalur as a tiger sighting has created panic among residents, with Kumki elephants being brought in for the rescue operations.\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n🔍 Have you heard about this wildlife alert in your area? 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Chennai news today",
+    "TN Forest Department",
+    "Tiger Alert Chennai",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "DgtmAOkhdO1": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796786299,
+   "code": "DgtmAOkhdO1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgtkLJYhXxk": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796785416,
+   "code": "DgtkLJYhXxk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtiHUgh1Vc": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796784272,
+   "code": "DgtiHUgh1Vc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgtssEyCPfh": {
+   "source": "indiatoday",
+   "createdUtc": 1796789738,
+   "code": "DgtssEyCPfh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgtr4-RSfTg": {
+   "source": "indiatoday",
+   "createdUtc": 1796789322,
+   "code": "Dgtr4-RSfTg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political greetings and statements"
+  },
+  "Dgtqk70SZIH": {
+   "source": "indiatoday",
+   "createdUtc": 1796788829,
+   "code": "Dgtqk70SZIH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political controversy not affecting Tamil Nadu daily life"
+  },
+  "DgtpfNNywhY": {
+   "source": "indiatoday",
+   "createdUtc": 1796788102,
+   "code": "DgtpfNNywhY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu"
+  },
+  "DgtgUyqCC-U": {
+   "source": "indiatoday",
+   "createdUtc": 1796783255,
+   "code": "DgtgUyqCC-U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life locally."
+  },
+  "DgtfDQBSRh7": {
+   "source": "indiatoday",
+   "createdUtc": 1796782591,
+   "code": "DgtfDQBSRh7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news irrelevant to Chennai and Tamil Nadu."
+  },
+  "DgtejnPk4Wa": {
+   "source": "indiatoday",
+   "createdUtc": 1796782328,
+   "code": "DgtejnPk4Wa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National politics about Uttar Pradesh, not related to Chennai or Tamil Nadu."
+  },
+  "DgtazzyyN-k": {
+   "source": "indiatoday",
+   "createdUtc": 1796780406,
+   "code": "DgtazzyyN-k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event took place in Telangana, not relevant to Chennai or Tamil Nadu daily life."
   }
  },
  "published": [
@@ -21461,5 +21698,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
