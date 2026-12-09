@@ -1,50 +1,5 @@
 {
  "posts": {
-  "DgnLuBgk8Fa": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796571125,
-   "code": "DgnLuBgk8Fa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or program schedules."
-  },
-  "DgnLiBBTbn5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796571115,
-   "code": "DgnLiBBTbn5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "edappadi-palaniswami-law-and-order"
-  },
-  "DgnLhUlk6tZ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796571021,
-   "code": "DgnLhUlk6tZ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnK6S8k_Ik": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796570702,
-   "code": "DgnK6S8k_Ik",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnKB5kE5Lo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796570240,
-   "code": "DgnKB5kE5Lo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnLtbXhAGI": {
-   "source": "ndtv",
-   "createdUtc": 1796571190,
-   "code": "DgnLtbXhAGI",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgnEuNFH2tr": {
    "source": "hindustantimes",
    "createdUtc": 1796572802,
@@ -52,29 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensational political internal rift without direct daily impact on Chennai readers"
-  },
-  "DgnM2zoH1Uf": {
-   "source": "hindustantimes",
-   "createdUtc": 1796571722,
-   "code": "DgnM2zoH1Uf",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgnBQYFnxeq": {
-   "source": "hindustantimes",
-   "createdUtc": 1796570102,
-   "code": "DgnBQYFnxeq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion and report analysis without immediate local event"
-  },
-  "DgnLjv0pjJZ": {
-   "source": "indianexpress",
-   "createdUtc": 1796571006,
-   "code": "DgnLjv0pjJZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Podcast promo and opinion piece"
   },
   "DgnPr9SyBMX": {
    "source": "timesnow",
@@ -90,30 +22,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Protest in Chhattisgarh outside Tamil Nadu"
-  },
-  "DgnMZemo4ES": {
-   "source": "timesnow",
-   "createdUtc": 1796571481,
-   "code": "DgnMZemo4ES",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections and results in Punjab, outside Tamil Nadu"
-  },
-  "DgnLjqgBPPO": {
-   "source": "timesnow",
-   "createdUtc": 1796571041,
-   "code": "DgnLjqgBPPO",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgnLMk9y30G": {
-   "source": "timesnow",
-   "createdUtc": 1796570941,
-   "code": "DgnLMk9y30G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
   },
   "DgnSTfTCM1x": {
    "source": "cnnnews18",
@@ -143,39 +51,6 @@
    "source": "cnnnews18",
    "createdUtc": 1796571882,
    "code": "DgnNKaECLwD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive"
-  },
-  "DgnMcZCBoYP": {
-   "source": "cnnnews18",
-   "createdUtc": 1796571548,
-   "code": "DgnMcZCBoYP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "diljit-dosanjh-concert-rules",
-   "scene": "cinema",
-   "head": [
-    "Diljit Questions Rules"
-   ],
-   "sub": "Singer hits out at restrictions on Indian artistes",
-   "photo": "concert stage lights microphone",
-   "caption": "🎤 Singer Diljit Dosanjh hits out at strict rules on Indian artistes mentioning alcohol and tobacco!\n\n🎶 Backing Sunidhi Chauhan's stand, Diljit questioned why local performers face notices while international acts do not, citing a poetry verse during his Lucknow concert.\n\n📜 He highlighted how identical actions lead to restrictions for artistes like him while being treated lightly elsewhere.\n\nDo you agree with his views? 👇",
-   "tags": [
-    "Diljit Dosanjh",
-    "Sunidhi Chauhan",
-    "Chennai music fans",
-    "Tamil Nadu entertainment",
-    "concert restrictions"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgnLZr8m4Ch": {
-   "source": "cnnnews18",
-   "createdUtc": 1796570959,
-   "code": "DgnLZr8m4Ch",
    "rising": false,
    "status": "skipped",
    "reason": "sensitive"
@@ -264,22 +139,6 @@
    ],
    "urgent": false,
    "flags": []
-  },
-  "DgnK8aGDQ6M": {
-   "source": "polimernews",
-   "createdUtc": 1796570757,
-   "code": "DgnK8aGDQ6M",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgnKrrONJSz": {
-   "source": "polimernews",
-   "createdUtc": 1796570677,
-   "code": "DgnKrrONJSz",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgnSknsIcsS": {
    "source": "sunnews",
@@ -371,31 +230,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "DgnK09volr-": {
-   "source": "sunnews",
-   "createdUtc": 1796570798,
-   "code": "DgnK09volr-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiruvannamalai-karthigai-pradosham",
-   "scene": "general",
-   "head": [
-    "Tiruvannamalai Pradosham"
-   ],
-   "sub": "Special abishekam held at Annamalaiyar temple",
-   "photo": "deepam lamp temple corridor",
-   "caption": "🕯️ Special abishekam and aradhanas held at the grand Tiruvannamalai Annamalaiyar temple!\n\n🛕 Devotees gathered in large numbers to witness the special rituals performed on the auspicious occasion of Karthigai month Pradosham.\n\n✨ The temple premises glowed with traditional lamps and holy chants as devotees offered prayers.\n\nDid you visit any temple for Pradosham today? 👇",
-   "tags": [
-    "Tiruvannamalai temple",
-    "Karthigai Pradosham",
-    "Tamil Nadu temples",
-    "Chennai devotional",
-    "Annamalaiyar temple"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "DgnWWSJi_Cl": {
    "source": "the_hindu",
@@ -539,14 +373,6 @@
    "source": "thanthitv",
    "createdUtc": 1796575074,
    "code": "DgnTQEcn6BU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgnK5f2Bgo5": {
-   "source": "newindianexpress",
-   "createdUtc": 1796570739,
-   "code": "DgnK5f2Bgo5",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -19049,7 +18875,7 @@
    "createdUtc": 1796823027,
    "code": "DgusLZ0ular",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "love-and-war-trailer",
    "scene": "cinema",
@@ -19058,7 +18884,7 @@
    ],
    "sub": "Sanjay Leela Bhansali's film trailer drops tomorrow.",
    "photo": "cinema film clapperboard",
-   "caption": "🎬 Sanjay Leela Bhansali's highly anticipated film 'Love and War' is gearing up for a major update!\n\n⏰ The official trailer for the movie is scheduled to release tomorrow afternoon at 1 PM.\n\nAre you excited to watch this upcoming Bollywood movie? 👇",
+   "caption": "🎬 Sanjay Leela Bhansali's highly anticipated film 'Love and War' is gearing up for a major update!\n\n⏰ The official trailer for the movie is scheduled to release tomorrow afternoon at 1 PM.\n\nAre you excited to watch this upcoming Bollywood movie? 👇\n\n[Love and War trailer, Sanjay Leela Bhansali, Bollywood news, Tamil Nadu cinema, Chennai entertainment]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Love and War trailer",
     "Sanjay Leela Bhansali",
@@ -19067,7 +18893,12 @@
     "Chennai entertainment"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgusLZ0ular.jpg",
+   "photoPage": "https://www.rawpixel.com/image/6039525/photo-image-desktop-wallpaper-public-domain-white",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796831343/jbrfkhbwxtclj6yyltmp.jpg",
+   "publishingAt": 1796831272
   },
   "Dgur9l5gVrd": {
    "source": "abpnadu",
@@ -19646,6 +19477,210 @@
    "createdUtc": 1796819533,
    "code": "DgulhRhEtgf",
    "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu7alEBP7b": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796831036,
+   "code": "Dgu7alEBP7b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine police checks do not meet appeal threshold"
+  },
+  "Dgu7KkOJOJY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830885,
+   "code": "Dgu7KkOJOJY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu63aCBDjT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830740,
+   "code": "Dgu63aCBDjT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "Dgu6lucpGsB": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830583,
+   "code": "Dgu6lucpGsB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu6dY7JOuF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830515,
+   "code": "Dgu6dY7JOuF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgu6PXbpyph": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830399,
+   "code": "Dgu6PXbpyph",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "madras-high-court-microplastic",
+   "scene": "general",
+   "head": [
+    "Madras HC Vehicle Ban"
+   ],
+   "sub": "New parking restrictions announced in Chennai",
+   "photo": "Chennai high court building",
+   "caption": "🚫 Stopping vehicles banned near the court premises!\n\n⚖️ The Madras High Court has announced a restriction prohibiting the parking and stopping of vehicles in designated areas in Chennai.\n\n🏛️ Advocates and the public are required to follow the new rules implemented around the court zone.\n\n👇 Did this restriction affect your commute today?",
+   "tags": [
+    "Madras High Court",
+    "Chennai traffic news",
+    "Chennai parking ban",
+    "Tamil Nadu legal news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dgu6PKmp_f8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830399,
+   "code": "Dgu6PKmp_f8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgu55BpBHiJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796830257,
+   "code": "Dgu55BpBHiJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu6t-Rmnit": {
+   "source": "thanthitv",
+   "createdUtc": 1796830648,
+   "code": "Dgu6t-Rmnit",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Promo or channel notice"
+  },
+  "Dgu6Ec2GhYY": {
+   "source": "thanthitv",
+   "createdUtc": 1796830308,
+   "code": "Dgu6Ec2GhYY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgu5HSDmooh": {
+   "source": "thanthitv",
+   "createdUtc": 1796829807,
+   "code": "Dgu5HSDmooh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu4OFWmmGM": {
+   "source": "thanthitv",
+   "createdUtc": 1796829340,
+   "code": "Dgu4OFWmmGM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu1sF4gO9K": {
+   "source": "thanthitv",
+   "createdUtc": 1796828048,
+   "code": "Dgu1sF4gO9K",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu1HBZOLQh": {
+   "source": "thanthitv",
+   "createdUtc": 1796827711,
+   "code": "Dgu1HBZOLQh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu0bV8kkNk": {
+   "source": "thanthitv",
+   "createdUtc": 1796827373,
+   "code": "Dgu0bV8kkNk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguzjo6Jp1y": {
+   "source": "thanthitv",
+   "createdUtc": 1796826945,
+   "code": "Dguzjo6Jp1y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgu6_A5BOAe": {
+   "source": "newindianexpress",
+   "createdUtc": 1796830790,
+   "code": "Dgu6_A5BOAe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgu2wFLhxdJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796828570,
+   "code": "Dgu2wFLhxdJ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dguy_tTE6FN": {
+   "source": "newindianexpress",
+   "createdUtc": 1796826637,
+   "code": "Dguy_tTE6FN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dguyo82h-Bp": {
+   "source": "newindianexpress",
+   "createdUtc": 1796826415,
+   "code": "Dguyo82h-Bp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgur6HXB20W": {
+   "source": "newindianexpress",
+   "createdUtc": 1796822886,
+   "code": "Dgur6HXB20W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: political/religious conflict"
+  },
+  "Dguq9HMkXVT": {
+   "source": "newindianexpress",
+   "createdUtc": 1796822526,
+   "code": "Dguq9HMkXVT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "akhilesh-yadav-ayodhya-visit"
+  },
+  "DguqdLoAtcI": {
+   "source": "newindianexpress",
+   "createdUtc": 1796822162,
+   "code": "DguqdLoAtcI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: deaths and hooch tragedy"
+  },
+  "DguqUHoia-r": {
+   "source": "newindianexpress",
+   "createdUtc": 1796822088,
+   "code": "DguqUHoia-r",
+   "rising": false,
    "status": "unjudged"
   }
  },
@@ -20368,5 +20403,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
