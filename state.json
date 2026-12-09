@@ -32,22 +32,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgmG33YEuOW": {
-   "source": "hindustantimes",
-   "createdUtc": 1796535001,
-   "code": "DgmG33YEuOW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
-  "DgmF4ArHwc1": {
-   "source": "hindustantimes",
-   "createdUtc": 1796534507,
-   "code": "DgmF4ArHwc1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "deaths"
-  },
   "DgmNszwEbx8": {
    "source": "indianexpress",
    "createdUtc": 1796538610,
@@ -55,14 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgmG4Ycp0GM": {
-   "source": "indianexpress",
-   "createdUtc": 1796535007,
-   "code": "DgmG4Ycp0GM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
   },
   "DgmQADbKxEl": {
    "source": "timesnow",
@@ -186,14 +162,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "DgmGWR0CHBP": {
-   "source": "cnnnews18",
-   "createdUtc": 1796534755,
-   "code": "DgmGWR0CHBP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International news not relevant to Chennai"
   },
   "DgmSO0qAY98": {
    "source": "polimernews",
@@ -455,14 +423,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "foreign-news"
-  },
-  "DgmGJqjiAMa": {
-   "source": "the_hindu",
-   "createdUtc": 1796534682,
-   "code": "DgmGJqjiAMa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgmV4pVEvH5": {
    "source": "puthiyathalaimurai",
@@ -838,22 +798,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgmHnpTMF-e": {
-   "source": "newindianexpress",
-   "createdUtc": 1796535425,
-   "code": "DgmHnpTMF-e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections and related databases fall under the election skip rule."
-  },
-  "DgmFJ7eMAtJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796534132,
-   "code": "DgmFJ7eMAtJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural / opinion column without direct Chennai or daily life impact."
   },
   "DgmZS11DvYL": {
    "source": "newstamil24x7digital",
@@ -21315,6 +21259,255 @@
    "rising": true,
    "status": "skipped",
    "reason": "Civic fund allocations based on political affiliations in Mumbai wards, not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgt0aBIB2hV": {
+   "source": "timesnow",
+   "createdUtc": 1796793785,
+   "code": "Dgt0aBIB2hV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime and sensitive topics"
+  },
+  "Dgt0TmnxEB9": {
+   "source": "timesnow",
+   "createdUtc": 1796793745,
+   "code": "Dgt0TmnxEB9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai"
+  },
+  "Dgtzke3pCk-": {
+   "source": "timesnow",
+   "createdUtc": 1796793345,
+   "code": "Dgtzke3pCk-",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "sabarimala-pilgrim-rush",
+   "scene": "general",
+   "head": [
+    "Sabarimala Pilgrim Rush"
+   ],
+   "sub": "Devotees queue up for Lord Ayyappa darshan.",
+   "photo": "crowd at temple entrance",
+   "caption": "🙏 Heavy crowds continue at the Sabarimala Temple in Kerala as pilgrims wait for Lord Ayyappa's darshan.\n\n🚶‍♂️ Long queues have formed around the temple premises, but devotees remain steadfast in their faith and spiritual devotion despite the heavy rush.\n\n🛕 The massive gathering highlights the deep religious significance of the pilgrimage, undertaken with discipline and unwavering belief.\n\nHave you ever visited this temple during peak season? 👇",
+   "tags": [
+    "Sabarimala Temple",
+    "Lord Ayyappa darshan",
+    "Kerala pilgrimage",
+    "Chennai spiritual news",
+    "Tamil Nadu devotees"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgtzKy_hXG_": {
+   "source": "timesnow",
+   "createdUtc": 1796793136,
+   "code": "DgtzKy_hXG_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Maharashtra state politics, outside Tamil Nadu focus"
+  },
+  "DgtzDIrBuyd": {
+   "source": "timesnow",
+   "createdUtc": 1796793073,
+   "code": "DgtzDIrBuyd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Wildlife news from Rajasthan, outside Tamil Nadu scope"
+  },
+  "Dgtx4MEz1qP": {
+   "source": "timesnow",
+   "createdUtc": 1796792458,
+   "code": "Dgtx4MEz1qP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Odisha state protest, outside Tamil Nadu scope"
+  },
+  "DgtxT44huaR": {
+   "source": "timesnow",
+   "createdUtc": 1796792161,
+   "code": "DgtxT44huaR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and wishes, low appeal"
+  },
+  "DgtvQDPx_FQ": {
+   "source": "timesnow",
+   "createdUtc": 1796791102,
+   "code": "DgtvQDPx_FQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local audience"
+  },
+  "Dgtz_yGhv-q": {
+   "source": "cnnnews18",
+   "createdUtc": 1796793600,
+   "code": "Dgtz_yGhv-q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai"
+  },
+  "Dgtzbs9iLUc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796793273,
+   "code": "Dgtzbs9iLUc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Bollywood celebrity news, not relevant to local Chennai daily life"
+  },
+  "DgtzSQLRuTx": {
+   "source": "cnnnews18",
+   "createdUtc": 1796793240,
+   "code": "DgtzSQLRuTx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Promos and general interview highlights, low urgency"
+  },
+  "DgtxhvGNmk4": {
+   "source": "cnnnews18",
+   "createdUtc": 1796792442,
+   "code": "DgtxhvGNmk4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomacy and diaspora event, outside local scope"
+  },
+  "Dgtvr5zsZMQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796791449,
+   "code": "Dgtvr5zsZMQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Incident on an interstate train outside Tamil Nadu regions, caption lacks specific local impact"
+  },
+  "DgtuAJtBuaQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796790546,
+   "code": "DgtuAJtBuaQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement/interview about heritage without immediate local impact"
+  },
+  "DgttG8ROHGa": {
+   "source": "cnnnews18",
+   "createdUtc": 1796790050,
+   "code": "DgttG8ROHGa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime incident outside Tamil Nadu (Madhya Pradesh temple theft)"
+  },
+  "Dgts6ExCNyv": {
+   "source": "cnnnews18",
+   "createdUtc": 1796789852,
+   "code": "Dgts6ExCNyv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime incident in West Bengal, outside Tamil Nadu"
+  },
+  "Dgt2DPyAvZM": {
+   "source": "polimernews",
+   "createdUtc": 1796794697,
+   "code": "Dgt2DPyAvZM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement by politician"
+  },
+  "Dgt16A1kjv7": {
+   "source": "polimernews",
+   "createdUtc": 1796794599,
+   "code": "Dgt16A1kjv7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "weather-depression-formation",
+   "scene": "weather",
+   "head": [
+    "Tuticorin Boats Out"
+   ],
+   "sub": "1-day fishing allowed amid Kaani cyclone threat.",
+   "photo": "fishing boats harbour sea",
+   "caption": "⚠️ Are you following the weather updates in Tamil Nadu?\n\nFishermen in Tuticorin have headed back to sea after 6 days, according to reports from the fisheries department. This comes as the 'Kaani' cyclone formed over the Bay of Bengal and is expected to intensify further.\n\n⚓ The fisheries department has granted permission for fishing for just one day given the developing weather conditions.\n\nWhat are the weather conditions like in your coastal area? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Tuticorin news",
+    "Kaani cyclone",
+    "Tamil Nadu weather",
+    "Fishermen news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dgt173SCRpW": {
+   "source": "polimernews",
+   "createdUtc": 1796794586,
+   "code": "Dgt173SCRpW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations and sensitive topics"
+  },
+  "Dgt1HU0G59v": {
+   "source": "polimernews",
+   "createdUtc": 1796794213,
+   "code": "Dgt1HU0G59v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political argument"
+  },
+  "Dgt0RggEwBP": {
+   "source": "polimernews",
+   "createdUtc": 1796793754,
+   "code": "Dgt0RggEwBP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime and sensitive topics"
+  },
+  "DgtzxD7jMxr": {
+   "source": "polimernews",
+   "createdUtc": 1796793484,
+   "code": "DgtzxD7jMxr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political letter"
+  },
+  "DgtzfG8GbW_": {
+   "source": "polimernews",
+   "createdUtc": 1796793328,
+   "code": "DgtzfG8GbW_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu major local news scope"
+  },
+  "Dgty1GkklIU": {
+   "source": "polimernews",
+   "createdUtc": 1796793018,
+   "code": "Dgty1GkklIU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "minister-arun-raj-accident-help",
+   "scene": "general",
+   "head": [
+    "Minister Arun Raj on Dengue"
+   ],
+   "sub": "Intensify preventive measures against dengue fever.",
+   "photo": "mosquito repellent spray",
+   "caption": "⚠️ Dengue fever can be life-threatening and demands immediate preventive action.\n\n🦟 Minister Arun Raj inaugurated an ongoing fever prevention and intensive mosquito eradication awareness camp in Coimbatore.\n\n🗣️ Stressing the severity of dengue, the Minister stated that preventative efforts must be further intensified to protect the public from the viral outbreak.\n\nHow do you protect your family from mosquitoes? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Coimbatore news",
+    "Minister Arun Raj",
+    "Dengue fever",
+    "Tamil Nadu health"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -22000,5 +22193,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
