@@ -21172,7 +21172,7 @@
    "createdUtc": 1796797239,
    "code": "Dgt6_QNh4_a",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "sikandardharghah-sandanakoodu",
    "scene": "general",
@@ -21444,14 +21444,6 @@
  },
  "published": [
   {
-   "id": "DgmD47OH7Sm",
-   "mediaId": "17938486008414988",
-   "story": "tiger-escape-chennai",
-   "source": "hindustantimes",
-   "scene": "chennai",
-   "at": 1796540586
-  },
-  {
    "id": "DgmTbIiksv6",
    "mediaId": "18020756456746661",
    "story": "weather-depression-formation",
@@ -21626,6 +21618,14 @@
    "source": "puthiyathalaimurai",
    "scene": "cricket",
    "at": 1796789900
+  },
+  {
+   "id": "Dgt6_QNh4_a",
+   "mediaId": "18118143113207039",
+   "story": "sikandardharghah-sandanakoodu",
+   "source": "thanthitv",
+   "scene": "general",
+   "at": 1796800579
   }
  ],
  "log": [
@@ -22123,6 +22123,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796789888/yzhlef5k19t7tsmwnko3.jpg",
    "permalink": "https://www.instagram.com/p/Dgts-52DrVY/",
    "synced": true
+  },
+  {
+   "number": 46,
+   "at": 1796800579,
+   "headline": "Supreme Court Upholds Urus",
+   "caption": "🏛️ Supreme Court rules in favor of Sandanakoodu festival permission!\n\n⚖️ The Supreme Court has stated that permission is being granted for the Urus Sandanakoodu festival at the dargah, emphasizing that there is an interim order ensuring visits to the dargah should not be blocked.\n\n📜 The decision was delivered during hearings concerning the conduct of the traditional festival at the Sikandar Dargah.\n\nWhat are your thoughts on this court order? 👇\n\n[Supreme Court India, Sandanakoodu festival, Sikandar Dargah, Tamil Nadu legal news, Chennai updates]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/Dgt6_QNh4_a/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796800565/tlnnde0mvtj3zqcpk3fs.jpg",
+   "permalink": "https://www.instagram.com/p/DguBWP2lbex/",
+   "synced": false
   }
  ],
  "cursor": 10
