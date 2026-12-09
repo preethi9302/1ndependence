@@ -8,46 +8,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgndkCVxrdm": {
-   "source": "indiatoday",
-   "createdUtc": 1796580511,
-   "code": "DgndkCVxrdm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgnblC6h3ZA": {
-   "source": "indiatoday",
-   "createdUtc": 1796579405,
-   "code": "DgnblC6h3ZA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgncrvMEmXn": {
-   "source": "timesofindia",
-   "createdUtc": 1796580002,
-   "code": "DgncrvMEmXn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgnd4qRspJr": {
-   "source": "ndtv",
-   "createdUtc": 1796580834,
-   "code": "Dgnd4qRspJr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgncrqShBEo": {
-   "source": "ndtv",
-   "createdUtc": 1796579108,
-   "code": "DgncrqShBEo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgkxDeckqlB": {
    "source": "hindustantimes",
    "createdUtc": 1796580961,
@@ -64,22 +24,6 @@
    "status": "skipped",
    "reason": "Routine agricultural feature without local connection to Chennai or high appeal."
   },
-  "DgncucdzNoi": {
-   "source": "timesnow",
-   "createdUtc": 1796580042,
-   "code": "DgncucdzNoi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity spiritual visit in Uttarakhand, lacks direct connection to Chennai."
-  },
-  "Dgnb8wth_Ro": {
-   "source": "timesnow",
-   "createdUtc": 1796579712,
-   "code": "Dgnb8wth_Ro",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political opinions and statements on a leader's visit, falls under routine statements."
-  },
   "Dgne2UeCHW1": {
    "source": "cnnnews18",
    "createdUtc": 1796581155,
@@ -87,30 +31,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Celebrity appearance at a Formula One race, lacks local connection and high appeal."
-  },
-  "DgneRT5Ergb": {
-   "source": "cnnnews18",
-   "createdUtc": 1796580852,
-   "code": "DgneRT5Ergb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International crime incident, sensitive topic involving an attack."
-  },
-  "DgndbYwhC5I": {
-   "source": "cnnnews18",
-   "createdUtc": 1796580452,
-   "code": "DgndbYwhC5I",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Religious event observance in Uttar Pradesh, lacks direct connection to Chennai."
-  },
-  "DgncENTCPo8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796579696,
-   "code": "DgncENTCPo8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International drone strike in Saudi Arabia, lacks direct connection to Chennai."
   },
   "DgnjuJ6HB49": {
    "source": "thanthitv",
@@ -19335,6 +19255,174 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgvLvJbgF0i": {
+   "source": "timesnow",
+   "createdUtc": 1796839635,
+   "code": "DgvLvJbgF0i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvIL0oCO0c": {
+   "source": "timesnow",
+   "createdUtc": 1796837708,
+   "code": "DgvIL0oCO0c",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvFNbChS-d": {
+   "source": "timesnow",
+   "createdUtc": 1796836204,
+   "code": "DgvFNbChS-d",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvERVKIL4w": {
+   "source": "timesnow",
+   "createdUtc": 1796835711,
+   "code": "DgvERVKIL4w",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvCr0WPeGl": {
+   "source": "timesnow",
+   "createdUtc": 1796834838,
+   "code": "DgvCr0WPeGl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvA3pShFC7": {
+   "source": "timesnow",
+   "createdUtc": 1796833873,
+   "code": "DgvA3pShFC7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu-ecgH_u5": {
+   "source": "timesnow",
+   "createdUtc": 1796832638,
+   "code": "Dgu-ecgH_u5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgu9y3WIkSz": {
+   "source": "timesnow",
+   "createdUtc": 1796832313,
+   "code": "Dgu9y3WIkSz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvLmoBIUh8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796839574,
+   "code": "DgvLmoBIUh8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvLT04jtuJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796839439,
+   "code": "DgvLT04jtuJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvK2TFCJh0": {
+   "source": "cnnnews18",
+   "createdUtc": 1796839104,
+   "code": "DgvK2TFCJh0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvIURiBhHE": {
+   "source": "cnnnews18",
+   "createdUtc": 1796837891,
+   "code": "DgvIURiBhHE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvIiOdAd74": {
+   "source": "cnnnews18",
+   "createdUtc": 1796837891,
+   "code": "DgvIiOdAd74",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvHGlaiOrm": {
+   "source": "cnnnews18",
+   "createdUtc": 1796837141,
+   "code": "DgvHGlaiOrm",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvF4-iNRBC": {
+   "source": "cnnnews18",
+   "createdUtc": 1796836507,
+   "code": "DgvF4-iNRBC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvFhINRuY1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796836313,
+   "code": "DgvFhINRuY1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgvIuA0Cvqd": {
+   "source": "polimernews",
+   "createdUtc": 1796838028,
+   "code": "DgvIuA0Cvqd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvIB7xtUNL": {
+   "source": "polimernews",
+   "createdUtc": 1796837672,
+   "code": "DgvIB7xtUNL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvDAC9HJ4z": {
+   "source": "polimernews",
+   "createdUtc": 1796835017,
+   "code": "DgvDAC9HJ4z",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvCv92BaWJ": {
+   "source": "polimernews",
+   "createdUtc": 1796834862,
+   "code": "DgvCv92BaWJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvA9-tMfBw": {
+   "source": "polimernews",
+   "createdUtc": 1796834133,
+   "code": "DgvA9-tMfBw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvBKYRCZW5": {
+   "source": "polimernews",
+   "createdUtc": 1796834027,
+   "code": "DgvBKYRCZW5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvAFprMfMH": {
+   "source": "polimernews",
+   "createdUtc": 1796833552,
+   "code": "DgvAFprMfMH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgvAGGGOWAk": {
+   "source": "polimernews",
+   "createdUtc": 1796833470,
+   "code": "DgvAGGGOWAk",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20067,5 +20155,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
