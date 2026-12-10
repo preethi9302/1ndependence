@@ -1,148 +1,5 @@
 {
  "posts": {
-  "DgpWE1JE0lC": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796643664,
-   "code": "DgpWE1JE0lC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpVkA0E9NW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796643395,
-   "code": "DgpVkA0E9NW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpVL7hzyxg": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796643351,
-   "code": "DgpVL7hzyxg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cauvery-water-release-recommendation",
-   "scene": "general",
-   "head": [
-    "Cauvery Water Recommendation"
-   ],
-   "sub": "1,222 cubic feet water release recommended.",
-   "photo": "river water flow",
-   "caption": "🌊 A recommendation has been made to release 1222 cusecs of water!\n\n💧 The Cauvery water management proposal suggests releasing 1,222 cubic feet of water.\n\n📍 The development involves Karnataka and Tamil Nadu water management discussions.\n\nWhat are your thoughts on this water release? 👇",
-   "tags": [
-    "Cauvery water",
-    "Tamil Nadu news",
-    "Karnataka Government",
-    "Chennai water",
-    "Cauvery dispute"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
-  "DgpU9mQk7B2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796643080,
-   "code": "DgpU9mQk7B2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpTtADk9ky": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796642420,
-   "code": "DgpTtADk9ky",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpTL4_EwU2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796642149,
-   "code": "DgpTL4_EwU2",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "puducherry-assembly-december-16",
-   "scene": "politics",
-   "head": [
-    "Puducherry Assembly Dec 16"
-   ],
-   "sub": "Legislative assembly session convenes on Dec 16.",
-   "photo": "assembly building government",
-   "caption": "🏛️ The Puducherry Legislative Assembly is set to convene on December 16!\n\n📋 The assembly session has been announced to meet on the 16th, bringing key political discussions to the legislature in Puducherry.\n\n📍 The sittings will take place in Puducherry.\n\nHave you been following the assembly proceedings? 👇",
-   "tags": [
-    "Puducherry assembly",
-    "Political News",
-    "Tamil Nadu politics",
-    "Chennai political update",
-    "Puducherry news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgpAR60h91z": {
-   "source": "timesofindia",
-   "createdUtc": 1796643001,
-   "code": "DgpAR60h91z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgpVwvzE3Jk": {
-   "source": "ndtv",
-   "createdUtc": 1796643500,
-   "code": "DgpVwvzE3Jk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgpU4Gyh66V": {
-   "source": "ndtv",
-   "createdUtc": 1796643004,
-   "code": "DgpU4Gyh66V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpUarABGC_": {
-   "source": "ndtv",
-   "createdUtc": 1796642844,
-   "code": "DgpUarABGC_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpTKQyhQWz": {
-   "source": "ndtv",
-   "createdUtc": 1796642105,
-   "code": "DgpTKQyhQWz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgpPxH6n4Fv": {
-   "source": "hindustantimes",
-   "createdUtc": 1796643001,
-   "code": "DgpPxH6n4Fv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece"
-  },
-  "DgpVN0Fpctw": {
-   "source": "indianexpress",
-   "createdUtc": 1796643055,
-   "code": "DgpVN0Fpctw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "DgpY5g8o1BY": {
    "source": "timesnow",
    "createdUtc": 1796645144,
@@ -165,38 +22,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promo/commercial content"
-  },
-  "DgpWR4MoyOF": {
-   "source": "timesnow",
-   "createdUtc": 1796643771,
-   "code": "DgpWR4MoyOF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgpUdxsI7Ik": {
-   "source": "timesnow",
-   "createdUtc": 1796642820,
-   "code": "DgpUdxsI7Ik",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgpTyTTSRUQ": {
-   "source": "timesnow",
-   "createdUtc": 1796642541,
-   "code": "DgpTyTTSRUQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgpTF4htERJ": {
-   "source": "timesnow",
-   "createdUtc": 1796642100,
-   "code": "DgpTF4htERJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine spiritual post"
   },
   "DgpahUZiAlp": {
    "source": "cnnnews18",
@@ -231,27 +56,6 @@
    "createdUtc": 1796643974,
    "code": "DgpWnlQj_7Y",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgpWa_CiM00": {
-   "source": "cnnnews18",
-   "createdUtc": 1796643845,
-   "code": "DgpWa_CiM00",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpVS1VB1uV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796643295,
-   "code": "DgpVS1VB1uV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpUmUHCA0p": {
-   "source": "cnnnews18",
-   "createdUtc": 1796642890,
-   "code": "DgpUmUHCA0p",
-   "rising": true,
    "status": "unjudged"
   },
   "DgpdQc-GpAg": {
@@ -386,14 +190,6 @@
    "source": "the_hindu",
    "createdUtc": 1796647184,
    "code": "DgpcnMCCjVj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpV9jTCtgU": {
-   "source": "the_hindu",
-   "createdUtc": 1796643661,
-   "code": "DgpV9jTCtgU",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -677,30 +473,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgpVJPAkwyh": {
-   "source": "newindianexpress",
-   "createdUtc": 1796643176,
-   "code": "DgpVJPAkwyh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpUAccDquF": {
-   "source": "newindianexpress",
-   "createdUtc": 1796642638,
-   "code": "DgpUAccDquF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact"
-  },
-  "DgpTrtyCDW1": {
-   "source": "newindianexpress",
-   "createdUtc": 1796642478,
-   "code": "DgpTrtyCDW1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Bihar assembly and delimitation news with no direct Chennai or Tamil Nadu daily impact"
-  },
   "DgpjlHPtnxE": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796650861,
@@ -829,21 +601,6 @@
    "source": "thenewsminute",
    "createdUtc": 1796650336,
    "code": "DgpiuRhtWLN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgpUmO_tdwm": {
-   "source": "thenewsminute",
-   "createdUtc": 1796642892,
-   "code": "DgpUmO_tdwm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpUhpZhnIc": {
-   "source": "thenewsminute",
-   "createdUtc": 1796642853,
-   "code": "DgpUhpZhnIc",
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
@@ -19184,7 +18941,7 @@
    "createdUtc": 1796893190,
    "code": "Dgwx8IfD7x6",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "ponmudi-red-soil-case",
    "scene": "politics",
@@ -19193,7 +18950,7 @@
    ],
    "sub": "DMK leader Ponmudi drops plea to unfreeze properties",
    "photo": "court building law symbol",
-   "caption": "⚖️ A sudden legal twist in the red soil case!\n\n🏛️ DMK leader Ponmudi has withdrawn his petition seeking to unfreeze properties attached in connection with the red soil irregularities case.\n\n📁 The Enforcement Directorate had previously attached the assets during the investigation.\n\nWhat are your thoughts on this legal development? 👇",
+   "caption": "⚖️ A sudden legal twist in the red soil case!\n\n🏛️ DMK leader Ponmudi has withdrawn his petition seeking to unfreeze properties attached in connection with the red soil irregularities case.\n\n📁 The Enforcement Directorate had previously attached the assets during the investigation.\n\nWhat are your thoughts on this legal development? 👇\n\n[Ponmudi case ED, DMK news Tamil Nadu, Red soil scam, Chennai politics, Tamil Nadu court]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Ponmudi case ED",
     "DMK news Tamil Nadu",
@@ -19205,7 +18962,12 @@
    "flags": [
     "chennai",
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgwx8IfD7x6.jpg",
+   "photoPage": "https://www.flickr.com/photos/61533954@N00/9483954667",
+   "credit": "Photo: Dimitry B · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796903166/enjvfdroejxw6rvjazb5.jpg",
+   "publishingAt": 1796903101
   },
   "Dgww2Vwj5Bo": {
    "source": "newstamil24x7digital",
@@ -19974,6 +19736,158 @@
    "code": "DgwxuKjiATK",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgxEfXvDX-2": {
+   "source": "polimernews",
+   "createdUtc": 1796902900,
+   "code": "DgxEfXvDX-2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxEZullMSy": {
+   "source": "polimernews",
+   "createdUtc": 1796902867,
+   "code": "DgxEZullMSy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxDPRaim4N": {
+   "source": "polimernews",
+   "createdUtc": 1796902255,
+   "code": "DgxDPRaim4N",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxCyMnI2h0": {
+   "source": "polimernews",
+   "createdUtc": 1796902007,
+   "code": "DgxCyMnI2h0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxCseqDrXR": {
+   "source": "polimernews",
+   "createdUtc": 1796901976,
+   "code": "DgxCseqDrXR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxCtcYvOlF": {
+   "source": "polimernews",
+   "createdUtc": 1796901950,
+   "code": "DgxCtcYvOlF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxB_tvAqyd": {
+   "source": "polimernews",
+   "createdUtc": 1796901609,
+   "code": "DgxB_tvAqyd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxBOaMABDD": {
+   "source": "polimernews",
+   "createdUtc": 1796901207,
+   "code": "DgxBOaMABDD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgxEsDpIe3R": {
+   "source": "sunnews",
+   "createdUtc": 1796903032,
+   "code": "DgxEsDpIe3R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxEh9_gOBZ": {
+   "source": "sunnews",
+   "createdUtc": 1796902901,
+   "code": "DgxEh9_gOBZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgxDnFPooA7": {
+   "source": "sunnews",
+   "createdUtc": 1796902423,
+   "code": "DgxDnFPooA7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxCoqMoLhV": {
+   "source": "sunnews",
+   "createdUtc": 1796901933,
+   "code": "DgxCoqMoLhV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxCWh-o5dL": {
+   "source": "sunnews",
+   "createdUtc": 1796901809,
+   "code": "DgxCWh-o5dL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxBieToRja": {
+   "source": "sunnews",
+   "createdUtc": 1796901376,
+   "code": "DgxBieToRja",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxAgwWowGO": {
+   "source": "sunnews",
+   "createdUtc": 1796900866,
+   "code": "DgxAgwWowGO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled or low appeal"
+  },
+  "Dgw_e8mIWLl": {
+   "source": "sunnews",
+   "createdUtc": 1796900259,
+   "code": "Dgw_e8mIWLl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled or low appeal"
+  },
+  "Dgw-ms2jW2R": {
+   "source": "the_hindu",
+   "createdUtc": 1796899794,
+   "code": "Dgw-ms2jW2R",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgw8WuciydX": {
+   "source": "the_hindu",
+   "createdUtc": 1796898804,
+   "code": "Dgw8WuciydX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled or low appeal"
+  },
+  "Dgw6i4DmaOk": {
+   "source": "the_hindu",
+   "createdUtc": 1796897706,
+   "code": "Dgw6i4DmaOk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled or low appeal"
+  },
+  "DgwzDXwDa37": {
+   "source": "the_hindu",
+   "createdUtc": 1796893737,
+   "code": "DgwzDXwDa37",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled or low appeal"
   }
  },
  "published": [
@@ -20731,5 +20645,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
