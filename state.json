@@ -16,14 +16,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "DgqE-BZyoX-": {
-   "source": "indiatoday",
-   "createdUtc": 1796679903,
-   "code": "DgqE-BZyoX-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "DgqxOTpTbRS": {
    "source": "jayaplusnews",
    "createdUtc": 1796691479,
@@ -19991,6 +19983,71 @@
    "code": "Dgx06ffyVvW",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgyLjdLMoIL": {
+   "source": "ndtv",
+   "createdUtc": 1796940186,
+   "code": "DgyLjdLMoIL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgyJAaLhlfn": {
+   "source": "ndtv",
+   "createdUtc": 1796938921,
+   "code": "DgyJAaLhlfn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgyIKzqE08b": {
+   "source": "ndtv",
+   "createdUtc": 1796938363,
+   "code": "DgyIKzqE08b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery"
+  },
+  "DgyHYbChWbi": {
+   "source": "ndtv",
+   "createdUtc": 1796938026,
+   "code": "DgyHYbChWbi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgyGM3nhuyz": {
+   "source": "ndtv",
+   "createdUtc": 1796937314,
+   "code": "DgyGM3nhuyz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "navi-pillay-nobel-peace-prize"
+  },
+  "DgyAukgE7cD": {
+   "source": "ndtv",
+   "createdUtc": 1796934462,
+   "code": "DgyAukgE7cD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgx_9xpNRH6": {
+   "source": "ndtv",
+   "createdUtc": 1796934111,
+   "code": "Dgx_9xpNRH6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgx-UsWxSjd": {
+   "source": "ndtv",
+   "createdUtc": 1796933254,
+   "code": "Dgx-UsWxSjd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
   }
  },
  "published": [
@@ -20792,5 +20849,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
