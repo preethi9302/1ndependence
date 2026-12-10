@@ -1,63 +1,5 @@
 {
  "posts": {
-  "DgpO-OFCcTB": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796639941,
-   "code": "DgpO-OFCcTB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, judges or court matters"
-  },
-  "DgpOSrQjY50": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796639655,
-   "code": "DgpOSrQjY50",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpOCkYmnzV": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796639487,
-   "code": "DgpOCkYmnzV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpN6QhidFF": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796639409,
-   "code": "DgpN6QhidFF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpNaX1jeWG": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796639144,
-   "code": "DgpNaX1jeWG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpMdnaR5Ym": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796638663,
-   "code": "DgpMdnaR5Ym",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpNlTzBerw": {
-   "source": "news7tamil",
-   "createdUtc": 1796639213,
-   "code": "DgpNlTzBerw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpMwfwBAhV": {
-   "source": "news7tamil",
-   "createdUtc": 1796638780,
-   "code": "DgpMwfwBAhV",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgpQ55UICeD": {
    "source": "sathiyamnews",
    "createdUtc": 1796640953,
@@ -66,29 +8,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict, elections (including results) / political strategy / not enough detail to verify"
   },
-  "DgpPKDMBMFO": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796640117,
-   "code": "DgpPKDMBMFO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpOpSpBsKK": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796639839,
-   "code": "DgpOpSpBsKK",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpMu7lB2-L": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796638862,
-   "code": "DgpMu7lB2-L",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled / meme post about Vandalur tiger."
-  },
   "DgpQlJdCG2Q": {
    "source": "indiatoday",
    "createdUtc": 1796640783,
@@ -96,30 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgpO7ZRDd7J": {
-   "source": "indiatoday",
-   "createdUtc": 1796639917,
-   "code": "DgpO7ZRDd7J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpNUW1yzVe": {
-   "source": "indiatoday",
-   "createdUtc": 1796639127,
-   "code": "DgpNUW1yzVe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu."
-  },
-  "DgpL_kwSdNa": {
-   "source": "indiatoday",
-   "createdUtc": 1796638493,
-   "code": "DgpL_kwSdNa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu."
   },
   "DgpRTeJplGv": {
    "source": "abpnadu",
@@ -144,47 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgpO1KnJdkj": {
-   "source": "abpnadu",
-   "createdUtc": 1796639867,
-   "code": "DgpO1KnJdkj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpOCmjp9yo": {
-   "source": "abpnadu",
-   "createdUtc": 1796639451,
-   "code": "DgpOCmjp9yo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpNlwZDywh": {
-   "source": "abpnadu",
-   "createdUtc": 1796639250,
-   "code": "DgpNlwZDywh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu and lacks sufficient detail in the caption."
-  },
-  "DgpNU7GJ9Xb": {
-   "source": "abpnadu",
-   "createdUtc": 1796639078,
-   "code": "DgpNU7GJ9Xb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "lokesh-kanagaraj-kaithi-2"
-  },
-  "DgpM86_kXn6": {
-   "source": "abpnadu",
-   "createdUtc": 1796638917,
-   "code": "DgpM86_kXn6",
-   "rising": true,
-   "status": "skipped",
-   "reason": "elections (including results) / political strategy / vague caption"
   },
   "DgpWE1JE0lC": {
    "source": "jayaplusnews",
@@ -325,14 +179,6 @@
    "status": "skipped",
    "reason": "crime accusations"
   },
-  "Dgo19cTktW6": {
-   "source": "timesofindia",
-   "createdUtc": 1796639401,
-   "code": "Dgo19cTktW6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries"
-  },
   "DgpVwvzE3Jk": {
    "source": "ndtv",
    "createdUtc": 1796643500,
@@ -381,22 +227,6 @@
    "status": "skipped",
    "reason": "statements"
   },
-  "DgpOlXsM1Lj": {
-   "source": "ndtv",
-   "createdUtc": 1796640051,
-   "code": "DgpOlXsM1Lj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgpM7khhKr3": {
-   "source": "ndtv",
-   "createdUtc": 1796638973,
-   "code": "DgpM7khhKr3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "statements"
-  },
   "DgpPxH6n4Fv": {
    "source": "hindustantimes",
    "createdUtc": 1796643001,
@@ -410,14 +240,6 @@
    "createdUtc": 1796640301,
    "code": "DgpPr5en5rp",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu"
-  },
-  "DgpN85RgvBR": {
-   "source": "hindustantimes",
-   "createdUtc": 1796639407,
-   "code": "DgpN85RgvBR",
-   "rising": false,
    "status": "skipped",
    "reason": "Not about Chennai or Tamil Nadu"
   },
@@ -699,14 +521,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic: crime accusations / violence"
-  },
-  "DgpOckPCFBL": {
-   "source": "the_hindu",
-   "createdUtc": 1796639791,
-   "code": "DgpOckPCFBL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news not affecting daily life in Chennai or Tamil Nadu"
   },
   "DgpguTahdhD": {
    "source": "puthiyathalaimurai",
@@ -19941,6 +19755,193 @@
    "code": "DgwzutdTNNh",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgwraqIA00O": {
+   "source": "timesofindia",
+   "createdUtc": 1796898605,
+   "code": "DgwraqIA00O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: religion or caste conflict",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "Dgw5v5BlzUV": {
+   "source": "timesofindia",
+   "createdUtc": 1796897268,
+   "code": "Dgw5v5BlzUV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgw49ckhdqV": {
+   "source": "timesofindia",
+   "createdUtc": 1796896806,
+   "code": "Dgw49ckhdqV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgw1gB1kp5b": {
+   "source": "timesofindia",
+   "createdUtc": 1796895901,
+   "code": "Dgw1gB1kp5b",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwzMbBByYS": {
+   "source": "timesofindia",
+   "createdUtc": 1796894401,
+   "code": "DgwzMbBByYS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgw0BwaIc-E": {
+   "source": "timesofindia",
+   "createdUtc": 1796894258,
+   "code": "Dgw0BwaIc-E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgwyHKAkroz": {
+   "source": "timesofindia",
+   "createdUtc": 1796893202,
+   "code": "DgwyHKAkroz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dgws6WtkjiE": {
+   "source": "timesofindia",
+   "createdUtc": 1796890501,
+   "code": "Dgws6WtkjiE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political event in Delhi with no direct connection to Chennai or Tamil Nadu."
+  },
+  "Dgw3TfPhR1a": {
+   "source": "ndtv",
+   "createdUtc": 1796896802,
+   "code": "Dgw3TfPhR1a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgw1auZulzn": {
+   "source": "ndtv",
+   "createdUtc": 1796895025,
+   "code": "Dgw1auZulzn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low appeal for local audience"
+  },
+  "Dgw0DxnB27g": {
+   "source": "ndtv",
+   "createdUtc": 1796894246,
+   "code": "Dgw0DxnB27g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "Dgwzy8OnCeT": {
+   "source": "ndtv",
+   "createdUtc": 1796894127,
+   "code": "Dgwzy8OnCeT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "janhvi-kapoor-intruder"
+  },
+  "DgwwsKpu5-t": {
+   "source": "ndtv",
+   "createdUtc": 1796892568,
+   "code": "DgwwsKpu5-t",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwwUosPnIU": {
+   "source": "ndtv",
+   "createdUtc": 1796892378,
+   "code": "DgwwUosPnIU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "Dgwv0LJhlF3": {
+   "source": "ndtv",
+   "createdUtc": 1796892065,
+   "code": "Dgwv0LJhlF3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dgwt9TfBbSa": {
+   "source": "ndtv",
+   "createdUtc": 1796891132,
+   "code": "Dgwt9TfBbSa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact."
+  },
+  "Dgw4-fikmq0": {
+   "source": "hindustantimes",
+   "createdUtc": 1796898602,
+   "code": "Dgw4-fikmq0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, religion or caste conflict, elections (including results)"
+  },
+  "Dgw1iNGknuq": {
+   "source": "hindustantimes",
+   "createdUtc": 1796896802,
+   "code": "Dgw1iNGknuq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwzxQjiAkW": {
+   "source": "hindustantimes",
+   "createdUtc": 1796895001,
+   "code": "DgwzxQjiAkW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwvsIxBqhP": {
+   "source": "hindustantimes",
+   "createdUtc": 1796893203,
+   "code": "DgwvsIxBqhP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "khan-sir-patna-car-accident"
+  },
+  "DgweMpes5Kj": {
+   "source": "hindustantimes",
+   "createdUtc": 1796891402,
+   "code": "DgweMpes5Kj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwugdiDtCw": {
+   "source": "hindustantimes",
+   "createdUtc": 1796891354,
+   "code": "DgwugdiDtCw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not directly affecting Chennai or Tamil Nadu daily life, general international weather news"
+  },
+  "DgwsMqyBKPK": {
+   "source": "hindustantimes",
+   "createdUtc": 1796890146,
+   "code": "DgwsMqyBKPK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Partnered promotional event post."
   }
  },
  "published": [
@@ -20698,5 +20699,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
