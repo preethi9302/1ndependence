@@ -1,131 +1,5 @@
 {
  "posts": {
-  "DgpMKTMH2Wk": {
-   "source": "thanthitv",
-   "createdUtc": 1796638466,
-   "code": "DgpMKTMH2Wk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpLMxgH1uV": {
-   "source": "thanthitv",
-   "createdUtc": 1796637962,
-   "code": "DgpLMxgH1uV",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpKulDn-9s": {
-   "source": "thanthitv",
-   "createdUtc": 1796637715,
-   "code": "DgpKulDn-9s",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpKrftmrLD": {
-   "source": "thanthitv",
-   "createdUtc": 1796637690,
-   "code": "DgpKrftmrLD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpKj_gH21l": {
-   "source": "thanthitv",
-   "createdUtc": 1796637628,
-   "code": "DgpKj_gH21l",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpJjtGJeE9": {
-   "source": "thanthitv",
-   "createdUtc": 1796637166,
-   "code": "DgpJjtGJeE9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpJi-jD5cr": {
-   "source": "thanthitv",
-   "createdUtc": 1796637095,
-   "code": "DgpJi-jD5cr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpJTzGhd91": {
-   "source": "thanthitv",
-   "createdUtc": 1796637026,
-   "code": "DgpJTzGhd91",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpLXP-E7W-": {
-   "source": "newindianexpress",
-   "createdUtc": 1796638048,
-   "code": "DgpLXP-E7W-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpKQRCzxvm": {
-   "source": "newindianexpress",
-   "createdUtc": 1796637494,
-   "code": "DgpKQRCzxvm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpMHkxl_Lq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796638453,
-   "code": "DgpMHkxl_Lq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpL8cbDC1Y": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796638428,
-   "code": "DgpL8cbDC1Y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpL-2okjOE": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796638410,
-   "code": "DgpL-2okjOE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpL5wgvB-L": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796638382,
-   "code": "DgpL5wgvB-L",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpLffcl7Yu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796638124,
-   "code": "DgpLffcl7Yu",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpK9FWtRP9": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796637985,
-   "code": "DgpK9FWtRP9",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpKHLdGZDE": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796637422,
-   "code": "DgpKHLdGZDE",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpJpxgibG7": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796637172,
-   "code": "DgpJpxgibG7",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgpO-OFCcTB": {
    "source": "news18tamilnadu",
    "createdUtc": 1796639941,
@@ -170,21 +44,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgpL2QgHPEx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796638375,
-   "code": "DgpL2QgHPEx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpLghFk2xS": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796638146,
-   "code": "DgpLghFk2xS",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgpNlTzBerw": {
    "source": "news7tamil",
    "createdUtc": 1796639213,
@@ -198,62 +57,6 @@
    "code": "DgpMwfwBAhV",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgpLFgtBghI": {
-   "source": "news7tamil",
-   "createdUtc": 1796637904,
-   "code": "DgpLFgtBghI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpKQnQhuvG": {
-   "source": "news7tamil",
-   "createdUtc": 1796637471,
-   "code": "DgpKQnQhuvG",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "puducherry-assembly-december-16",
-   "scene": "politics",
-   "head": [
-    "Puducherry Assembly Dec 16"
-   ],
-   "sub": "Assembly session scheduled to convene on December 16",
-   "photo": "legislative assembly building",
-   "caption": "🏛️ Puducherry Assembly to meet on December 16!\n\n📅 The Puducherry Legislative Assembly is scheduled to convene for its session on December 16.\n\n🗳️ Discussions during the upcoming assembly session are expected to cover key legislative matters and regional issues in the union territory.\n\nWill you be following the assembly proceedings? 👇\n\n[Puducherry Assembly, Tamil Nadu politics, Puducherry news, Tamil News, Chennai seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Puducherry Assembly",
-    "Tamil Nadu politics",
-    "Puducherry news",
-    "Tamil News",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgpKQnQhuvG.jpg",
-   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=99273991",
-   "credit": "Photo: Fabio Achilli from Milano, Italy · CC BY 2.0 · Wikimedia Commons",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796643966/kodsoecclfe9lwya06of.jpg",
-   "publishingAt": 1796643899
-  },
-  "DgpJrfVhaxM": {
-   "source": "news7tamil",
-   "createdUtc": 1796637166,
-   "code": "DgpJrfVhaxM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpI6L5qWan": {
-   "source": "news7tamil",
-   "createdUtc": 1796636784,
-   "code": "DgpI6L5qWan",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpQ55UICeD": {
    "source": "sathiyamnews",
@@ -286,37 +89,6 @@
    "status": "skipped",
    "reason": "Already handled / meme post about Vandalur tiger."
   },
-  "DgpL7Muhn2h": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796638389,
-   "code": "DgpL7Muhn2h",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpLU0SIOeO": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796638028,
-   "code": "DgpLU0SIOeO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement / low appeal"
-  },
-  "DgpK0fMhLzy": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796637808,
-   "code": "DgpK0fMhLzy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old controversy from 23 years ago regarding a film title."
-  },
-  "DgpJ90OBzSL": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796637337,
-   "code": "DgpJ90OBzSL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Too vague / minor social media clip with no clear news value."
-  },
   "DgpQlJdCG2Q": {
    "source": "indiatoday",
    "createdUtc": 1796640783,
@@ -348,14 +120,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not about Chennai or Tamil Nadu."
-  },
-  "DgpJWS3SgOk": {
-   "source": "indiatoday",
-   "createdUtc": 1796637032,
-   "code": "DgpJWS3SgOk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensational political remark with no connection to Chennai or Tamil Nadu daily life"
   },
   "DgpRTeJplGv": {
    "source": "abpnadu",
@@ -653,14 +417,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796639407,
    "code": "DgpN85RgvBR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu"
-  },
-  "DgpKiuDn-Dn": {
-   "source": "hindustantimes",
-   "createdUtc": 1796637602,
-   "code": "DgpKiuDn-Dn",
    "rising": false,
    "status": "skipped",
    "reason": "Not about Chennai or Tamil Nadu"
@@ -20005,6 +19761,186 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw5teryvQp": {
+   "source": "indiatoday",
+   "createdUtc": 1796897278,
+   "code": "Dgw5teryvQp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "khan-sir-patna-car-accident"
+  },
+  "Dgw2BN2hEEV": {
+   "source": "indiatoday",
+   "createdUtc": 1796895293,
+   "code": "Dgw2BN2hEEV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgw1SCOh6vL": {
+   "source": "indiatoday",
+   "createdUtc": 1796894906,
+   "code": "Dgw1SCOh6vL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgwyx0cSeCr": {
+   "source": "indiatoday",
+   "createdUtc": 1796893672,
+   "code": "Dgwyx0cSeCr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwyCrrhevZ": {
+   "source": "indiatoday",
+   "createdUtc": 1796893207,
+   "code": "DgwyCrrhevZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwvN6GDaWa": {
+   "source": "indiatoday",
+   "createdUtc": 1796891727,
+   "code": "DgwvN6GDaWa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "DgwsqHlDS5t": {
+   "source": "indiatoday",
+   "createdUtc": 1796890385,
+   "code": "DgwsqHlDS5t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "DgwoVhpSrpT": {
+   "source": "indiatoday",
+   "createdUtc": 1796888122,
+   "code": "DgwoVhpSrpT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgw31fiCSDH": {
+   "source": "abpnadu",
+   "createdUtc": 1796896282,
+   "code": "Dgw31fiCSDH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgw2pYcOWvF": {
+   "source": "abpnadu",
+   "createdUtc": 1796895625,
+   "code": "Dgw2pYcOWvF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw1odODi0w": {
+   "source": "abpnadu",
+   "createdUtc": 1796895150,
+   "code": "Dgw1odODi0w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgwx5L1JcLZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796893131,
+   "code": "Dgwx5L1JcLZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgwxnl8DBUP": {
+   "source": "abpnadu",
+   "createdUtc": 1796893013,
+   "code": "Dgwxnl8DBUP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwvztoFtQH": {
+   "source": "abpnadu",
+   "createdUtc": 1796892061,
+   "code": "DgwvztoFtQH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwvqJvJR4Y": {
+   "source": "abpnadu",
+   "createdUtc": 1796891960,
+   "code": "DgwvqJvJR4Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwvdGOp_yb": {
+   "source": "abpnadu",
+   "createdUtc": 1796891852,
+   "code": "DgwvdGOp_yb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgw6WF0zCVJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796897564,
+   "code": "Dgw6WF0zCVJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw5aoZzIao": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796897077,
+   "code": "Dgw5aoZzIao",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgw47mZzZCs": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796896861,
+   "code": "Dgw47mZzZCs",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgw4yG0zLFo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796896797,
+   "code": "Dgw4yG0zLFo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dgw1DJZTrg5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796894787,
+   "code": "Dgw1DJZTrg5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgw0805zdCA": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796894784,
+   "code": "Dgw0805zdCA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgw0BwQzu6X": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796894252,
+   "code": "Dgw0BwQzu6X",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwzutdTNNh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796894096,
+   "code": "DgwzutdTNNh",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20762,5 +20698,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
