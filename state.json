@@ -18744,7 +18744,7 @@
    "createdUtc": 1796916208,
    "code": "Dgxd5zdo-N_",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "sim-binding-dropped",
    "scene": "business",
@@ -19353,14 +19353,6 @@
  },
  "published": [
   {
-   "id": "Dgpd4KOkpn-",
-   "mediaId": "18133949165486222",
-   "story": "cauvery-water-release-recommendation",
-   "source": "puthiyathalaimurai",
-   "scene": "general",
-   "at": 1796658421
-  },
-  {
    "id": "Dgp1WUTFEmD",
    "mediaId": "18174563539475131",
    "story": "thiruverkadu-sanitation-issue",
@@ -19519,6 +19511,14 @@
    "source": "abpnadu",
    "scene": "cinema",
    "at": 1796913982
+  },
+  {
+   "id": "Dgxd5zdo-N_",
+   "mediaId": "18106061903448700",
+   "story": "sim-binding-dropped",
+   "source": "sunnews",
+   "scene": "business",
+   "at": 1796921234
   }
  ],
  "log": [
@@ -20126,6 +20126,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796913969/pypflukjffpz7sbuzobo.jpg",
    "permalink": "https://www.instagram.com/p/DgxZpv5mCvG/",
    "synced": true
+  },
+  {
+   "number": 56,
+   "at": 1796921234,
+   "headline": "SIM Binding Dropped",
+   "caption": "📱 The central government has officially dropped the proposed SIM binding recommendation for applications like WhatsApp and Telegram.\n\n🏛️ The decision marks a significant shift from earlier regulatory discussions regarding messaging platform security measures.\n\n📝 Further details on the withdrawal of this directive are awaited from union authorities.\n\nDid you expect this decision regarding your messaging apps? 👇\n\n[SIM Binding, WhatsApp India, Tamil Nadu tech news, Chennai business update, Central government news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/Dgxd5zdo-N_/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796921221/dtrigkpnwswsmppstxyk.jpg",
+   "permalink": "https://www.instagram.com/p/DgxnewxDQsI/",
+   "synced": false
   }
  ],
  "cursor": 10
