@@ -1,101 +1,5 @@
 {
  "posts": {
-  "DgolV7-DS3u": {
-   "source": "indiatoday",
-   "createdUtc": 1796618114,
-   "code": "DgolV7-DS3u",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgokGL0Sxl2": {
-   "source": "indiatoday",
-   "createdUtc": 1796617501,
-   "code": "DgokGL0Sxl2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgojSIOyeKP": {
-   "source": "indiatoday",
-   "createdUtc": 1796617088,
-   "code": "DgojSIOyeKP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Children"
-  },
-  "DgolNayhBGs": {
-   "source": "abpnadu",
-   "createdUtc": 1796618045,
-   "code": "DgolNayhBGs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgojOPuJrzf": {
-   "source": "abpnadu",
-   "createdUtc": 1796617004,
-   "code": "DgojOPuJrzf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgok4AIzXu1": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617961,
-   "code": "Dgok4AIzXu1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgok3u_E1DS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617867,
-   "code": "Dgok3u_E1DS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgokkFlz-HG": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617784,
-   "code": "DgokkFlz-HG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "erode-solar-murder"
-  },
-  "DgokShQE_nN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617562,
-   "code": "DgokShQE_nN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgoj6GLE8fL": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617362,
-   "code": "Dgoj6GLE8fL",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgojf3Nzbsc": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617213,
-   "code": "Dgojf3Nzbsc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tvk-bjp-alliance-debate"
-  },
-  "DgojWieEyBS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796617070,
-   "code": "DgojWieEyBS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "DgooMwOkrv-": {
    "source": "timesofindia",
    "createdUtc": 1796619600,
@@ -108,14 +12,6 @@
    "source": "timesofindia",
    "createdUtc": 1796619576,
    "code": "DgooEmxiGMw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgokvx9koIe": {
-   "source": "timesofindia",
-   "createdUtc": 1796617802,
-   "code": "Dgokvx9koIe",
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
@@ -135,14 +31,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgok23XBOru": {
-   "source": "ndtv",
-   "createdUtc": 1796617803,
-   "code": "Dgok23XBOru",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgooRFHH7d6": {
    "source": "hindustantimes",
    "createdUtc": 1796619601,
@@ -159,14 +47,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
   },
-  "DgokPsHH4Az": {
-   "source": "hindustantimes",
-   "createdUtc": 1796617539,
-   "code": "DgokPsHH4Az",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "Dgos79qjeDH": {
    "source": "indianexpress",
    "createdUtc": 1796622096,
@@ -174,14 +54,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgngFEgkVna": {
-   "source": "indianexpress",
-   "createdUtc": 1796617802,
-   "code": "DgngFEgkVna",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgorXXTHHxd": {
    "source": "timesnow",
@@ -216,38 +88,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
   },
-  "DgomVQqB2rz": {
-   "source": "timesnow",
-   "createdUtc": 1796618634,
-   "code": "DgomVQqB2rz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgolXoKqp88": {
-   "source": "timesnow",
-   "createdUtc": 1796618148,
-   "code": "DgolXoKqp88",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgokwvwRK7o": {
-   "source": "timesnow",
-   "createdUtc": 1796617840,
-   "code": "DgokwvwRK7o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: international conflict and disputes"
-  },
-  "DgojwYDo3Dw": {
-   "source": "timesnow",
-   "createdUtc": 1796617282,
-   "code": "DgojwYDo3Dw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgomwSHID2Z": {
    "source": "cnnnews18",
    "createdUtc": 1796618854,
@@ -255,22 +95,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Religion or caste conflict"
-  },
-  "DgollQfv0iV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796618284,
-   "code": "DgollQfv0iV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgok6b7iH2d": {
-   "source": "cnnnews18",
-   "createdUtc": 1796617889,
-   "code": "Dgok6b7iH2d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgowKkVH3sR": {
    "source": "polimernews",
@@ -620,14 +444,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796620370,
    "code": "DgoppBDMSRB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgojRHJsJDj": {
-   "source": "newindianexpress",
-   "createdUtc": 1796617029,
-   "code": "DgojRHJsJDj",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -19961,6 +19777,208 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague caption about a protest without clear factual details on what happened."
+  },
+  "DgwUfCTv1ru": {
+   "source": "sunnews",
+   "createdUtc": 1796877756,
+   "code": "DgwUfCTv1ru",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery of Kodaikanal nature."
+  },
+  "DgwUeQsoCfx": {
+   "source": "sunnews",
+   "createdUtc": 1796877709,
+   "code": "DgwUeQsoCfx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections news is excluded."
+  },
+  "DgwTBQlCe1c": {
+   "source": "sunnews",
+   "createdUtc": 1796876944,
+   "code": "DgwTBQlCe1c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine legal notice/proceeding without immediate high appeal."
+  },
+  "DgwSQD9oNZR": {
+   "source": "sunnews",
+   "createdUtc": 1796876702,
+   "code": "DgwSQD9oNZR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Residents confined to homes for 6 days.",
+   "photo": "Bengal tiger forest",
+   "caption": "🐅 Residents in areas around Vandalur remain confined to their homes for six days following reports of an escaped tiger.\n\n📍 Vandalur and surrounding areas, Tamil Nadu.\n\n🕒 Past six days.\n\n👥 Local residents.\n\n❓ What do you think about the safety measures here? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "T37 Tiger",
+    "Tiger Escaped"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgwSgOawbIB": {
+   "source": "sunnews",
+   "createdUtc": 1796876689,
+   "code": "DgwSgOawbIB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips and film updates without major news value."
+  },
+  "DgwRGWqo_Qu": {
+   "source": "sunnews",
+   "createdUtc": 1796875941,
+   "code": "DgwRGWqo_Qu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwQFq5idtm": {
+   "source": "sunnews",
+   "createdUtc": 1796875407,
+   "code": "DgwQFq5idtm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kallakurichi-school-crime"
+  },
+  "DgwPgDCo5PY": {
+   "source": "sunnews",
+   "createdUtc": 1796875102,
+   "code": "DgwPgDCo5PY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwUlDlCcZB": {
+   "source": "the_hindu",
+   "createdUtc": 1796877813,
+   "code": "DgwUlDlCcZB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensible national politics news without direct daily impact on Tamil Nadu or high appeal."
+  },
+  "DgwTM68iuay": {
+   "source": "the_hindu",
+   "createdUtc": 1796877127,
+   "code": "DgwTM68iuay",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National political statement without local impact."
+  },
+  "DgwOySdjVXS": {
+   "source": "the_hindu",
+   "createdUtc": 1796874723,
+   "code": "DgwOySdjVXS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwGKO6CmoK": {
+   "source": "the_hindu",
+   "createdUtc": 1796870250,
+   "code": "DgwGKO6CmoK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwT7luBeKo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796877442,
+   "code": "DgwT7luBeKo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine local accident report without high general appeal."
+  },
+  "DgwTndOix0M": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796877276,
+   "code": "DgwTndOix0M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Caption is incomplete and cuts off mid-word."
+  },
+  "DgwSdWTpur7": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796876652,
+   "code": "DgwSdWTpur7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "general",
+   "head": [
+    "Chennai Water Supply"
+   ],
+   "sub": "Alternate day water supply begins today.",
+   "photo": "water tap Chennai",
+   "caption": "🚰 Alternate day water supply has been implemented in Chennai starting today, according to the Metro Water Board.\n\n📍 Chennai, Tamil Nadu.\n\n🕒 Starting today.\n\n👥 Chennai Metro Water Board and residents.\n\n❓ How is the water supply in your area? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "CMWSSB",
+    "metrowater"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgwSSdEpxd-": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796876615,
+   "code": "DgwSSdEpxd-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwSGd1JxWj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796876539,
+   "code": "DgwSGd1JxWj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwR5AkJMDd": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796876354,
+   "code": "DgwR5AkJMDd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwRdB3yUAG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796876160,
+   "code": "DgwRdB3yUAG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwQ4xlpVML": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796875828,
+   "code": "DgwQ4xlpVML",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20693,5 +20711,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
