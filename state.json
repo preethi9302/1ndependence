@@ -1,52 +1,5 @@
 {
  "posts": {
-  "DgooMwOkrv-": {
-   "source": "timesofindia",
-   "createdUtc": 1796619600,
-   "code": "DgooMwOkrv-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DgooEmxiGMw": {
-   "source": "timesofindia",
-   "createdUtc": 1796619576,
-   "code": "DgooEmxiGMw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgopo2HB40E": {
-   "source": "ndtv",
-   "createdUtc": 1796620435,
-   "code": "Dgopo2HB40E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgomg6QE1Xr": {
-   "source": "ndtv",
-   "createdUtc": 1796618702,
-   "code": "Dgomg6QE1Xr",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgooRFHH7d6": {
-   "source": "hindustantimes",
-   "createdUtc": 1796619601,
-   "code": "DgooRFHH7d6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgon7tvHwoI": {
-   "source": "hindustantimes",
-   "createdUtc": 1796619472,
-   "code": "Dgon7tvHwoI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "Dgos79qjeDH": {
    "source": "indianexpress",
    "createdUtc": 1796622096,
@@ -68,31 +21,6 @@
    "createdUtc": 1796621073,
    "code": "DgoqrP6PuGM",
    "rising": false,
-   "status": "skipped",
-   "reason": "Religion or caste conflict"
-  },
-  "DgoprQwiMea": {
-   "source": "timesnow",
-   "createdUtc": 1796620386,
-   "code": "DgoprQwiMea",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "DgooqsIowU2": {
-   "source": "timesnow",
-   "createdUtc": 1796619857,
-   "code": "DgooqsIowU2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
-  },
-  "DgomwSHID2Z": {
-   "source": "cnnnews18",
-   "createdUtc": 1796618854,
-   "code": "DgomwSHID2Z",
-   "rising": true,
    "status": "skipped",
    "reason": "Religion or caste conflict"
   },
@@ -203,22 +131,6 @@
    "code": "DgoqCtro9go",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgopTunD77R": {
-   "source": "sunnews",
-   "createdUtc": 1796620193,
-   "code": "DgopTunD77R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgoocudIicx": {
-   "source": "sunnews",
-   "createdUtc": 1796619828,
-   "code": "DgoocudIicx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
   },
   "DgornN8CPch": {
    "source": "the_hindu",
@@ -440,14 +352,6 @@
     "major"
    ]
   },
-  "DgoppBDMSRB": {
-   "source": "newindianexpress",
-   "createdUtc": 1796620370,
-   "code": "DgoppBDMSRB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgo1-neGnQK": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796626874,
@@ -619,14 +523,6 @@
    "credit": "Photo: Chobist · CC BY 2.0 · Flickr",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796629562/zpnvojuuu37bcpnyzojm.jpg",
    "publishingAt": 1796629492
-  },
-  "DgoogYmKDDj": {
-   "source": "thenewsminute",
-   "createdUtc": 1796619933,
-   "code": "DgoogYmKDDj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgo696tB_tE": {
    "source": "news7tamil",
@@ -19979,6 +19875,342 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DgwX9YImqYW": {
+   "source": "thanthitv",
+   "createdUtc": 1796879533,
+   "code": "DgwX9YImqYW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "general",
+   "head": [
+    "Chennai Water Alert"
+   ],
+   "sub": "Alternate-day water supply begins today in Chennai.",
+   "photo": "Chennai water tap street",
+   "caption": "💧 Water supply schedule changes in the city!\n\n🚰 Alternate-day water supply has begun in Chennai starting today, according to the latest updates.\n\n📅 The Chennai Metro Water board has released the new distribution schedule for residents.\n\nHave you checked your area's new water schedule? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai Metro Water",
+    "Chennai news today",
+    "Chennai seithigal",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgwX1ZamZw7": {
+   "source": "thanthitv",
+   "createdUtc": 1796879507,
+   "code": "DgwX1ZamZw7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: children and crime",
+   "story": "puducherry-child-death"
+  },
+  "DgwX1UJmqQd": {
+   "source": "thanthitv",
+   "createdUtc": 1796879467,
+   "code": "DgwX1UJmqQd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Denies"
+   ],
+   "sub": "Actor clears the air regarding presidential run rumors.",
+   "photo": "microphone press meet",
+   "caption": "🎬 Is Rajinikanth running for President?\n\n🚫 Actor Rajinikanth has strongly denied reports claiming his name is under consideration for the post of President of India.\n\n💬 He stated that the information circulating on social media and media outlets is entirely false and will not happen in the future either.\n\nWhat are your thoughts on these recurring rumors? 👇",
+   "tags": [
+    "Rajinikanth news",
+    "Superstar Rajinikanth",
+    "Tamil Nadu cinema",
+    "Chennai news today",
+    "Rajini politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgwXoz7mgEg": {
+   "source": "thanthitv",
+   "createdUtc": 1796879365,
+   "code": "DgwXoz7mgEg",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Denies"
+   ],
+   "sub": "Actor clarifies presidential nomination rumors.",
+   "photo": "microphone press meet",
+   "caption": "🎬 Rumors about the President post addressed!\n\n🚫 Actor Rajinikanth has firmly stated that rumors regarding his name being considered for the President of India post are completely untrue.\n\n❌ He added that such a possibility does not hold any truth now or in the future.\n\nDid you believe the initial social media posts? 👇",
+   "tags": [
+    "Rajinikanth latest news",
+    "Superstar Rajinikanth",
+    "Tamil Nadu cinema",
+    "Chennai news today",
+    "President of India"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgwXS6aEhcB": {
+   "source": "thanthitv",
+   "createdUtc": 1796879209,
+   "code": "DgwXS6aEhcB",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-fluctuation",
+   "scene": "business",
+   "head": [
+    "Gold Price Change"
+   ],
+   "sub": "Noticeable price changes observed in today's gold rate.",
+   "photo": "gold jewellery shop display",
+   "caption": "🪙 Attention gold buyers and investors!\n\n📈 Noticeable changes have been recorded in the price of gold in today's market.\n\n💰 Buyers are closely tracking the fluctuating rates across jewellery stores.\n\nAre you planning to buy gold this week? 👇",
+   "tags": [
+    "Gold rate today",
+    "Chennai gold price",
+    "Tamil Nadu business",
+    "Gold price update",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgwWj1kDLwE": {
+   "source": "thanthitv",
+   "createdUtc": 1796878827,
+   "code": "DgwWj1kDLwE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vande-bharat-food-update",
+   "scene": "general",
+   "head": [
+    "Vande Bharat Food Rule"
+   ],
+   "sub": "Meal options are no longer mandatory for passengers.",
+   "photo": "Indian train railway station",
+   "caption": "🚆 Good news for Vande Bharat train passengers!\n\n🍽️ IRCTC has announced that meals will no longer be mandatory for passengers traveling on Vande Bharat Express trains.\n\n✨ Travelers can now choose whether or not to opt for onboard catering services during their journey.\n\nWill you skip or book the meal on your next trip? 👇",
+   "tags": [
+    "Vande Bharat Express",
+    "IRCTC food updates",
+    "Indian Railways news",
+    "Chennai train travel",
+    "Tamil Nadu travel news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgwVs9xip3l": {
+   "source": "thanthitv",
+   "createdUtc": 1796878390,
+   "code": "DgwVs9xip3l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwUtW4mloZ": {
+   "source": "thanthitv",
+   "createdUtc": 1796877829,
+   "code": "DgwUtW4mloZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements and political reactions"
+  },
+  "DgwWgUCh5s1": {
+   "source": "newindianexpress",
+   "createdUtc": 1796878773,
+   "code": "DgwWgUCh5s1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results) / political realignment speculations not directly affecting daily life"
+  },
+  "DgwQ6lRhixh": {
+   "source": "newindianexpress",
+   "createdUtc": 1796875843,
+   "code": "DgwQ6lRhixh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements and political tour announcements"
+  },
+  "DgwXphhkriM": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796879401,
+   "code": "DgwXphhkriM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kerala-hawala-seizure"
+  },
+  "DgwXjpyFMJO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796879353,
+   "code": "DgwXjpyFMJO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Clarifies"
+   ],
+   "sub": "Actor rubbishes false claims on presidential run.",
+   "photo": "microphone press meet",
+   "caption": "⚡ Breaking clarification from Rajinikanth!\n\n🚫 Actor Rajinikanth has labeled the reports and social media rumors about him running for the President of India as completely false.\n\n📢 He clarified that there is no truth to the news and it will not happen in the future either.\n\nAre you surprised by these frequent rumors? 👇",
+   "tags": [
+    "Rajinikanth news",
+    "Rajini President rumor",
+    "Tamil Nadu cinema",
+    "Chennai news today",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgwXnU6I0TP": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796879352,
+   "code": "DgwXnU6I0TP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "general",
+   "head": [
+    "Chennai Water Schedule"
+   ],
+   "sub": "Alternate-day water supply schedule is out now.",
+   "photo": "Chennai water tank street",
+   "caption": "🗓️ New water supply schedule released in Chennai!\n\n💧 The Chennai Metro Water board has announced that water will be supplied once every two days starting from December 10, 2026.\n\n⏰ Residents can check the newly published timetable for their respective localities.\n\nHave you noted down your area's timings? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai Metro Water",
+    "Chennai news today",
+    "Chennai seithigal",
+    "Tamil Nadu water updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgwW6cClMir": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796878992,
+   "code": "DgwW6cClMir",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Denies"
+   ],
+   "sub": "Actor dismisses rumors of running for President.",
+   "photo": "microphone press meet",
+   "caption": "Breaking news on presidential rumors!\n\n🚫 Actor Rajinikanth has dismissed false claims circulating on social media and media about his name being considered for the President of India post.\n\n❌ He stated that there is no truth to these reports and it will not happen in the future.\n\nDid you expect this statement from the actor? 👇",
+   "tags": [
+    "Rajinikanth news",
+    "Rajini politics",
+    "Tamil Nadu cinema",
+    "Chennai news today",
+    "President of India"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgwWHdKhCct": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796878619,
+   "code": "DgwWHdKhCct",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwUk-hCE2R": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796877800,
+   "code": "DgwUk-hCE2R",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwUQTWj8AV": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796877616,
+   "code": "DgwUQTWj8AV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened, procedural tour announcement"
+  },
+  "DgwTkUKDh28": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796877253,
+   "code": "DgwTkUKDh28",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "gold-price-fluctuation",
+   "scene": "business",
+   "head": [
+    "Gold Price Jumps"
+   ],
+   "sub": "Yellow metal sees a sudden increase in rates.",
+   "photo": "gold jewellery coins",
+   "caption": "📈 Did gold prices just take a sudden jump today?\n\n💰 Gold rates have witnessed a major turnaround with a sudden increase reported across markets.\n\n💍 Shoppers and investors are closely tracking the latest market fluctuations as rates climb.\n\n💬 Are you planning to buy gold at this rate? 👇\n\n[Gold rate today, Chennai gold price, Tamil Nadu business, Gold jewellery news, Gold price update]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Gold rate today",
+    "Chennai gold price",
+    "Tamil Nadu business",
+    "Gold jewellery news",
+    "Gold price update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgwTkUKDh28.jpg",
+   "photoPage": "https://www.flickr.com/photos/35409814@N00/3487810383",
+   "credit": "Photo: Lawrence OP · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796879819/gg7zisq7t8efbc57satr.jpg",
+   "publishingAt": 1796879711
   }
  },
  "published": [
@@ -20711,5 +20943,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
