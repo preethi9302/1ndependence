@@ -19951,6 +19951,46 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgyH5AbDdm0": {
+   "source": "indiatoday",
+   "createdUtc": 1796938201,
+   "code": "DgyH5AbDdm0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madras-high-court-mosque-entry"
+  },
+  "DgyBBDlDT6q": {
+   "source": "indiatoday",
+   "createdUtc": 1796934601,
+   "code": "DgyBBDlDT6q",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgx6IC5hQe5": {
+   "source": "indiatoday",
+   "createdUtc": 1796931006,
+   "code": "Dgx6IC5hQe5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Nagpur-based Food Safety Officer Dr Archana Khandare has questioned her suspension by Maharashtra FDA Commissioner Tukaram Mundhe in an emotional video that has gone viral. She said she worked till midnight or 1 am, often leaving her children at home, despite being specially abled. Khandare was among five FDA officials suspended over alleged irregularities and procedural lapses during inspections and seizure operations."
+  },
+  "Dgx1FK-kwek": {
+   "source": "indiatoday",
+   "createdUtc": 1796928355,
+   "code": "Dgx1FK-kwek",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgx06ffyVvW": {
+   "source": "indiatoday",
+   "createdUtc": 1796928344,
+   "code": "Dgx06ffyVvW",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20752,5 +20792,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
