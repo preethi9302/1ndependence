@@ -1,29 +1,5 @@
 {
  "posts": {
-  "DgoixQOhHsB": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796616810,
-   "code": "DgoixQOhHsB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgoiXCCIOOo": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796616550,
-   "code": "DgoiXCCIOOo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgohbLHBMx1": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796616169,
-   "code": "DgohbLHBMx1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgolV7-DS3u": {
    "source": "indiatoday",
    "createdUtc": 1796618114,
@@ -63,14 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgogvloNfFJ": {
-   "source": "abpnadu",
-   "createdUtc": 1796615704,
-   "code": "DgogvloNfFJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
   },
   "Dgok4AIzXu1": {
    "source": "jayaplusnews",
@@ -128,13 +96,6 @@
    "status": "skipped",
    "reason": "crime accusations"
   },
-  "DgogOp2ExnU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796615433,
-   "code": "DgogOp2ExnU",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgooMwOkrv-": {
    "source": "timesofindia",
    "createdUtc": 1796619600,
@@ -155,14 +116,6 @@
    "source": "timesofindia",
    "createdUtc": 1796617802,
    "code": "Dgokvx9koIe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DgohtPCgqNd": {
-   "source": "timesofindia",
-   "createdUtc": 1796616276,
-   "code": "DgohtPCgqNd",
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
@@ -190,14 +143,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgohWZzjgIG": {
-   "source": "ndtv",
-   "createdUtc": 1796616000,
-   "code": "DgohWZzjgIG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensational or entertainment news without local Chennai connection or daily life impact"
-  },
   "DgooRFHH7d6": {
    "source": "hindustantimes",
    "createdUtc": 1796619601,
@@ -221,14 +166,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DgohVeykmO-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796616001,
-   "code": "DgohVeykmO-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion pieces are skipped"
   },
   "Dgos79qjeDH": {
    "source": "indianexpress",
@@ -334,21 +271,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgoiVBViHgW": {
-   "source": "cnnnews18",
-   "createdUtc": 1796616534,
-   "code": "DgoiVBViHgW",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgofpQzCEkm": {
-   "source": "cnnnews18",
-   "createdUtc": 1796615127,
-   "code": "DgofpQzCEkm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "DgowKkVH3sR": {
    "source": "polimernews",
@@ -489,14 +411,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
-  },
-  "DgoigNUDUO0": {
-   "source": "the_hindu",
-   "createdUtc": 1796616625,
-   "code": "DgoigNUDUO0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgoz4mPp1Aq": {
    "source": "puthiyathalaimurai",
@@ -19854,6 +19768,199 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime accusation involving a celebrity residence theft in Mumbai/Bandra, lacking direct connection to Chennai or Tamil Nadu daily life."
+  },
+  "DgwQArEudhU": {
+   "source": "timesnow",
+   "createdUtc": 1796875367,
+   "code": "DgwQArEudhU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DgwO90eSS15": {
+   "source": "timesnow",
+   "createdUtc": 1796874867,
+   "code": "DgwO90eSS15",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement or promo"
+  },
+  "DgwMjciuti4": {
+   "source": "timesnow",
+   "createdUtc": 1796873554,
+   "code": "DgwMjciuti4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local impact."
+  },
+  "DgwIbInIJxT": {
+   "source": "timesnow",
+   "createdUtc": 1796871390,
+   "code": "DgwIbInIJxT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic visit with no local Tamil Nadu impact."
+  },
+  "DgwGkFXHVD5": {
+   "source": "timesnow",
+   "createdUtc": 1796870436,
+   "code": "DgwGkFXHVD5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
+  },
+  "DgwFWvHIv4H": {
+   "source": "timesnow",
+   "createdUtc": 1796869781,
+   "code": "DgwFWvHIv4H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
+  },
+  "DgwBrEQhglr": {
+   "source": "timesnow",
+   "createdUtc": 1796867896,
+   "code": "DgwBrEQhglr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news not relevant to Chennai or Tamil Nadu."
+  },
+  "DgwBeQgShMQ": {
+   "source": "timesnow",
+   "createdUtc": 1796867767,
+   "code": "DgwBeQgShMQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi news not relevant to Chennai or Tamil Nadu daily life."
+  },
+  "DgwPXGkiJWJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796875025,
+   "code": "DgwPXGkiJWJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DgwOO3DiIl4": {
+   "source": "cnnnews18",
+   "createdUtc": 1796874433,
+   "code": "DgwOO3DiIl4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwJ_LGiJPR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796872207,
+   "code": "DgwJ_LGiJPR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International animal rescue with no connection to Chennai or Tamil Nadu."
+  },
+  "DgwJLXOkklh": {
+   "source": "cnnnews18",
+   "createdUtc": 1796871783,
+   "code": "DgwJLXOkklh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bollywood celebrity sighting in Mumbai with no local relevance."
+  },
+  "DgwHxjIki5D": {
+   "source": "cnnnews18",
+   "createdUtc": 1796871047,
+   "code": "DgwHxjIki5D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International wildlife story from South Africa with no local connection."
+  },
+  "DgwFWYds9CZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796869780,
+   "code": "DgwFWYds9CZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
+  },
+  "DgwE0CLtZla": {
+   "source": "cnnnews18",
+   "createdUtc": 1796869569,
+   "code": "DgwE0CLtZla",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and fails appeal threshold for local audience."
+  },
+  "DgwDL-LktBE": {
+   "source": "cnnnews18",
+   "createdUtc": 1796868642,
+   "code": "DgwDL-LktBE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwO0VTCIcR": {
+   "source": "polimernews",
+   "createdUtc": 1796874766,
+   "code": "DgwO0VTCIcR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "cuddalore-cracker-accident"
+  },
+  "DgwOkFSGSDx": {
+   "source": "polimernews",
+   "createdUtc": 1796874631,
+   "code": "DgwOkFSGSDx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, religion or caste conflict, elections, crime accusations, or rituals/prayers linked to sensitive issues."
+  },
+  "DgwNxDelD0J": {
+   "source": "polimernews",
+   "createdUtc": 1796874208,
+   "code": "DgwNxDelD0J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "erode-child-kidnap-attempt"
+  },
+  "DgwNVW2Dyig": {
+   "source": "polimernews",
+   "createdUtc": 1796873984,
+   "code": "DgwNVW2Dyig",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwNTXbDNjc": {
+   "source": "polimernews",
+   "createdUtc": 1796873969,
+   "code": "DgwNTXbDNjc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwMrubCldF": {
+   "source": "polimernews",
+   "createdUtc": 1796873661,
+   "code": "DgwMrubCldF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement or promo"
+  },
+  "DgwMRYkkqt6": {
+   "source": "polimernews",
+   "createdUtc": 1796873443,
+   "code": "DgwMRYkkqt6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "DgwLSALD6KF": {
+   "source": "polimernews",
+   "createdUtc": 1796872925,
+   "code": "DgwLSALD6KF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption about a protest without clear factual details on what happened."
   }
  },
  "published": [
@@ -20586,5 +20693,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
