@@ -1,180 +1,5 @@
 {
  "posts": {
-  "Dgoz4mPp1Aq": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796625768,
-   "code": "Dgoz4mPp1Aq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine police activity"
-  },
-  "DgozMnApr0Z": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796625409,
-   "code": "DgozMnApr0Z",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo Tiger"
-   ],
-   "sub": "Minister Vanni Arasu responds on the escaped tiger.",
-   "photo": "zoo entrance green trees",
-   "caption": "🐅 Minister Vanni Arasu has addressed questions regarding the tiger that escaped at Vandalur Zoo.\n\n🔍 Authorities have been reviewing CCTV footage and tracking the situation closely in the area.\n\n🌳 The incident has drawn significant public attention surrounding safety measures at the zoo in Chengalpattu district.\n\nDid you follow updates on this search operation? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news today",
-    "Tamil Nadu animals",
-    "Chennai wildlife",
-    "Vanni Arasu"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "DgoyrofBpyG": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796625109,
-   "code": "DgoyrofBpyG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgoybiApu9c": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796625047,
-   "code": "DgoybiApu9c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgoxu67K9V5": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796624630,
-   "code": "Dgoxu67K9V5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgoxvJDkjH9": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796624612,
-   "code": "DgoxvJDkjH9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgoxhKphiGQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796624499,
-   "code": "DgoxhKphiGQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgoxM4SJS66": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796624375,
-   "code": "DgoxM4SJS66",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgo0Cj3AKVD": {
-   "source": "thanthitv",
-   "createdUtc": 1796625840,
-   "code": "Dgo0Cj3AKVD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by DgozavZj2oC"
-  },
-  "Dgoz-YlBFdF": {
-   "source": "thanthitv",
-   "createdUtc": 1796625829,
-   "code": "Dgoz-YlBFdF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
-  },
-  "Dgozr4hD3wN": {
-   "source": "thanthitv",
-   "createdUtc": 1796625634,
-   "code": "Dgozr4hD3wN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine court petition"
-  },
-  "DgoziuHnPZm": {
-   "source": "thanthitv",
-   "createdUtc": 1796625590,
-   "code": "DgoziuHnPZm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by a detailed report or too brief"
-  },
-  "DgozavZj2oC": {
-   "source": "thanthitv",
-   "createdUtc": 1796625493,
-   "code": "DgozavZj2oC",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgozHzRD8fj": {
-   "source": "thanthitv",
-   "createdUtc": 1796625338,
-   "code": "DgozHzRD8fj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism"
-  },
-  "Dgoy_Mbjg6w": {
-   "source": "thanthitv",
-   "createdUtc": 1796625298,
-   "code": "Dgoy_Mbjg6w",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tn-digital-marksheets",
-   "scene": "general",
-   "head": [
-    "Digital Marksheets TN"
-   ],
-   "sub": "Tamil Nadu government issues new GO",
-   "photo": "digital tablet and student books",
-   "caption": "Public exam mark sheets are going digital! 📱\n\n📄 The Tamil Nadu government has officially issued a government order to digitize public examination mark sheets across the state.\n\n🏫 This move aims to modernize how student academic records are stored, accessed, and managed for public exams.\n\nWhat do you think about this digital shift in education? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai education",
-    "TN Govt",
-    "public examinations",
-    "marksheet GO"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ]
-  },
-  "Dgoy7GRjzXG": {
-   "source": "thanthitv",
-   "createdUtc": 1796625235,
-   "code": "Dgoy7GRjzXG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Show clips, wishes or personal remarks"
-  },
-  "DgoyGrgyPAz": {
-   "source": "newindianexpress",
-   "createdUtc": 1796624807,
-   "code": "DgoyGrgyPAz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgo1-neGnQK": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796626874,
@@ -253,99 +78,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgozaDxlARV": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796625509,
-   "code": "DgozaDxlARV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgozTK1GzMS": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796625487,
-   "code": "DgozTK1GzMS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgoy_30CYip": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796625274,
-   "code": "Dgoy_30CYip",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "mk-stalin-vijay-tiruparangundram",
-   "scene": "politics",
-   "head": [
-    "Stalin Questions Vijay"
-   ],
-   "sub": "MK Stalin asks TVK's stand on Tiruparangundram.",
-   "photo": "Madurai Meenakshi Amman Temple street",
-   "caption": "🐘 When will Chief Minister Vijay open up about Tiruparangundram and delimitation?\n\n💬 DMK leader MK Stalin questioned Tamilaga Vettri Kazhagam leader and Chief Minister Vijay in an X post about his stand on the Tiruparangundram issue.\n\n🏛️ Stalin stated that Prime Minister Narendra Modi spoke in detail in Madurai yesterday against the Tamil Nadu government's stance on the Tiruparangundram lamp issue, adding that speaking publicly about a matter under Supreme Court review is improper.\n\n❓ What is the TVK government's stand on this, and what is CM Vijay afraid of disclosing?\n\nWhat are your thoughts on this political debate? 👇",
-   "tags": [
-    "MK Stalin",
-    "TVK Vijay",
-    "Tiruparangundram",
-    "Chennai politics",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgoyjpOAZSE": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796625065,
-   "code": "DgoyjpOAZSE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgox0ohE6VN": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796624714,
-   "code": "Dgox0ohE6VN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgoxYgeiZc9": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796624427,
-   "code": "DgoxYgeiZc9",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "admk-jewel-loan-nirmala-sitharaman",
-   "scene": "business",
-   "head": [
-    "AIADMK MP Seeks Loan Time"
-   ],
-   "sub": "AIADMK MP Inbadurai writes to Nirmala Sitharaman.",
-   "photo": "Indian currency and gold coins",
-   "caption": "🏦 AIADMK MP Inbadurai has requested a 6-month extension to pay the jewellery loan difference amount!\n\n✉️ He wrote a formal letter addressed to Union Finance Minister Nirmala Sitharaman, urging the central government to grant the time period for the repayment.\n\n📋 The request has been raised to support borrowers dealing with financial constraints regarding their gold loans.\n\nDo you think this extension will help borrowers? 👇\n\n[Nirmala Sitharaman, AIADMK Inbadurai, Jewellery loan Chennai, Tamil Nadu business, Chennai news today]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Nirmala Sitharaman",
-    "AIADMK Inbadurai",
-    "Jewellery loan Chennai",
-    "Tamil Nadu business",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics",
-    "breaking"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgoxYgeiZc9.jpg",
-   "photoPage": "https://www.flickr.com/photos/61676931@N04/6140510953",
-   "credit": "Photo: Chobist · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796629562/zpnvojuuu37bcpnyzojm.jpg",
-   "publishingAt": 1796629492
   },
   "Dgo696tB_tE": {
    "source": "news7tamil",
@@ -552,14 +284,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Elections, politics outside Tamil Nadu and national leadership statements without local Chennai impact are skipped per rules."
-  },
-  "DgowzeGDfu1": {
-   "source": "indiatoday",
-   "createdUtc": 1796624123,
-   "code": "DgowzeGDfu1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Food safety incident in Mumbai does not affect daily life or news in Chennai."
   },
   "Dgo-EWrAIh6": {
    "source": "abpnadu",
@@ -779,31 +503,6 @@
     "major"
    ]
   },
-  "DgoyuIAydSc": {
-   "source": "timesofindia",
-   "createdUtc": 1796625224,
-   "code": "DgoyuIAydSc",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "gulmarg-snowfall-december",
-   "scene": "weather",
-   "head": [
-    "Gulmarg Winter Snowfall"
-   ],
-   "sub": "Omar Abdullah shares stunning visuals of fresh snow.",
-   "photo": "snow covered mountains",
-   "caption": "❄️ Have you seen Gulmarg at its winter best?\n\n🏔️ Jammu and Kashmir Chief Minister Omar Abdullah has shared stunning visuals of fresh snowfall in the region.\n\n📍 He has urged visitors driving to Gulmarg to exercise caution and use snow chains or 4x4 vehicles.\n\n🔍 Heavier snowfall is expected around December 10 and 11.\n\nWould you like to visit Gulmarg this winter? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu updates",
-    "Gulmarg",
-    "Kashmir",
-    "Snowfall"
-   ],
-   "urgent": false,
-   "flags": []
-  },
   "DgpANdABsZm": {
    "source": "ndtv",
    "createdUtc": 1796632205,
@@ -917,14 +616,6 @@
    "status": "skipped",
    "reason": "crime accusations"
   },
-  "DgoyZXIRKms": {
-   "source": "indianexpress",
-   "createdUtc": 1796624997,
-   "code": "DgoyZXIRKms",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "DgpE-nfCBdw": {
    "source": "timesnow",
    "createdUtc": 1796634700,
@@ -1036,22 +727,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgozC04B0RZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796625381,
-   "code": "DgozC04B0RZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo/show clip for an event outside Chennai"
-  },
-  "DgoyY7AtL6U": {
-   "source": "cnnnews18",
-   "createdUtc": 1796625045,
-   "code": "DgoyY7AtL6U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo/partnered content not relevant to Chennai"
   },
   "DgpB13iEoJ1": {
    "source": "polimernews",
@@ -20404,6 +20079,155 @@
     "chennai",
     "major"
    ]
+  },
+  "DgwiDoxzYKF": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796884868,
+   "code": "DgwiDoxzYKF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwhaTITT7p": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796884533,
+   "code": "DgwhaTITT7p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwhVZkzY7R": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796884451,
+   "code": "DgwhVZkzY7R",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tvk-functionary-arrest-coimbatore"
+  },
+  "Dgwg6Uoz-aP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796884253,
+   "code": "Dgwg6Uoz-aP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "DgwgieATkhj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796884035,
+   "code": "DgwgieATkhj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "Dgwf9MyTsjV": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796883810,
+   "code": "Dgwf9MyTsjV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "Dgwf3UbTNBz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796883681,
+   "code": "Dgwf3UbTNBz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "DgwfiN4zNXP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796883508,
+   "code": "DgwfiN4zNXP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwingiEsr_": {
+   "source": "timesofindia",
+   "createdUtc": 1796885101,
+   "code": "DgwingiEsr_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwdeELh3Hv": {
+   "source": "timesofindia",
+   "createdUtc": 1796882404,
+   "code": "DgwdeELh3Hv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwX7nryw4p": {
+   "source": "timesofindia",
+   "createdUtc": 1796879607,
+   "code": "DgwX7nryw4p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religious or caste conflict"
+  },
+  "DgwTIsfkgiI": {
+   "source": "timesofindia",
+   "createdUtc": 1796877002,
+   "code": "DgwTIsfkgiI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgwg6Cwhvqs": {
+   "source": "ndtv",
+   "createdUtc": 1796884205,
+   "code": "Dgwg6Cwhvqs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwcscIhyhC": {
+   "source": "ndtv",
+   "createdUtc": 1796882113,
+   "code": "DgwcscIhyhC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgwILrIhzLF": {
+   "source": "ndtv",
+   "createdUtc": 1796880602,
+   "code": "DgwILrIhzLF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-boy-murder"
+  },
+  "DgwTMkTHOFs": {
+   "source": "ndtv",
+   "createdUtc": 1796877002,
+   "code": "DgwTMkTHOFs",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Meets Norway Chief"
+   ],
+   "sub": "Tamil Nadu CM visits Norwegian Parliament.",
+   "photo": "parliament building europe",
+   "caption": "🏛️ Tamil Nadu Chief Minister C Joseph Vijay met the President of the Norwegian Parliament, Masud Gharahkhani, during his official visit to Norway.\n\n🇳🇴 The meeting took place on December 9 at the Storting legislature. The Chief Minister was briefed on the functioning of the legislature, constitutional framework, and parliamentary procedures.\n\n🤝 According to the CMO Tamil Nadu, Gharahkhani welcomed the Chief Minister during the visit to discuss administrative structures and parliamentary systems.\n\nWhat do you think of this international visit? 👇",
+   "tags": [
+    "CMVijay",
+    "NorwayVisit",
+    "Chennai",
+    "TamilNadu",
+    "TNPolitics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -21147,5 +20971,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
