@@ -1,29 +1,5 @@
 {
  "posts": {
-  "DgoR5RIEkU5": {
-   "source": "hindustantimes",
-   "createdUtc": 1796607901,
-   "code": "DgoR5RIEkU5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sports event outside Chennai with low local daily impact."
-  },
-  "DgoUu8aq1ic": {
-   "source": "timesnow",
-   "createdUtc": 1796609406,
-   "code": "DgoUu8aq1ic",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and does not meet appeal criteria for local readers."
-  },
-  "DgoS4yGIQP4": {
-   "source": "timesnow",
-   "createdUtc": 1796608440,
-   "code": "DgoS4yGIQP4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news not relevant to local daily life in Chennai or Tamil Nadu."
-  },
   "DgoXoRgiMPp": {
    "source": "cnnnews18",
    "createdUtc": 1796610924,
@@ -40,14 +16,6 @@
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
   },
-  "DgoR53MPwXC": {
-   "source": "cnnnews18",
-   "createdUtc": 1796607961,
-   "code": "DgoR53MPwXC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and low local appeal"
-  },
   "DgoYJBgEjQ8": {
    "source": "polimernews",
    "createdUtc": 1796611216,
@@ -60,34 +28,6 @@
    "source": "polimernews",
    "createdUtc": 1796609832,
    "code": "DgoVePKD-QY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoUZzUgcKV": {
-   "source": "polimernews",
-   "createdUtc": 1796609298,
-   "code": "DgoUZzUgcKV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoTpyDmTQ9": {
-   "source": "polimernews",
-   "createdUtc": 1796608864,
-   "code": "DgoTpyDmTQ9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoTEBCG7X9": {
-   "source": "polimernews",
-   "createdUtc": 1796608569,
-   "code": "DgoTEBCG7X9",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgoR-aDDOl_": {
-   "source": "polimernews",
-   "createdUtc": 1796608012,
-   "code": "DgoR-aDDOl_",
    "rising": false,
    "status": "unjudged"
   },
@@ -127,30 +67,6 @@
    "code": "DgoVZK0ocBY",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgoUqyZALOg": {
-   "source": "sunnews",
-   "createdUtc": 1796609372,
-   "code": "DgoUqyZALOg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoTAATIe3n": {
-   "source": "sunnews",
-   "createdUtc": 1796608585,
-   "code": "DgoTAATIe3n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "tiger-escape-chennai"
-  },
-  "DgoSpaxjxp0": {
-   "source": "sunnews",
-   "createdUtc": 1796608312,
-   "code": "DgoSpaxjxp0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "up-election-seat-sharing"
   },
   "DgobTYwB-WF": {
    "source": "puthiyathalaimurai",
@@ -622,14 +538,6 @@
    "source": "news7tamil",
    "createdUtc": 1796610326,
    "code": "DgoWfEqB9te",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgoU9RKhbBN": {
-   "source": "news7tamil",
-   "createdUtc": 1796609525,
-   "code": "DgoU9RKhbBN",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -19957,6 +19865,213 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DgwCJYZlyE1": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796868105,
+   "code": "DgwCJYZlyE1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwBaHXCnpw": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867750,
+   "code": "DgwBaHXCnpw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
+  },
+  "DgwBY2SHRnO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867724,
+   "code": "DgwBY2SHRnO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwBEPEnN8v": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867634,
+   "code": "DgwBEPEnN8v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwBOXkn4jZ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867623,
+   "code": "DgwBOXkn4jZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Kumki Elephants Join Search"
+   ],
+   "sub": "12ft iron sheets fitted; minister assures capture.",
+   "photo": "elephant in forest wildlife",
+   "caption": "🐘 Will skilled kumki elephants help catch the escaped Vandalur tiger?\n\n📍 Authorities are deploying two trained kumki elephants for the search operation in Vandalur, Chennai, Tamil Nadu.\n\n🧱 Officials are also installing 12-foot iron sheets over compound walls to prevent the tiger from moving further out.\n\n📢 Forest Minister Ranjith Kumar assured the public that the man-eating tiger will be caught soon and asked residents not to panic.\n\nAre you staying indoors during the search? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai news",
+    "Tamil Nadu kumki elephants",
+    "Minister Ranjith Kumar",
+    "Vandalur zoo tiger"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgwBI73o-rH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867609,
+   "code": "DgwBI73o-rH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgwA9ehDoQ8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867514,
+   "code": "DgwA9ehDoQ8",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "New CCTV Of Escaped Tiger"
+   ],
+   "sub": "Wandering Vandalur tiger caught on new CCTV footage.",
+   "photo": "cctv security camera lens",
+   "caption": "📹 Have you seen the new CCTV footage of the roaming Vandalur tiger?\n\n📍 Fresh CCTV visuals have emerged showing the escaped tiger wandering outside the Vandalur Zoo in Chennai, Tamil Nadu.\n\n🚨 The animal continues to evade forest department teams as search operations intensify.\n\nDid your area receive any safety alerts? 👇",
+   "tags": [
+    "Vandalur tiger CCTV",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Tiger escape Chennai",
+    "Vandalur zoo news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgwAY1egXDn": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796867214,
+   "code": "DgwAY1egXDn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgwCpx_ickB": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796868363,
+   "code": "DgwCpx_ickB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Central Team Inspects Zoo"
+   ],
+   "sub": "Central Zoo Authority members visit Vandalur rehab.",
+   "photo": "zoo entrance wildlife park",
+   "caption": "🐅 Are central officials inspecting the Vandalur rehabilitation center today?\n\n📍 Central Zoo Authority members are currently inspecting the Vandalur rehabilitation center in Chennai, Tamil Nadu.\n\n🔍 The inspection is underway following ongoing developments at the facility.\n\n👥 Central Zoo Authority members conducted the visit today.\n\nHave you been following updates on this rescue operation? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Central Zoo Authority",
+    "Vandalur rehab"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "DgwBr-UAdPw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796867884,
+   "code": "DgwBr-UAdPw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgv_daOCSfo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796866689,
+   "code": "Dgv_daOCSfo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger: Holiday"
+   ],
+   "sub": "3rd day of holidays for schools and colleges.",
+   "photo": "closed school gate",
+   "caption": "⚠️ Schools and colleges in Vandalur taluk are shut for the 3rd day today!\n\n🐅 The district collector announced the holiday as a tiger remains escaped from a rescue centre in the Vandalur area of Chennai district.\n\n🌲 Forest department officials and search teams are working to locate the animal as the search enters its third day.\n\nHave you been affected by these school closures? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tiger escaped Chennai",
+    "Tamil Nadu school holiday",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dgv-3zxEf4q": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796866416,
+   "code": "Dgv-3zxEf4q",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgv8q_9CM29": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796865251,
+   "code": "Dgv8q_9CM29",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Video Out"
+   ],
+   "sub": "Forest officials say public need not panic.",
+   "photo": "forest trees path",
+   "caption": "📹 A new video showing the escaped tiger roaming inside the Vandalur rescue centre has been released.\n\n🐅 Forest department officials have assured the public that there is no need to panic as search operations continue in the area.\n\n🌲 The tiger had earlier escaped from its enclosure, prompting extensive search efforts and safety measures in Chennai district.\n\nHave you seen the new video yet? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tiger escaped Chennai",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
   }
  },
  "published": [
@@ -20689,5 +20804,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
