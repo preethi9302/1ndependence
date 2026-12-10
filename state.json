@@ -1,44 +1,5 @@
 {
  "posts": {
-  "DgpvSG_jW2S": {
-   "source": "indianexpress",
-   "createdUtc": 1796656880,
-   "code": "DgpvSG_jW2S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgpxb4EBMWC": {
-   "source": "timesnow",
-   "createdUtc": 1796658009,
-   "code": "Dgpxb4EBMWC",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgpwTSnCKtF": {
-   "source": "cnnnews18",
-   "createdUtc": 1796657414,
-   "code": "DgpwTSnCKtF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgpvfD9Pbwm": {
-   "source": "cnnnews18",
-   "createdUtc": 1796657012,
-   "code": "DgpvfD9Pbwm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpu_TNCGq7": {
-   "source": "cnnnews18",
-   "createdUtc": 1796656726,
-   "code": "Dgpu_TNCGq7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dgp1WUTFEmD": {
    "source": "polimernews",
    "createdUtc": 1796660090,
@@ -145,29 +106,6 @@
     "major"
    ]
   },
-  "Dgpx0UriU8n": {
-   "source": "polimernews",
-   "createdUtc": 1796658209,
-   "code": "Dgpx0UriU8n",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpv68UEVem": {
-   "source": "polimernews",
-   "createdUtc": 1796657253,
-   "code": "Dgpv68UEVem",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
-  },
-  "DgpuhmXgLaE": {
-   "source": "polimernews",
-   "createdUtc": 1796656516,
-   "code": "DgpuhmXgLaE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
   "Dgp0-olExVD": {
    "source": "sunnews",
    "createdUtc": 1796659866,
@@ -181,46 +119,6 @@
    "code": "Dgpy-5tE0kl",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgpxiDmxAAb": {
-   "source": "sunnews",
-   "createdUtc": 1796658108,
-   "code": "DgpxiDmxAAb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "The caption is too vague and contradictory regarding real events."
-  },
-  "DgpxJefE1ZZ": {
-   "source": "sunnews",
-   "createdUtc": 1796657858,
-   "code": "DgpxJefE1ZZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpwAMmoPGG": {
-   "source": "sunnews",
-   "createdUtc": 1796657284,
-   "code": "DgpwAMmoPGG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgpvTiJE5zs": {
-   "source": "sunnews",
-   "createdUtc": 1796656892,
-   "code": "DgpvTiJE5zs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "The caption is too vague to tell what happened."
-  },
-  "Dgpu__tiSZe": {
-   "source": "sunnews",
-   "createdUtc": 1796656785,
-   "code": "Dgpu__tiSZe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
   },
   "Dgp1JTJCx6t": {
    "source": "the_hindu",
@@ -237,15 +135,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgpvzhUCgHc": {
-   "source": "the_hindu",
-   "createdUtc": 1796657233,
-   "code": "DgpvzhUCgHc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
   },
   "Dgp4VA3JoyE": {
    "source": "puthiyathalaimurai",
@@ -414,22 +303,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Award ceremony profile post and photo gallery, skipped under rules."
-  },
-  "Dgpw6UHBmiR": {
-   "source": "newindianexpress",
-   "createdUtc": 1796657734,
-   "code": "Dgpw6UHBmiR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Award ceremony profile post and photo gallery, skipped under rules."
-  },
-  "Dgpvnp8Boaw": {
-   "source": "newindianexpress",
-   "createdUtc": 1796657056,
-   "code": "Dgpvnp8Boaw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
   },
   "Dgp5qUQhumY": {
    "source": "newstamil24x7digital",
@@ -611,35 +484,6 @@
    "flags": [
     "chennai",
     "politics"
-   ]
-  },
-  "DgpwuiZAPzq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796657661,
-   "code": "DgpwuiZAPzq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Leaves For Norway"
-   ],
-   "sub": "Chief Minister Vijay heads to Norway for Nobel events.",
-   "photo": "airplane flying in sky",
-   "caption": "✈️ Chief Minister Vijay has departed for Norway to attend the Nobel Prize presentation and other events.\n\n🇳🇴 The trip involves participation in international ceremonies and related programs.\n\n🌍 Further details regarding the official itinerary are awaited.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "CM Vijay Norway",
-    "Tamil Nadu politics",
-    "Chennai seithigal",
-    "Tamil Nadu news",
-    "Nobel Prize event"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
    ]
   },
   "Dgp-EvEliCs": {
@@ -889,37 +733,6 @@
     "dailyLife",
     "major"
    ]
-  },
-  "Dgpw2esE707": {
-   "source": "abpnadu",
-   "createdUtc": 1796657702,
-   "code": "Dgpw2esE707",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpweHBpXhO": {
-   "source": "abpnadu",
-   "createdUtc": 1796657541,
-   "code": "DgpweHBpXhO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgpu9Qxk8nJ": {
-   "source": "abpnadu",
-   "createdUtc": 1796656709,
-   "code": "Dgpu9Qxk8nJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpuyvHCfjD": {
-   "source": "abpnadu",
-   "createdUtc": 1796656643,
-   "code": "DgpuyvHCfjD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgp6msVzcUr": {
    "source": "jayaplusnews",
@@ -19593,6 +19406,333 @@
    "code": "DgxYUI2gZVi",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgxgBPkIKXl": {
+   "source": "sunnews",
+   "createdUtc": 1796917320,
+   "code": "DgxgBPkIKXl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "weather",
+   "head": [
+    "Vandalur Holiday"
+   ],
+   "sub": "Holiday declared for schools and colleges tomorrow",
+   "photo": "empty school building",
+   "caption": "⚠️ Schools and colleges in Vandalur taluk have been declared a holiday for tomorrow by the district collector.\n\n🏫 The announcement applies to all educational institutions within the Vandalur taluk limits as precautionary measures are put in place.\n\n📋 Further updates regarding the situation are expected to be released by local authorities as monitoring continues in the area.\n\nHave you heard about this holiday in your area? 👇",
+   "tags": [
+    "Vandalur holiday",
+    "Chennai news today",
+    "Tamil Nadu schools",
+    "Vandalur schools",
+    "Chennai district collector"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dgxd5zdo-N_": {
+   "source": "sunnews",
+   "createdUtc": 1796916208,
+   "code": "Dgxd5zdo-N_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sim-binding-dropped",
+   "scene": "business",
+   "head": [
+    "SIM Binding Dropped"
+   ],
+   "sub": "Central government drops proposal for apps",
+   "photo": "smartphone on table",
+   "caption": "📱 The central government has officially dropped the proposed SIM binding recommendation for applications like WhatsApp and Telegram.\n\n🏛️ The decision marks a significant shift from earlier regulatory discussions regarding messaging platform security measures.\n\n📝 Further details on the withdrawal of this directive are awaited from union authorities.\n\nDid you expect this decision regarding your messaging apps? 👇",
+   "tags": [
+    "SIM Binding",
+    "WhatsApp India",
+    "Tamil Nadu tech news",
+    "Chennai business update",
+    "Central government news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "DgxbXufow1K": {
+   "source": "sunnews",
+   "createdUtc": 1796914880,
+   "code": "DgxbXufow1K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Karnataka news without daily local impact"
+  },
+  "DgxZ5jYod2f": {
+   "source": "sunnews",
+   "createdUtc": 1796914109,
+   "code": "DgxZ5jYod2f",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "weather",
+   "head": [
+    "Vandalur Zoo Closed Again"
+   ],
+   "sub": "Zoo remains shut tomorrow amid tiger search.",
+   "photo": "zoo entrance gate board",
+   "caption": "🐅 Vandalur Park is set to remain shut for yet another day as security measures continue.\n\n📍 Authorities announced that the zoo will stay closed tomorrow following ongoing operations related to the T37 tiger escape incident.\n\n🔍 Search and safety protocols are being actively managed around the area to ensure complete public safety.\n\nHave you been planning a visit to the zoo recently? 👇",
+   "tags": [
+    "Vandalur zoo closed",
+    "Chennai tiger escape",
+    "T37 tiger search",
+    "Chennai zoo updates",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgxYEpHoHJ_": {
+   "source": "sunnews",
+   "createdUtc": 1796913225,
+   "code": "DgxYEpHoHJ_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "DgxV0roIbyK": {
+   "source": "sunnews",
+   "createdUtc": 1796912045,
+   "code": "DgxV0roIbyK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement or speech without direct local impact"
+  },
+  "DgxUxhEoFkA": {
+   "source": "sunnews",
+   "createdUtc": 1796911421,
+   "code": "DgxUxhEoFkA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxUVR5kzuq": {
+   "source": "sunnews",
+   "createdUtc": 1796911186,
+   "code": "DgxUVR5kzuq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxaXwni8Ui": {
+   "source": "the_hindu",
+   "createdUtc": 1796914492,
+   "code": "DgxaXwni8Ui",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-urs-festival",
+   "scene": "general",
+   "head": [
+    "Thirupparankundram Protest"
+   ],
+   "sub": "Dargah plans sit-in over flag permission issue.",
+   "photo": "historic dargah mosque minaret",
+   "caption": "🚩 A centuries-old site at Thirupparankundram is facing a standoff as authorities await flag hoisting permission.\n\n📍 Sikandar Badushah Dargah announced they will hold a sit-in protest with a flag until they receive permission to hoist it at the historic location.\n\n👥 Members of the Dargah have made their stance clear regarding the customary proceedings at the site.\n\nWhat are your thoughts on this situation? 👇",
+   "tags": [
+    "Thirupparankundram news",
+    "Tamil Nadu protest",
+    "Sikandar Badushah Dargah",
+    "Madurai updates",
+    "Tamil Nadu religious events"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgxXW8ei1qA": {
+   "source": "the_hindu",
+   "createdUtc": 1796912820,
+   "code": "DgxXW8ei1qA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National political statement without direct daily impact on Tamil Nadu"
+  },
+  "DgxU4uyibAk": {
+   "source": "the_hindu",
+   "createdUtc": 1796911618,
+   "code": "DgxU4uyibAk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu news"
+  },
+  "DgxTTtti-ix": {
+   "source": "the_hindu",
+   "createdUtc": 1796910653,
+   "code": "DgxTTtti-ix",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Generic promo post about reading books"
+  },
+  "DgxNSzDChSU": {
+   "source": "the_hindu",
+   "createdUtc": 1796907566,
+   "code": "DgxNSzDChSU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life and falls below appeal threshold for local interest."
+  },
+  "DgxfxOohEbX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796917200,
+   "code": "DgxfxOohEbX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgxe37OIWFs": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796916757,
+   "code": "Dgxe37OIWFs",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kaavalan-ambedkar-name",
+   "scene": "cinema",
+   "head": [
+    "SI Ambedkar Restored"
+   ],
+   "sub": "Name restored after controversy and resolution",
+   "photo": "film reel and clapperboard",
+   "caption": "🎬 The name 'SI Ambedkar' has been officially restored following controversies and discussions surrounding the film.\n\n⚖️ The resolution came after successful efforts by the team behind the movie, recognized as Makkal Kaavalan.\n\n📽️ Censor board processes and initial hurdles were successfully navigated to ensure the original title and references remained intact.\n\nWhat are your thoughts on this movie title? 👇",
+   "tags": [
+    "Makkal Kaavalan",
+    "SI Ambedkar movie",
+    "Tamil cinema news",
+    "Chennai entertainment",
+    "Tamil Nadu film updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dgxd9GgB01v": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796916232,
+   "code": "Dgxd9GgB01v",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgxdsBfPp85": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796916122,
+   "code": "DgxdsBfPp85",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruvannamalai-drug-raid"
+  },
+  "DgxdrmzNmVN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796916114,
+   "code": "DgxdrmzNmVN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "viluppuram-pongal-update",
+   "scene": "general",
+   "head": [
+    "Pongal Gift Update"
+   ],
+   "sub": "Minister Venkatramanan shares details",
+   "photo": "traditional pongal pot",
+   "caption": "🌾 Minister Venkatramanan has shared key updates regarding the upcoming Pongal gift hamper distribution.\n\n📦 Details concerning the timing of the distribution and the specific items included in the package were discussed during the announcement.\n\n📍 The briefing took place in Viluppuram, outlining preparations for families across the region.\n\nAre you looking forward to the Pongal festival items this year? 👇",
+   "tags": [
+    "Pongal gift hamper",
+    "Viluppuram news",
+    "Tamil Nadu government",
+    "Chennai current affairs",
+    "Minister Venkatramanan"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "DgxdKdiN8xO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796915869,
+   "code": "DgxdKdiN8xO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "thiruparankundram-urs-festival",
+   "scene": "politics",
+   "head": [
+    "Madurai Court Verdict"
+   ],
+   "sub": "Court denies permission for flag hoisting",
+   "photo": "historic temple entrance",
+   "caption": "⚖️ A major twist has emerged in the Thiruparankundram legal case as the court denies permission for the flag hoisting ceremony.\n\n🏛️ The ruling comes amid ongoing discussions regarding religious events and local regulations in Madurai.\n\n📋 Further legal steps and administrative decisions are anticipated following the court order.\n\nWhat are your thoughts on this court decision? 👇",
+   "tags": [
+    "Thiruparankundram case",
+    "Madurai high court",
+    "Tamil Nadu news today",
+    "Chennai legal updates",
+    "Supreme Court India"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgxclwgpPaJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796915518,
+   "code": "DgxclwgpPaJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "eps-comments-vijay",
+   "scene": "politics",
+   "head": [
+    "EPS Comments on Vijay"
+   ],
+   "sub": "AIADMK chief reacts to political developments",
+   "photo": "politician speaking at mic",
+   "caption": "🗣️ AIADMK General Secretary Edappadi Palaniswami remarked that political character remains completely unchanged amidst recent events.\n\n📍 The statement was made in response to various political movements, touching upon leaders like CM Vijay and ongoing foreign visits.\n\n🗳️ The opposition leader's comments highlight shifting political alignments across Tamil Nadu.\n\nDo you follow these political statements closely? 👇",
+   "tags": [
+    "Edappadi Palaniswami",
+    "AIADMK news",
+    "Tamil Nadu politics",
+    "Chennai political updates",
+    "CM Vijay Norway"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgxcWLnpc-0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796915391,
+   "code": "DgxcWLnpc-0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "thiruparankundram-urs-festival"
   }
  },
  "published": [
@@ -20372,5 +20512,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
