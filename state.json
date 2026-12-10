@@ -41,20 +41,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   },
-  "DgoONPik1bJ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796605984,
-   "code": "DgoONPik1bJ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgoNP1-E3Je": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796605481,
-   "code": "DgoNP1-E3Je",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgoQL0hkyz8": {
    "source": "ndtv",
    "createdUtc": 1796607001,
@@ -70,14 +56,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sports event outside Chennai with low local daily impact."
-  },
-  "DgnO7kwn2nq": {
-   "source": "hindustantimes",
-   "createdUtc": 1796605203,
-   "code": "DgnO7kwn2nq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National airline financial results with no specific Chennai impact mentioned in the caption."
   },
   "DgoQLwUEcox": {
    "source": "indianexpress",
@@ -19732,6 +19710,113 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "job-aspirant-death"
+  },
+  "Dgv6vEtE5w4": {
+   "source": "polimernews",
+   "createdUtc": 1796864211,
+   "code": "Dgv6vEtE5w4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay Visits Norway"
+   ],
+   "sub": "Chief Minister Vijay visited the Norway Parliament.",
+   "photo": "parliament building exterior",
+   "caption": "🏛️ Chief Minister Vijay visits the Norway Parliament!\n\n🇳🇴 Chief Minister Vijay visited the Norway Parliament and met with its President, Masud Gharahkhani, to discuss parliamentary operations and procedures.\n\n💼 The meeting focused on understanding the legislative functions and administrative practices of the parliament.\n\nWhat do you think of this international visit? 👇",
+   "tags": [
+    "CM Vijay Norway visit",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Vijay foreign tour",
+    "Norway Parliament"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dgvr4XntdNp": {
+   "source": "polimernews",
+   "createdUtc": 1796856467,
+   "code": "Dgvr4XntdNp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tenkasi-nimir-scheme"
+  },
+  "DgvpboHs_1K": {
+   "source": "polimernews",
+   "createdUtc": 1796855170,
+   "code": "DgvpboHs_1K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kodaikanal-drug-mushrooms"
+  },
+  "Dgv6LFvomtU": {
+   "source": "sunnews",
+   "createdUtc": 1796864369,
+   "code": "Dgv6LFvomtU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv68jliUxw": {
+   "source": "sunnews",
+   "createdUtc": 1796864322,
+   "code": "Dgv68jliUxw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Kumki Elephants Join Hunt"
+   ],
+   "sub": "Two elephants brought from Mudumalai join the search.",
+   "photo": "elephant in forest",
+   "caption": "🐅 Two trained elephants join the search operation today!\n\n🐘 Two kumki elephants brought from Mudumalai have been deployed to search for the tiger in Vandalur.\n\n🌲 Forest department officials are actively involved in the search operations to locate the animal.\n\nHave you been following this search operation? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Kumki elephants",
+    "Tiger search Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dgv594DIA-h": {
+   "source": "sunnews",
+   "createdUtc": 1796863812,
+   "code": "Dgv594DIA-h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv5oXqIFbw": {
+   "source": "sunnews",
+   "createdUtc": 1796863689,
+   "code": "Dgv5oXqIFbw",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgv4zTYoSho": {
+   "source": "sunnews",
+   "createdUtc": 1796863202,
+   "code": "Dgv4zTYoSho",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20464,5 +20549,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
