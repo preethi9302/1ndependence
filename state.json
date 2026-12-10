@@ -19584,6 +19584,259 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo gallery and animal interest piece without local Chennai connection or urgent news value."
+  },
+  "DgxzbO9iAO8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796927560,
+   "code": "DgxzbO9iAO8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxyOI4EkK5": {
+   "source": "cnnnews18",
+   "createdUtc": 1796926856,
+   "code": "DgxyOI4EkK5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxxNxrCId5": {
+   "source": "cnnnews18",
+   "createdUtc": 1796926329,
+   "code": "DgxxNxrCId5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxv7bNibjL": {
+   "source": "cnnnews18",
+   "createdUtc": 1796925757,
+   "code": "Dgxv7bNibjL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxvbsMjnye": {
+   "source": "cnnnews18",
+   "createdUtc": 1796925466,
+   "code": "DgxvbsMjnye",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgxvDIrCIoy": {
+   "source": "cnnnews18",
+   "createdUtc": 1796925193,
+   "code": "DgxvDIrCIoy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxs98kiKiQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796924102,
+   "code": "Dgxs98kiKiQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgxr0evlNlT": {
+   "source": "cnnnews18",
+   "createdUtc": 1796923559,
+   "code": "Dgxr0evlNlT",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Hunt Intensifies For Tiger"
+   ],
+   "sub": "12-year-old T-37 escaped near Vandalur Zoo.",
+   "photo": "Bengal tiger forest",
+   "caption": "🐅 A 12-year-old tiger known as T-37 has escaped near Chennai’s Vandalur Zoo, triggering an intensive search operation.\n\n🌲 Forest officials are racing against time to locate and safely capture the big cat in Tamil Nadu, with authorities placed on high alert as residents await updates.\n\nHave you heard any updates about this in your area? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo tiger",
+    "Tiger escape Chennai",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgx2mdNOP3j": {
+   "source": "polimernews",
+   "createdUtc": 1796929197,
+   "code": "Dgx2mdNOP3j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgxydCdDQbT": {
+   "source": "polimernews",
+   "createdUtc": 1796927012,
+   "code": "DgxydCdDQbT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgxwcyhPyPn": {
+   "source": "polimernews",
+   "createdUtc": 1796925969,
+   "code": "DgxwcyhPyPn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ambattur-bike-theft"
+  },
+  "DgxrrPWh2Iy": {
+   "source": "polimernews",
+   "createdUtc": 1796923680,
+   "code": "DgxrrPWh2Iy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgxrn9xAYrJ": {
+   "source": "polimernews",
+   "createdUtc": 1796923397,
+   "code": "Dgxrn9xAYrJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxq_s5vHh4": {
+   "source": "polimernews",
+   "createdUtc": 1796923071,
+   "code": "Dgxq_s5vHh4",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "vandalur-school-holiday",
+   "scene": "weather",
+   "head": [
+    "Vandalur Schools Holiday"
+   ],
+   "sub": "All schools and colleges closed on Dec 11.",
+   "photo": "empty school building",
+   "caption": "🏫 All schools and colleges in the Vandalur taluk have been declared holiday on December 11!\n\n📍 The announcement was made for educational institutions within the Vandalur jurisdiction in Tamil Nadu.\n\nDid your school get a holiday today? 👇\n\n[Chennai school holiday, Tamil Nadu education, Vandalur news, Chennai local news, Tamil Nadu seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "tags": [
+    "Chennai school holiday",
+    "Tamil Nadu education",
+    "Vandalur news",
+    "Chennai local news",
+    "Tamil Nadu seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgxq_s5vHh4.jpg",
+   "photoPage": "https://www.flickr.com/photos/46835425@N00/5487323932",
+   "credit": "Photo: Inha Leex Hale · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796930182/ujmhqqgewqusk0z9c7xx.jpg",
+   "publishingAt": 1796930098
+  },
+  "Dgxq5txEb94": {
+   "source": "polimernews",
+   "createdUtc": 1796923059,
+   "code": "Dgxq5txEb94",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "general",
+   "head": [
+    "Chennai Alternate Water"
+   ],
+   "sub": "Alternate day water supply starts today in corporation.",
+   "photo": "water tap street",
+   "caption": "🚰 Water supply in the Chennai Corporation will shift to alternate days starting today!\n\n📍 The measure affects residents across Chennai in Tamil Nadu, with specific timings and schedules varying by area.\n\nIs your area affected by this water cut? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai Corporation",
+    "Tamil Nadu daily news",
+    "Chennai metro water",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgxqHnbtBK3": {
+   "source": "polimernews",
+   "createdUtc": 1796922611,
+   "code": "DgxqHnbtBK3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "DgxmOFSo6bO": {
+   "source": "sunnews",
+   "createdUtc": 1796920568,
+   "code": "DgxmOFSo6bO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxl5MXE9Ej": {
+   "source": "sunnews",
+   "createdUtc": 1796920393,
+   "code": "Dgxl5MXE9Ej",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxkjqJoPiX": {
+   "source": "sunnews",
+   "createdUtc": 1796919696,
+   "code": "DgxkjqJoPiX",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kaavalan-ambedkar-name",
+   "scene": "cinema",
+   "head": [
+    "Makkal Kavalan Re-release"
+   ],
+   "sub": "Revised version of the film releases tomorrow.",
+   "photo": "cinema film reel",
+   "caption": "🎬 The revised version of the film 'Makkal Kavalan' is scheduled to release tomorrow!\n\n🎥 Fans and moviegoers across Tamil Nadu can catch the updated cut in theatres.\n\nAre you planning to watch this movie? 👇",
+   "tags": [
+    "Tamil Nadu cinema",
+    "Chennai movie updates",
+    "Makkal Kavalan",
+    "Ambedkar movie",
+    "Tamil cinema news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgxkdG2EyQk": {
+   "source": "sunnews",
+   "createdUtc": 1796919638,
+   "code": "DgxkdG2EyQk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxkEt2IDMN": {
+   "source": "sunnews",
+   "createdUtc": 1796919517,
+   "code": "DgxkEt2IDMN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic / general human interest story without major daily life impact or urgent appeal"
   }
  },
  "published": [
@@ -20374,5 +20627,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
