@@ -1,84 +1,5 @@
 {
  "posts": {
-  "Dgo1-neGnQK": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626874,
-   "code": "Dgo1-neGnQK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo1z9BFVYM": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626771,
-   "code": "Dgo1z9BFVYM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo1qmEDPiX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626734,
-   "code": "Dgo1qmEDPiX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo1niIgmNR": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626678,
-   "code": "Dgo1niIgmNR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo1n5xHEdM": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626659,
-   "code": "Dgo1n5xHEdM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgo1isqnO6W": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626616,
-   "code": "Dgo1isqnO6W",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo04shjZ-S": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626293,
-   "code": "Dgo04shjZ-S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo053eifYc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796626274,
-   "code": "Dgo053eifYc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo1TJEjeSc": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796626480,
-   "code": "Dgo1TJEjeSc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo0KSMEXEI": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796625942,
-   "code": "Dgo0KSMEXEI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgo696tB_tE": {
    "source": "news7tamil",
    "createdUtc": 1796629453,
@@ -206,43 +127,6 @@
     "politics"
    ]
   },
-  "Dgo3axqh2HE": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796627673,
-   "code": "Dgo3axqh2HE",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Sighted"
-   ],
-   "sub": "Camera traps spot tiger movement near Vandalur Zoo.",
-   "photo": "forest camera trap wildlife",
-   "caption": "🐅 Tiger spotted on camera trap near Vandalur!\n\n📍 Forest department officials in Chengalpattu district confirmed that tiger movement has been recorded on CCTV camera traps near the Vandalur Zoo area.\n\n🔍 Search operations are currently underway, with rescue teams trying to trace the animal using female tiger scent and monitoring the situation closely for public safety.\n\nHave you heard updates about this in your area? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tiger escape Chennai",
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Chengalpattu news"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgo2leqBMQ8": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796627237,
-   "code": "Dgo2leqBMQ8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political opposition statement"
-  },
   "Dgo5zbkSLvt": {
    "source": "indiatoday",
    "createdUtc": 1796628870,
@@ -259,31 +143,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "akhilesh-yadav-up-2027"
-  },
-  "Dgo2iuPSUDU": {
-   "source": "indiatoday",
-   "createdUtc": 1796627177,
-   "code": "Dgo2iuPSUDU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National sports controversy without local connection"
-  },
-  "Dgo0m3JGAjA": {
-   "source": "indiatoday",
-   "createdUtc": 1796626117,
-   "code": "Dgo0m3JGAjA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mumbai-arms-smuggling-arrest"
-  },
-  "Dgo0P_qGI6d": {
-   "source": "indiatoday",
-   "createdUtc": 1796625930,
-   "code": "Dgo0P_qGI6d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections, politics outside Tamil Nadu and national leadership statements without local Chennai impact are skipped per rules."
   },
   "Dgo-EWrAIh6": {
    "source": "abpnadu",
@@ -475,34 +334,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "bilkis-bano-supreme-court"
   },
-  "Dgo1BxESht-": {
-   "source": "timesofindia",
-   "createdUtc": 1796627342,
-   "code": "Dgo1BxESht-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Giant Cage for Tiger Hunt"
-   ],
-   "sub": "Special cage brought from Gudalur into Vandalur zoo.",
-   "photo": "metal cage trap",
-   "caption": "🐅 Can a massive new cage help capture the escaped tiger?\n\n📦 A trapping cage twice the size of a standard zoo enclosure is being brought from Gudalur as the search enters its third day.\n\n📍 Zoo director Ritto Cyriac stated the cage will be placed in a restricted area and disguised with tree branches and grass.\n\n🔍 Officials have sprayed tiger urine and animal blood to attract the animal, while 25 personnel remain on the ground.\n\nDo you think they will catch the tiger soon? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "VandalurZoo",
-    "TigerSearch",
-    "Arignar Anna Zoological Park"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "DgpANdABsZm": {
    "source": "ndtv",
    "createdUtc": 1796632205,
@@ -534,14 +365,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo02AAx711": {
-   "source": "ndtv",
-   "createdUtc": 1796626313,
-   "code": "Dgo02AAx711",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpB3E1n3ty": {
    "source": "hindustantimes",
@@ -592,21 +415,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgo17ymnxp9": {
-   "source": "hindustantimes",
-   "createdUtc": 1796626801,
-   "code": "Dgo17ymnxp9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo0ZSJCQpR": {
-   "source": "hindustantimes",
-   "createdUtc": 1796626100,
-   "code": "Dgo0ZSJCQpR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "Dgo6WJCpW1-": {
    "source": "indianexpress",
@@ -711,22 +519,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgo3i6ziNRs": {
-   "source": "cnnnews18",
-   "createdUtc": 1796627658,
-   "code": "Dgo3i6ziNRs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and low general appeal"
-  },
-  "Dgo3Qq4CGRQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796627508,
-   "code": "Dgo3Qq4CGRQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "DgpB13iEoJ1": {
    "source": "polimernews",
@@ -927,13 +719,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo2sMFDcKA": {
-   "source": "the_hindu",
-   "createdUtc": 1796627209,
-   "code": "Dgo2sMFDcKA",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgpIGwFknH9": {
    "source": "puthiyathalaimurai",
@@ -19453,7 +19238,7 @@
    "createdUtc": 1796878827,
    "code": "DgwWj1kDLwE",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "vande-bharat-food-update",
    "scene": "general",
@@ -19462,7 +19247,7 @@
    ],
    "sub": "Meal options are no longer mandatory for passengers.",
    "photo": "Indian train railway station",
-   "caption": "🚆 Good news for Vande Bharat train passengers!\n\n🍽️ IRCTC has announced that meals will no longer be mandatory for passengers traveling on Vande Bharat Express trains.\n\n✨ Travelers can now choose whether or not to opt for onboard catering services during their journey.\n\nWill you skip or book the meal on your next trip? 👇",
+   "caption": "🚆 Good news for Vande Bharat train passengers!\n\n🍽️ IRCTC has announced that meals will no longer be mandatory for passengers traveling on Vande Bharat Express trains.\n\n✨ Travelers can now choose whether or not to opt for onboard catering services during their journey.\n\nWill you skip or book the meal on your next trip? 👇\n\n[Vande Bharat Express, IRCTC food updates, Indian Railways news, Chennai train travel, Tamil Nadu travel news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Vande Bharat Express",
     "IRCTC food updates",
@@ -19475,7 +19260,11 @@
     "chennai",
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": null,
+   "photoPage": "https://www.rawpixel.com/image/9858838/indian-head-railway-station-saskatchewan-september-1921",
+   "credit": "",
+   "publishingAt": 1796886888
   },
   "DgwVs9xip3l": {
    "source": "thanthitv",
@@ -20228,6 +20017,159 @@
     "chennai",
     "politics"
    ]
+  },
+  "DgwkaTwjJD5": {
+   "source": "hindustantimes",
+   "createdUtc": 1796886099,
+   "code": "DgwkaTwjJD5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgwckH3tccc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796884201,
+   "code": "DgwckH3tccc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "Dgwfgl5NMgM": {
+   "source": "hindustantimes",
+   "createdUtc": 1796883627,
+   "code": "Dgwfgl5NMgM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgwdHADh5k-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796882237,
+   "code": "DgwdHADh5k-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dgv_4czhF2X": {
+   "source": "hindustantimes",
+   "createdUtc": 1796880603,
+   "code": "Dgv_4czhF2X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgwYlPvgIJO": {
+   "source": "hindustantimes",
+   "createdUtc": 1796879859,
+   "code": "DgwYlPvgIJO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgwU8isknRW": {
+   "source": "hindustantimes",
+   "createdUtc": 1796877940,
+   "code": "DgwU8isknRW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgwTe37ktB0": {
+   "source": "hindustantimes",
+   "createdUtc": 1796877186,
+   "code": "DgwTe37ktB0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "laljit-singh-bhullar-death"
+  },
+  "DgwkjjbpU5y": {
+   "source": "indianexpress",
+   "createdUtc": 1796886137,
+   "code": "DgwkjjbpU5y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgwgSzfi0f-": {
+   "source": "indianexpress",
+   "createdUtc": 1796884024,
+   "code": "DgwgSzfi0f-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgwbBkpCX0f": {
+   "source": "indianexpress",
+   "createdUtc": 1796881145,
+   "code": "DgwbBkpCX0f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgwiymPhqx7": {
+   "source": "timesnow",
+   "createdUtc": 1796885211,
+   "code": "DgwiymPhqx7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwhwE5yCiH": {
+   "source": "timesnow",
+   "createdUtc": 1796884693,
+   "code": "DgwhwE5yCiH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "captions too vague to tell what happened"
+  },
+  "Dgwhq49gbCs": {
+   "source": "timesnow",
+   "createdUtc": 1796884660,
+   "code": "Dgwhq49gbCs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DgwhnwVBH56": {
+   "source": "timesnow",
+   "createdUtc": 1796884598,
+   "code": "DgwhnwVBH56",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topics"
+  },
+  "DgwevlDoDmJ": {
+   "source": "timesnow",
+   "createdUtc": 1796883092,
+   "code": "DgwevlDoDmJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "old, pinned or already handled posts"
+  },
+  "DgweliXpneC": {
+   "source": "timesnow",
+   "createdUtc": 1796883033,
+   "code": "DgweliXpneC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgwdwOqOREB": {
+   "source": "timesnow",
+   "createdUtc": 1796882572,
+   "code": "DgwdwOqOREB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhimps-security-delimitation"
+  },
+  "DgwcnweC4Ep": {
+   "source": "timesnow",
+   "createdUtc": 1796882037,
+   "code": "DgwcnweC4Ep",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
   }
  },
  "published": [
@@ -20971,5 +20913,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
