@@ -20182,7 +20182,7 @@
    "createdUtc": 1796877253,
    "code": "DgwTkUKDh28",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "gold-price-fluctuation",
    "scene": "business",
@@ -20214,14 +20214,6 @@
   }
  },
  "published": [
-  {
-   "id": "Dgoal4fErFo",
-   "mediaId": "18087182069339458",
-   "story": "vande-bharat-food-rule",
-   "source": "puthiyathalaimurai",
-   "scene": "business",
-   "at": 1796615136
-  },
   {
    "id": "DgofCqLBTOl",
    "mediaId": "17971133661233536",
@@ -20389,6 +20381,14 @@
    "source": "abpnadu",
    "scene": "cinema",
    "at": 1796831359
+  },
+  {
+   "id": "DgwTkUKDh28",
+   "mediaId": "18078686579753626",
+   "story": "gold-price-fluctuation",
+   "source": "newstamil24x7digital",
+   "scene": "business",
+   "at": 1796879832
   }
  ],
  "log": [
@@ -20941,6 +20941,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796831343/jbrfkhbwxtclj6yyltmp.jpg",
    "permalink": "https://www.instagram.com/p/Dgu8DafjtsO/",
    "synced": true
+  },
+  {
+   "number": 51,
+   "at": 1796879832,
+   "headline": "Gold Price Jumps",
+   "caption": "📈 Did gold prices just take a sudden jump today?\n\n💰 Gold rates have witnessed a major turnaround with a sudden increase reported across markets.\n\n💍 Shoppers and investors are closely tracking the latest market fluctuations as rates climb.\n\n💬 Are you planning to buy gold at this rate? 👇\n\n[Gold rate today, Chennai gold price, Tamil Nadu business, Gold jewellery news, Gold price update]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/DgwTkUKDh28/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796879819/gg7zisq7t8efbc57satr.jpg",
+   "permalink": "https://www.instagram.com/p/DgwYgxTF9fK/",
+   "synced": false
   }
  ],
  "cursor": 7
