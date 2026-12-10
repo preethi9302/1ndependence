@@ -1,235 +1,5 @@
 {
  "posts": {
-  "Dgpl97lhuyp": {
-   "source": "news7tamil",
-   "createdUtc": 1796652017,
-   "code": "Dgpl97lhuyp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpnZusBOcH": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796652845,
-   "code": "DgpnZusBOcH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgpm-zyB-NV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796652610,
-   "code": "Dgpm-zyB-NV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgplSD5BnnG": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796652552,
-   "code": "DgplSD5BnnG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgpl0jAh0sM": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796652011,
-   "code": "Dgpl0jAh0sM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgplORQBYY9": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796651635,
-   "code": "DgplORQBYY9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgpkwdzh86_": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796651538,
-   "code": "Dgpkwdzh86_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgpko7dBJQ5": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796651354,
-   "code": "Dgpko7dBJQ5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgpkJHahfXn": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796651220,
-   "code": "DgpkJHahfXn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpqSvCDSgI": {
-   "source": "indiatoday",
-   "createdUtc": 1796654264,
-   "code": "DgpqSvCDSgI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crimes"
-  },
-  "DgppOSnjSkv": {
-   "source": "indiatoday",
-   "createdUtc": 1796653703,
-   "code": "DgppOSnjSkv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgpmPXcjVgr": {
-   "source": "indiatoday",
-   "createdUtc": 1796652139,
-   "code": "DgpmPXcjVgr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpkNRAST0D": {
-   "source": "indiatoday",
-   "createdUtc": 1796651158,
-   "code": "DgpkNRAST0D",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgppq9RE6NG": {
-   "source": "abpnadu",
-   "createdUtc": 1796653938,
-   "code": "Dgppq9RE6NG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgppcvagj4m": {
-   "source": "abpnadu",
-   "createdUtc": 1796653847,
-   "code": "Dgppcvagj4m",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ariyalur-school-caste-issue"
-  },
-  "Dgpnm4TEj53": {
-   "source": "abpnadu",
-   "createdUtc": 1796652884,
-   "code": "Dgpnm4TEj53",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgpnLkUJt2m": {
-   "source": "abpnadu",
-   "createdUtc": 1796652634,
-   "code": "DgpnLkUJt2m",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpm0s8J0Ys": {
-   "source": "abpnadu",
-   "createdUtc": 1796652446,
-   "code": "Dgpm0s8J0Ys",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpmuBHEyVj": {
-   "source": "abpnadu",
-   "createdUtc": 1796652390,
-   "code": "DgpmuBHEyVj",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpmZlUFKu0": {
-   "source": "abpnadu",
-   "createdUtc": 1796652249,
-   "code": "DgpmZlUFKu0",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgplQfsJPUJ": {
-   "source": "abpnadu",
-   "createdUtc": 1796651625,
-   "code": "DgplQfsJPUJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpq9kXk4AC": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796654615,
-   "code": "Dgpq9kXk4AC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpolObT-f3": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796654025,
-   "code": "DgpolObT-f3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
-  },
-  "DgppmJbE0Md": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796653898,
-   "code": "DgppmJbE0Md",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgpphF-z0uU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796653808,
-   "code": "DgpphF-z0uU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgpoxYyTlAp": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796653581,
-   "code": "DgpoxYyTlAp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgpnDrEE60y": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796652567,
-   "code": "DgpnDrEE60y",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgplndnE9uT": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796651812,
-   "code": "DgplndnE9uT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgplMHBk-IZ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796651588,
-   "code": "DgplMHBk-IZ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgppe0WkgnI": {
-   "source": "timesofindia",
-   "createdUtc": 1796653801,
-   "code": "Dgppe0WkgnI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgpuFEEExEp": {
    "source": "ndtv",
    "createdUtc": 1796656249,
@@ -260,53 +30,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgpqd6_E4Lz": {
-   "source": "ndtv",
-   "createdUtc": 1796654355,
-   "code": "Dgpqd6_E4Lz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgpocKNk1hH": {
-   "source": "ndtv",
-   "createdUtc": 1796653292,
-   "code": "DgpocKNk1hH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpmDCdH3Fz": {
-   "source": "hindustantimes",
-   "createdUtc": 1796653801,
-   "code": "DgpmDCdH3Fz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgppHLtP8YP": {
-   "source": "hindustantimes",
-   "createdUtc": 1796653745,
-   "code": "DgppHLtP8YP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-venice-biennale-remark"
-  },
-  "DgpoYctMqjb": {
-   "source": "hindustantimes",
-   "createdUtc": 1796653265,
-   "code": "DgpoYctMqjb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgpfJpUn7p7": {
-   "source": "hindustantimes",
-   "createdUtc": 1796651102,
-   "code": "DgpfJpUn7p7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and lacks sufficient local appeal."
-  },
   "DgpvSG_jW2S": {
    "source": "indianexpress",
    "createdUtc": 1796656880,
@@ -314,22 +37,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgppcaJpjKK": {
-   "source": "indianexpress",
-   "createdUtc": 1796652709,
-   "code": "DgppcaJpjKK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
-  },
-  "DgqZiPNpfle": {
-   "source": "indianexpress",
-   "createdUtc": 1796652003,
-   "code": "DgqZiPNpfle",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
   },
   "Dgpxb4EBMWC": {
    "source": "timesnow",
@@ -387,14 +94,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu"
   },
-  "Dgpqoi-Qn9b": {
-   "source": "timesnow",
-   "createdUtc": 1796654460,
-   "code": "Dgpqoi-Qn9b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
-  },
   "DgpwTSnCKtF": {
    "source": "cnnnews18",
    "createdUtc": 1796657414,
@@ -441,23 +140,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu"
-  },
-  "Dgpo1PRiAAJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796653498,
-   "code": "Dgpo1PRiAAJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
-  },
-  "Dgpnf9oiPkr": {
-   "source": "cnnnews18",
-   "createdUtc": 1796652799,
-   "code": "Dgpnf9oiPkr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mk-stalin-vijay-tiruparangundram"
   },
   "Dgp1WUTFEmD": {
    "source": "polimernews",
@@ -676,50 +358,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pm-modi-madurai-visit"
   },
-  "Dgpq550izsO": {
-   "source": "the_hindu",
-   "createdUtc": 1796654673,
-   "code": "Dgpq550izsO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dgpm9YeDfnn": {
-   "source": "the_hindu",
-   "createdUtc": 1796652516,
-   "code": "Dgpm9YeDfnn",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgpld_KFGp5": {
-   "source": "the_hindu",
-   "createdUtc": 1796651775,
-   "code": "Dgpld_KFGp5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Located"
-   ],
-   "sub": "Zoo director says missing tiger is inside premises.",
-   "photo": "zoo enclosure forest trees",
-   "caption": "🐅 Is the missing Vandalur Zoo tiger still inside the grounds?\n\n🌳 Arignar Anna Zoological Park director Ritto Cyriac stated on Monday that the missing tiger is safely inside the zoo premises and has not escaped outside.\n\n📷 Officials confirmed that 25 GSM-enabled cameras captured the tiger's movement live on Sunday night, alongside department video footage and images.\n\n🚁 Search operations are actively continuing with forest personnel using thermal drones and surveillance equipment to track the animal.\n\nHave you been following this wildlife search? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "Chennai tiger escape",
-    "wildlife Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "Dgp4VA3JoyE": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796661703,
@@ -916,14 +554,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796655661,
    "code": "Dgps9WUhQ1R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
-  },
-  "Dgpq1URk_sJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796654547,
-   "code": "Dgpq1URk_sJ",
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
@@ -19631,7 +19261,7 @@
    "createdUtc": 1796908555,
    "code": "DgxPR79IX_R",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "makkal-kaavalan-ambedkar-name",
    "scene": "cinema",
@@ -19640,7 +19270,7 @@
    ],
    "sub": "Actor Manikandan expresses joy over the new role.",
    "photo": "police officer uniform",
-   "caption": "🎬 Actor Manikandan has expressed his emotional thoughts about playing an SI named Ambedkar.\n\n📱 The announcement was shared online, creating a buzz among fans of the actor.\n\n👇 Are you excited to watch this film? Let us know your thoughts!",
+   "caption": "🎬 Actor Manikandan has expressed his emotional thoughts about playing an SI named Ambedkar.\n\n📱 The announcement was shared online, creating a buzz among fans of the actor.\n\n👇 Are you excited to watch this film? Let us know your thoughts!\n\n[Manikandan, Makkal Kaavalan, Tamil cinema, Chennai cinema news, Tamil Nadu movies]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Manikandan",
     "Makkal Kaavalan",
@@ -19649,7 +19279,12 @@
     "Tamil Nadu movies"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgxPR79IX_R.jpg",
+   "photoPage": "https://www.rawpixel.com/image/8726328/photo-image-public-domain-person",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796913969/pypflukjffpz7sbuzobo.jpg",
+   "publishingAt": 1796913913
   },
   "DgxNmfjArf8": {
    "source": "abpnadu",
@@ -19764,6 +19399,159 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "DgxS9e4tDZy": {
+   "source": "ndtv",
+   "createdUtc": 1796910516,
+   "code": "DgxS9e4tDZy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxPctKBNah": {
+   "source": "ndtv",
+   "createdUtc": 1796908667,
+   "code": "DgxPctKBNah",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxNKtYv9nN": {
+   "source": "ndtv",
+   "createdUtc": 1796907432,
+   "code": "DgxNKtYv9nN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgxMs9JNjc-": {
+   "source": "ndtv",
+   "createdUtc": 1796907188,
+   "code": "DgxMs9JNjc-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgxL2mEvLTU": {
+   "source": "ndtv",
+   "createdUtc": 1796906779,
+   "code": "DgxL2mEvLTU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgxL56_hL9i": {
+   "source": "ndtv",
+   "createdUtc": 1796906769,
+   "code": "DgxL56_hL9i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgxLNjWhBq6": {
+   "source": "ndtv",
+   "createdUtc": 1796906406,
+   "code": "DgxLNjWhBq6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgxKPNVhmSR": {
+   "source": "ndtv",
+   "createdUtc": 1796905972,
+   "code": "DgxKPNVhmSR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Meme"
+  },
+  "DgxV4xwhJqa": {
+   "source": "hindustantimes",
+   "createdUtc": 1796912047,
+   "code": "DgxV4xwhJqa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgxRAS1CAf4": {
+   "source": "hindustantimes",
+   "createdUtc": 1796909401,
+   "code": "DgxRAS1CAf4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgxOwpCBMcA": {
+   "source": "hindustantimes",
+   "createdUtc": 1796908267,
+   "code": "DgxOwpCBMcA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxNpQREhWU": {
+   "source": "hindustantimes",
+   "createdUtc": 1796907781,
+   "code": "DgxNpQREhWU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgxB4lYhu0Y": {
+   "source": "hindustantimes",
+   "createdUtc": 1796907603,
+   "code": "DgxB4lYhu0Y",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgwASWjpq50": {
+   "source": "hindustantimes",
+   "createdUtc": 1796905800,
+   "code": "DgwASWjpq50",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion"
+  },
+  "DgxGrmOCNVT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796904001,
+   "code": "DgxGrmOCNVT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DgxVIxOCkoV": {
+   "source": "indianexpress",
+   "createdUtc": 1796911737,
+   "code": "DgxVIxOCkoV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxlmDwJWnx": {
+   "source": "indianexpress",
+   "createdUtc": 1796909761,
+   "code": "DgxlmDwJWnx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxBFafCMjP": {
+   "source": "indianexpress",
+   "createdUtc": 1796907603,
+   "code": "DgxBFafCMjP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgxKBtAiYFJ": {
+   "source": "indianexpress",
+   "createdUtc": 1796905787,
+   "code": "DgxKBtAiYFJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic / sports disciplinary action not meeting the high daily-life impact or Chennai local relevance threshold for a strong appeal score."
   }
  },
  "published": [
@@ -20532,5 +20320,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
