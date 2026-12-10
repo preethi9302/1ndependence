@@ -1,54 +1,5 @@
 {
  "posts": {
-  "DgoRYLMk3AS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796607647,
-   "code": "DgoRYLMk3AS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Wishes and day commemorations are not picked up."
-  },
-  "DgoQee8zdKm": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796607260,
-   "code": "DgoQee8zdKm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "gingee-missing-girl-cbcid"
-  },
-  "DgoQikYE57p": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796607207,
-   "code": "DgoQikYE57p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Roundup posts and generic promos are skipped."
-  },
-  "DgoPGUGE6VX": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796606452,
-   "code": "DgoPGUGE6VX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgoOpWekwe-": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796606214,
-   "code": "DgoOpWekwe-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgoQL0hkyz8": {
-   "source": "ndtv",
-   "createdUtc": 1796607001,
-   "code": "DgoQL0hkyz8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos and event broadcasts are skipped."
-  },
   "DgoR5RIEkU5": {
    "source": "hindustantimes",
    "createdUtc": 1796607901,
@@ -56,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sports event outside Chennai with low local daily impact."
-  },
-  "DgoQLwUEcox": {
-   "source": "indianexpress",
-   "createdUtc": 1796607001,
-   "code": "DgoQLwUEcox",
-   "rising": false,
-   "status": "skipped",
-   "reason": "West Bengal event with no direct connection to Chennai or Tamil Nadu."
   },
   "DgoUu8aq1ic": {
    "source": "timesnow",
@@ -80,14 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International news not relevant to local daily life in Chennai or Tamil Nadu."
-  },
-  "DgoRPJpu9cs": {
-   "source": "timesnow",
-   "createdUtc": 1796607581,
-   "code": "DgoRPJpu9cs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Delhi pollution news, not relevant to Chennai or Tamil Nadu readers."
   },
   "DgoXoRgiMPp": {
    "source": "cnnnews18",
@@ -155,23 +90,6 @@
    "code": "DgoR-aDDOl_",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgoREcHitgo": {
-   "source": "polimernews",
-   "createdUtc": 1796607563,
-   "code": "DgoREcHitgo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgoQ6wFkhfF": {
-   "source": "polimernews",
-   "createdUtc": 1796607432,
-   "code": "DgoQ6wFkhfF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "trichy-dna-murder-arrest"
   },
   "DgoYJV4oMOa": {
    "source": "sunnews",
@@ -715,14 +633,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgoQDgOhyNV": {
-   "source": "news7tamil",
-   "createdUtc": 1796606954,
-   "code": "DgoQDgOhyNV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgoixQOhHsB": {
    "source": "sathiyamnews",
@@ -19817,6 +19727,236 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv_rdtp5uN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796866807,
+   "code": "Dgv_rdtp5uN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "6th Day of Tiger Search"
+   ],
+   "sub": "Operations continue to catch the escaped tiger",
+   "photo": "forest search operation",
+   "caption": "🐅 The intense operation to capture the tiger that escaped from Vandalur has entered its 6th consecutive day.\n\n📍 Search teams are rigorously combing the areas surrounding Vandalur to locate and secure the animal safely.\n\n🚶‍♂️ Forest department personnel and specialized teams remain stationed on the ground to track its movements.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Vandalur tiger escaped",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgv_ET0Jk_7": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796866486,
+   "code": "Dgv_ET0Jk_7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bhagirathpura-girl-crime"
+  },
+  "Dgv-frgI_TA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796866270,
+   "code": "Dgv-frgI_TA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "weather",
+   "head": [
+    "Vandalur Holiday 3rd Day"
+   ],
+   "sub": "Schools and colleges remain closed today in Vandalur",
+   "photo": "empty school building gate",
+   "caption": "🏫 Are schools closed in your area today?\n\nEducational institutions in Vandalur have been announced to remain closed for the third consecutive day today.\n\n📍 Vandalur, Tamil Nadu\n\n🕒 Today\n\nWhat is your plan for the unexpected holiday? 👇",
+   "tags": [
+    "Vandalur news",
+    "Chennai school holiday",
+    "Tamil Nadu education",
+    "Vandalur update",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dgv-YBJEkCj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796866119,
+   "code": "Dgv-YBJEkCj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cm-vijay-norway-visit",
+   "scene": "politics",
+   "head": [
+    "CM Vijay in Norway"
+   ],
+   "sub": "Chief Minister Vijay visits the Norway Parliament",
+   "photo": "parliament building exterior Europe",
+   "caption": "🏛️ Did you expect this international visit?\n\nChief Minister Vijay visited the parliament in Norway.\n\n📍 Norway\n\n🕒 Recently\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "CM Vijay Norway",
+    "Tamil Nadu politics",
+    "Vijay foreign visit",
+    "Chennai political news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "Dgv9uOuJstb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796865780,
+   "code": "Dgv9uOuJstb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv9bDQpTxo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796865713,
+   "code": "Dgv9bDQpTxo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dgv6BlvpKWc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796863841,
+   "code": "Dgv6BlvpKWc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv40NmpYGW": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796863207,
+   "code": "Dgv40NmpYGW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwABconIne": {
+   "source": "thanthitv",
+   "createdUtc": 1796867007,
+   "code": "DgwABconIne",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tiger Spotted in Vandalur"
+   ],
+   "sub": "Morning surprise as tiger entry creates panic",
+   "photo": "zoo enclosure tiger",
+   "caption": "🐅 A tiger's sudden early morning entry has caused immediate shock and excitement in Vandalur.\n\n📍 The incident took place in Vandalur, where the wild animal made a surprise appearance at dawn, startling residents and authorities.\n\n🔍 Officials and teams are actively monitoring the situation to ensure public safety and manage the unexpected wildlife movement.\n\nHave you heard about wildlife sightings near your locality? 👇",
+   "tags": [
+    "Vandalur",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur tiger",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgv_2e5CXFd": {
+   "source": "thanthitv",
+   "createdUtc": 1796866894,
+   "code": "Dgv_2e5CXFd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Tiger Returns to Centre?"
+   ],
+   "sub": "Fresh updates emerge on the Vandalur tiger",
+   "photo": "dense forest path",
+   "caption": "🐅 Is the tiger back inside the enclosure again?\n\n📍 The latest developments point towards the ongoing situation regarding the tiger movement in Vandalur, drawing massive attention across local digital platforms.\n\n🔎 Authorities continue to track and verify the animal's exact location to ensure safety.\n\nWhat do you think is happening on the ground? 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dgv_we9CRV0": {
+   "source": "thanthitv",
+   "createdUtc": 1796866875,
+   "code": "Dgv_we9CRV0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv_uXjFMzA": {
+   "source": "thanthitv",
+   "createdUtc": 1796866857,
+   "code": "Dgv_uXjFMzA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv_r3poEPO": {
+   "source": "thanthitv",
+   "createdUtc": 1796866838,
+   "code": "Dgv_r3poEPO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv_taEifts": {
+   "source": "thanthitv",
+   "createdUtc": 1796866819,
+   "code": "Dgv_taEifts",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-nipah-outbreak"
+  },
+  "Dgv_pkkjMmB": {
+   "source": "thanthitv",
+   "createdUtc": 1796866816,
+   "code": "Dgv_pkkjMmB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgv_rNsFTCf": {
+   "source": "thanthitv",
+   "createdUtc": 1796866801,
+   "code": "Dgv_rNsFTCf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20549,5 +20689,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
