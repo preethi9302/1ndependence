@@ -1,64 +1,5 @@
 {
  "posts": {
-  "DgpIrH8jNYd": {
-   "source": "sunnews",
-   "createdUtc": 1796636638,
-   "code": "DgpIrH8jNYd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpHcuujEGQ": {
-   "source": "sunnews",
-   "createdUtc": 1796635995,
-   "code": "DgpHcuujEGQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpGNYxIyAZ": {
-   "source": "sunnews",
-   "createdUtc": 1796635390,
-   "code": "DgpGNYxIyAZ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpGCG9DCos": {
-   "source": "sunnews",
-   "createdUtc": 1796635254,
-   "code": "DgpGCG9DCos",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpFdfLk5I8": {
-   "source": "sunnews",
-   "createdUtc": 1796634953,
-   "code": "DgpFdfLk5I8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpIGwFknH9": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796636340,
-   "code": "DgpIGwFknH9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpF-oCp5dr": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796635289,
-   "code": "DgpF-oCp5dr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "madurai-lost-luggage-recovery"
-  },
-  "DgpFksQp5YY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796635071,
-   "code": "DgpFksQp5YY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
-  },
   "DgpMKTMH2Wk": {
    "source": "thanthitv",
    "createdUtc": 1796638466,
@@ -126,13 +67,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796637494,
    "code": "DgpKQRCzxvm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpHeSrz8xo": {
-   "source": "newindianexpress",
-   "createdUtc": 1796636038,
-   "code": "DgpHeSrz8xo",
    "rising": false,
    "status": "unjudged"
   },
@@ -321,21 +255,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgpIfg2RXfQ": {
-   "source": "news7tamil",
-   "createdUtc": 1796636589,
-   "code": "DgpIfg2RXfQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpH6uQBJmi": {
-   "source": "news7tamil",
-   "createdUtc": 1796636243,
-   "code": "DgpH6uQBJmi",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgpQ55UICeD": {
    "source": "sathiyamnews",
    "createdUtc": 1796640953,
@@ -437,22 +356,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensational political remark with no connection to Chennai or Tamil Nadu daily life"
-  },
-  "DgpIlywS8VQ": {
-   "source": "indiatoday",
-   "createdUtc": 1796636672,
-   "code": "DgpIlywS8VQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "elections (including results) / political statements and reactions"
-  },
-  "DgpHNVjSI98": {
-   "source": "indiatoday",
-   "createdUtc": 1796635972,
-   "code": "DgpHNVjSI98",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Delhi local news with no relevance to Chennai or Tamil Nadu"
   },
   "DgpRTeJplGv": {
    "source": "abpnadu",
@@ -666,35 +569,6 @@
    "status": "skipped",
    "reason": "photo galleries"
   },
-  "DgpHGs8B0Zt": {
-   "source": "timesofindia",
-   "createdUtc": 1796635805,
-   "code": "DgpHGs8B0Zt",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pm-modi-madurai-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi in Madurai"
-   ],
-   "sub": "NDA government promoted Tamil culture, says PM Modi.",
-   "photo": "Madurai temple Gopuram",
-   "caption": "🏛️ No government respected Tamil culture like NDA!\n\n📍 Speaking in Madurai, Tamil Nadu, Prime Minister Narendra Modi stated that no previous administration worked for the promotion of Tamil culture as much as the NDA government.\n\n🛕 He highlighted the installation of the sacred Sengol in Parliament with the blessings of Adheenam saints and noted the historic decision taken for Nari Shakti.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "PM Modi Madurai",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Tamil culture",
-    "Narendra Modi"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
   "DgpVwvzE3Jk": {
    "source": "ndtv",
    "createdUtc": 1796643500,
@@ -791,22 +665,6 @@
    "status": "skipped",
    "reason": "Not about Chennai or Tamil Nadu"
   },
-  "DgpFXgwDQhT": {
-   "source": "hindustantimes",
-   "createdUtc": 1796634905,
-   "code": "DgpFXgwDQhT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu"
-  },
-  "DgoXA1QH5c0": {
-   "source": "hindustantimes",
-   "createdUtc": 1796634901,
-   "code": "DgoXA1QH5c0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgpVN0Fpctw": {
    "source": "indianexpress",
    "createdUtc": 1796643055,
@@ -814,14 +672,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgpFVVbJXSf": {
-   "source": "indianexpress",
-   "createdUtc": 1796634886,
-   "code": "DgpFVVbJXSf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpY5g8o1BY": {
    "source": "timesnow",
@@ -19837,7 +19687,7 @@
    "createdUtc": 1796894015,
    "code": "DgwzibplC1T",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "cm-vijay-norway-visit",
    "scene": "cinema",
@@ -19846,7 +19696,7 @@
    ],
    "sub": "Actor and leader Vijay spotted in Norway with a baby",
    "photo": "Norway snowy landscape street",
-   "caption": "👶 Look who was spotted abroad!\n\n✈️ Tamil Nadu political leader and actor Vijay was recently seen in Norway.\n\n🤗 He was captured holding and cuddling a baby during his visit, creating a buzz among fans.\n\nHave you seen these viral travel photos yet? 👇",
+   "caption": "👶 Look who was spotted abroad!\n\n✈️ Tamil Nadu political leader and actor Vijay was recently seen in Norway.\n\n🤗 He was captured holding and cuddling a baby during his visit, creating a buzz among fans.\n\nHave you seen these viral travel photos yet? 👇\n\n[CM Vijay Norway, Tamil Nadu news, Vijay viral news, Norway trip, Chennai cinema]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "CM Vijay Norway",
     "Tamil Nadu news",
@@ -19859,7 +19709,12 @@
     "chennai",
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgwzibplC1T.jpg",
+   "photoPage": "https://www.flickr.com/photos/29160242@N08/6829346599",
+   "credit": "Photo: Trondheim byarkiv · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796895967/gobjbeg3pox6s1sfr1uk.jpg",
+   "publishingAt": 1796895910
   },
   "DgwzAzqj2q4": {
    "source": "newstamil24x7digital",
@@ -20020,6 +19875,136 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgwqk2rNWoz": {
+   "source": "thenewsminute",
+   "createdUtc": 1796889296,
+   "code": "Dgwqk2rNWoz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw2tIbnJdF": {
+   "source": "news7tamil",
+   "createdUtc": 1796895673,
+   "code": "Dgw2tIbnJdF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgw1FIXhjdp": {
+   "source": "news7tamil",
+   "createdUtc": 1796894857,
+   "code": "Dgw1FIXhjdp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgw0w-kva5k": {
+   "source": "news7tamil",
+   "createdUtc": 1796894660,
+   "code": "Dgw0w-kva5k",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgw0nv5BfVe": {
+   "source": "news7tamil",
+   "createdUtc": 1796894579,
+   "code": "Dgw0nv5BfVe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgw0hB6qotq": {
+   "source": "news7tamil",
+   "createdUtc": 1796894535,
+   "code": "Dgw0hB6qotq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw0Io_hG5r": {
+   "source": "news7tamil",
+   "createdUtc": 1796894327,
+   "code": "Dgw0Io_hG5r",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwzwENqfj6": {
+   "source": "news7tamil",
+   "createdUtc": 1796894132,
+   "code": "DgwzwENqfj6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwznDrOaAl": {
+   "source": "news7tamil",
+   "createdUtc": 1796894069,
+   "code": "DgwznDrOaAl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw21E5B_Zc": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796895796,
+   "code": "Dgw21E5B_Zc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw2ygsBDBj": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796895699,
+   "code": "Dgw2ygsBDBj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgw1iCUhN9o": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796895085,
+   "code": "Dgw1iCUhN9o",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgw1LkKhI1o": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796894857,
+   "code": "Dgw1LkKhI1o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgw0tdch83g": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796894719,
+   "code": "Dgw0tdch83g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgw0sURBCtK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796894602,
+   "code": "Dgw0sURBCtK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgw0H_BBoPD": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796894389,
+   "code": "Dgw0H_BBoPD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwzYw6BRLP": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796894033,
+   "code": "DgwzYw6BRLP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20774,5 +20759,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
