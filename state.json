@@ -19715,7 +19715,7 @@
    "createdUtc": 1796923071,
    "code": "Dgxq_s5vHh4",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "vandalur-school-holiday",
    "scene": "weather",
@@ -19840,14 +19840,6 @@
   }
  },
  "published": [
-  {
-   "id": "Dgp1WUTFEmD",
-   "mediaId": "18174563539475131",
-   "story": "thiruverkadu-sanitation-issue",
-   "source": "polimernews",
-   "scene": "chennai",
-   "at": 1796664175
-  },
   {
    "id": "Dgq6OgkB6dV",
    "mediaId": "18121377071015815",
@@ -20007,6 +19999,14 @@
    "source": "sunnews",
    "scene": "business",
    "at": 1796921234
+  },
+  {
+   "id": "Dgxq_s5vHh4",
+   "mediaId": "18196452304414879",
+   "story": "vandalur-school-holiday",
+   "source": "polimernews",
+   "scene": "weather",
+   "at": 1796930200
   }
  ],
  "log": [
@@ -20625,6 +20625,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796921221/dtrigkpnwswsmppstxyk.jpg",
    "permalink": "https://www.instagram.com/p/DgxnewxDQsI/",
    "synced": true
+  },
+  {
+   "number": 57,
+   "at": 1796930200,
+   "headline": "Vandalur Schools Holiday",
+   "caption": "🏫 All schools and colleges in the Vandalur taluk have been declared holiday on December 11!\n\n📍 The announcement was made for educational institutions within the Vandalur jurisdiction in Tamil Nadu.\n\nDid your school get a holiday today? 👇\n\n[Chennai school holiday, Tamil Nadu education, Vandalur news, Chennai local news, Tamil Nadu seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dgxq_s5vHh4/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796930182/ujmhqqgewqusk0z9c7xx.jpg",
+   "permalink": "https://www.instagram.com/p/Dgx4kmMiZ8w/",
+   "synced": false
   }
  ],
  "cursor": 2
