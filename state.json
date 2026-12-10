@@ -19238,7 +19238,7 @@
    "createdUtc": 1796878827,
    "code": "DgwWj1kDLwE",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "vande-bharat-food-update",
    "scene": "general",
@@ -20174,14 +20174,6 @@
  },
  "published": [
   {
-   "id": "DgofCqLBTOl",
-   "mediaId": "17971133661233536",
-   "story": "sneha-ramp-walk-chennai",
-   "source": "sathiyamnews",
-   "scene": "cinema",
-   "at": 1796622374
-  },
-  {
    "id": "DgoxYgeiZc9",
    "mediaId": "18591758116072081",
    "story": "admk-jewel-loan-nirmala-sitharaman",
@@ -20348,6 +20340,14 @@
    "source": "newstamil24x7digital",
    "scene": "business",
    "at": 1796879832
+  },
+  {
+   "id": "DgwWj1kDLwE",
+   "mediaId": "18093778133256970",
+   "story": "vande-bharat-food-update",
+   "source": "thanthitv",
+   "scene": "general",
+   "at": 1796886963
   }
  ],
  "log": [
@@ -20911,6 +20911,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796879819/gg7zisq7t8efbc57satr.jpg",
    "permalink": "https://www.instagram.com/p/DgwYgxTF9fK/",
    "synced": true
+  },
+  {
+   "number": 52,
+   "at": 1796886963,
+   "headline": "Vande Bharat Food Rule",
+   "caption": "🚆 Good news for Vande Bharat train passengers!\n\n🍽️ IRCTC has announced that meals will no longer be mandatory for passengers traveling on Vande Bharat Express trains.\n\n✨ Travelers can now choose whether or not to opt for onboard catering services during their journey.\n\nWill you skip or book the meal on your next trip? 👇\n\n[Vande Bharat Express, IRCTC food updates, Indian Railways news, Chennai train travel, Tamil Nadu travel news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/DgwWj1kDLwE/",
+   "proofUrl": "",
+   "permalink": "https://www.instagram.com/p/DgwmHQXl1U4/",
+   "synced": false
   }
  ],
  "cursor": 19
