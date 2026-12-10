@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dgos79qjeDH": {
-   "source": "indianexpress",
-   "createdUtc": 1796622096,
-   "code": "Dgos79qjeDH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgorXXTHHxd": {
-   "source": "timesnow",
-   "createdUtc": 1796621312,
-   "code": "DgorXXTHHxd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgoqrP6PuGM": {
-   "source": "timesnow",
-   "createdUtc": 1796621073,
-   "code": "DgoqrP6PuGM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Religion or caste conflict"
-  },
   "DgowKkVH3sR": {
    "source": "polimernews",
    "createdUtc": 1796623821,
@@ -56,36 +32,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgotItPkZ3O": {
-   "source": "polimernews",
-   "createdUtc": 1796622224,
-   "code": "DgotItPkZ3O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgotCifkzOY": {
-   "source": "polimernews",
-   "createdUtc": 1796622202,
-   "code": "DgotCifkzOY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgotChvkmRx": {
-   "source": "polimernews",
-   "createdUtc": 1796622188,
-   "code": "DgotChvkmRx",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgotDu7CWF6": {
-   "source": "polimernews",
-   "createdUtc": 1796622160,
-   "code": "DgotDu7CWF6",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "DgowQQWAEc0": {
    "source": "sunnews",
    "createdUtc": 1796623835,
@@ -93,60 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgotGFGDxik": {
-   "source": "sunnews",
-   "createdUtc": 1796622178,
-   "code": "DgotGFGDxik",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgosTWCD0JI": {
-   "source": "sunnews",
-   "createdUtc": 1796621763,
-   "code": "DgosTWCD0JI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgosEh7oAkw": {
-   "source": "sunnews",
-   "createdUtc": 1796621725,
-   "code": "DgosEh7oAkw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgoqzFwoNLN": {
-   "source": "sunnews",
-   "createdUtc": 1796621022,
-   "code": "DgoqzFwoNLN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoqCtro9go": {
-   "source": "sunnews",
-   "createdUtc": 1796620648,
-   "code": "DgoqCtro9go",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgornN8CPch": {
-   "source": "the_hindu",
-   "createdUtc": 1796621524,
-   "code": "DgornN8CPch",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgop7yQDUqu": {
-   "source": "the_hindu",
-   "createdUtc": 1796620521,
-   "code": "Dgop7yQDUqu",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pm-modi-madurai-visit"
   },
   "Dgoz4mPp1Aq": {
    "source": "puthiyathalaimurai",
@@ -322,35 +214,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgor1LrSXId": {
-   "source": "newindianexpress",
-   "createdUtc": 1796621555,
-   "code": "Dgor1LrSXId",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Tiger Sighted in Zoo"
-   ],
-   "sub": "Gudalur tiger spotted on Vandalur premises",
-   "photo": "forest trees ground path mist",
-   "caption": "Fresh evidence found in the search for the escaped tiger! 🐅\n\n👀 The 12-year-old Gudalur tiger that escaped from the Vandalur zoo rescue centre was spotted moving inside the premises by a ground patrol team at 4.45 am on Monday.\n\n🌲 This sighting gives forest officials crucial clues about the big cat’s movements as the intensive search operation enters its third day.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo",
-    "tiger escape",
-    "Gudalur tiger"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
   },
   "Dgo1-neGnQK": {
    "source": "newstamil24x7digital",
@@ -1004,14 +867,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine official visit without local impact or high appeal"
-  },
-  "DgorpYKhMOu": {
-   "source": "timesofindia",
-   "createdUtc": 1796621406,
-   "code": "DgorpYKhMOu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Reactions and statements by minor political activist"
   },
   "DgpANdABsZm": {
    "source": "ndtv",
@@ -20211,6 +20066,133 @@
    "credit": "Photo: Lawrence OP · CC BY 2.0 · Flickr",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796879819/gg7zisq7t8efbc57satr.jpg",
    "publishingAt": 1796879711
+  },
+  "DgwacTHiRtx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796880835,
+   "code": "DgwacTHiRtx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwaWmKCW1i": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796880788,
+   "code": "DgwaWmKCW1i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwZiYKCbZh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796880361,
+   "code": "DgwZiYKCbZh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwZV4UCSAE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796880258,
+   "code": "DgwZV4UCSAE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwXRdpjJM7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796879203,
+   "code": "DgwXRdpjJM7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwXJwUjgSb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796879139,
+   "code": "DgwXJwUjgSb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwWyOECV7x": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796878918,
+   "code": "DgwWyOECV7x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwUCRwAUbQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796877495,
+   "code": "DgwUCRwAUbQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwYue-hWZg": {
+   "source": "news7tamil",
+   "createdUtc": 1796879936,
+   "code": "DgwYue-hWZg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwX-HHBHD3": {
+   "source": "news7tamil",
+   "createdUtc": 1796879540,
+   "code": "DgwX-HHBHD3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwXVayhP0a": {
+   "source": "news7tamil",
+   "createdUtc": 1796879207,
+   "code": "DgwXVayhP0a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwUGu8huTS": {
+   "source": "news7tamil",
+   "createdUtc": 1796877514,
+   "code": "DgwUGu8huTS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwTkWtBx5s": {
+   "source": "news7tamil",
+   "createdUtc": 1796877232,
+   "code": "DgwTkWtBx5s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwS0QRh0SU": {
+   "source": "news7tamil",
+   "createdUtc": 1796876838,
+   "code": "DgwS0QRh0SU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwJZx2hUNw": {
+   "source": "news7tamil",
+   "createdUtc": 1796871902,
+   "code": "DgwJZx2hUNw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwHeJzBZZH": {
+   "source": "news7tamil",
+   "createdUtc": 1796870888,
+   "code": "DgwHeJzBZZH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -20954,5 +20936,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
