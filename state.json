@@ -1,101 +1,5 @@
 {
  "posts": {
-  "Dgp-EvEliCs": {
-   "source": "news7tamil",
-   "createdUtc": 1796664661,
-   "code": "Dgp-EvEliCs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos, ads, or vague educational guidance posts"
-  },
-  "Dgp-kUGSOkZ": {
-   "source": "indiatoday",
-   "createdUtc": 1796664987,
-   "code": "Dgp-kUGSOkZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or sports interviews without major local or urgent impact"
-  },
-  "Dgp9xWdE4qW": {
-   "source": "indiatoday",
-   "createdUtc": 1796664476,
-   "code": "Dgp9xWdE4qW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National political arrests outside Chennai and Tamil Nadu"
-  },
-  "Dgp9fXSkwzM": {
-   "source": "indiatoday",
-   "createdUtc": 1796664329,
-   "code": "Dgp9fXSkwzM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General statements on defence technology without direct Tamil Nadu or urgent impact"
-  },
-  "DgqC5RxAK7n": {
-   "source": "timesofindia",
-   "createdUtc": 1796667168,
-   "code": "DgqC5RxAK7n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgqCCroAkBj": {
-   "source": "timesofindia",
-   "createdUtc": 1796666720,
-   "code": "DgqCCroAkBj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgqBOZvO66y": {
-   "source": "timesofindia",
-   "createdUtc": 1796666305,
-   "code": "DgqBOZvO66y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgqAUETErd-": {
-   "source": "timesofindia",
-   "createdUtc": 1796665802,
-   "code": "DgqAUETErd-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgp_1IGo7Vn": {
-   "source": "timesofindia",
-   "createdUtc": 1796665675,
-   "code": "Dgp_1IGo7Vn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgp-_x3gjbp": {
-   "source": "timesofindia",
-   "createdUtc": 1796665226,
-   "code": "Dgp-_x3gjbp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgp9RlWAiuS": {
-   "source": "timesofindia",
-   "createdUtc": 1796664223,
-   "code": "Dgp9RlWAiuS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgp8h5yqxyq": {
-   "source": "timesofindia",
-   "createdUtc": 1796663943,
-   "code": "Dgp8h5yqxyq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgqGkc4hxcZ": {
    "source": "ndtv",
    "createdUtc": 1796669053,
@@ -114,62 +18,6 @@
    "source": "ndtv",
    "createdUtc": 1796668034,
    "code": "DgqEQKtg76r",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgqDHQ9Ncui": {
-   "source": "ndtv",
-   "createdUtc": 1796667318,
-   "code": "DgqDHQ9Ncui",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgqCw2QBsDW": {
-   "source": "ndtv",
-   "createdUtc": 1796667208,
-   "code": "DgqCw2QBsDW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgqCkMdk94V": {
-   "source": "ndtv",
-   "createdUtc": 1796666990,
-   "code": "DgqCkMdk94V",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgqBdzvBjkk": {
-   "source": "ndtv",
-   "createdUtc": 1796666553,
-   "code": "DgqBdzvBjkk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgqAfGNvjSP": {
-   "source": "ndtv",
-   "createdUtc": 1796665970,
-   "code": "DgqAfGNvjSP",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgp-Ed9H49A": {
-   "source": "hindustantimes",
-   "createdUtc": 1796667301,
-   "code": "Dgp-Ed9H49A",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgp475xHyX_": {
-   "source": "hindustantimes",
-   "createdUtc": 1796664604,
-   "code": "Dgp475xHyX_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgp-AstjaaS": {
-   "source": "indianexpress",
-   "createdUtc": 1796664606,
-   "code": "Dgp-AstjaaS",
    "rising": true,
    "status": "unjudged"
   },
@@ -19392,6 +19240,235 @@
    "code": "DgxfkVIlDUF",
    "rising": true,
    "status": "unjudged"
+  },
+  "DgxmPjJzNHa": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796920579,
+   "code": "DgxmPjJzNHa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxlqJ2T3bd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796920273,
+   "code": "DgxlqJ2T3bd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxliRyzjUK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796920208,
+   "code": "DgxliRyzjUK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxlVW-zlxS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796920177,
+   "code": "DgxlVW-zlxS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "DgxlJvCTQLp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796920060,
+   "code": "DgxlJvCTQLp",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-urs-festival",
+   "scene": "general",
+   "head": [
+    "Bulls for Urs Festival"
+   ],
+   "sub": "Pandian brings bulls for 15 years for harmony.",
+   "photo": "decorated bulls festival",
+   "caption": "A remarkable display of religious harmony in Madurai! 🕊️\n\n🌾 Pandian brought his two bulls in a wooden cart to pull the flag mast for the Urs festival flag-hoisting ceremony at the Sikandar Dargah in Thiruparankundram, Madurai.\n\n🤝 He stated that he has been bringing his bulls to the Sandhanakoodu festival for the past 15 years to promote unity and harmony.\n\nHave you witnessed such acts of harmony in your town? 👇",
+   "tags": [
+    "Thiruparankundram news",
+    "Madurai news",
+    "Tamil Nadu news",
+    "Sikandar Dargah",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgxkHV2TPpf": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796919589,
+   "code": "DgxkHV2TPpf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgxj8tfT-Q4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796919376,
+   "code": "Dgxj8tfT-Q4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxjMNkTUzz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796919099,
+   "code": "DgxjMNkTUzz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxxr5fOWmK": {
+   "source": "timesofindia",
+   "createdUtc": 1796926616,
+   "code": "Dgxxr5fOWmK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxwGc0zWyu": {
+   "source": "timesofindia",
+   "createdUtc": 1796925804,
+   "code": "DgxwGc0zWyu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxwH6YAhLm": {
+   "source": "timesofindia",
+   "createdUtc": 1796925798,
+   "code": "DgxwH6YAhLm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgxv1b7hTjV": {
+   "source": "timesofindia",
+   "createdUtc": 1796925605,
+   "code": "Dgxv1b7hTjV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxutKKhten": {
+   "source": "timesofindia",
+   "createdUtc": 1796925055,
+   "code": "DgxutKKhten",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxugyPym_y": {
+   "source": "timesofindia",
+   "createdUtc": 1796924938,
+   "code": "DgxugyPym_y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxuTAqT9pt": {
+   "source": "timesofindia",
+   "createdUtc": 1796924937,
+   "code": "DgxuTAqT9pt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxuLcASHzz": {
+   "source": "timesofindia",
+   "createdUtc": 1796924808,
+   "code": "DgxuLcASHzz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxxCYJE91z": {
+   "source": "ndtv",
+   "createdUtc": 1796926235,
+   "code": "DgxxCYJE91z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxvbaVvvt9": {
+   "source": "ndtv",
+   "createdUtc": 1796925395,
+   "code": "DgxvbaVvvt9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxusokEyAQ": {
+   "source": "ndtv",
+   "createdUtc": 1796925008,
+   "code": "DgxusokEyAQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "No connection to Chennai or Tamil Nadu and outside local interest."
+  },
+  "DgxsIlGs7Pc": {
+   "source": "ndtv",
+   "createdUtc": 1796923899,
+   "code": "DgxsIlGs7Pc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgxr83tN_O3": {
+   "source": "ndtv",
+   "createdUtc": 1796923710,
+   "code": "Dgxr83tN_O3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxrflDPwIa": {
+   "source": "ndtv",
+   "createdUtc": 1796923441,
+   "code": "DgxrflDPwIa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgxrAzJBmxP": {
+   "source": "ndtv",
+   "createdUtc": 1796923135,
+   "code": "DgxrAzJBmxP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxqgodhdbM": {
+   "source": "ndtv",
+   "createdUtc": 1796922935,
+   "code": "DgxqgodhdbM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Debate On Escaped Tiger"
+   ],
+   "sub": "Conservationist suggests shooting escaped zoo tiger.",
+   "photo": "Bengal tiger forest",
+   "caption": "🐅 Should the escaped zoo tiger be shot? \n\nConservationist Dr. Ullas Karanth has sparked a fierce debate by suggesting that authorities should shoot the tiger that escaped from a Chennai zoo six days ago. \n\n📍 The discussion weighs public emotion and animal naming against long-term coexistence and species protection. \n\nWhat is your take on this decision? 👇",
+   "tags": [
+    "Chennai zoo tiger",
+    "Tamil Nadu news",
+    "Chennai wildlife",
+    "Ullas Karanth",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
   }
  },
  "published": [
@@ -20182,5 +20259,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
