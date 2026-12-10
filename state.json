@@ -1,35 +1,5 @@
 {
  "posts": {
-  "DgpuFEEExEp": {
-   "source": "ndtv",
-   "createdUtc": 1796656249,
-   "code": "DgpuFEEExEp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgptKZfhb99": {
-   "source": "ndtv",
-   "createdUtc": 1796655861,
-   "code": "DgptKZfhb99",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpscrzBtIc": {
-   "source": "ndtv",
-   "createdUtc": 1796655596,
-   "code": "DgpscrzBtIc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgprM94hK3c": {
-   "source": "ndtv",
-   "createdUtc": 1796654829,
-   "code": "DgprM94hK3c",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgpvSG_jW2S": {
    "source": "indianexpress",
    "createdUtc": 1796656880,
@@ -45,54 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgpt6Wkl376": {
-   "source": "timesnow",
-   "createdUtc": 1796656186,
-   "code": "Dgpt6Wkl376",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgptYzuqpfy": {
-   "source": "timesnow",
-   "createdUtc": 1796655941,
-   "code": "DgptYzuqpfy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgptGOkSH-u": {
-   "source": "timesnow",
-   "createdUtc": 1796655825,
-   "code": "DgptGOkSH-u",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgpsa5yIzSK": {
-   "source": "timesnow",
-   "createdUtc": 1796655379,
-   "code": "Dgpsa5yIzSK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
-  },
-  "DgprwH2AgS3": {
-   "source": "timesnow",
-   "createdUtc": 1796655113,
-   "code": "DgprwH2AgS3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
-  },
-  "DgprRmalc03": {
-   "source": "timesnow",
-   "createdUtc": 1796654812,
-   "code": "DgprRmalc03",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
   },
   "DgpwTSnCKtF": {
    "source": "cnnnews18",
@@ -116,30 +38,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgpt6duiLqI": {
-   "source": "cnnnews18",
-   "createdUtc": 1796656162,
-   "code": "Dgpt6duiLqI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgptCuLBJai": {
-   "source": "cnnnews18",
-   "createdUtc": 1796655959,
-   "code": "DgptCuLBJai",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgpsVDEiD9M": {
-   "source": "cnnnews18",
-   "createdUtc": 1796655331,
-   "code": "DgpsVDEiD9M",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu"
   },
   "Dgp1WUTFEmD": {
    "source": "polimernews",
@@ -323,15 +221,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Notices, minor events"
-  },
-  "DgpuVyHk-TF": {
-   "source": "sunnews",
-   "createdUtc": 1796656386,
-   "code": "DgpuVyHk-TF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "viduthalai-rajendran-modi"
   },
   "Dgp1JTJCx6t": {
    "source": "the_hindu",
@@ -539,22 +428,6 @@
    "createdUtc": 1796657056,
    "code": "Dgpvnp8Boaw",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
-  },
-  "DgpuciOhm6D": {
-   "source": "newindianexpress",
-   "createdUtc": 1796656441,
-   "code": "DgpuciOhm6D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
-  },
-  "Dgps9WUhQ1R": {
-   "source": "newindianexpress",
-   "createdUtc": 1796655661,
-   "code": "Dgps9WUhQ1R",
-   "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
   },
@@ -19552,6 +19425,174 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic / sports disciplinary action not meeting the high daily-life impact or Chennai local relevance threshold for a strong appeal score."
+  },
+  "Dgxa53qRL5K": {
+   "source": "timesnow",
+   "createdUtc": 1796914673,
+   "code": "Dgxa53qRL5K",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYhqtS76Y": {
+   "source": "timesnow",
+   "createdUtc": 1796913387,
+   "code": "DgxYhqtS76Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYYi1NSRs": {
+   "source": "timesnow",
+   "createdUtc": 1796913310,
+   "code": "DgxYYi1NSRs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxX5VZMyeE": {
+   "source": "timesnow",
+   "createdUtc": 1796913054,
+   "code": "DgxX5VZMyeE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxWVq-wS_P": {
+   "source": "timesnow",
+   "createdUtc": 1796912264,
+   "code": "DgxWVq-wS_P",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxVOHiFrqk": {
+   "source": "timesnow",
+   "createdUtc": 1796911651,
+   "code": "DgxVOHiFrqk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxUtLElxQ4": {
+   "source": "timesnow",
+   "createdUtc": 1796911420,
+   "code": "DgxUtLElxQ4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxUd0JPTZ-": {
+   "source": "timesnow",
+   "createdUtc": 1796911256,
+   "code": "DgxUd0JPTZ-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxbdFtCIjH": {
+   "source": "cnnnews18",
+   "createdUtc": 1796914920,
+   "code": "DgxbdFtCIjH",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxZvrwBSls": {
+   "source": "cnnnews18",
+   "createdUtc": 1796914027,
+   "code": "DgxZvrwBSls",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYmr0B58x": {
+   "source": "cnnnews18",
+   "createdUtc": 1796913428,
+   "code": "DgxYmr0B58x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYS9QCLvW": {
+   "source": "cnnnews18",
+   "createdUtc": 1796913264,
+   "code": "DgxYS9QCLvW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxViB0iHvq": {
+   "source": "cnnnews18",
+   "createdUtc": 1796911814,
+   "code": "DgxViB0iHvq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxVAPFCEQi": {
+   "source": "cnnnews18",
+   "createdUtc": 1796911538,
+   "code": "DgxVAPFCEQi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxS7Jlhj9k": {
+   "source": "cnnnews18",
+   "createdUtc": 1796910718,
+   "code": "DgxS7Jlhj9k",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxR6raDGYf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796909919,
+   "code": "DgxR6raDGYf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxcyEyNEU4": {
+   "source": "polimernews",
+   "createdUtc": 1796915619,
+   "code": "DgxcyEyNEU4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxcrd1lNHd": {
+   "source": "polimernews",
+   "createdUtc": 1796915591,
+   "code": "Dgxcrd1lNHd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxcaB7iGiZ": {
+   "source": "polimernews",
+   "createdUtc": 1796915450,
+   "code": "DgxcaB7iGiZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxbVtPCXx5": {
+   "source": "polimernews",
+   "createdUtc": 1796914860,
+   "code": "DgxbVtPCXx5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxanlaFpB0": {
+   "source": "polimernews",
+   "createdUtc": 1796914515,
+   "code": "DgxanlaFpB0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxZSOFkyx9": {
+   "source": "polimernews",
+   "createdUtc": 1796913811,
+   "code": "DgxZSOFkyx9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYksxCX83": {
+   "source": "polimernews",
+   "createdUtc": 1796913410,
+   "code": "DgxYksxCX83",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxYUI2gZVi": {
+   "source": "polimernews",
+   "createdUtc": 1796913298,
+   "code": "DgxYUI2gZVi",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20331,5 +20372,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
