@@ -1,44 +1,5 @@
 {
  "posts": {
-  "Dgp5qUQhumY": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796662500,
-   "code": "Dgp5qUQhumY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgp5HHbF2qr": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796662042,
-   "code": "Dgp5HHbF2qr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgp40gGJFQi": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661972,
-   "code": "Dgp40gGJFQi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp6wZ5Td-9": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796662944,
-   "code": "Dgp6wZ5Td-9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgp5cObTo4u": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796662270,
-   "code": "Dgp5cObTo4u",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgp-EvEliCs": {
    "source": "news7tamil",
    "createdUtc": 1796664661,
@@ -70,58 +31,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "General statements on defence technology without direct Tamil Nadu or urgent impact"
-  },
-  "Dgp60nyDcnQ": {
-   "source": "indiatoday",
-   "createdUtc": 1796662930,
-   "code": "Dgp60nyDcnQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Legislative news from other states (Kerala Assembly)"
-  },
-  "Dgp5f4yyury": {
-   "source": "indiatoday",
-   "createdUtc": 1796662276,
-   "code": "Dgp5f4yyury",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-vetrivel-tamilisai",
-   "scene": "politics",
-   "head": [
-    "Modi Checks Tamil Slogan"
-   ],
-   "sub": "PM Modi seeks help from Tamilisai to say Vetrivel",
-   "photo": "Indian Parliament Delhi",
-   "caption": "🗣️ Did Prime Minister Narendra Modi just check his pronunciation of a Tamil slogan on camera?\n\n📍 New Delhi\n\n🕒 Recently\n\n👤 PM Narendra Modi and BJP leader Tamilisai Soundararajan\n\n💬 A moment involving Prime Minister Narendra Modi has caught attention online after he was seen double-checking the pronunciation of the Tamil slogan ‘Vetrivel’ with BJP leader Tamilisai Soundararajan before chanting it. The brief exchange showed Modi seeking Tamilisai's guidance before joining in the slogan, making for a viral moment online.\n\nHave you ever struggled to pronounce a word in another language? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi",
-    "Tamilisai Soundararajan",
-    "Vetrivel slogan"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgp6msVzcUr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796662842,
-   "code": "Dgp6msVzcUr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "gingee-missing-girl-cbcid"
-  },
-  "Dgp5R7azDtl": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796662394,
-   "code": "Dgp5R7azDtl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgqC5RxAK7n": {
    "source": "timesofindia",
@@ -262,13 +171,6 @@
    "createdUtc": 1796664606,
    "code": "Dgp-AstjaaS",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgpfL86pc5g": {
-   "source": "indianexpress",
-   "createdUtc": 1796662815,
-   "code": "DgpfL86pc5g",
-   "rising": false,
    "status": "unjudged"
   },
   "DgqKIgDDsIH": {
@@ -19349,6 +19251,147 @@
    "code": "DgxfOPjhWKy",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgxqgP0jZwz": {
+   "source": "indiatoday",
+   "createdUtc": 1796922810,
+   "code": "DgxqgP0jZwz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxqIn_yzNS": {
+   "source": "indiatoday",
+   "createdUtc": 1796922667,
+   "code": "DgxqIn_yzNS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxmwGrtTzh": {
+   "source": "indiatoday",
+   "createdUtc": 1796920876,
+   "code": "DgxmwGrtTzh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxlR6njRli": {
+   "source": "indiatoday",
+   "createdUtc": 1796920071,
+   "code": "DgxlR6njRli",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxjy6fSqcY": {
+   "source": "indiatoday",
+   "createdUtc": 1796919422,
+   "code": "Dgxjy6fSqcY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxiafNyeT_": {
+   "source": "indiatoday",
+   "createdUtc": 1796918654,
+   "code": "DgxiafNyeT_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxfwLlDd9i": {
+   "source": "indiatoday",
+   "createdUtc": 1796917173,
+   "code": "DgxfwLlDd9i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxdckJjewr": {
+   "source": "indiatoday",
+   "createdUtc": 1796915964,
+   "code": "DgxdckJjewr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxk74agJFU": {
+   "source": "abpnadu",
+   "createdUtc": 1796919957,
+   "code": "Dgxk74agJFU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgxks4bjuic": {
+   "source": "abpnadu",
+   "createdUtc": 1796919802,
+   "code": "Dgxks4bjuic",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxjibvOQLI": {
+   "source": "abpnadu",
+   "createdUtc": 1796919161,
+   "code": "DgxjibvOQLI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxibRquEzF": {
+   "source": "abpnadu",
+   "createdUtc": 1796918578,
+   "code": "DgxibRquEzF",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "makkal-kaavalan-ambedkar-name",
+   "scene": "cinema",
+   "head": [
+    "Makkal Kavalan Release"
+   ],
+   "sub": "Movie releases with changes from Dec 11",
+   "photo": "cinema theatre ticket counter",
+   "caption": "🎬 Makkal Kavalan is hitting theatres tomorrow with changes!\n\n📽️ The Tamil film Makkal Kavalan is set to release in theatres starting tomorrow, December 11, after undergoing a few modifications.\n\n✨ Directed by Manikandan, the movie has drawn attention from Kollywood fans ahead of its arrival on the big screen.\n\nWill you be watching this in theatres? 👇",
+   "tags": [
+    "Makkal Kavalan movie",
+    "Tamil cinema updates",
+    "Kollywood releases",
+    "Chennai cinema news",
+    "Tamil Nadu film updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgxhO3OAKNG": {
+   "source": "abpnadu",
+   "createdUtc": 1796918089,
+   "code": "DgxhO3OAKNG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxhZsGup_8": {
+   "source": "abpnadu",
+   "createdUtc": 1796918040,
+   "code": "DgxhZsGup_8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxgMUmuNi0": {
+   "source": "abpnadu",
+   "createdUtc": 1796917407,
+   "code": "DgxgMUmuNi0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxfkVIlDUF": {
+   "source": "abpnadu",
+   "createdUtc": 1796917094,
+   "code": "DgxfkVIlDUF",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20139,5 +20182,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
