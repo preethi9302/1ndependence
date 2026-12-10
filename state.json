@@ -1,73 +1,5 @@
 {
  "posts": {
-  "DgoXoRgiMPp": {
-   "source": "cnnnews18",
-   "createdUtc": 1796610924,
-   "code": "DgoXoRgiMPp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgoVtP5CFxh": {
-   "source": "cnnnews18",
-   "createdUtc": 1796609916,
-   "code": "DgoVtP5CFxh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgoYJBgEjQ8": {
-   "source": "polimernews",
-   "createdUtc": 1796611216,
-   "code": "DgoYJBgEjQ8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgoVePKD-QY": {
-   "source": "polimernews",
-   "createdUtc": 1796609832,
-   "code": "DgoVePKD-QY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoYJV4oMOa": {
-   "source": "sunnews",
-   "createdUtc": 1796611279,
-   "code": "DgoYJV4oMOa",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgoXpeloLz5": {
-   "source": "sunnews",
-   "createdUtc": 1796610977,
-   "code": "DgoXpeloLz5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgoXKGRoI4e": {
-   "source": "sunnews",
-   "createdUtc": 1796610755,
-   "code": "DgoXKGRoI4e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgoWEZpj57I": {
-   "source": "sunnews",
-   "createdUtc": 1796610106,
-   "code": "DgoWEZpj57I",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgoVZK0ocBY": {
-   "source": "sunnews",
-   "createdUtc": 1796609796,
-   "code": "DgoVZK0ocBY",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgobTYwB-WF": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796612864,
@@ -205,14 +137,6 @@
     "politics"
    ]
   },
-  "DgoYUkXuQBl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796611310,
-   "code": "DgoYUkXuQBl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgob89Chc9F": {
    "source": "thanthitv",
    "createdUtc": 1796613235,
@@ -296,14 +220,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine statement or political quote without direct new impact"
-  },
-  "DgoXBOLPY0Q": {
-   "source": "newindianexpress",
-   "createdUtc": 1796610606,
-   "code": "DgoXBOLPY0Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgoeIY_OwDs": {
    "source": "newstamil24x7digital",
@@ -450,31 +366,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgoXQB6DlXq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796610759,
-   "code": "DgoXQB6DlXq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgoW03SzYLM": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796610529,
-   "code": "DgoW03SzYLM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgoVO7anNUi": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796609693,
-   "code": "DgoVO7anNUi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "edappadi-palaniswami-law-and-order"
-  },
   "Dgoa_SNBbNW": {
    "source": "news7tamil",
    "createdUtc": 1796612687,
@@ -504,41 +395,6 @@
    "createdUtc": 1796612057,
    "code": "DgoZyb1BXP3",
    "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgoXWDEBtXC": {
-   "source": "news7tamil",
-   "createdUtc": 1796610776,
-   "code": "DgoXWDEBtXC",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Tiger"
-   ],
-   "sub": "Location of the tiger traced",
-   "photo": "zoo enclosure tiger forest",
-   "caption": "🐅 Where is the missing tiger?\n\n📍 The location of the tiger has been traced according to updates from Vandalur Zoo.\n\n🔍 Search operations and monitoring are underway to secure the animal safely.\n\nWhat are your thoughts on this situation? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Tiger escape",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgoWfEqB9te": {
-   "source": "news7tamil",
-   "createdUtc": 1796610326,
-   "code": "DgoWfEqB9te",
-   "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -681,14 +537,6 @@
    "source": "indiatoday",
    "createdUtc": 1796611534,
    "code": "DgoYys8DUFF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgoX0LFiFxT": {
-   "source": "indiatoday",
-   "createdUtc": 1796611022,
-   "code": "DgoX0LFiFxT",
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
@@ -867,14 +715,6 @@
    "status": "skipped",
    "reason": "Bihar local news is not relevant to Chennai"
   },
-  "DgoYUJjgr5V": {
-   "source": "timesofindia",
-   "createdUtc": 1796611328,
-   "code": "DgoYUJjgr5V",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Temple photo gallery is skipped"
-  },
   "Dgopo2HB40E": {
    "source": "ndtv",
    "createdUtc": 1796620435,
@@ -961,14 +801,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promo or call to action for the news channel itself"
-  },
-  "DgoXBYkEi6r": {
-   "source": "hindustantimes",
-   "createdUtc": 1796610602,
-   "code": "DgoXBYkEi6r",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International politics is not relevant to Chennai"
   },
   "Dgos79qjeDH": {
    "source": "indianexpress",
@@ -20072,6 +19904,259 @@
     "chennai",
     "breaking"
    ]
+  },
+  "DgwE6RVBFKI": {
+   "source": "news7tamil",
+   "createdUtc": 1796869547,
+   "code": "DgwE6RVBFKI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague caption with only hashtags and no explanatory text."
+  },
+  "DgwByjdh5Ve": {
+   "source": "news7tamil",
+   "createdUtc": 1796867910,
+   "code": "DgwByjdh5Ve",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgwBKvRhdnL": {
+   "source": "news7tamil",
+   "createdUtc": 1796867585,
+   "code": "DgwBKvRhdnL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dgv_5gkBTtk": {
+   "source": "news7tamil",
+   "createdUtc": 1796866919,
+   "code": "Dgv_5gkBTtk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dgv_q2MBfhc": {
+   "source": "news7tamil",
+   "createdUtc": 1796866799,
+   "code": "Dgv_q2MBfhc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "headlines roundup"
+  },
+  "Dgv8nzOBBff": {
+   "source": "news7tamil",
+   "createdUtc": 1796865200,
+   "code": "Dgv8nzOBBff",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgv6u_nBL6E": {
+   "source": "news7tamil",
+   "createdUtc": 1796864212,
+   "code": "Dgv6u_nBL6E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "quotes"
+  },
+  "Dgv5Rs-hf4-": {
+   "source": "news7tamil",
+   "createdUtc": 1796863448,
+   "code": "Dgv5Rs-hf4-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwGlK1hvwE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796870424,
+   "code": "DgwGlK1hvwE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption without sufficient details about the Israel confidence vote."
+  },
+  "DgwGbGmBWte": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796870386,
+   "code": "DgwGbGmBWte",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Minister shares latest details on the search.",
+   "photo": "forest search operation",
+   "caption": "🐅 Minister releases new information regarding the missing Vandalur tiger! \n\n📍 The update comes amid an ongoing search operation in Vandalur.\n\n🔍 Authorities continue their efforts to locate the animal safely.\n\nHave you been following this search? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur forest",
+    "Tiger escape Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgwEyKohfLs": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796869482,
+   "code": "DgwEyKohfLs",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "6th Day Tiger Search"
+   ],
+   "sub": "Intense search underway for the escaped tiger.",
+   "photo": "dense forest jungle",
+   "caption": "🐅 The intense search for the tiger that escaped from the rehabilitation center enters its 6th day! \n\n📍 The operation continues with high alertness in the area.\n\n🔍 Teams are working round the clock to track down the animal.\n\nWhat are your thoughts on this ongoing search? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Tiger missing Chennai",
+    "Vandalur updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgwEV_3BdHN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796869251,
+   "code": "DgwEV_3BdHN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "weather",
+   "head": [
+    "Vandalur School Holiday"
+   ],
+   "sub": "Schools and colleges shut today due to tiger panic.",
+   "photo": "empty school building",
+   "caption": "🏫 Schools and colleges in Vandalur have been declared a holiday today! \n\n📍 The sudden closure affects educational institutions in the Vandalur area.\n\n⚠️ The decision comes amid the ongoing search for the missing tiger.\n\nDid this holiday affect your plans today? 👇",
+   "tags": [
+    "Vandalur school holiday",
+    "Chennai news today",
+    "Tamil Nadu school leave",
+    "Vandalur tiger news",
+    "Chennai updates"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgwD4YVBj8s": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796869084,
+   "code": "DgwD4YVBj8s",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Kumki Elephants Deployed"
+   ],
+   "sub": "Live cameras capture start of operation with elephants.",
+   "photo": "elephant in forest",
+   "caption": "🐘 Kumki elephants have officially started their operation! \n\n📍 Live cameras captured shocking footage as the specialized team stepped in.\n\n🔍 The majestic animals are now part of the active search mission.\n\nHave you been keeping up with this operation? 👇",
+   "tags": [
+    "Kumki elephants Chennai",
+    "Vandalur tiger search",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Tiger rescue operation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgwC9dlhs5r": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796868566,
+   "code": "DgwC9dlhs5r",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Death news; falls under sensitive topics."
+  },
+  "DgwB5bxhRIS": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796867969,
+   "code": "DgwB5bxhRIS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dgv_1k3hIuH": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796866888,
+   "code": "Dgv_1k3hIuH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption"
+  },
+  "DgwGkn_o0SS": {
+   "source": "indiatoday",
+   "createdUtc": 1796870417,
+   "code": "DgwGkn_o0SS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime-related news involving animal cruelty and death."
+  },
+  "DgwEjiCS8iG": {
+   "source": "indiatoday",
+   "createdUtc": 1796869401,
+   "code": "DgwEjiCS8iG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Bollywood celebrity spotting event, low local appeal for Chennai."
+  },
+  "DgwAiF_SYvZ": {
+   "source": "indiatoday",
+   "createdUtc": 1796867292,
+   "code": "DgwAiF_SYvZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "international news"
+  },
+  "Dgv_TgFSZlO": {
+   "source": "indiatoday",
+   "createdUtc": 1796866650,
+   "code": "Dgv_TgFSZlO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "out of state"
+  },
+  "Dgv9LHOEjq_": {
+   "source": "indiatoday",
+   "createdUtc": 1796865518,
+   "code": "Dgv9LHOEjq_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dgv3xaclDLc": {
+   "source": "indiatoday",
+   "createdUtc": 1796862690,
+   "code": "Dgv3xaclDLc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Out of state news with no Chennai or Tamil Nadu relevance"
   }
  },
  "published": [
@@ -20804,5 +20889,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
