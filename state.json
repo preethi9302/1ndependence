@@ -1,118 +1,5 @@
 {
  "posts": {
-  "DgoeIY_OwDs": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796614393,
-   "code": "DgoeIY_OwDs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgodxA9gFO7": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796614197,
-   "code": "DgodxA9gFO7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgodpruFxjq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796614090,
-   "code": "DgodpruFxjq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Closed Today"
-   ],
-   "sub": "Man-eater tiger is still untraced.",
-   "photo": "zoo entrance gate",
-   "caption": "🐅 Vandalur Zoo remains closed today!\n\n📍 The Arignar Anna Zoological Park in Vandalur, Tamil Nadu remains closed today as authorities continue efforts to catch the untraced man-eater tiger.\n\n⏳ The park management announced the closure on 07 December 2026 after the animal remained at large.\n\n👇 Have you heard about this security measure in your area?",
-   "tags": [
-    "Vandalur Zoo tiger",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur news",
-    "Chennai zoo closed"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgocnFIDfxv": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796613561,
-   "code": "DgocnFIDfxv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgocmKlDEk8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796613538,
-   "code": "DgocmKlDEk8",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Bay Depression May Form"
-   ],
-   "sub": "Low pressure over southwest Bay of Bengal persists.",
-   "photo": "heavy rain street",
-   "caption": "🌧️ Deep depression expected to intensify soon!\n\n📍 The persistent deep depression over the southwest Bay of Bengal is likely to strengthen into a depression today, according to meteorological forecasts.\n\n⏳ The weather system has been active in the region, bringing potential changes to weather patterns across Tamil Nadu.\n\n👇 Are you seeing rain in your area yet? ☔",
-   "tags": [
-    "Tamil Nadu weather",
-    "Chennai rain update",
-    "Bay of Bengal depression",
-    "IMD weather alert",
-    "Chennai seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgocZVXDoaC": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796613447,
-   "code": "DgocZVXDoaC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgocT1mjJlb": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796613387,
-   "code": "DgocT1mjJlb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgocMKrnDcU": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796613347,
-   "code": "DgocMKrnDcU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgofeDMicwr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796615035,
-   "code": "DgofeDMicwr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgoixQOhHsB": {
    "source": "sathiyamnews",
    "createdUtc": 1796616810,
@@ -133,54 +20,6 @@
    "source": "sathiyamnews",
    "createdUtc": 1796616169,
    "code": "DgohbLHBMx1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgofCqLBTOl": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796614904,
-   "code": "DgofCqLBTOl",
-   "rising": true,
-   "status": "published",
-   "appeal": 3,
-   "story": "sneha-ramp-walk-chennai",
-   "scene": "cinema",
-   "head": [
-    "Sneha's Stunning Walk"
-   ],
-   "sub": "Actress Sneha wowed fans with her ramp walk in Chennai",
-   "photo": "silk saree fashion show",
-   "caption": "✨ Actress Sneha stunned audiences with her style at an event!\n\n👗 The actress participated in a ramp walk event wearing a silk saree, leaving the crowd amazed at Meenambakkam in Chennai.\n\n🌟 Fans and attendees were mesmerized by her graceful appearance at the gathering.\n\nDid you catch this stylish event in the city? 👇\n\n[Chennai news today, Tamil Nadu cinema, Actress Sneha, Meenambakkam Chennai, Kollywood updates]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Actress Sneha",
-    "Meenambakkam Chennai",
-    "Kollywood updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ],
-   "proof": null,
-   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=162206039",
-   "credit": "Photo: DOLL CUPCAKE · CC BY-SA 4.0 · Wikimedia Commons",
-   "publishingAt": 1796622285
-  },
-  "DgoeVkqhFRw": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796614493,
-   "code": "DgoeVkqhFRw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ambasamudram-byelection-aiadmk"
-  },
-  "DgocXaAhLg7": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796613588,
-   "code": "DgocXaAhLg7",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -209,22 +48,6 @@
    "status": "skipped",
    "reason": "Children"
   },
-  "Dgoek0iyy5_": {
-   "source": "indiatoday",
-   "createdUtc": 1796614607,
-   "code": "Dgoek0iyy5_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgocWKXyngD": {
-   "source": "indiatoday",
-   "createdUtc": 1796613439,
-   "code": "DgocWKXyngD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgolNayhBGs": {
    "source": "abpnadu",
    "createdUtc": 1796618045,
@@ -248,22 +71,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "show clips"
-  },
-  "DgoduQdAIA7": {
-   "source": "abpnadu",
-   "createdUtc": 1796614187,
-   "code": "DgoduQdAIA7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgoc842JEIa": {
-   "source": "abpnadu",
-   "createdUtc": 1796613716,
-   "code": "Dgoc842JEIa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgok4AIzXu1": {
    "source": "jayaplusnews",
@@ -360,14 +167,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
   },
-  "DgoengyEjPB": {
-   "source": "timesofindia",
-   "createdUtc": 1796614562,
-   "code": "DgoengyEjPB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Mumbai news is not relevant to Chennai"
-  },
   "Dgopo2HB40E": {
    "source": "ndtv",
    "createdUtc": 1796620435,
@@ -431,14 +230,6 @@
    "status": "skipped",
    "reason": "Opinion pieces are skipped"
   },
-  "DgoXCqakm22": {
-   "source": "hindustantimes",
-   "createdUtc": 1796613302,
-   "code": "DgoXCqakm22",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International conflict news is not relevant to Chennai"
-  },
   "Dgos79qjeDH": {
    "source": "indianexpress",
    "createdUtc": 1796622096,
@@ -451,14 +242,6 @@
    "source": "indianexpress",
    "createdUtc": 1796617802,
    "code": "DgngFEgkVna",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgod7ojkTPd": {
-   "source": "indianexpress",
-   "createdUtc": 1796614202,
-   "code": "Dgod7ojkTPd",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -19966,6 +19749,111 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwMRZohDvz": {
+   "source": "ndtv",
+   "createdUtc": 1796873405,
+   "code": "DgwMRZohDvz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgwFa2CB-Ei": {
+   "source": "ndtv",
+   "createdUtc": 1796869806,
+   "code": "DgwFa2CB-Ei",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries"
+  },
+  "Dgv-ijghTE0": {
+   "source": "ndtv",
+   "createdUtc": 1796866204,
+   "code": "Dgv-ijghTE0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague lifestyle/opinion post about dating apps and chatbots, lacking local news or high appeal value for Chennai."
+  },
+  "DgwMRaeTQUp": {
+   "source": "hindustantimes",
+   "createdUtc": 1796873406,
+   "code": "DgwMRaeTQUp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "DgwKohkCCaC": {
+   "source": "hindustantimes",
+   "createdUtc": 1796872501,
+   "code": "DgwKohkCCaC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion pieces"
+  },
+  "DgwI4ycNzB5": {
+   "source": "hindustantimes",
+   "createdUtc": 1796871633,
+   "code": "DgwI4ycNzB5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings"
+  },
+  "DgwCf0VPA9H": {
+   "source": "hindustantimes",
+   "createdUtc": 1796869803,
+   "code": "DgwCf0VPA9H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News roundups and summaries"
+  },
+  "DgvMx6on2DE": {
+   "source": "hindustantimes",
+   "createdUtc": 1796867101,
+   "code": "DgvMx6on2DE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries"
+  },
+  "Dgv7ItzH6Mc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796864402,
+   "code": "Dgv7ItzH6Mc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Medical incident in Gorakhpur, Uttar Pradesh, with no local connection to Chennai or Tamil Nadu."
+  },
+  "DgwHhb_CVZQ": {
+   "source": "indianexpress",
+   "createdUtc": 1796873403,
+   "code": "DgwHhb_CVZQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings"
+  },
+  "DgwFuKpin2I": {
+   "source": "indianexpress",
+   "createdUtc": 1796871602,
+   "code": "DgwFuKpin2I",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices and promos"
+  },
+  "DgwFfHbkrRo": {
+   "source": "indianexpress",
+   "createdUtc": 1796869801,
+   "code": "DgwFfHbkrRo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not in Chennai"
+  },
+  "Dgv-nnjpyqs": {
+   "source": "indianexpress",
+   "createdUtc": 1796866206,
+   "code": "Dgv-nnjpyqs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusation involving a celebrity residence theft in Mumbai/Bandra, lacking direct connection to Chennai or Tamil Nadu daily life."
   }
  },
  "published": [
@@ -20698,5 +20586,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
