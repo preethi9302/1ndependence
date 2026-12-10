@@ -24,14 +24,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, Goa welfare agenda"
   },
-  "DgqLzh-B446": {
-   "source": "ndtv",
-   "createdUtc": 1796686202,
-   "code": "DgqLzh-B446",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National entertainment news without direct Chennai connection"
-  },
   "DgqxhL3Hx1L": {
    "source": "hindustantimes",
    "createdUtc": 1796691601,
@@ -54,14 +46,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DgqE9VBpeiD": {
-   "source": "indianexpress",
-   "createdUtc": 1796686202,
-   "code": "DgqE9VBpeiD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Procedural defense news without local impact"
   },
   "Dgq2cvlB5cp": {
    "source": "timesnow",
@@ -20888,5 +20872,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
