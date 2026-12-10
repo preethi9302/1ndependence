@@ -1,45 +1,5 @@
 {
  "posts": {
-  "DgowKkVH3sR": {
-   "source": "polimernews",
-   "createdUtc": 1796623821,
-   "code": "DgowKkVH3sR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgowHNZDgux": {
-   "source": "polimernews",
-   "createdUtc": 1796623801,
-   "code": "DgowHNZDgux",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgov1N_ICXm": {
-   "source": "polimernews",
-   "createdUtc": 1796623614,
-   "code": "Dgov1N_ICXm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgotlGnlT2w": {
-   "source": "polimernews",
-   "createdUtc": 1796622472,
-   "code": "DgotlGnlT2w",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgowQQWAEc0": {
-   "source": "sunnews",
-   "createdUtc": 1796623835,
-   "code": "DgowQQWAEc0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgoz4mPp1Aq": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796625768,
@@ -601,22 +561,6 @@
    "status": "skipped",
    "reason": "Food safety incident in Mumbai does not affect daily life or news in Chennai."
   },
-  "Dgov1rqDcFW": {
-   "source": "indiatoday",
-   "createdUtc": 1796623617,
-   "code": "Dgov1rqDcFW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Hostel food safety protest in Ahmedabad has no direct connection to Chennai or Tamil Nadu."
-  },
-  "DgouH3CDWen": {
-   "source": "indiatoday",
-   "createdUtc": 1796622717,
-   "code": "DgouH3CDWen",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National box office clash between Hindi films without a specific Tamil Nadu angle."
-  },
   "Dgo-EWrAIh6": {
    "source": "abpnadu",
    "createdUtc": 1796631102,
@@ -860,14 +804,6 @@
    "urgent": false,
    "flags": []
   },
-  "DgooRlHkp9D": {
-   "source": "timesofindia",
-   "createdUtc": 1796623202,
-   "code": "DgooRlHkp9D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine official visit without local impact or high appeal"
-  },
   "DgpANdABsZm": {
    "source": "ndtv",
    "createdUtc": 1796632205,
@@ -907,14 +843,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgoha5dBZhG": {
-   "source": "ndtv",
-   "createdUtc": 1796623202,
-   "code": "Dgoha5dBZhG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "DgpB3E1n3ty": {
    "source": "hindustantimes",
@@ -994,14 +922,6 @@
    "createdUtc": 1796624997,
    "code": "DgoyZXIRKms",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgouS1PDdbh": {
-   "source": "indianexpress",
-   "createdUtc": 1796622807,
-   "code": "DgouS1PDdbh",
-   "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
@@ -20193,6 +20113,297 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "DgweWFKBR8d": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796882931,
+   "code": "DgweWFKBR8d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwdydhBPRk": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796882647,
+   "code": "DgwdydhBPRk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwdF5UhjCp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796882271,
+   "code": "DgwdF5UhjCp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sj-suryah-car-accident-kasimedu"
+  },
+  "DgwdA7dh_0_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796882185,
+   "code": "DgwdA7dh_0_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwcB0WBUIf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796881815,
+   "code": "DgwcB0WBUIf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwbZHGBv0c": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796881435,
+   "code": "DgwbZHGBv0c",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajini on President Race"
+   ],
+   "sub": "Actor clarifies rumors about contesting for President.",
+   "photo": "microphone press conference",
+   "caption": "🎬 Did Rajinikanth address the rumors about contesting for the President of India post?\n\n🗣️ Superstar Rajinikanth has responded to ongoing speculations regarding the President of India position, offering a direct clarification on the rumours.\n\n🎥 The actor addressed the claims directly, putting an end to the widespread speculation circulating in political circles.\n\nWhat are your thoughts on this rumour? 👇",
+   "tags": [
+    "Rajinikanth",
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Tamil Cinema",
+    "Indian Politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DgwayBhhf4P": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796881015,
+   "code": "DgwayBhhf4P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwaePFhZ5t": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796880922,
+   "code": "DgwaePFhZ5t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgweLx3yFKm": {
+   "source": "indiatoday",
+   "createdUtc": 1796882800,
+   "code": "DgweLx3yFKm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related and low appeal for local audience"
+  },
+  "Dgwd0WwyhNT": {
+   "source": "indiatoday",
+   "createdUtc": 1796882607,
+   "code": "Dgwd0WwyhNT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgwcii3thFM": {
+   "source": "indiatoday",
+   "createdUtc": 1796881934,
+   "code": "Dgwcii3thFM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgwYz5ojWUx": {
+   "source": "indiatoday",
+   "createdUtc": 1796879979,
+   "code": "DgwYz5ojWUx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "makkal-kaavalan-ambedkar-name",
+   "scene": "cinema",
+   "head": [
+    "Ambedkar Name Restored"
+   ],
+   "sub": "Makkal Kaavalan uncut version screens from Saturday.",
+   "photo": "cinema theatre screen",
+   "caption": "🎬 Will the uncut version of Makkal Kaavalan be screened in theatres?\n\n🍿 The makers of the Tamil film Makkal Kaavalan announced a major breakthrough regarding the erasure of Ambedkar's name, confirming that previously muted references to protagonist SI Ambethkar will be restored.\n\n🎟️ Actor Manikandan and actor Divya Sripada made the announcement during a theatre visit, where they were greeted by audiences chanting 'Jai Bhim'.\n\n📽️ The uncut version of the film is set to screen in theatres from Saturday.\n\nHave you been following this controversy? 👇",
+   "tags": [
+    "Tamil Cinema",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Makkal Kaavalan",
+    "Ambedkar"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgwW01cDep2": {
+   "source": "indiatoday",
+   "createdUtc": 1796878938,
+   "code": "DgwW01cDep2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "laljit-singh-bhullar-death"
+  },
+  "DgwQGfpo-gN": {
+   "source": "indiatoday",
+   "createdUtc": 1796875413,
+   "code": "DgwQGfpo-gN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political gathering and wedding reception without direct impact on Tamil Nadu or Chennai daily life."
+  },
+  "DgwOwXiSXQT": {
+   "source": "indiatoday",
+   "createdUtc": 1796874734,
+   "code": "DgwOwXiSXQT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu (Moradabad) and lacks local relevance to Chennai daily life."
+  },
+  "DgwK0AYSQkf": {
+   "source": "indiatoday",
+   "createdUtc": 1796872681,
+   "code": "DgwK0AYSQkf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity sighting and airport interaction routine without high news appeal for Chennai."
+  },
+  "DgweS9cGWWA": {
+   "source": "abpnadu",
+   "createdUtc": 1796882887,
+   "code": "DgweS9cGWWA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwdHYOGaJd": {
+   "source": "abpnadu",
+   "createdUtc": 1796882275,
+   "code": "DgwdHYOGaJd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwcXCvJlYw": {
+   "source": "abpnadu",
+   "createdUtc": 1796881841,
+   "code": "DgwcXCvJlYw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwbubeJIxL": {
+   "source": "abpnadu",
+   "createdUtc": 1796881509,
+   "code": "DgwbubeJIxL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwYRroJExk": {
+   "source": "abpnadu",
+   "createdUtc": 1796879700,
+   "code": "DgwYRroJExk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Chennai Alternate Water"
+   ],
+   "sub": "Alternate day drinking water supply in Chennai.",
+   "photo": "water tap public street",
+   "caption": "🚰 How will alternate-day drinking water supply affect your daily routine in Chennai?\n\n💧 Authorities have implemented an alternate-day water distribution scheme across Chennai as part of efforts to manage water resources.\n\n🏙️ Residents across various areas in Chennai are encouraged to conserve water during this period.\n\nHow do you plan to save water at home? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Chennai local news",
+    "Water scarcity"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgwYFjRDi3L": {
+   "source": "abpnadu",
+   "createdUtc": 1796879676,
+   "code": "DgwYFjRDi3L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwXxWsH_Ir": {
+   "source": "abpnadu",
+   "createdUtc": 1796879468,
+   "code": "DgwXxWsH_Ir",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Forest Officer Injured"
+   ],
+   "sub": "Kumki elephant attack at Vandalur zoo.",
+   "photo": "zoo entrance park",
+   "caption": "🐘 What led to the sudden forest official injury at Vandalur Zoo?\n\n🌳 A forest officer sustained injuries after being attacked by a kumki elephant at the Vandalur Zoo in Chennai.\n\n🏥 Further details regarding the incident and the officer's condition are awaited from the park authorities.\n\nHave you visited the zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Chennai wildlife",
+    "Kumki elephant"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgwWkgiJMRF": {
+   "source": "abpnadu",
+   "createdUtc": 1796878806,
+   "code": "DgwWkgiJMRF",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-president-rumours",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Denies Rumours"
+   ],
+   "sub": "Superstar clarifies no truth to President race reports.",
+   "photo": "microphone press meet",
+   "caption": "🎬 Rumours of a run for the nation's top post quashed!\n\n🎙️ Superstar Rajinikanth has clarified that there is no truth whatsoever to reports claiming his name is under consideration for the President of India post.\n\n❌ Speaking in Chennai, the actor put an end to ongoing speculations surrounding his potential entry into presidential politics.\n\n💬 Would you like to see him enter politics? 👇",
+   "tags": [
+    "Rajinikanth",
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "President candidate",
+    "Kollywood news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
   }
  },
  "published": [
@@ -20936,5 +21147,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
