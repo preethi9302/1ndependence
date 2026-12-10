@@ -19261,7 +19261,7 @@
    "createdUtc": 1796908555,
    "code": "DgxPR79IX_R",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "makkal-kaavalan-ambedkar-name",
    "scene": "cinema",
@@ -19556,14 +19556,6 @@
  },
  "published": [
   {
-   "id": "DgpeLyGmj8f",
-   "mediaId": "18082319984404369",
-   "story": "tn-digital-marksheets",
-   "source": "thanthitv",
-   "scene": "general",
-   "at": 1796651208
-  },
-  {
    "id": "Dgpd4KOkpn-",
    "mediaId": "18133949165486222",
    "story": "cauvery-water-release-recommendation",
@@ -19722,6 +19714,14 @@
    "source": "newstamil24x7digital",
    "scene": "politics",
    "at": 1796903181
+  },
+  {
+   "id": "DgxPR79IX_R",
+   "mediaId": "17878655256691561",
+   "story": "makkal-kaavalan-ambedkar-name",
+   "source": "abpnadu",
+   "scene": "cinema",
+   "at": 1796913982
   }
  ],
  "log": [
@@ -20318,6 +20318,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796903166/enjvfdroejxw6rvjazb5.jpg",
    "permalink": "https://www.instagram.com/p/DgxFC4MDG6z/",
    "synced": true
+  },
+  {
+   "number": 55,
+   "at": 1796913982,
+   "headline": "Manikandan As SI",
+   "caption": "🎬 Actor Manikandan has expressed his emotional thoughts about playing an SI named Ambedkar.\n\n📱 The announcement was shared online, creating a buzz among fans of the actor.\n\n👇 Are you excited to watch this film? Let us know your thoughts!\n\n[Manikandan, Makkal Kaavalan, Tamil cinema, Chennai cinema news, Tamil Nadu movies]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgxPR79IX_R/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796913969/pypflukjffpz7sbuzobo.jpg",
+   "permalink": "https://www.instagram.com/p/DgxZpv5mCvG/",
+   "synced": false
   }
  ],
  "cursor": 18
