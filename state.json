@@ -1,149 +1,5 @@
 {
  "posts": {
-  "Dgo696tB_tE": {
-   "source": "news7tamil",
-   "createdUtc": 1796629453,
-   "code": "Dgo696tB_tE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo6sbahpXd": {
-   "source": "news7tamil",
-   "createdUtc": 1796629310,
-   "code": "Dgo6sbahpXd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo6H0Ul3b6": {
-   "source": "news7tamil",
-   "createdUtc": 1796629109,
-   "code": "Dgo6H0Ul3b6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo6KPXhurR": {
-   "source": "news7tamil",
-   "createdUtc": 1796629030,
-   "code": "Dgo6KPXhurR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo543rhSoK": {
-   "source": "news7tamil",
-   "createdUtc": 1796628904,
-   "code": "Dgo543rhSoK",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo5qiwMMV3": {
-   "source": "news7tamil",
-   "createdUtc": 1796628808,
-   "code": "Dgo5qiwMMV3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo5lsgSYKQ": {
-   "source": "news7tamil",
-   "createdUtc": 1796628756,
-   "code": "Dgo5lsgSYKQ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgo5errKhWx": {
-   "source": "news7tamil",
-   "createdUtc": 1796628701,
-   "code": "Dgo5errKhWx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo6dkbB1cR": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796629204,
-   "code": "Dgo6dkbB1cR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo6KyxjXuQ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796629033,
-   "code": "Dgo6KyxjXuQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo5Z-qByBJ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796628665,
-   "code": "Dgo5Z-qByBJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo5GxbICSZ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796628476,
-   "code": "Dgo5GxbICSZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo4A5GhC1M": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796627936,
-   "code": "Dgo4A5GhC1M",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo3s3uoEHG": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796627739,
-   "code": "Dgo3s3uoEHG",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sp-velumani-tender-case",
-   "scene": "politics",
-   "head": [
-    "SP Velumani Case"
-   ],
-   "sub": "Madras HC reserves order on IAS pleas in tender scam.",
-   "photo": "Chennai High Court building",
-   "caption": "⚖️ Madras HC reserves order in tender case!\n\n🏛️ The Madras High Court has reserved its verdict on petitions filed by two IAS officers in connection with the tender corruption case involving AIADMK leader S.P. Velumani.\n\n📝 The court heard the arguments before reserving the final order on the matter in Chennai.\n\nWhat are your thoughts on this legal development? 👇",
-   "tags": [
-    "SP Velumani",
-    "Chennai High Court",
-    "AIADMK news",
-    "Tamil Nadu politics",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dgo5zbkSLvt": {
-   "source": "indiatoday",
-   "createdUtc": 1796628870,
-   "code": "Dgo5zbkSLvt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dgo4U44SZIJ": {
-   "source": "indiatoday",
-   "createdUtc": 1796628142,
-   "code": "Dgo4U44SZIJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-up-2027"
-  },
   "Dgo-EWrAIh6": {
    "source": "abpnadu",
    "createdUtc": 1796631102,
@@ -325,15 +181,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgo2OFIkruh": {
-   "source": "timesofindia",
-   "createdUtc": 1796628603,
-   "code": "Dgo2OFIkruh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bilkis-bano-supreme-court"
-  },
   "DgpANdABsZm": {
    "source": "ndtv",
    "createdUtc": 1796632205,
@@ -346,22 +193,6 @@
    "source": "ndtv",
    "createdUtc": 1796630911,
    "code": "Dgo9mzePPWu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo5VcENLgp": {
-   "source": "ndtv",
-   "createdUtc": 1796628679,
-   "code": "Dgo5VcENLgp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo5OqTOv3U": {
-   "source": "ndtv",
-   "createdUtc": 1796628579,
-   "code": "Dgo5OqTOv3U",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -399,30 +230,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo7E47n-F1": {
-   "source": "hindustantimes",
-   "createdUtc": 1796628602,
-   "code": "Dgo7E47n-F1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo4UkwH86v": {
-   "source": "hindustantimes",
-   "createdUtc": 1796628064,
-   "code": "Dgo4UkwH86v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgo6WJCpW1-": {
-   "source": "indianexpress",
-   "createdUtc": 1796629126,
-   "code": "Dgo6WJCpW1-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
   },
   "DgpE-nfCBdw": {
    "source": "timesnow",
@@ -511,14 +318,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "Dgo4XRiF2ES": {
-   "source": "cnnnews18",
-   "createdUtc": 1796628086,
-   "code": "Dgo4XRiF2ES",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
   },
   "DgpB13iEoJ1": {
    "source": "polimernews",
@@ -712,14 +511,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgo4sArjdIU": {
-   "source": "the_hindu",
-   "createdUtc": 1796628256,
-   "code": "Dgo4sArjdIU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgpIGwFknH9": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796636340,
@@ -886,13 +677,6 @@
    "createdUtc": 1796630653,
    "code": "Dgo9NCHTnUd",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo5nPLSDui": {
-   "source": "newindianexpress",
-   "createdUtc": 1796628766,
-   "code": "Dgo5nPLSDui",
-   "rising": true,
    "status": "unjudged"
   },
   "DgpMHkxl_Lq": {
@@ -20170,6 +19954,235 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive-topic"
+  },
+  "Dgwm5fpMdN1": {
+   "source": "cnnnews18",
+   "createdUtc": 1796887368,
+   "code": "Dgwm5fpMdN1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "khan-sir-patna-car-accident"
+  },
+  "Dgwh5jeuqbV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796884861,
+   "code": "Dgwh5jeuqbV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwhMssiOwf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796884377,
+   "code": "DgwhMssiOwf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwgakfoymU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796884029,
+   "code": "DgwgakfoymU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwfbQgiIeW": {
+   "source": "cnnnews18",
+   "createdUtc": 1796883447,
+   "code": "DgwfbQgiIeW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks direct local impact."
+  },
+  "DgwdpsTCJYO": {
+   "source": "cnnnews18",
+   "createdUtc": 1796882517,
+   "code": "DgwdpsTCJYO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National business news without direct Chennai or Tamil Nadu local impact."
+  },
+  "DgwY09EMFmR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796879992,
+   "code": "DgwY09EMFmR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "laljit-singh-bhullar-death"
+  },
+  "DgwXikeiI3Z": {
+   "source": "cnnnews18",
+   "createdUtc": 1796879313,
+   "code": "DgwXikeiI3Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National political event without direct Chennai or Tamil Nadu daily impact."
+  },
+  "Dgwo3U-iSbT": {
+   "source": "polimernews",
+   "createdUtc": 1796888396,
+   "code": "Dgwo3U-iSbT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwopcPj754": {
+   "source": "polimernews",
+   "createdUtc": 1796888320,
+   "code": "DgwopcPj754",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwnHK4CXIM": {
+   "source": "polimernews",
+   "createdUtc": 1796887478,
+   "code": "DgwnHK4CXIM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dgwm1SwFSZq": {
+   "source": "polimernews",
+   "createdUtc": 1796887364,
+   "code": "Dgwm1SwFSZq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgwms9oDhyD": {
+   "source": "polimernews",
+   "createdUtc": 1796887318,
+   "code": "Dgwms9oDhyD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwlYl8CS_a": {
+   "source": "polimernews",
+   "createdUtc": 1796886572,
+   "code": "DgwlYl8CS_a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgwlBqDvSNY": {
+   "source": "polimernews",
+   "createdUtc": 1796886427,
+   "code": "DgwlBqDvSNY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dgwj105kiAb": {
+   "source": "polimernews",
+   "createdUtc": 1796885800,
+   "code": "Dgwj105kiAb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-fluctuation",
+   "scene": "business",
+   "head": [
+    "Gold Price May Drop"
+   ],
+   "sub": "US central bank rate hike may cause a price fall.",
+   "photo": "gold jewellery shop",
+   "caption": "📉 Gold prices are likely to drop sharply following the US central bank's decision to raise interest rates.\n\n💰 Gold expert sharing insights asks whether this is the right time to buy gold and how much prices might fall.\n\nAre you planning to buy gold now? 👇",
+   "tags": [
+    "Gold price Tamil Nadu",
+    "Chennai gold rate",
+    "Gold investment",
+    "Market news",
+    "Tamil Nadu business"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgwpOWDo6Ba": {
+   "source": "sunnews",
+   "createdUtc": 1796888634,
+   "code": "DgwpOWDo6Ba",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dgwnk73okNV": {
+   "source": "sunnews",
+   "createdUtc": 1796887725,
+   "code": "Dgwnk73okNV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwnfwijDm7": {
+   "source": "sunnews",
+   "createdUtc": 1796887679,
+   "code": "DgwnfwijDm7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwnSEjIKJX": {
+   "source": "sunnews",
+   "createdUtc": 1796887571,
+   "code": "DgwnSEjIKJX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwmUzQoqgx": {
+   "source": "sunnews",
+   "createdUtc": 1796887154,
+   "code": "DgwmUzQoqgx",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Tree Work"
+   ],
+   "sub": "Trees and lights being fixed near zoo compound wall.",
+   "photo": "zoo compound wall trees",
+   "caption": "🐅 Trees near the Vandalur Animal Rehabilitation Centre compound wall are being rapidly removed.\n\n🌳 Work to install electric lights in areas adjoining the compound wall is also underway.\n\nHave you noticed these changes near the zoo area? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Animal rescue",
+    "Vandalur seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgwmWv4oygz": {
+   "source": "sunnews",
+   "createdUtc": 1796887085,
+   "code": "DgwmWv4oygz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgwmGyDDDUS": {
+   "source": "sunnews",
+   "createdUtc": 1796886950,
+   "code": "DgwmGyDDDUS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgwlYb9CVGB": {
+   "source": "sunnews",
+   "createdUtc": 1796886571,
+   "code": "DgwlYb9CVGB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
   }
  },
  "published": [
@@ -20924,5 +20937,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
