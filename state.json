@@ -1,13 +1,5 @@
 {
  "posts": {
-  "DgqKIgDDsIH": {
-   "source": "polimernews",
-   "createdUtc": 1796670981,
-   "code": "DgqKIgDDsIH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "DgqpCEBk7Eq": {
    "source": "indiatoday",
    "createdUtc": 1796687102,
@@ -19837,6 +19829,128 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic / general human interest story without major daily life impact or urgent appeal"
+  },
+  "DgxsTDFiyb7": {
+   "source": "the_hindu",
+   "createdUtc": 1796923860,
+   "code": "DgxsTDFiyb7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine sports reminiscing with low local impact and no direct Chennai connection."
+  },
+  "Dgxtpw8PS9Y": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796924474,
+   "code": "Dgxtpw8PS9Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxsiQ-hf4e": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796924008,
+   "code": "DgxsiQ-hf4e",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxrwe-FA6S": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796923498,
+   "code": "Dgxrwe-FA6S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Historical overview of West Bengal's name change with no local connection to Tamil Nadu."
+  },
+  "DgxruFlh_iA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796923449,
+   "code": "DgxruFlh_iA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Business stock trading ban with insufficient local impact for Chennai daily life."
+  },
+  "DgxroiMJDs0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796923406,
+   "code": "DgxroiMJDs0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxrGqchlvL": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796923127,
+   "code": "DgxrGqchlvL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General infographic about water and sanitation without specific local news."
+  },
+  "Dgxq6iFiSbc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796923045,
+   "code": "Dgxq6iFiSbc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgx6DCfDsrW": {
+   "source": "thanthitv",
+   "createdUtc": 1796930997,
+   "code": "Dgx6DCfDsrW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgx5V1OgTBb": {
+   "source": "thanthitv",
+   "createdUtc": 1796930589,
+   "code": "Dgx5V1OgTBb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgx4ZCzgb4V": {
+   "source": "thanthitv",
+   "createdUtc": 1796930092,
+   "code": "Dgx4ZCzgb4V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgx2FH5gXHn": {
+   "source": "thanthitv",
+   "createdUtc": 1796928880,
+   "code": "Dgx2FH5gXHn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgx2An0AWQ1": {
+   "source": "thanthitv",
+   "createdUtc": 1796928843,
+   "code": "Dgx2An0AWQ1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgxzK1jAY1m": {
+   "source": "thanthitv",
+   "createdUtc": 1796927354,
+   "code": "DgxzK1jAY1m",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxzFa2Ac8P": {
+   "source": "thanthitv",
+   "createdUtc": 1796927309,
+   "code": "DgxzFa2Ac8P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxzACJATk7": {
+   "source": "thanthitv",
+   "createdUtc": 1796927265,
+   "code": "DgxzACJATk7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20638,5 +20752,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
