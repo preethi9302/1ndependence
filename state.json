@@ -1,45 +1,5 @@
 {
  "posts": {
-  "DgpQ55UICeD": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796640953,
-   "code": "DgpQ55UICeD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results) / political strategy / not enough detail to verify"
-  },
-  "DgpQlJdCG2Q": {
-   "source": "indiatoday",
-   "createdUtc": 1796640783,
-   "code": "DgpQlJdCG2Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpRTeJplGv": {
-   "source": "abpnadu",
-   "createdUtc": 1796641164,
-   "code": "DgpRTeJplGv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpQ4jppDFr": {
-   "source": "abpnadu",
-   "createdUtc": 1796640943,
-   "code": "DgpQ4jppDFr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpPzMEJjUk": {
-   "source": "abpnadu",
-   "createdUtc": 1796640376,
-   "code": "DgpPzMEJjUk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgpWE1JE0lC": {
    "source": "jayaplusnews",
    "createdUtc": 1796643664,
@@ -127,42 +87,6 @@
     "politics"
    ]
   },
-  "DgpSdSRTEUR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796641890,
-   "code": "DgpSdSRTEUR",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kavalan-ambedkar",
-   "scene": "politics",
-   "head": [
-    "SC/ST Panel Notice"
-   ],
-   "sub": "Notice sent to Central Board of Film Certification.",
-   "photo": "court notice document table",
-   "caption": "⚠️ Why was Ambedkar's name removed from the movie?\n\n📝 The Tamil Nadu State SC/ST Commission has issued a notice to the Central Film Censor Board regarding the issue.\n\n❓ What action will be taken next regarding this removal in the film?\n\nHave you heard about this controversy? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai news today",
-    "Ambedkar movie",
-    "CBFC notice",
-    "SC ST Commission"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "DgpQEG9E1j9": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796640512,
-   "code": "DgpQEG9E1j9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
   "DgpAR60h91z": {
    "source": "timesofindia",
    "createdUtc": 1796643001,
@@ -170,14 +94,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgo1_p1kkba": {
-   "source": "timesofindia",
-   "createdUtc": 1796641200,
-   "code": "Dgo1_p1kkba",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
   },
   "DgpVwvzE3Jk": {
    "source": "ndtv",
@@ -211,22 +127,6 @@
    "status": "skipped",
    "reason": "promo"
   },
-  "DgpSjS4O1o8": {
-   "source": "ndtv",
-   "createdUtc": 1796641934,
-   "code": "DgpSjS4O1o8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgpQO7zB5Dd": {
-   "source": "ndtv",
-   "createdUtc": 1796640645,
-   "code": "DgpQO7zB5Dd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "statements"
-  },
   "DgpPxH6n4Fv": {
    "source": "hindustantimes",
    "createdUtc": 1796643001,
@@ -234,14 +134,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece"
-  },
-  "DgpPr5en5rp": {
-   "source": "hindustantimes",
-   "createdUtc": 1796640301,
-   "code": "DgpPr5en5rp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu"
   },
   "DgpVN0Fpctw": {
    "source": "indianexpress",
@@ -305,14 +197,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine spiritual post"
-  },
-  "DgpSgd4SGG5": {
-   "source": "timesnow",
-   "createdUtc": 1796641822,
-   "code": "DgpSgd4SGG5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
   },
   "DgpahUZiAlp": {
    "source": "cnnnews18",
@@ -513,14 +397,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgpQYrSivx1": {
-   "source": "the_hindu",
-   "createdUtc": 1796640745,
-   "code": "DgpQYrSivx1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: crime accusations / violence"
   },
   "DgpguTahdhD": {
    "source": "puthiyathalaimurai",
@@ -824,14 +700,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Bihar assembly and delimitation news with no direct Chennai or Tamil Nadu daily impact"
-  },
-  "DgpQveTSNdy": {
-   "source": "newindianexpress",
-   "createdUtc": 1796640907,
-   "code": "DgpQveTSNdy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
   },
   "DgpjlHPtnxE": {
    "source": "newstamil24x7digital",
@@ -19942,6 +19810,170 @@
    "rising": false,
    "status": "skipped",
    "reason": "Partnered promotional event post."
+  },
+  "Dgw87UYiODl": {
+   "source": "indianexpress",
+   "createdUtc": 1796900402,
+   "code": "Dgw87UYiODl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensistive topic or outside regional relevance"
+  },
+  "Dgw8sACiAJw": {
+   "source": "indianexpress",
+   "createdUtc": 1796898794,
+   "code": "Dgw8sACiAJw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption without enough details of the outcome"
+  },
+  "DgwcDzmCFo2": {
+   "source": "indianexpress",
+   "createdUtc": 1796894880,
+   "code": "DgwcDzmCFo2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "captions too vague to tell what happened"
+  },
+  "DgwuUxBiKib": {
+   "source": "indianexpress",
+   "createdUtc": 1796891264,
+   "code": "DgwuUxBiKib",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "khan-sir-patna-car-accident"
+  },
+  "Dgw-nTXymoE": {
+   "source": "timesnow",
+   "createdUtc": 1796899802,
+   "code": "Dgw-nTXymoE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside core regional focus for Chennai audience"
+  },
+  "Dgw-ZncBiMe": {
+   "source": "timesnow",
+   "createdUtc": 1796899731,
+   "code": "Dgw-ZncBiMe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu daily relevance and local impact"
+  },
+  "Dgw8tuXyzYK": {
+   "source": "timesnow",
+   "createdUtc": 1796898805,
+   "code": "Dgw8tuXyzYK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside core regional focus for Chennai audience"
+  },
+  "Dgw6wfSOHqx": {
+   "source": "timesnow",
+   "createdUtc": 1796897804,
+   "code": "Dgw6wfSOHqx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "janhvi-kapoor-intruder"
+  },
+  "Dgw5-iXFI94": {
+   "source": "timesnow",
+   "createdUtc": 1796897387,
+   "code": "Dgw5-iXFI94",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rajinikanth-president-rumours"
+  },
+  "Dgw57QvOzbh": {
+   "source": "timesnow",
+   "createdUtc": 1796897341,
+   "code": "Dgw57QvOzbh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "urvashi-rautela-iphone-recovery"
+  },
+  "Dgw5Er2BSpH": {
+   "source": "timesnow",
+   "createdUtc": 1796896949,
+   "code": "Dgw5Er2BSpH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgw497ZIw8d": {
+   "source": "timesnow",
+   "createdUtc": 1796896822,
+   "code": "Dgw497ZIw8d",
+   "rising": true,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "DgxBRdJCElg": {
+   "source": "cnnnews18",
+   "createdUtc": 1796901193,
+   "code": "DgxBRdJCElg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic or outside core regional focus"
+  },
+  "Dgw_KvnNUWc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796900093,
+   "code": "Dgw_KvnNUWc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story"
+  },
+  "Dgw2UlGBfR2": {
+   "source": "cnnnews18",
+   "createdUtc": 1796895504,
+   "code": "Dgw2UlGBfR2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dgw14NLBL4S": {
+   "source": "cnnnews18",
+   "createdUtc": 1796895245,
+   "code": "Dgw14NLBL4S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dgw1Zn9iAEV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796894968,
+   "code": "Dgw1Zn9iAEV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story as DgwxuKjiATK"
+  },
+  "DgwzlZYCD0x": {
+   "source": "cnnnews18",
+   "createdUtc": 1796894016,
+   "code": "DgwzlZYCD0x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "DgwyxqPB1tU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796893595,
+   "code": "DgwyxqPB1tU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "DgwxuKjiATK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796893039,
+   "code": "DgwxuKjiATK",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20699,5 +20731,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
