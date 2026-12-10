@@ -1,181 +1,5 @@
 {
  "posts": {
-  "DgpANdABsZm": {
-   "source": "ndtv",
-   "createdUtc": 1796632205,
-   "code": "DgpANdABsZm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpB3E1n3ty": {
-   "source": "hindustantimes",
-   "createdUtc": 1796633066,
-   "code": "DgpB3E1n3ty",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religious or caste conflict"
-  },
-  "DgpAPJJHxty": {
-   "source": "hindustantimes",
-   "createdUtc": 1796632202,
-   "code": "DgpAPJJHxty",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
-  },
-  "DgpE-nfCBdw": {
-   "source": "timesnow",
-   "createdUtc": 1796634700,
-   "code": "DgpE-nfCBdw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Show clips, promos, or general film legal updates without strong local daily impact"
-  },
-  "DgpDMWAqIPQ": {
-   "source": "timesnow",
-   "createdUtc": 1796633796,
-   "code": "DgpDMWAqIPQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine national committee news without direct daily impact on Chennai"
-  },
-  "DgpCp3Rtw44": {
-   "source": "timesnow",
-   "createdUtc": 1796633482,
-   "code": "DgpCp3Rtw44",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Viral student election story from Rajasthan, lacks direct Chennai relevance"
-  },
-  "DgpCf5bvjKJ": {
-   "source": "timesnow",
-   "createdUtc": 1796633428,
-   "code": "DgpCf5bvjKJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Firing incident in Ludhiana, sensitive crime topic and outside Tamil Nadu"
-  },
-  "Dgo_tUGvegB": {
-   "source": "timesnow",
-   "createdUtc": 1796631949,
-   "code": "Dgo_tUGvegB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgo_QrnI67b": {
-   "source": "timesnow",
-   "createdUtc": 1796631702,
-   "code": "Dgo_QrnI67b",
-   "rising": true,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgpDGjQBDqV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796633765,
-   "code": "DgpDGjQBDqV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Global health news with no confirmed cases in India and no local impact"
-  },
-  "DgpA2jMCJyI": {
-   "source": "cnnnews18",
-   "createdUtc": 1796632537,
-   "code": "DgpA2jMCJyI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Protest in Bengaluru, outside Tamil Nadu"
-  },
-  "Dgo_IePjuf1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796631635,
-   "code": "Dgo_IePjuf1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgpB13iEoJ1": {
-   "source": "polimernews",
-   "createdUtc": 1796633087,
-   "code": "DgpB13iEoJ1",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Hunt"
-   ],
-   "sub": "Three more dogs deployed to catch escaped tiger.",
-   "photo": "Vandalur zoo forest path",
-   "caption": "🐾 Efforts to catch the tiger that escaped from the Vandalur zoo have intensified!\n\n🐅 Three additional dogs have been brought in to help track and capture the animal in the Chengalpattu area.\n\n🔍 Authorities are utilizing specialized tracking methods to locate the big cat safely.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chengalpattu news",
-    "Chennai zoo tiger",
-    "Tamil Nadu wildlife",
-    "Tiger escape Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgpAqMFCafI": {
-   "source": "polimernews",
-   "createdUtc": 1796632437,
-   "code": "DgpAqMFCafI",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Update"
-   ],
-   "sub": "Dogs and goats used to track escaped zoo tiger.",
-   "photo": "zoo enclosure fence forest",
-   "caption": "🐅 The search for the escaped tiger in Vandalur continues as officials try new methods!\n\n🐕 Authorities are now using dogs and goats to lure and track the big cat in the Chengalpattu region.\n\n📍 The operation remains active as teams comb the area to secure the animal safely.\n\nWhat do you think of this tracking method? 👇",
-   "tags": [
-    "Vandalur tiger escape",
-    "Chengalpattu news",
-    "Chennai wildlife",
-    "Tamil Nadu animal rescue",
-    "Tiger search Vandalur"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking"
-   ]
-  },
-  "DgpAHBuCUAC": {
-   "source": "polimernews",
-   "createdUtc": 1796632149,
-   "code": "DgpAHBuCUAC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine DTCP inspection without sufficient details for a strong story"
-  },
-  "Dgo_xcPFJe5": {
-   "source": "polimernews",
-   "createdUtc": 1796632009,
-   "code": "Dgo_xcPFJe5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine ministerial statement and advice, lacks strong daily impact"
-  },
-  "Dgo-motip5A": {
-   "source": "polimernews",
-   "createdUtc": 1796631393,
-   "code": "Dgo-motip5A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results) / political imagery associated with CM title before official context"
-  },
   "DgpIrH8jNYd": {
    "source": "sunnews",
    "createdUtc": 1796636638,
@@ -211,36 +35,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgpDnQKINu4": {
-   "source": "sunnews",
-   "createdUtc": 1796634012,
-   "code": "DgpDnQKINu4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpBPwFgAKq": {
-   "source": "sunnews",
-   "createdUtc": 1796632743,
-   "code": "DgpBPwFgAKq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpACgnIJ53": {
-   "source": "sunnews",
-   "createdUtc": 1796632153,
-   "code": "DgpACgnIJ53",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgpBVBmiAHp": {
-   "source": "the_hindu",
-   "createdUtc": 1796632843,
-   "code": "DgpBVBmiAHp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgpIGwFknH9": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796636340,
@@ -264,45 +58,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statement"
-  },
-  "DgpEX1GkukU": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796634382,
-   "code": "DgpEX1GkukU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpEJU7JXyQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796634311,
-   "code": "DgpEJU7JXyQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political temple visit"
-  },
-  "DgpEIKovwVC": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796634270,
-   "code": "DgpEIKovwVC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpEEx1EvOa": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796634226,
-   "code": "DgpEEx1EvOa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgpDXFIzH-L": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796633864,
-   "code": "DgpDXFIzH-L",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpMKTMH2Wk": {
    "source": "thanthitv",
@@ -378,27 +133,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796636038,
    "code": "DgpHeSrz8xo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpEJuGSy6K": {
-   "source": "newindianexpress",
-   "createdUtc": 1796634270,
-   "code": "DgpEJuGSy6K",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpA0LxyWm_": {
-   "source": "newindianexpress",
-   "createdUtc": 1796632544,
-   "code": "DgpA0LxyWm_",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgo_MVTTG4H": {
-   "source": "newindianexpress",
-   "createdUtc": 1796631694,
-   "code": "Dgo_MVTTG4H",
    "rising": false,
    "status": "unjudged"
   },
@@ -720,14 +454,6 @@
    "status": "skipped",
    "reason": "Delhi local news with no relevance to Chennai or Tamil Nadu"
   },
-  "DgpFE9qS0X0": {
-   "source": "indiatoday",
-   "createdUtc": 1796634777,
-   "code": "DgpFE9qS0X0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Bihar assembly statements without relevance to Chennai or Tamil Nadu"
-  },
   "DgpRTeJplGv": {
    "source": "abpnadu",
    "createdUtc": 1796641164,
@@ -968,14 +694,6 @@
     "politics",
     "major"
    ]
-  },
-  "DgpEDfNAOp1": {
-   "source": "timesofindia",
-   "createdUtc": 1796634262,
-   "code": "DgpEDfNAOp1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgpVwvzE3Jk": {
    "source": "ndtv",
@@ -20073,6 +19791,235 @@
    "rising": false,
    "status": "skipped",
    "reason": "religion or caste conflict"
+  },
+  "DgwslvRBk0X": {
+   "source": "newindianexpress",
+   "createdUtc": 1796890352,
+   "code": "DgwslvRBk0X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "DgwosKgBL75": {
+   "source": "newindianexpress",
+   "createdUtc": 1796888351,
+   "code": "DgwosKgBL75",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "DgwmtxfBm4C": {
+   "source": "newindianexpress",
+   "createdUtc": 1796887274,
+   "code": "DgwmtxfBm4C",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgwlCv7BxDk": {
+   "source": "newindianexpress",
+   "createdUtc": 1796886395,
+   "code": "DgwlCv7BxDk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgwgG77BSj6": {
+   "source": "newindianexpress",
+   "createdUtc": 1796883809,
+   "code": "DgwgG77BSj6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece on higher education policy reforms, lacks concrete news event"
+  },
+  "DgwzibplC1T": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796894015,
+   "code": "DgwzibplC1T",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "cm-vijay-norway-visit",
+   "scene": "cinema",
+   "head": [
+    "CM Vijay Seen in Norway"
+   ],
+   "sub": "Actor and leader Vijay spotted in Norway with a baby",
+   "photo": "Norway snowy landscape street",
+   "caption": "👶 Look who was spotted abroad!\n\n✈️ Tamil Nadu political leader and actor Vijay was recently seen in Norway.\n\n🤗 He was captured holding and cuddling a baby during his visit, creating a buzz among fans.\n\nHave you seen these viral travel photos yet? 👇",
+   "tags": [
+    "CM Vijay Norway",
+    "Tamil Nadu news",
+    "Vijay viral news",
+    "Norway trip",
+    "Chennai cinema"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "DgwzAzqj2q4": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796893741,
+   "code": "DgwzAzqj2q4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "wayanad-bus-staff-rescue",
+   "scene": "general",
+   "head": [
+    "Bus Staff Save Passenger"
+   ],
+   "sub": "Alert Wayanad bus crew saves a fainting woman passenger",
+   "photo": "moving bus road Kerala",
+   "caption": "🚌 Quick thinking saves a life!\n\n📍 A female passenger suddenly fainted inside a moving private bus in Kerala's Wayanad district.\n\n👏 The alert bus staff acted swiftly to rescue her in time.\n\n🌟 Appreciations are pouring in from all corners for the crew's humanity and prompt response.\n\nWould you know what to do in an emergency like this? 👇",
+   "tags": [
+    "Wayanad bus news",
+    "Kerala news today",
+    "Tamil Nadu updates",
+    "Bus staff rescue",
+    "Chennai trending"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgwx8IfD7x6": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796893190,
+   "code": "Dgwx8IfD7x6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ponmudi-red-soil-case",
+   "scene": "politics",
+   "head": [
+    "Ponmudi Withdraws Plea"
+   ],
+   "sub": "DMK leader Ponmudi drops plea to unfreeze properties",
+   "photo": "court building law symbol",
+   "caption": "⚖️ A sudden legal twist in the red soil case!\n\n🏛️ DMK leader Ponmudi has withdrawn his petition seeking to unfreeze properties attached in connection with the red soil irregularities case.\n\n📁 The Enforcement Directorate had previously attached the assets during the investigation.\n\nWhat are your thoughts on this legal development? 👇",
+   "tags": [
+    "Ponmudi case ED",
+    "DMK news Tamil Nadu",
+    "Red soil scam",
+    "Chennai politics",
+    "Tamil Nadu court"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dgww2Vwj5Bo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796892608,
+   "code": "Dgww2Vwj5Bo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgwvrqOAB10": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796892078,
+   "code": "DgwvrqOAB10",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Individual interviews and reactions about court orders are routine and low appeal."
+  },
+  "DgwvqeVG3vN": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796892000,
+   "code": "DgwvqeVG3vN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political reactions and statements about court orders do not meet the appeal threshold."
+  },
+  "DgwvjFbD0sI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796891909,
+   "code": "DgwvjFbD0sI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgwvbThEQ--": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796891875,
+   "code": "DgwvbThEQ--",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DgwxoS7AFCY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796893029,
+   "code": "DgwxoS7AFCY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements, reactions and meetings regarding court verdicts do not meet the appeal threshold."
+  },
+  "DgwxkelG2KP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796892986,
+   "code": "DgwxkelG2KP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International auction records lack sufficient local relevance for Chennai."
+  },
+  "DgwwaCeCdgF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796892351,
+   "code": "DgwwaCeCdgF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and reactions without direct policy changes are skipped."
+  },
+  "Dgwv4keEeel": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796892109,
+   "code": "Dgwv4keEeel",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "indonesia-factory-fire"
+  },
+  "Dgwuy8fDc27": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796891506,
+   "code": "Dgwuy8fDc27",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-sulur-child-murder"
+  },
+  "DgwufA4FYOR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796891364,
+   "code": "DgwufA4FYOR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "DgwtoZXDWmW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796890895,
+   "code": "DgwtoZXDWmW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-sulur-child-murder"
+  },
+  "DgwrRCZAIVb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796889679,
+   "code": "DgwrRCZAIVb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20827,5 +20774,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
