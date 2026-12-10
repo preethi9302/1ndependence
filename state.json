@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, routine meeting"
   },
-  "DgqiJWphUOd": {
-   "source": "indiatoday",
-   "createdUtc": 1796683506,
-   "code": "DgqiJWphUOd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "DgqxOTpTbRS": {
    "source": "jayaplusnews",
    "createdUtc": 1796691479,
@@ -20072,6 +20064,29 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai news"
+  },
+  "DgyS7tuhCzV": {
+   "source": "polimernews",
+   "createdUtc": 1796944051,
+   "code": "DgyS7tuhCzV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgyGHA1jxcz": {
+   "source": "polimernews",
+   "createdUtc": 1796937307,
+   "code": "DgyGHA1jxcz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DgyDpTXEyN_": {
+   "source": "polimernews",
+   "createdUtc": 1796936029,
+   "code": "DgyDpTXEyN_",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20873,5 +20888,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
