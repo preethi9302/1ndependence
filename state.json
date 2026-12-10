@@ -20048,6 +20048,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
+  },
+  "DgxLFuKifC5": {
+   "source": "indianexpress",
+   "createdUtc": 1796941802,
+   "code": "DgxLFuKifC5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DgyH4wdp7I6": {
+   "source": "indianexpress",
+   "createdUtc": 1796938206,
+   "code": "DgyH4wdp7I6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague or opinion piece"
+  },
+  "Dgw03LRCGNj": {
+   "source": "indianexpress",
+   "createdUtc": 1796934601,
+   "code": "Dgw03LRCGNj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai news"
   }
  },
  "published": [
@@ -20849,5 +20873,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
