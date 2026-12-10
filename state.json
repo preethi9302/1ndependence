@@ -1,26 +1,5 @@
 {
  "posts": {
-  "DgqGkc4hxcZ": {
-   "source": "ndtv",
-   "createdUtc": 1796669053,
-   "code": "DgqGkc4hxcZ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgqGAkJhGsu": {
-   "source": "ndtv",
-   "createdUtc": 1796668796,
-   "code": "DgqGAkJhGsu",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgqEQKtg76r": {
-   "source": "ndtv",
-   "createdUtc": 1796668034,
-   "code": "DgqEQKtg76r",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgqKIgDDsIH": {
    "source": "polimernews",
    "createdUtc": 1796670981,
@@ -19469,6 +19448,142 @@
    "flags": [
     "chennai"
    ]
+  },
+  "DgxeqNskorV": {
+   "source": "hindustantimes",
+   "createdUtc": 1796927462,
+   "code": "DgxeqNskorV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dgxv3s2EkHN": {
+   "source": "hindustantimes",
+   "createdUtc": 1796924702,
+   "code": "Dgxv3s2EkHN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgxtGq6H-CJ": {
+   "source": "hindustantimes",
+   "createdUtc": 1796924173,
+   "code": "DgxtGq6H-CJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and not an urgent alert or major local impact."
+  },
+  "Dgxr6lHn2B-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796923550,
+   "code": "Dgxr6lHn2B-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National/international news without direct impact on daily life in Chennai or Tamil Nadu."
+  },
+  "Dgxqwh3TygI": {
+   "source": "hindustantimes",
+   "createdUtc": 1796922001,
+   "code": "Dgxqwh3TygI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dgxmg_tnw0i": {
+   "source": "hindustantimes",
+   "createdUtc": 1796920719,
+   "code": "Dgxmg_tnw0i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news with no relation to Chennai or Tamil Nadu."
+  },
+  "DgxliWGkmKn": {
+   "source": "hindustantimes",
+   "createdUtc": 1796919302,
+   "code": "DgxliWGkmKn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic news unrelated to Chennai or Tamil Nadu."
+  },
+  "Dgxz17uEh3_": {
+   "source": "indianexpress",
+   "createdUtc": 1796927700,
+   "code": "Dgxz17uEh3_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgxiGK7ptTE": {
+   "source": "indianexpress",
+   "createdUtc": 1796918404,
+   "code": "DgxiGK7ptTE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Pune news, not relevant to Chennai or Tamil Nadu."
+  },
+  "DgxySRoySgS": {
+   "source": "timesnow",
+   "createdUtc": 1796926892,
+   "code": "DgxySRoySgS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "DgxxUZXzRkz": {
+   "source": "timesnow",
+   "createdUtc": 1796926404,
+   "code": "DgxxUZXzRkz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgxwNHThqLZ": {
+   "source": "timesnow",
+   "createdUtc": 1796925821,
+   "code": "DgxwNHThqLZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgxv4L3SXXO": {
+   "source": "timesnow",
+   "createdUtc": 1796925653,
+   "code": "Dgxv4L3SXXO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgxvVE0lFH0": {
+   "source": "timesnow",
+   "createdUtc": 1796925340,
+   "code": "DgxvVE0lFH0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxugl6B7Jw": {
+   "source": "timesnow",
+   "createdUtc": 1796924937,
+   "code": "Dgxugl6B7Jw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgxuYOatEZj": {
+   "source": "timesnow",
+   "createdUtc": 1796924841,
+   "code": "DgxuYOatEZj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgxsg0NOCez": {
+   "source": "timesnow",
+   "createdUtc": 1796923863,
+   "code": "Dgxsg0NOCez",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo gallery and animal interest piece without local Chennai connection or urgent news value."
   }
  },
  "published": [
@@ -20259,5 +20374,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
