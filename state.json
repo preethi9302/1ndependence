@@ -33,109 +33,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796664160/q5l0dafni0pysbeekkus.jpg",
    "publishingAt": 1796664123
   },
-  "DgpzE3JkvTs": {
-   "source": "polimernews",
-   "createdUtc": 1796658940,
-   "code": "DgpzE3JkvTs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgpyxKVFHlw": {
-   "source": "polimernews",
-   "createdUtc": 1796658730,
-   "code": "DgpyxKVFHlw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpykNxjCGl": {
-   "source": "polimernews",
-   "createdUtc": 1796658624,
-   "code": "DgpykNxjCGl",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo Tiger Spotted"
-   ],
-   "sub": "New drone and CCTV visuals emerge of the escaped tiger.",
-   "photo": "dense forest aerial view",
-   "caption": "🐅 Has the missing zoo animal finally been tracked down?\n\n📹 Fresh visuals have emerged showing the tiger that escaped from the Vandalur Zoo, captured once again on surveillance cameras.\n\n📍 The new footage offers updated clues from the Chengalpattu area as search efforts continue.\n\nHave you heard any updates about this search? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tiger missing Chennai",
-    "Chengalpattu news",
-    "Chennai wildlife",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgpyMTNCDh-": {
-   "source": "polimernews",
-   "createdUtc": 1796658445,
-   "code": "DgpyMTNCDh-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Departs Norway"
-   ],
-   "sub": "Chief Minister Vijay leaves Chennai airport for Norway.",
-   "photo": "airport departure lounge",
-   "caption": "✈️ Where is Tamil Nadu's Chief Minister headed today?\n\n🛫 Chief Minister Vijay has departed from the Chennai International Airport to Norway to participate in upcoming international events.\n\n🇳🇴 He is scheduled to attend various high-profile programmes and events during his official visit abroad.\n\nAre you following these international political visits? 👇",
-   "tags": [
-    "CM Vijay",
-    "Chennai Airport",
-    "Norway visit",
-    "Tamil Nadu politics",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "Dgp0-olExVD": {
-   "source": "sunnews",
-   "createdUtc": 1796659866,
-   "code": "Dgp0-olExVD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpy-5tE0kl": {
-   "source": "sunnews",
-   "createdUtc": 1796658820,
-   "code": "Dgpy-5tE0kl",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgp1JTJCx6t": {
-   "source": "the_hindu",
-   "createdUtc": 1796660062,
-   "code": "Dgp1JTJCx6t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
-  },
-  "DgpzJwpCesD": {
-   "source": "the_hindu",
-   "createdUtc": 1796659017,
-   "code": "DgpzJwpCesD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgp4VA3JoyE": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796661703,
@@ -167,35 +64,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Out of state news (Himachal Pradesh) with no direct impact on Chennai or Tamil Nadu."
-  },
-  "Dgp1IUuJnnS": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796659966,
-   "code": "Dgp1IUuJnnS",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgp0iepJifY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796659841,
-   "code": "Dgp0iepJifY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement and criticism (Manickam Tagore criticizing DMK), which falls under routine statements with appeal 1."
-  },
-  "Dgp0yLjkqfl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796659764,
-   "code": "Dgp0yLjkqfl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpzGeDpnBf": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796658936,
-   "code": "DgpzGeDpnBf",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dgp4d3Yn4KY": {
    "source": "thanthitv",
@@ -287,22 +155,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Event photo gallery and award ceremony details, which are skipped under news pickup rules."
-  },
-  "Dgp0BIpB2JY": {
-   "source": "newindianexpress",
-   "createdUtc": 1796659362,
-   "code": "Dgp0BIpB2JY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Award ceremony photo gallery and profile post, skipped under the rules."
-  },
-  "Dgpyw5shG8H": {
-   "source": "newindianexpress",
-   "createdUtc": 1796658705,
-   "code": "Dgpyw5shG8H",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Award ceremony profile post and photo gallery, skipped under rules."
   },
   "Dgp5qUQhumY": {
    "source": "newstamil24x7digital",
@@ -430,62 +282,6 @@
    "status": "skipped",
    "reason": "Routine statement by a politician, low appeal rating."
   },
-  "Dgp0PUzDYdD": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796659517,
-   "code": "Dgp0PUzDYdD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tn-digital-marksheets",
-   "scene": "business",
-   "head": [
-    "No UPI SMS Alerts For Tea"
-   ],
-   "sub": "SMS alerts for small UPI payments like tea shops stop.",
-   "photo": "smartphone mobile payment",
-   "caption": "☕ UPI payment SMS alerts for small transactions at tea shops and similar stores will no longer be received.\n\n💳 The change affects regular micro-transactions where customers make small digital payments.\n\n📱 Users will need to check their payment apps directly for confirmation instead of relying on text messages.\n\nDo you rely on SMS alerts for your daily UPI payments? 👇",
-   "tags": [
-    "UPI payment alert",
-    "Chennai business",
-    "Tamil Nadu economy",
-    "digital transactions",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dgpyo9aCWjq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796658640,
-   "code": "Dgpyo9aCWjq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay At Chennai Airport"
-   ],
-   "sub": "Chief Minister Vijay spotted at Chennai airport.",
-   "photo": "airport terminal departure",
-   "caption": "🛫 Chief Minister Vijay was spotted at the Chennai airport ahead of his international travel.\n\n📍 The departure took place from Chennai as he heads out for events including the Nobel Prize ceremony in Norway.\n\n🇳🇴 Security and official personnel were present at the premises.\n\nDid you spot any travel updates today? 👇",
-   "tags": [
-    "CM Vijay airport",
-    "Chennai airport news",
-    "Tamil Nadu politics",
-    "Chennai seithigal",
-    "CM Vijay Norway"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
   "Dgp-EvEliCs": {
    "source": "news7tamil",
    "createdUtc": 1796664661,
@@ -517,46 +313,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dgp1U6lBFFN": {
-   "source": "news7tamil",
-   "createdUtc": 1796660050,
-   "code": "Dgp1U6lBFFN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp1PBLleld": {
-   "source": "news7tamil",
-   "createdUtc": 1796660040,
-   "code": "Dgp1PBLleld",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp0We0BeFd": {
-   "source": "news7tamil",
-   "createdUtc": 1796659539,
-   "code": "Dgp0We0BeFd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgpzblcy3NJ": {
-   "source": "news7tamil",
-   "createdUtc": 1796659111,
-   "code": "Dgpzblcy3NJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dgp0GZHBtgK": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796659493,
-   "code": "Dgp0GZHBtgK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgp-kUGSOkZ": {
    "source": "indiatoday",
@@ -633,14 +389,6 @@
    "status": "skipped",
    "reason": "Court proceedings from Mumbai courts"
   },
-  "Dgp0Y7Dx-LN": {
-   "source": "indiatoday",
-   "createdUtc": 1796659592,
-   "code": "Dgp0Y7Dx-LN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
   "Dgp2EcQEwY7": {
    "source": "abpnadu",
    "createdUtc": 1796660438,
@@ -665,71 +413,6 @@
    ],
    "urgent": false,
    "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dgp1XRTk9TT": {
-   "source": "abpnadu",
-   "createdUtc": 1796660068,
-   "code": "Dgp1XRTk9TT",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Update"
-   ],
-   "sub": "New video emerges from the forest department search.",
-   "photo": "dense forest tree search",
-   "caption": "🐅 A new video related to the tiger search has been released by the authorities as the operation continues.\n\n📍 The updates emerge from the Vandalur area where search and monitoring operations are underway by forest officials.\n\n🌲 Forest department teams are utilizing various methods to track the animal and ensure safety in the region.\n\nHave you been following this search operation? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu forest department",
-    "Tiger search",
-    "Chennai animals"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgpzseiE_sb": {
-   "source": "abpnadu",
-   "createdUtc": 1796659193,
-   "code": "DgpzseiE_sb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgpyg-dk40_": {
-   "source": "abpnadu",
-   "createdUtc": 1796658575,
-   "code": "Dgpyg-dk40_",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Drone Ban In Vandalur"
-   ],
-   "sub": "Restrictions imposed amid the ongoing tiger search.",
-   "photo": "drone flying in sky",
-   "caption": "🚁 The operation area in Vandalur has been placed under a strict drone ban to facilitate official search operations.\n\n📍 The restriction is enforced in the Chengalpattu district around the Vandalur reserve forest area.\n\n🚫 Forest department officials and local administration implemented the ban to ensure safety and prevent interference with the tiger rescue efforts.\n\nWhat are your thoughts on these safety measures? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Chengalpattu district",
-    "Tamil Nadu forest department",
-    "Tiger rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
     "dailyLife",
     "major"
    ]
@@ -940,13 +623,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgpuoWlH06q": {
-   "source": "hindustantimes",
-   "createdUtc": 1796659281,
-   "code": "DgpuoWlH06q",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgp-AstjaaS": {
    "source": "indianexpress",
    "createdUtc": 1796664606,
@@ -958,13 +634,6 @@
    "source": "indianexpress",
    "createdUtc": 1796662815,
    "code": "DgpfL86pc5g",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgqLw3XpDLB": {
-   "source": "indianexpress",
-   "createdUtc": 1796659201,
-   "code": "DgqLw3XpDLB",
    "rising": false,
    "status": "unjudged"
   },
@@ -19733,6 +19402,174 @@
    "status": "skipped",
    "reason": "Same story from several channels is posted once",
    "story": "thiruparankundram-urs-festival"
+  },
+  "DgxjYm6PvXL": {
+   "source": "thanthitv",
+   "createdUtc": 1796919169,
+   "code": "DgxjYm6PvXL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxjXOAFeRw": {
+   "source": "thanthitv",
+   "createdUtc": 1796919093,
+   "code": "DgxjXOAFeRw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxjGoSMjL9": {
+   "source": "thanthitv",
+   "createdUtc": 1796919031,
+   "code": "DgxjGoSMjL9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxi5pXh9ye": {
+   "source": "thanthitv",
+   "createdUtc": 1796918876,
+   "code": "Dgxi5pXh9ye",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxiuFWhVwE": {
+   "source": "thanthitv",
+   "createdUtc": 1796918733,
+   "code": "DgxiuFWhVwE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgxip6gN0Bg": {
+   "source": "thanthitv",
+   "createdUtc": 1796918698,
+   "code": "Dgxip6gN0Bg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxikwBu7Jy": {
+   "source": "thanthitv",
+   "createdUtc": 1796918655,
+   "code": "DgxikwBu7Jy",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxiegCBjbf": {
+   "source": "thanthitv",
+   "createdUtc": 1796918604,
+   "code": "DgxiegCBjbf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxfui8imiM": {
+   "source": "newindianexpress",
+   "createdUtc": 1796917191,
+   "code": "Dgxfui8imiM",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxfJHXnE1C": {
+   "source": "newindianexpress",
+   "createdUtc": 1796916894,
+   "code": "DgxfJHXnE1C",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxdCqSFKEZ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796915790,
+   "code": "DgxdCqSFKEZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxbcKyjrw_": {
+   "source": "newindianexpress",
+   "createdUtc": 1796914948,
+   "code": "DgxbcKyjrw_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxWf9VB_DP": {
+   "source": "newindianexpress",
+   "createdUtc": 1796912323,
+   "code": "DgxWf9VB_DP",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxVmOXmcG6": {
+   "source": "newindianexpress",
+   "createdUtc": 1796911888,
+   "code": "DgxVmOXmcG6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxT9BLiBQU": {
+   "source": "newindianexpress",
+   "createdUtc": 1796911024,
+   "code": "DgxT9BLiBQU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxSyj9joBt": {
+   "source": "newindianexpress",
+   "createdUtc": 1796910404,
+   "code": "DgxSyj9joBt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxjXSWD7T_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796919124,
+   "code": "DgxjXSWD7T_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxjQHzDpTe": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796919082,
+   "code": "DgxjQHzDpTe",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxjUIznzlw": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796919046,
+   "code": "DgxjUIznzlw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxiuDfCZjB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796918797,
+   "code": "DgxiuDfCZjB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxijeQHN2I": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796918681,
+   "code": "DgxijeQHN2I",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgxhl8VDzzX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796918374,
+   "code": "Dgxhl8VDzzX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxhS8NG2cf": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796918001,
+   "code": "DgxhS8NG2cf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxgdyBiU2p": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796917648,
+   "code": "DgxgdyBiU2p",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20512,5 +20349,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
