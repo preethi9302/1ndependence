@@ -1,161 +1,5 @@
 {
  "posts": {
-  "Dgp1WUTFEmD": {
-   "source": "polimernews",
-   "createdUtc": 1796660090,
-   "code": "Dgp1WUTFEmD",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "thiruverkadu-sanitation-issue",
-   "scene": "chennai",
-   "head": [
-    "Thiruverkadu Road Mess"
-   ],
-   "sub": "Garbage and overflow trouble devotees in Thiruverkadu.",
-   "photo": "muddy street garbage",
-   "caption": "⚠️ Are bad roads and sewage leaks ruining your temple visits?\n\n🚽 The famous Sri Devi Karumariamman Temple area in Thiruverkadu is currently facing severe health and sanitation issues.\n\n🛣️ Roads have been left covered in mud and overflowing sewage, causing immense hardship for the visiting devotees.\n\nHave you seen this in your area? 👇\n\n[Thiruverkadu news, Chennai sanitation, Devotees suffer, Chennai local news, Tamil Nadu roads]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Thiruverkadu news",
-    "Chennai sanitation",
-    "Devotees suffer",
-    "Chennai local news",
-    "Tamil Nadu roads"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgp1WUTFEmD.jpg",
-   "photoPage": "",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796664160/q5l0dafni0pysbeekkus.jpg",
-   "publishingAt": 1796664123
-  },
-  "Dgp4VA3JoyE": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796661703,
-   "code": "Dgp4VA3JoyE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague political statement without verifiable new facts or events"
-  },
-  "Dgp3_ZzkjKt": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796661445,
-   "code": "Dgp3_ZzkjKt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai scope"
-  },
-  "Dgp2_GuJH4b": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796661044,
-   "code": "Dgp2_GuJH4b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and speeches"
-  },
-  "Dgp1qMLEpec": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796660223,
-   "code": "Dgp1qMLEpec",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Out of state news (Himachal Pradesh) with no direct impact on Chennai or Tamil Nadu."
-  },
-  "Dgp4d3Yn4KY": {
-   "source": "thanthitv",
-   "createdUtc": 1796661695,
-   "code": "Dgp4d3Yn4KY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Leaves For Norway"
-   ],
-   "sub": "Tamil Nadu Chief Minister departs for Norway.",
-   "photo": "airport departure flight",
-   "caption": "✈️ Tamil Nadu Chief Minister Vijay has left for Norway today.\n\n📍 The departure took place from the airport, with official travel to Norway now underway as reported in recent updates.\n\n💬 Have you ever visited Norway? 👇",
-   "tags": [
-    "CM Vijay Norway",
-    "Tamil Nadu politics",
-    "Chennai airport news",
-    "Vijay foreign trip",
-    "TN news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgp4G3xhX-A": {
-   "source": "thanthitv",
-   "createdUtc": 1796661553,
-   "code": "Dgp4G3xhX-A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political commentary and opinions"
-  },
-  "Dgp4CzlBwDl": {
-   "source": "thanthitv",
-   "createdUtc": 1796661548,
-   "code": "Dgp4CzlBwDl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague political criticism without clear factual updates"
-  },
-  "Dgp3yQrH8FK": {
-   "source": "thanthitv",
-   "createdUtc": 1796661338,
-   "code": "Dgp3yQrH8FK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dgp3pxzGvDu": {
-   "source": "thanthitv",
-   "createdUtc": 1796661269,
-   "code": "Dgp3pxzGvDu",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgp3Z9Qn9Aw": {
-   "source": "thanthitv",
-   "createdUtc": 1796661139,
-   "code": "Dgp3Z9Qn9Aw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dgp3K0TBJKp": {
-   "source": "thanthitv",
-   "createdUtc": 1796661071,
-   "code": "Dgp3K0TBJKp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and meetings"
-  },
-  "Dgp3B5rMeZk": {
-   "source": "thanthitv",
-   "createdUtc": 1796660967,
-   "code": "Dgp3B5rMeZk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensory/Caste/Political accusation without sufficient localized daily impact, and lacks full clarity."
-  },
-  "Dgp1e09k_-2": {
-   "source": "newindianexpress",
-   "createdUtc": 1796660130,
-   "code": "Dgp1e09k_-2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Event photo gallery and award ceremony details, which are skipped under news pickup rules."
-  },
   "Dgp5qUQhumY": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796662500,
@@ -179,48 +23,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgp4AxeCfS8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661623,
-   "code": "Dgp4AxeCfS8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp4C8Sl3FK": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661483,
-   "code": "Dgp4C8Sl3FK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "lokesh-kanagaraj-kaithi-2"
-  },
-  "Dgp33fMMxXh": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661466,
-   "code": "Dgp33fMMxXh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp3hzOnMcc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661241,
-   "code": "Dgp3hzOnMcc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp3WqtEriq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796661175,
-   "code": "Dgp3WqtEriq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "lokesh-kanagaraj-kaithi-2"
-  },
   "Dgp6wZ5Td-9": {
    "source": "news18tamilnadu",
    "createdUtc": 1796662944,
@@ -237,51 +39,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgp3y1nCa0x": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796661342,
-   "code": "Dgp3y1nCa0x",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp2FpEG8_W": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796660477,
-   "code": "Dgp2FpEG8_W",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Leaves For Norway"
-   ],
-   "sub": "Chief Minister Vijay heads to Norway for Nobel events.",
-   "photo": "airplane flying in sky",
-   "caption": "✈️ Chief Minister Vijay has departed for Norway to attend the Nobel Prize presentation and other events.\n\n🇳🇴 The trip involves participation in international ceremonies and related programs.\n\n🌍 Further details regarding the official itinerary are awaited.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "CM Vijay Norway",
-    "Tamil Nadu politics",
-    "Chennai seithigal",
-    "Tamil Nadu news",
-    "Nobel Prize event"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "Dgp1fSyjcIR": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796660134,
-   "code": "Dgp1fSyjcIR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement by a politician, low appeal rating."
-  },
   "Dgp-EvEliCs": {
    "source": "news7tamil",
    "createdUtc": 1796664661,
@@ -289,30 +46,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promos, ads, or vague educational guidance posts"
-  },
-  "Dgp3OnOBeN8": {
-   "source": "news7tamil",
-   "createdUtc": 1796661060,
-   "code": "Dgp3OnOBeN8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, film promos, or trailer launch events"
-  },
-  "Dgp2142BsZ9": {
-   "source": "news7tamil",
-   "createdUtc": 1796660844,
-   "code": "Dgp2142BsZ9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "General celebrity sightings outside Tamil Nadu"
-  },
-  "Dgp1qCWhhDw": {
-   "source": "news7tamil",
-   "createdUtc": 1796660223,
-   "code": "Dgp1qCWhhDw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "Dgp-kUGSOkZ": {
    "source": "indiatoday",
@@ -373,50 +106,6 @@
     "politics"
    ]
   },
-  "Dgp40VakwSp": {
-   "source": "indiatoday",
-   "createdUtc": 1796661879,
-   "code": "Dgp40VakwSp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political security updates from Bihar"
-  },
-  "Dgp2oqNDaWM": {
-   "source": "indiatoday",
-   "createdUtc": 1796660735,
-   "code": "Dgp2oqNDaWM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Court proceedings from Mumbai courts"
-  },
-  "Dgp2EcQEwY7": {
-   "source": "abpnadu",
-   "createdUtc": 1796660438,
-   "code": "Dgp2EcQEwY7",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tn-electricity-bill-subsidy",
-   "scene": "business",
-   "head": [
-    "TN Power Tariff Hike"
-   ],
-   "sub": "Tamil Nadu government to bear the electricity hike.",
-   "photo": "electricity meter power lines",
-   "caption": "⚡ The Tamil Nadu government has announced that it will bear the burden of the electricity tariff hike.\n\n💰 The decision provides relief to consumers as the state government steps in to absorb the increased power charges.\n\n🏢 The announcement was made regarding the implementation of the revised electricity rates across the state.\n\nWhat do you think about this decision? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai electricity",
-    "TNEB tariff",
-    "Tamil Nadu government",
-    "Electricity Bill"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dgp6msVzcUr": {
    "source": "jayaplusnews",
    "createdUtc": 1796662842,
@@ -433,54 +122,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgp4ZVzTtke": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796661736,
-   "code": "Dgp4ZVzTtke",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp3MBQzmWG": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796661029,
-   "code": "Dgp3MBQzmWG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp28MtzO-m": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796660951,
-   "code": "Dgp28MtzO-m",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Does not affect Chennai or Tamil Nadu daily life enough to meet the appeal threshold for @around.chennai."
-  },
-  "Dgp20qnTnLW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796660911,
-   "code": "Dgp20qnTnLW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp1ut-Trgg": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796660568,
-   "code": "Dgp1ut-Trgg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgp2CxETIpQ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796660504,
-   "code": "Dgp2CxETIpQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgqC5RxAK7n": {
    "source": "timesofindia",
@@ -613,13 +254,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796664604,
    "code": "Dgp475xHyX_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpzvbRH2y2": {
-   "source": "hindustantimes",
-   "createdUtc": 1796661903,
-   "code": "DgpzvbRH2y2",
    "rising": false,
    "status": "unjudged"
   },
@@ -19110,7 +18744,7 @@
    "createdUtc": 1796916208,
    "code": "Dgxd5zdo-N_",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "sim-binding-dropped",
    "scene": "business",
@@ -19119,7 +18753,7 @@
    ],
    "sub": "Central government drops proposal for apps",
    "photo": "smartphone on table",
-   "caption": "📱 The central government has officially dropped the proposed SIM binding recommendation for applications like WhatsApp and Telegram.\n\n🏛️ The decision marks a significant shift from earlier regulatory discussions regarding messaging platform security measures.\n\n📝 Further details on the withdrawal of this directive are awaited from union authorities.\n\nDid you expect this decision regarding your messaging apps? 👇",
+   "caption": "📱 The central government has officially dropped the proposed SIM binding recommendation for applications like WhatsApp and Telegram.\n\n🏛️ The decision marks a significant shift from earlier regulatory discussions regarding messaging platform security measures.\n\n📝 Further details on the withdrawal of this directive are awaited from union authorities.\n\nDid you expect this decision regarding your messaging apps? 👇\n\n[SIM Binding, WhatsApp India, Tamil Nadu tech news, Chennai business update, Central government news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "SIM Binding",
     "WhatsApp India",
@@ -19132,7 +18766,12 @@
     "dailyLife",
     "breaking",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgxd5zdo-N_.jpg",
+   "photoPage": "https://stocksnap.io/photo/office-work-X4AAF4SU9Q",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796921221/dtrigkpnwswsmppstxyk.jpg",
+   "publishingAt": 1796921164
   },
   "DgxbXufow1K": {
    "source": "sunnews",
@@ -19568,6 +19207,146 @@
    "source": "newstamil24x7digital",
    "createdUtc": 1796917648,
    "code": "DgxgdyBiU2p",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxm2PcBNUH": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796920945,
+   "code": "Dgxm2PcBNUH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxhcUHiaWd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796918060,
+   "code": "DgxhcUHiaWd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxhSQuiczd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796917978,
+   "code": "DgxhSQuiczd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxf2MJzGyV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796917344,
+   "code": "Dgxf2MJzGyV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxcxijGnqw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796915612,
+   "code": "DgxcxijGnqw",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxaqRQCZOC": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796914504,
+   "code": "DgxaqRQCZOC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxY1ZYEbqj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796913579,
+   "code": "DgxY1ZYEbqj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxX6sXGtWS": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796913103,
+   "code": "DgxX6sXGtWS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxe6YZhEsu": {
+   "source": "thenewsminute",
+   "createdUtc": 1796916734,
+   "code": "Dgxe6YZhEsu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxdFWNB3DI": {
+   "source": "thenewsminute",
+   "createdUtc": 1796915822,
+   "code": "DgxdFWNB3DI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxXiM8tlNd": {
+   "source": "thenewsminute",
+   "createdUtc": 1796912943,
+   "code": "DgxXiM8tlNd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxUnvtFxfz": {
+   "source": "thenewsminute",
+   "createdUtc": 1796911390,
+   "code": "DgxUnvtFxfz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxmF6ghRMz": {
+   "source": "news7tamil",
+   "createdUtc": 1796920499,
+   "code": "DgxmF6ghRMz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxljdZhXMA": {
+   "source": "news7tamil",
+   "createdUtc": 1796920216,
+   "code": "DgxljdZhXMA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxkbbFhG_r": {
+   "source": "news7tamil",
+   "createdUtc": 1796919626,
+   "code": "DgxkbbFhG_r",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxkFkOh5dQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796919447,
+   "code": "DgxkFkOh5dQ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxiUSFBox4": {
+   "source": "news7tamil",
+   "createdUtc": 1796918535,
+   "code": "DgxiUSFBox4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxhTAHBVcI": {
+   "source": "news7tamil",
+   "createdUtc": 1796917983,
+   "code": "DgxhTAHBVcI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgxg3NSBcXf": {
+   "source": "news7tamil",
+   "createdUtc": 1796917756,
+   "code": "Dgxg3NSBcXf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxfOPjhWKy": {
+   "source": "news7tamil",
+   "createdUtc": 1796916896,
+   "code": "DgxfOPjhWKy",
    "rising": false,
    "status": "unjudged"
   }
@@ -20349,5 +20128,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
