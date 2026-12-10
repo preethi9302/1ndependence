@@ -19687,7 +19687,7 @@
    "createdUtc": 1796894015,
    "code": "DgwzibplC1T",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "cm-vijay-norway-visit",
    "scene": "cinema",
@@ -20009,22 +20009,6 @@
  },
  "published": [
   {
-   "id": "DgoxYgeiZc9",
-   "mediaId": "18591758116072081",
-   "story": "admk-jewel-loan-nirmala-sitharaman",
-   "source": "news18tamilnadu",
-   "scene": "business",
-   "at": 1796629573
-  },
-  {
-   "id": "Dgo9ux0jRKA",
-   "mediaId": "17976312218965030",
-   "story": "coimbatore-govt-school-students-flight",
-   "source": "polimernews",
-   "scene": "general",
-   "at": 1796636776
-  },
-  {
    "id": "DgpKQnQhuvG",
    "mediaId": "18069182423717077",
    "story": "puducherry-assembly-december-16",
@@ -20183,6 +20167,14 @@
    "source": "thanthitv",
    "scene": "general",
    "at": 1796886963
+  },
+  {
+   "id": "DgwzibplC1T",
+   "mediaId": "18205574509381494",
+   "story": "cm-vijay-norway-visit",
+   "source": "newstamil24x7digital",
+   "scene": "cinema",
+   "at": 1796895983
   }
  ],
  "log": [
@@ -20757,6 +20749,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/DgwmHQXl1U4/",
    "synced": true
+  },
+  {
+   "number": 53,
+   "at": 1796895983,
+   "headline": "CM Vijay Seen in Norway",
+   "caption": "👶 Look who was spotted abroad!\n\n✈️ Tamil Nadu political leader and actor Vijay was recently seen in Norway.\n\n🤗 He was captured holding and cuddling a baby during his visit, creating a buzz among fans.\n\nHave you seen these viral travel photos yet? 👇\n\n[CM Vijay Norway, Tamil Nadu news, Vijay viral news, Norway trip, Chennai cinema]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/DgwzibplC1T/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796895967/gobjbeg3pox6s1sfr1uk.jpg",
+   "permalink": "https://www.instagram.com/p/Dgw3UIjj7JI/",
+   "synced": false
   }
  ],
  "cursor": 11
