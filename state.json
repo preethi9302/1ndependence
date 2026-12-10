@@ -1,82 +1,5 @@
 {
  "posts": {
-  "DgpahUZiAlp": {
-   "source": "cnnnews18",
-   "createdUtc": 1796645995,
-   "code": "DgpahUZiAlp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpdQc-GpAg": {
-   "source": "polimernews",
-   "createdUtc": 1796647430,
-   "code": "DgpdQc-GpAg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpc4FaFHxA": {
-   "source": "polimernews",
-   "createdUtc": 1796647294,
-   "code": "Dgpc4FaFHxA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpc4l4EjxG": {
-   "source": "polimernews",
-   "createdUtc": 1796647271,
-   "code": "Dgpc4l4EjxG",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpcFPUDkXM": {
-   "source": "polimernews",
-   "createdUtc": 1796646842,
-   "code": "DgpcFPUDkXM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpbdY3Dlq2": {
-   "source": "polimernews",
-   "createdUtc": 1796646510,
-   "code": "DgpbdY3Dlq2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpaIbGjAOc": {
-   "source": "polimernews",
-   "createdUtc": 1796645829,
-   "code": "DgpaIbGjAOc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpZ9iMCZky": {
-   "source": "polimernews",
-   "createdUtc": 1796645702,
-   "code": "DgpZ9iMCZky",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgpdDPlAOuq": {
-   "source": "sunnews",
-   "createdUtc": 1796647321,
-   "code": "DgpdDPlAOuq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgpcb0ggNsZ": {
-   "source": "sunnews",
-   "createdUtc": 1796646998,
-   "code": "Dgpcb0ggNsZ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgpbW-4o0dy": {
-   "source": "sunnews",
-   "createdUtc": 1796646587,
-   "code": "DgpbW-4o0dy",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgpgEmgHIBi": {
    "source": "the_hindu",
    "createdUtc": 1796648992,
@@ -92,14 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgpcnMCCjVj": {
-   "source": "the_hindu",
-   "createdUtc": 1796647184,
-   "code": "DgpcnMCCjVj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpguTahdhD": {
    "source": "puthiyathalaimurai",
@@ -833,13 +748,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "National political news not specific to Chennai or Tamil Nadu."
-  },
-  "DgpbulQBfOi": {
-   "source": "timesofindia",
-   "createdUtc": 1796646608,
-   "code": "DgpbulQBfOi",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgpuFEEExEp": {
    "source": "ndtv",
@@ -19946,6 +19854,140 @@
    "code": "Dgw0Fqzhxta",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgxLXvpjfdD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906496,
+   "code": "DgxLXvpjfdD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxLM01jNeH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906407,
+   "code": "DgxLM01jNeH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxK_BaHGdu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906324,
+   "code": "DgxK_BaHGdu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DgxKvtAvWyE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906224,
+   "code": "DgxKvtAvWyE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxKnfEjEYX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906101,
+   "code": "DgxKnfEjEYX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxKh6Jj9x2": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796906055,
+   "code": "DgxKh6Jj9x2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxJxM1y5KJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796905726,
+   "code": "DgxJxM1y5KJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxJOGYgvo_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796905400,
+   "code": "DgxJOGYgvo_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religion or caste conflict related topic"
+  },
+  "DgxLuOIiU4J": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796906671,
+   "code": "DgxLuOIiU4J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgxLVh5klLm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796906510,
+   "code": "DgxLVh5klLm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgxK7V_HApE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796906430,
+   "code": "DgxK7V_HApE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgxKcXDiXMy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796906001,
+   "code": "DgxKcXDiXMy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgxKCFCElxB": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796905806,
+   "code": "DgxKCFCElxB",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxIq69memk": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796905128,
+   "code": "DgxIq69memk",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxILayiUka": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796904814,
+   "code": "DgxILayiUka",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religion or caste conflict related topic",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "DgxH8k2jJOY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796904729,
+   "code": "DgxH8k2jJOY",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgxKfi8NPpE": {
+   "source": "thenewsminute",
+   "createdUtc": 1796906030,
+   "code": "DgxKfi8NPpE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu region focus"
+  },
+  "DgxHnYjtdMg": {
+   "source": "thenewsminute",
+   "createdUtc": 1796904600,
+   "code": "DgxHnYjtdMg",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20714,5 +20756,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
