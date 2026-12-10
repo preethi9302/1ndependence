@@ -1,186 +1,5 @@
 {
  "posts": {
-  "Dgo-EWrAIh6": {
-   "source": "abpnadu",
-   "createdUtc": 1796631102,
-   "code": "Dgo-EWrAIh6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dgo9sxPJ4wq": {
-   "source": "abpnadu",
-   "createdUtc": 1796630885,
-   "code": "Dgo9sxPJ4wq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgo9TVoDu61": {
-   "source": "abpnadu",
-   "createdUtc": 1796630702,
-   "code": "Dgo9TVoDu61",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo8tlnpUpp": {
-   "source": "abpnadu",
-   "createdUtc": 1796630368,
-   "code": "Dgo8tlnpUpp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dgo8AqciU3v": {
-   "source": "abpnadu",
-   "createdUtc": 1796630021,
-   "code": "Dgo8AqciU3v",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo7eg6nfHX": {
-   "source": "abpnadu",
-   "createdUtc": 1796629739,
-   "code": "Dgo7eg6nfHX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo7cTRpHYD": {
-   "source": "abpnadu",
-   "createdUtc": 1796629702,
-   "code": "Dgo7cTRpHYD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "shriya-saran-tirupati",
-   "scene": "cinema",
-   "head": [
-    "Shriya Visits Tirupati"
-   ],
-   "sub": "Actor Shriya Saran offers prayers at the temple.",
-   "photo": "temple architecture tower",
-   "caption": "🛕 Spotted at the sacred shrine: actor Shriya Saran!\n\n🙏 The popular film star visited Tirupati to offer prayers at the temple.\n\n📍 Fans gathered around as she completed her darshan.\n\n🔍 Celebrities frequently visit the holy site during special occasions.\n\nHave you ever spotted a celebrity at a temple? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu cinema",
-    "Shriya Saran",
-    "Tirupati",
-    "Temple Visit"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgo6_9lCQQa": {
-   "source": "abpnadu",
-   "createdUtc": 1796629491,
-   "code": "Dgo6_9lCQQa",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo-TLrk0Mb": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796631199,
-   "code": "Dgo-TLrk0Mb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story, already handled via Dgo8hnuzebF"
-  },
-  "Dgo9oeNEw8g": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630849,
-   "code": "Dgo9oeNEw8g",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo9Pa6z89m": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630736,
-   "code": "Dgo9Pa6z89m",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgo9BSlk6xH": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630528,
-   "code": "Dgo9BSlk6xH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo8hnuzebF": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630336,
-   "code": "Dgo8hnuzebF",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgo8Zp7zTMA": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630258,
-   "code": "Dgo8Zp7zTMA",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Cyclone Alert on Dec 9"
-   ],
-   "sub": "A potential cyclone is expected to form by Dec 9.",
-   "photo": "heavy rain street",
-   "caption": "⚠️ Are you ready for the upcoming weather changes in Tamil Nadu?\n\n🌧️ Weather officials have announced that a cyclone is likely to form on December 9.\n\n📍 The system is expected to impact regions across Tamil Nadu with potential rainfall.\n\n🔍 Authorities are closely monitoring the Bay of Bengal for further developments.\n\nHave you prepared for the rains yet? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu weather",
-    "Cyclone Alert",
-    "Rain Alert",
-    "Bay of Bengal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dgo8asYDT1J": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630212,
-   "code": "Dgo8asYDT1J",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo8I23E9v5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796630066,
-   "code": "Dgo8I23E9v5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "iran-women-motorcycle-license",
-   "scene": "general",
-   "head": [
-    "Iran Allows Women Riders"
-   ],
-   "sub": "Motorcycle licenses for women to be issued from Dec 22.",
-   "photo": "motorcycle helmet road",
-   "caption": "🛵 Can women in Iran soon get two-wheeler driving licenses?\n\n📜 Authorities in Iran have announced that motorcycle licenses will be issued to women starting December 22.\n\n📍 The decision marks a notable policy update regarding women's rights and mobility in the country.\n\n🔍 Further details on the application process are expected closer to the rollout date.\n\nDid you expect this policy change? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu updates",
-    "Iran women",
-    "Driving License",
-    "Women Rights"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgo5XKIhjvL": {
-   "source": "timesofindia",
-   "createdUtc": 1796630402,
-   "code": "Dgo5XKIhjvL",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgpANdABsZm": {
    "source": "ndtv",
    "createdUtc": 1796632205,
@@ -188,14 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgo9mzePPWu": {
-   "source": "ndtv",
-   "createdUtc": 1796630911,
-   "code": "Dgo9mzePPWu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgpB3E1n3ty": {
    "source": "hindustantimes",
@@ -213,23 +24,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "selvaperundhagai-delimitation"
-  },
-  "Dgo-RrDIM-6": {
-   "source": "hindustantimes",
-   "createdUtc": 1796631187,
-   "code": "Dgo-RrDIM-6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bilkis-bano-supreme-court"
-  },
-  "Dgo84AKn-LK": {
-   "source": "hindustantimes",
-   "createdUtc": 1796630402,
-   "code": "Dgo84AKn-LK",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgpE-nfCBdw": {
    "source": "timesnow",
@@ -276,22 +70,6 @@
    "createdUtc": 1796631702,
    "code": "Dgo_QrnI67b",
    "rising": true,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgo-QA_hAI6": {
-   "source": "timesnow",
-   "createdUtc": 1796631227,
-   "code": "Dgo-QA_hAI6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgo9BP_CH2Q": {
-   "source": "timesnow",
-   "createdUtc": 1796630527,
-   "code": "Dgo9BP_CH2Q",
-   "rising": false,
    "status": "skipped",
    "reason": "promo"
   },
@@ -397,54 +175,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: elections (including results) / political imagery associated with CM title before official context"
-  },
-  "Dgo9ux0jRKA": {
-   "source": "polimernews",
-   "createdUtc": 1796630939,
-   "code": "Dgo9ux0jRKA",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "coimbatore-govt-school-students-flight",
-   "scene": "general",
-   "head": [
-    "First Flight Joy"
-   ],
-   "sub": "Govt school students fly from Chennai to Coimbatore.",
-   "photo": "airplane window in flight",
-   "caption": "✈️ Have you ever experienced your very first flight? \n\n📍 Government school students from Tamil Nadu recently experienced their first-ever flight journey from Chennai to Coimbatore.\n\n🌟 The excited youngsters shared their joyous reactions, stating that it was a truly fun and memorable experience to fly for the very first time.\n\n💬 What was your very first travel experience like? 👇\n\n[Chennai news today, Tamil Nadu school students, Coimbatore news, Govt school students, Chennai to Coimbatore flight]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu school students",
-    "Coimbatore news",
-    "Govt school students",
-    "Chennai to Coimbatore flight"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgo9ux0jRKA.jpg",
-   "photoPage": "https://stocksnap.io/photo/airplane-window-91ZWDHRPM8",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796636763/wwwmlqtcthsn9chacz4k.jpg",
-   "publishingAt": 1796636698
-  },
-  "Dgo9PDEAcLq": {
-   "source": "polimernews",
-   "createdUtc": 1796630664,
-   "code": "Dgo9PDEAcLq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "procedural"
-  },
-  "Dgo8NkaiXCa": {
-   "source": "polimernews",
-   "createdUtc": 1796630105,
-   "code": "Dgo8NkaiXCa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
   },
   "DgpIrH8jNYd": {
    "source": "sunnews",
@@ -669,13 +399,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796631694,
    "code": "Dgo_MVTTG4H",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgo9NCHTnUd": {
-   "source": "newindianexpress",
-   "createdUtc": 1796630653,
-   "code": "Dgo9NCHTnUd",
    "rising": false,
    "status": "unjudged"
   },
@@ -20183,6 +19906,173 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgwotpmFasn": {
+   "source": "the_hindu",
+   "createdUtc": 1796888379,
+   "code": "DgwotpmFasn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwoiimCKNd": {
+   "source": "the_hindu",
+   "createdUtc": 1796888318,
+   "code": "DgwoiimCKNd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life in Tamil Nadu"
+  },
+  "DgwmYKYjeJq": {
+   "source": "the_hindu",
+   "createdUtc": 1796887092,
+   "code": "DgwmYKYjeJq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life in Tamil Nadu"
+  },
+  "Dgwla46Eg_g": {
+   "source": "the_hindu",
+   "createdUtc": 1796886590,
+   "code": "Dgwla46Eg_g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgwgAotEinw": {
+   "source": "the_hindu",
+   "createdUtc": 1796883754,
+   "code": "DgwgAotEinw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local or high-impact appeal for Chennai daily life, procedural central government appointment."
+  },
+  "DgwcWqJDdtd": {
+   "source": "the_hindu",
+   "createdUtc": 1796881837,
+   "code": "DgwcWqJDdtd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic involving religious sites and disputes, which is restricted under the skip rules."
+  },
+  "DgwsMkqhmhE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796890180,
+   "code": "DgwsMkqhmhE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "elections (including results)"
+  },
+  "Dgwr8juoa0w": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796890025,
+   "code": "Dgwr8juoa0w",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwrfHQpYa5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796889774,
+   "code": "DgwrfHQpYa5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwrKsOJKs8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796889606,
+   "code": "DgwrKsOJKs8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwqWRktEKf": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796889188,
+   "code": "DgwqWRktEKf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sivagangai-van-accident"
+  },
+  "DgwqLrIJo8B": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796889091,
+   "code": "DgwqLrIJo8B",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwpLqWpr9J": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796888623,
+   "code": "DgwpLqWpr9J",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgwo-dKBETE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796888475,
+   "code": "Dgwo-dKBETE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgwsn2hlBae": {
+   "source": "thanthitv",
+   "createdUtc": 1796890404,
+   "code": "Dgwsn2hlBae",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgwsfcoNvqn": {
+   "source": "thanthitv",
+   "createdUtc": 1796890343,
+   "code": "DgwsfcoNvqn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwsYwtvuvG": {
+   "source": "thanthitv",
+   "createdUtc": 1796890295,
+   "code": "DgwsYwtvuvG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgwsObdDlDD": {
+   "source": "thanthitv",
+   "createdUtc": 1796890186,
+   "code": "DgwsObdDlDD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dgwr3trhg06": {
+   "source": "thanthitv",
+   "createdUtc": 1796890015,
+   "code": "Dgwr3trhg06",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dgwr00XGZJ-": {
+   "source": "thanthitv",
+   "createdUtc": 1796889980,
+   "code": "Dgwr00XGZJ-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dgwr0qNGrYP": {
+   "source": "thanthitv",
+   "createdUtc": 1796889947,
+   "code": "Dgwr0qNGrYP",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgwrjk6jvNp": {
+   "source": "thanthitv",
+   "createdUtc": 1796889838,
+   "code": "Dgwrjk6jvNp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
   }
  },
  "published": [
@@ -20937,5 +20827,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
