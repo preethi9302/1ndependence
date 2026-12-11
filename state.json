@@ -1,21 +1,5 @@
 {
  "posts": {
-  "Dgst7dZA_vn": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796756895,
-   "code": "Dgst7dZA_vn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgsrb-AIMTG": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796755566,
-   "code": "Dgsrb-AIMTG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgs3f3vE_yO": {
    "source": "indiatoday",
    "createdUtc": 1796761801,
@@ -19736,6 +19720,131 @@
     "politics",
     "major"
    ]
+  },
+  "Dg0ctKlJ7vk": {
+   "source": "polimernews",
+   "createdUtc": 1797016287,
+   "code": "Dg0ctKlJ7vk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg0WQgshsnw": {
+   "source": "polimernews",
+   "createdUtc": 1797012906,
+   "code": "Dg0WQgshsnw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ponneri-anganwadi-protest",
+   "scene": "general",
+   "head": [
+    "Anganwadi Locked 3 Months"
+   ],
+   "sub": "Parents protest in Ponneri as MLA skips opening.",
+   "photo": "rural school building India",
+   "caption": "🚪 Anganwadi centre locked for 3 months in Ponneri!\n\n📍 Parents staged a protest demanding the immediate opening of a newly built Anganwadi centre in Ponneri, Tiruvallur district, which remained closed for three months because the local MLA had not come to inaugurate it.\n\n🔍 The delay caused severe hardship for local families and young children who rely on the facility for daily care and nutritional support.\n\n👥 Frustrated parents gathered at the spot to voice their anger and urged district authorities to intervene and open the centre without waiting for political figures.\n\nHave you faced delays in public facilities near you? 👇",
+   "tags": [
+    "Ponneri news",
+    "Tiruvallur district",
+    "Anganwadi protest",
+    "Tamil Nadu local news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg0MEJfk_3x": {
+   "source": "polimernews",
+   "createdUtc": 1797007553,
+   "code": "Dg0MEJfk_3x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "Dg0KSHqiBBs": {
+   "source": "polimernews",
+   "createdUtc": 1797006622,
+   "code": "Dg0KSHqiBBs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "Dg0I2sIDig7": {
+   "source": "polimernews",
+   "createdUtc": 1797005860,
+   "code": "Dg0I2sIDig7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0YD6RHEJb": {
+   "source": "sunnews",
+   "createdUtc": 1797013805,
+   "code": "Dg0YD6RHEJb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dg0MUnso-cv": {
+   "source": "sunnews",
+   "createdUtc": 1797007701,
+   "code": "Dg0MUnso-cv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg0KTNCo1XO": {
+   "source": "sunnews",
+   "createdUtc": 1797006634,
+   "code": "Dg0KTNCo1XO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dg0JzTlIkAG": {
+   "source": "sunnews",
+   "createdUtc": 1797006451,
+   "code": "Dg0JzTlIkAG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dg0JPWpIBiE": {
+   "source": "sunnews",
+   "createdUtc": 1797006108,
+   "code": "Dg0JPWpIBiE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0IlgKosYi": {
+   "source": "sunnews",
+   "createdUtc": 1797005738,
+   "code": "Dg0IlgKosYi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0NRxDi8sS": {
+   "source": "the_hindu",
+   "createdUtc": 1797008278,
+   "code": "Dg0NRxDi8sS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics (routine statements and alliance friction)"
+  },
+  "Dg0KSryCCHq": {
+   "source": "the_hindu",
+   "createdUtc": 1797006797,
+   "code": "Dg0KSryCCHq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics (statements and reactions)"
   }
  },
  "published": [
@@ -20603,5 +20712,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
