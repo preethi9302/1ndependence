@@ -1,61 +1,5 @@
 {
  "posts": {
-  "DgsFIm0BnKe": {
-   "source": "newindianexpress",
-   "createdUtc": 1796735449,
-   "code": "DgsFIm0BnKe",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsFfxiHAeM": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796735644,
-   "code": "DgsFfxiHAeM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsFUfWHN3Y": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796735561,
-   "code": "DgsFUfWHN3Y",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsElyDtK5F": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796735222,
-   "code": "DgsElyDtK5F",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsDRFxHFZB": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796734476,
-   "code": "DgsDRFxHFZB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsCaQFHJWI": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796734026,
-   "code": "DgsCaQFHJWI",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsDGhuCRoD": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796734380,
-   "code": "DgsDGhuCRoD",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsC6yaiSHj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796734284,
-   "code": "DgsC6yaiSHj",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsIif2BG_U": {
    "source": "news7tamil",
    "createdUtc": 1796737259,
@@ -98,27 +42,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgsFKtaybb-": {
-   "source": "news7tamil",
-   "createdUtc": 1796735482,
-   "code": "DgsFKtaybb-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsEdkvBKvH": {
-   "source": "news7tamil",
-   "createdUtc": 1796735151,
-   "code": "DgsEdkvBKvH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsEDImtiS4": {
-   "source": "news7tamil",
-   "createdUtc": 1796734909,
-   "code": "DgsEDImtiS4",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsJEZbhTfV": {
    "source": "sathiyamnews",
    "createdUtc": 1796737699,
@@ -153,29 +76,6 @@
    "code": "DgsF7n6BeSY",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgsFT_ohyBw": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796735611,
-   "code": "DgsFT_ohyBw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsEmGeh3tn": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796735303,
-   "code": "DgsEmGeh3tn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsEVfohc1f": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796735029,
-   "code": "DgsEVfohc1f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "DgsLmbpSwYI": {
    "source": "indiatoday",
@@ -249,14 +149,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
-  "DgsDvlmymF7": {
-   "source": "indiatoday",
-   "createdUtc": 1796734799,
-   "code": "DgsDvlmymF7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "DgsL1Klp7sI": {
    "source": "abpnadu",
    "createdUtc": 1796738957,
@@ -310,13 +202,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsFUuGpync": {
-   "source": "abpnadu",
-   "createdUtc": 1796735546,
-   "code": "DgsFUuGpync",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgsLGwvzkrv": {
    "source": "jayaplusnews",
@@ -509,22 +394,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "DgsE6Tqz5ZH": {
-   "source": "ndtv",
-   "createdUtc": 1796735468,
-   "code": "DgsE6Tqz5ZH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgsBvKOzoEW": {
-   "source": "ndtv",
-   "createdUtc": 1796734092,
-   "code": "DgsBvKOzoEW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "wishes"
   },
   "DgsPhBejRsr": {
    "source": "hindustantimes",
@@ -19813,6 +19682,178 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dgzx5yemi79": {
+   "source": "thanthitv",
+   "createdUtc": 1796993798,
+   "code": "Dgzx5yemi79",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: sexual assault and death of a child",
+   "story": "puducherry-child-death"
+  },
+  "DgzweAyhWer": {
+   "source": "thanthitv",
+   "createdUtc": 1796993049,
+   "code": "DgzweAyhWer",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dgzv0hMmo08": {
+   "source": "thanthitv",
+   "createdUtc": 1796992707,
+   "code": "Dgzv0hMmo08",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzvvW_hWbP": {
+   "source": "thanthitv",
+   "createdUtc": 1796992667,
+   "code": "DgzvvW_hWbP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzvjlTh9tu": {
+   "source": "thanthitv",
+   "createdUtc": 1796992571,
+   "code": "DgzvjlTh9tu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzuFxOGjwW": {
+   "source": "thanthitv",
+   "createdUtc": 1796991800,
+   "code": "DgzuFxOGjwW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgztkIjJJFC": {
+   "source": "thanthitv",
+   "createdUtc": 1796991526,
+   "code": "DgztkIjJJFC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgztB5Vmsur": {
+   "source": "thanthitv",
+   "createdUtc": 1796991243,
+   "code": "DgztB5Vmsur",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzz2HHhvWQ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796994841,
+   "code": "Dgzz2HHhvWQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive: death incident",
+   "story": "pune-metro-man-death"
+  },
+  "DgzzkwEh8AU": {
+   "source": "newindianexpress",
+   "createdUtc": 1796994690,
+   "code": "DgzzkwEh8AU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzwXmFhMN1": {
+   "source": "newindianexpress",
+   "createdUtc": 1796993076,
+   "code": "DgzwXmFhMN1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzqxY3hL6n": {
+   "source": "newindianexpress",
+   "createdUtc": 1796990062,
+   "code": "DgzqxY3hL6n",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzkkoKHc1m": {
+   "source": "newindianexpress",
+   "createdUtc": 1796986810,
+   "code": "DgzkkoKHc1m",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzgtBxhTWs": {
+   "source": "newindianexpress",
+   "createdUtc": 1796984846,
+   "code": "DgzgtBxhTWs",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgzfoazh0to": {
+   "source": "newindianexpress",
+   "createdUtc": 1796984221,
+   "code": "Dgzfoazh0to",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgzzcz4BIg0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796994719,
+   "code": "Dgzzcz4BIg0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusation and assault complaint"
+  },
+  "DgzzhThjEW-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796994654,
+   "code": "DgzzhThjEW-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anbil-mahesh-bail"
+  },
+  "DgzyyFrmeiy": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796994297,
+   "code": "DgzyyFrmeiy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine minor event / promo (appeal 1)"
+  },
+  "Dgzyf8kDOfK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796994119,
+   "code": "Dgzyf8kDOfK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "taj-mahal-marble-london-auction"
+  },
+  "DgzwxlJjOlz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796993215,
+   "code": "DgzwxlJjOlz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzwmrlGNu1": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796993142,
+   "code": "DgzwmrlGNu1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzwSKZhvyq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796993039,
+   "code": "DgzwSKZhvyq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzwRJoleS1": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796992980,
+   "code": "DgzwRJoleS1",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20650,5 +20691,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
