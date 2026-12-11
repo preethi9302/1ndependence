@@ -1,29 +1,5 @@
 {
  "posts": {
-  "DgrJlWFkT7L": {
-   "source": "indianexpress",
-   "createdUtc": 1796693402,
-   "code": "DgrJlWFkT7L",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Lifestyle promo article"
-  },
-  "Dgq2cvlB5cp": {
-   "source": "timesnow",
-   "createdUtc": 1796694193,
-   "code": "Dgq2cvlB5cp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "Dgq190_NwRj": {
-   "source": "timesnow",
-   "createdUtc": 1796693947,
-   "code": "Dgq190_NwRj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "Dgq4e_KhCMf": {
    "source": "cnnnews18",
    "createdUtc": 1796695300,
@@ -47,22 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq2fBJl30Y": {
-   "source": "cnnnews18",
-   "createdUtc": 1796694210,
-   "code": "Dgq2fBJl30Y",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgptpl5BCza": {
-   "source": "cnnnews18",
-   "createdUtc": 1796693857,
-   "code": "Dgptpl5BCza",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dgq5wi1l4Ez": {
    "source": "polimernews",
@@ -104,29 +64,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgq2b7BI-27": {
-   "source": "polimernews",
-   "createdUtc": 1796694186,
-   "code": "Dgq2b7BI-27",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq13GTjeMF": {
-   "source": "polimernews",
-   "createdUtc": 1796693949,
-   "code": "Dgq13GTjeMF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq1tGTCI5B": {
-   "source": "polimernews",
-   "createdUtc": 1796693829,
-   "code": "Dgq1tGTCI5B",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgq51IPoepQ": {
    "source": "sunnews",
    "createdUtc": 1796695968,
@@ -165,28 +102,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
-  },
-  "Dgq1VMegHz7": {
-   "source": "sunnews",
-   "createdUtc": 1796693605,
-   "code": "Dgq1VMegHz7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgq0qjYowwL": {
-   "source": "sunnews",
-   "createdUtc": 1796693339,
-   "code": "Dgq0qjYowwL",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq0QnaonAQ": {
-   "source": "sunnews",
-   "createdUtc": 1796693048,
-   "code": "Dgq0QnaonAQ",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgq82dkJcYl": {
    "source": "puthiyathalaimurai",
@@ -454,24 +369,6 @@
    "reason": "Same story from several channels is posted once",
    "story": "tiger-escape-chennai"
   },
-  "Dgq16tQDIbo": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796693931,
-   "code": "Dgq16tQDIbo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgqz8zNTlqN": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796693071,
-   "code": "Dgqz8zNTlqN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
   "DgrBQLHhP-K": {
    "source": "news7tamil",
    "createdUtc": 1796699857,
@@ -719,14 +616,6 @@
    "source": "indiatoday",
    "createdUtc": 1796694618,
    "code": "Dgq3QHxy7bF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgq1GthCnd4": {
-   "source": "indiatoday",
-   "createdUtc": 1796693493,
-   "code": "Dgq1GthCnd4",
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
@@ -20094,6 +19983,110 @@
    "code": "DgydV9JT0fj",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgyii6WHE13": {
+   "source": "ndtv",
+   "createdUtc": 1796952192,
+   "code": "Dgyii6WHE13",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news, not relevant to Chennai or India's local daily life."
+  },
+  "Dgyh6VHHEY4": {
+   "source": "ndtv",
+   "createdUtc": 1796951859,
+   "code": "Dgyh6VHHEY4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Conference promo, no hard news."
+  },
+  "DgyfnDVkz7G": {
+   "source": "ndtv",
+   "createdUtc": 1796950653,
+   "code": "DgyfnDVkz7G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event snippet/promo, no hard news."
+  },
+  "DgyfFM6Rq_w": {
+   "source": "ndtv",
+   "createdUtc": 1796950438,
+   "code": "DgyfFM6Rq_w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event snippet/statement, no local relevance."
+  },
+  "DgyfBuKxTNI": {
+   "source": "ndtv",
+   "createdUtc": 1796950398,
+   "code": "DgyfBuKxTNI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview snippet/show clip, no hard news."
+  },
+  "DgyeKPONsjF": {
+   "source": "ndtv",
+   "createdUtc": 1796949959,
+   "code": "DgyeKPONsjF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Conference panel discussion, no hard news."
+  },
+  "DgydfCStOIl": {
+   "source": "ndtv",
+   "createdUtc": 1796949593,
+   "code": "DgydfCStOIl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Conference snippet, no local relevance."
+  },
+  "DgydHWXh5HB": {
+   "source": "ndtv",
+   "createdUtc": 1796949399,
+   "code": "DgydHWXh5HB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgyija2Eqlc": {
+   "source": "hindustantimes",
+   "createdUtc": 1796952196,
+   "code": "Dgyija2Eqlc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political reaction statement, low appeal rating."
+  },
+  "Dgyf8Jmnx5C": {
+   "source": "hindustantimes",
+   "createdUtc": 1796950801,
+   "code": "Dgyf8Jmnx5C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Court order from Allahabad High Court regarding Noida, not relevant to Tamil Nadu."
+  },
+  "DgwkwZuCw34": {
+   "source": "indianexpress",
+   "createdUtc": 1796952601,
+   "code": "DgwkwZuCw34",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, global business news."
+  },
+  "DgxJ8uZiuiO": {
+   "source": "indianexpress",
+   "createdUtc": 1796949002,
+   "code": "DgxJ8uZiuiO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgwlA2NiN2g": {
+   "source": "indianexpress",
+   "createdUtc": 1796945400,
+   "code": "DgwlA2NiN2g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -20895,5 +20888,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
