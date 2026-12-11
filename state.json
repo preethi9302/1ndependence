@@ -18,15 +18,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "mumbai-bmc-banner-removal"
   },
-  "DgtFKPpk9gm": {
-   "source": "indiatoday",
-   "createdUtc": 1796769001,
-   "code": "DgtFKPpk9gm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-moga-rally-punjab"
-  },
   "DgtXc-MsRG6": {
    "source": "abpnadu",
    "createdUtc": 1796778605,
@@ -21023,5 +21014,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
