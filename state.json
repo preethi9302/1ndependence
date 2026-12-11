@@ -1,136 +1,5 @@
 {
  "posts": {
-  "DgrfLU9pg7q": {
-   "source": "abpnadu",
-   "createdUtc": 1796715546,
-   "code": "DgrfLU9pg7q",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tangedco-tnpsc-govt-jobs",
-   "scene": "general",
-   "head": [
-    "1,166 Government Jobs"
-   ],
-   "sub": "TANGEDCO and TNPSC announce 1166 vacancies.",
-   "photo": "government office desk",
-   "caption": "💼 1,166 government job vacancies announced in Tamil Nadu!\n\n📋 A total of 1,166 new government positions have been notified through recruitment channels including TANGEDCO and TNPSC.\n\n🔍 Aspirants can check the official portals for eligibility criteria and application details.\n\nAre you preparing for government exams this year? 👇",
-   "tags": [
-    "TANGEDCO",
-    "TNPSC",
-    "Tamil Nadu jobs",
-    "Chennai news today",
-    "Government Jobs"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ]
-  },
-  "DgreJtGib5d": {
-   "source": "abpnadu",
-   "createdUtc": 1796715040,
-   "code": "DgreJtGib5d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgrdwN-D0AN": {
-   "source": "abpnadu",
-   "createdUtc": 1796714833,
-   "code": "DgrdwN-D0AN",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "google-search-cm-vijay",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Flies to Norway"
-   ],
-   "sub": "Public warmly sends off CM Vijay to Norway.",
-   "photo": "airport terminal departure",
-   "caption": "✈️ CM Vijay flies to Norway amid warm public send-off!\n\n Norway has become the focal point as CM Vijay departed for the country, with enthusiastic crowds gathering at the airport to send him off.\n\n🌟 The journey follows recent high-profile search trends and discussions surrounding his leadership.\n\nDo you track political leaders' international visits? 👇",
-   "tags": [
-    "CM Vijay",
-    "Norway",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "tvk"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "Dgrc_ovpNHh": {
-   "source": "abpnadu",
-   "createdUtc": 1796714401,
-   "code": "Dgrc_ovpNHh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrcZUTjoHV": {
-   "source": "abpnadu",
-   "createdUtc": 1796714113,
-   "code": "DgrcZUTjoHV",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "selvaperundhagai-delimitation",
-   "scene": "politics",
-   "head": [
-    "Congress Leaders Clash"
-   ],
-   "sub": "Selvaperunthagai and Manickam Tagore spar.",
-   "photo": "political meeting stage",
-   "caption": "💥 Selvaperunthagai and Manickam Tagore clash in verbal duel!\n\n🗣️ A sharp exchange of words has erupted between prominent Congress leaders Selvaperunthagai and Manickam Tagore over national policy discussions including the delimitation bill.\n\n🏛️ The political sparring within the party circles has drawn significant attention across Tamil Nadu.\n\nAre intra-party debates healthy for political growth? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Selvaperunthagai",
-    "Manickam Tagore",
-    "Congress",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgrfsJBzDE2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796715816,
-   "code": "DgrfsJBzDE2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgretIAzw7p": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796715359,
-   "code": "DgretIAzw7p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "avadi-drug-raid-thirumullaivoyal"
-  },
-  "DgreXCsTO5q": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796715147,
-   "code": "DgreXCsTO5q",
-   "rising": true,
-   "status": "skipped",
-   "reason": "this is an allegation, so the head must say who alleges it, using Alleges, Claims, Accuses or Says"
-  },
-  "DgrZAzaBMXm": {
-   "source": "timesofindia",
-   "createdUtc": 1796714101,
-   "code": "DgrZAzaBMXm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgrg-tBBkTM": {
    "source": "ndtv",
    "createdUtc": 1796716531,
@@ -154,30 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgrfF_fMLk8": {
-   "source": "hindustantimes",
-   "createdUtc": 1796715537,
-   "code": "DgrfF_fMLk8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgreDlJoZGr": {
-   "source": "hindustantimes",
-   "createdUtc": 1796714958,
-   "code": "DgreDlJoZGr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgreO05p574": {
-   "source": "indianexpress",
-   "createdUtc": 1796714879,
-   "code": "DgreO05p574",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos, wishes, promos, show clips, memes"
   },
   "DgrlatsNy5T": {
    "source": "timesnow",
@@ -265,30 +110,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
    "story": "akhilesh-yadav-up-2027"
-  },
-  "DgrfI-LBLg-": {
-   "source": "cnnnews18",
-   "createdUtc": 1796715588,
-   "code": "DgrfI-LBLg-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Broad international commentary without direct local Chennai impact."
-  },
-  "Dgre-_tCGgr": {
-   "source": "cnnnews18",
-   "createdUtc": 1796715444,
-   "code": "Dgre-_tCGgr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai region"
-  },
-  "DgreCIroPXo": {
-   "source": "cnnnews18",
-   "createdUtc": 1796714945,
-   "code": "DgreCIroPXo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai region"
   },
   "Dgrlm2sCY2g": {
    "source": "polimernews",
@@ -441,13 +262,6 @@
     "dailyLife",
     "major"
    ]
-  },
-  "DgrdhxkDWXn": {
-   "source": "the_hindu",
-   "createdUtc": 1796714680,
-   "code": "DgrdhxkDWXn",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dgro1oZpS1D": {
    "source": "puthiyathalaimurai",
@@ -688,23 +502,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations and sensitive violence outside Tamil Nadu"
-  },
-  "DgrfHJohHSu": {
-   "source": "newindianexpress",
-   "createdUtc": 1796715557,
-   "code": "DgrfHJohHSu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
-  },
-  "DgrezzRBPgW": {
-   "source": "newindianexpress",
-   "createdUtc": 1796715392,
-   "code": "DgrezzRBPgW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgrtbZRHOmh": {
    "source": "newstamil24x7digital",
@@ -19588,6 +19385,334 @@
    "code": "DgzDUFyBPfp",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgzNv7YSWej": {
+   "source": "indiatoday",
+   "createdUtc": 1796974846,
+   "code": "DgzNv7YSWej",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Mumbai restaurant licence issue outside Tamil Nadu."
+  },
+  "DgzNXlNyRaI": {
+   "source": "indiatoday",
+   "createdUtc": 1796974646,
+   "code": "DgzNXlNyRaI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Karnataka assembly legislation."
+  },
+  "DgzLNEfSkzb": {
+   "source": "indiatoday",
+   "createdUtc": 1796973554,
+   "code": "DgzLNEfSkzb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensory topic or low local relevance for Chennai"
+  },
+  "DgzJCSEykVf": {
+   "source": "indiatoday",
+   "createdUtc": 1796972389,
+   "code": "DgzJCSEykVf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news without direct impact on Chennai or Tamil Nadu"
+  },
+  "DgzHl-Nte9H": {
+   "source": "indiatoday",
+   "createdUtc": 1796971650,
+   "code": "DgzHl-Nte9H",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgzGZZUjZA3": {
+   "source": "indiatoday",
+   "createdUtc": 1796970988,
+   "code": "DgzGZZUjZA3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgzFtH9yQDY": {
+   "source": "indiatoday",
+   "createdUtc": 1796970628,
+   "code": "DgzFtH9yQDY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzE3juhUnM": {
+   "source": "indiatoday",
+   "createdUtc": 1796970187,
+   "code": "DgzE3juhUnM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "junagadh-woman-crime"
+  },
+  "DgzNVsEptor": {
+   "source": "abpnadu",
+   "createdUtc": 1796974629,
+   "code": "DgzNVsEptor",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political statement by Udhayanidhi Stalin on alliances."
+  },
+  "DgzMXekpdZW": {
+   "source": "abpnadu",
+   "createdUtc": 1796974217,
+   "code": "DgzMXekpdZW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Tiger Search"
+   ],
+   "sub": "Intense overnight operation to tranquilize Tiger T37.",
+   "photo": "forest rescue operation wildlife",
+   "caption": "🐅 Dramatic rescue operations continue inside Vandalur Zoo!\n\n📍 Forest department teams worked through the night in an intense operation involving tranquilizer darts to secure Tiger T37.\n\n🌲 Officials are tirelessly tracking the animal as it moves through the area.\n\nHave you heard about this wildlife rescue? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai tiger escape",
+    "Tamil Nadu forest department",
+    "Vandalur news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgzLBQtklHu": {
+   "source": "abpnadu",
+   "createdUtc": 1796973447,
+   "code": "DgzLBQtklHu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzKt_DJt_w": {
+   "source": "abpnadu",
+   "createdUtc": 1796973255,
+   "code": "DgzKt_DJt_w",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "madras-high-court-tiruvannamalai",
+   "scene": "politics",
+   "head": [
+    "Madras HC Question"
+   ],
+   "sub": "Why basic facilities were not provided for devotees.",
+   "photo": "Arunachaleswarar Temple Tiruvannamalai",
+   "caption": "🏛️ Madras High Court questions lack of facilities for devotees!\n\n❓ The Madras High Court has questioned why basic facilities were not provided to devotees in Tiruvannamalai.\n\n❓ Have you faced issues during temple visits? Let us know below! 👇",
+   "tags": [
+    "Madras High Court",
+    "Tiruvannamalai",
+    "ArunachaleswararTemple",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgzKRLxgTlQ": {
+   "source": "abpnadu",
+   "createdUtc": 1796973047,
+   "code": "DgzKRLxgTlQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news without direct impact on Chennai or Tamil Nadu"
+  },
+  "DgzJf2vpjsv": {
+   "source": "abpnadu",
+   "createdUtc": 1796972615,
+   "code": "DgzJf2vpjsv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzIvSWpo4v": {
+   "source": "abpnadu",
+   "createdUtc": 1796972217,
+   "code": "DgzIvSWpo4v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzInDglHT_": {
+   "source": "abpnadu",
+   "createdUtc": 1796972188,
+   "code": "DgzInDglHT_",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Kumki elephant rests after search operation.",
+   "photo": "elephant in forest",
+   "caption": "🐘 Kumki elephant takes a well-deserved rest after search operations!\n\n🌳 The kumki elephant deployed to search for a tiger in Vandalur got tired from the search efforts and went to rest.\n\n👀 Have you been following this wildlife update? Tell us below! 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Kumki Elephant",
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgzOER5T8ji": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796975013,
+   "code": "DgzOER5T8ji",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine district collector visit with no major impact on daily life."
+  },
+  "DgzNzYUTymu": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796974875,
+   "code": "DgzNzYUTymu",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "yogi-babu-arjun-per-pathu",
+   "scene": "cinema",
+   "head": [
+    "Yogi Babu's 300th Film"
+   ],
+   "sub": "Arjunan Per Pathu releases on Jan 1, 2027.",
+   "photo": "film slate movie clapperboard",
+   "caption": "🎬 Yogi Babu hits a major milestone in Kollywood!\n\n🏢 Comedian Yogi Babu's 300th film titled ‘Arjunan Per Pathu’ has been officially announced for release.\n\n📅 The movie is scheduled to hit the big screens on January 1, 2027.\n\nHave you been following Yogi Babu's career? 👇",
+   "tags": [
+    "Yogi Babu",
+    "Tamil cinema news",
+    "Kollywood updates",
+    "Chennai entertainment",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzNVAvTGTp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796974626,
+   "code": "DgzNVAvTGTp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vadipatti-farmers-protest",
+   "scene": "politics",
+   "head": [
+    "Farmers Protest in Vadipatti"
+   ],
+   "sub": "Over 200 farmers siege PWD office over water sharing.",
+   "photo": "farmers protest crowd India",
+   "caption": "🌾 Tension erupts over Vaigai river water sharing in Madurai district!\n\n📍 Over 200 farmers staged a protest by surrounding the PWD office in Vadipatti.\n\n💧 The agitation was led over the Vaigai basin water sharing dispute affecting local agriculture.\n\nHave you faced water sharing issues in your area? 👇",
+   "tags": [
+    "Vadipatti protest",
+    "Madurai news",
+    "Tamil Nadu farmers",
+    "Vaigai water sharing",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "DgzMixTzf5p": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796974206,
+   "code": "DgzMixTzf5p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview anecdote about an on-set incident."
+  },
+  "DgzMi6jTvE2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796974205,
+   "code": "DgzMi6jTvE2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political opinion and criticism."
+  },
+  "DgzLqYHzaS2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796973802,
+   "code": "DgzLqYHzaS2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine court petition dismissal for a political figure."
+  },
+  "DgzKt4BzFJZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796973305,
+   "code": "DgzKt4BzFJZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ilaiyaraaja-simran-movie-pooja",
+   "scene": "cinema",
+   "head": [
+    "Ilaiyaraaja & Simran"
+   ],
+   "sub": "New movie pooja video released.",
+   "photo": "film slate movie pooja",
+   "caption": "🎬 Ilaiyaraaja and Simran team up for a new movie!\n\n🎥 A pooja video of the upcoming film featuring music by Ilaiyaraaja and starring Simran has been released.\n\n🍿 Are you excited for this musical combination? Tell us in the comments! 👇",
+   "tags": [
+    "Ilaiyaraaja",
+    "Simran",
+    "Tamil Cinema",
+    "Chennai cinema",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzKy3-zbIc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796973298,
+   "code": "DgzKy3-zbIc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "tamilisai-modi-bharathi",
+   "scene": "politics",
+   "head": [
+    "Modi is Bharathi"
+   ],
+   "sub": "Tamilisai Soundararajan praises PM Narendra Modi.",
+   "photo": "Indian flag political event",
+   "caption": "🗣️ Tamilisai Soundararajan compares PM Modi to Bharathiyar!\n\n🇮🇳 Tamilisai Soundararajan stated that they see Prime Minister Narendra Modi as the reincarnation of Bharathiyar.\n\n💭 What are your thoughts on this statement? Let us know below! 👇",
+   "tags": [
+    "Tamilisai Soundararajan",
+    "Narendra Modi",
+    "BJP Tamil Nadu",
+    "Chennai politics",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -20392,5 +20517,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
