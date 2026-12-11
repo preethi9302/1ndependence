@@ -1,217 +1,5 @@
 {
  "posts": {
-  "DgrVnn3JlGe": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796710538,
-   "code": "DgrVnn3JlGe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrVfpdhSIi": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796710491,
-   "code": "DgrVfpdhSIi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrY11tkiQe": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796712260,
-   "code": "DgrY11tkiQe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgrYvS2kZGF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796712208,
-   "code": "DgrYvS2kZGF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrYTssufFS": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796712019,
-   "code": "DgrYTssufFS",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "chennai-anganwadi-ponniammanmedu",
-   "scene": "chennai",
-   "head": [
-    "New Anganwadi in Chennai"
-   ],
-   "sub": "Mayor Priya opens centers in Ponniammanmedu.",
-   "photo": "Chennai corporation school building",
-   "caption": "🏫 New Anganwadi centers opened in Chennai today!\n\n📍 Chennai Mayor Priya inaugurated the newly opened Anganwadi centers by cutting a ribbon in Ponniammanmedu.\n\nWhat do you think of this facility? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu news",
-    "Mayor Priya",
-    "Ponniammanmedu",
-    "Chennai Corporation"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgrX20uF8ds": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796711715,
-   "code": "DgrX20uF8ds",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-dargah-petition",
-   "scene": "politics",
-   "head": [
-    "Dargah Moves SC"
-   ],
-   "sub": "Petition filed for Sandhanakoodu festival.",
-   "photo": "Supreme Court of India building",
-   "caption": "🏛️ Supreme Court approached over temple town festival dispute!\n\n⚖️ The Thiruparankundram Sikandar Dargah has filed a petition in the Supreme Court seeking permission to conduct the Sandhanakoodu festival in Thiruparankundram.\n\nWill permission be granted? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Thiruparankundram",
-    "Sikandar Dargah",
-    "Supreme Court"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgrXCx3FDkp": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796711354,
-   "code": "DgrXCx3FDkp",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Catch Man-Eater Alive"
-   ],
-   "sub": "TN Forest Minister orders officials for operation.",
-   "photo": "forest wildlife rescue",
-   "caption": "⚠️ Forest Minister orders officials to capture man-eater tiger alive!\n\n🐅 Tamil Nadu Forest Minister Ranjithkumar has issued strict directions to authorities to capture the man-eating tiger alive. The operation is currently underway with full effort to ensure safety.\n\n🌿 Officials have been instructed to execute the rescue safely without harming any animals during the search process.\n\nHave you been following this wildlife alert in your area? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tiger search",
-    "Wildlife alert"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgrWE26jQNH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796710812,
-   "code": "DgrWE26jQNH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrVlwpEnAm": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796710543,
-   "code": "DgrVlwpEnAm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgrYzdXFFTq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796712224,
-   "code": "DgrYzdXFFTq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "puducherry-jellyfish",
-   "scene": "general",
-   "head": [
-    "Jellyfish in Puducherry"
-   ],
-   "sub": "Locals spot jellyfish in Sankarabarani river.",
-   "photo": "jellyfish in river water",
-   "caption": "🪼 Are jellyfish found in Puducherry rivers now?\n\n🌊 Public gathered to watch jellyfish spotted in the Sankarabarani river near Idayarpalayam in Puducherry from the river bridge with great interest.\n\nHave you ever seen this before? 👇",
-   "tags": [
-    "Puducherry news",
-    "Tamil Nadu news",
-    "Puducherry jellyfish",
-    "Sankarabarani river",
-    "News18 TamilNadu"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgrXjCyDl25": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796711573,
-   "code": "DgrXjCyDl25",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
-  "DgrWzwMGj5M": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796711158,
-   "code": "DgrWzwMGj5M",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgrWQTyD7U_": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796710868,
-   "code": "DgrWQTyD7U_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgrWDn8DcZc": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796710799,
-   "code": "DgrWDn8DcZc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgrV-gGGai8": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796710743,
-   "code": "DgrV-gGGai8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgrV7Mxknr_": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796710717,
-   "code": "DgrV7Mxknr_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgrV7-1oBI4": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796710701,
-   "code": "DgrV7-1oBI4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Involves elections, political actors, or restricted entities"
-  },
   "DgrcCg7hGqO": {
    "source": "news7tamil",
    "createdUtc": 1796713917,
@@ -365,22 +153,6 @@
     "breaking"
    ]
   },
-  "DgrYKFyBQgf": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796711868,
-   "code": "DgrYKFyBQgf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrWW3lhX0h": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796710953,
-   "code": "DgrWW3lhX0h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrbsKFybAK": {
    "source": "indiatoday",
    "createdUtc": 1796713746,
@@ -405,15 +177,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "akhilesh-yadav-up-2027"
-  },
-  "DgrYwAoDb5F": {
-   "source": "indiatoday",
-   "createdUtc": 1796712175,
-   "code": "DgrYwAoDb5F",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "world-chess-championship-gukesh"
   },
   "DgrfLU9pg7q": {
    "source": "abpnadu",
@@ -715,14 +478,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgrT2VVknf-": {
-   "source": "timesofindia",
-   "createdUtc": 1796711402,
-   "code": "DgrT2VVknf-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "not related to Chennai or Tamil Nadu"
-  },
   "Dgrg-tBBkTM": {
    "source": "ndtv",
    "createdUtc": 1796716531,
@@ -746,14 +501,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgrXlW4uNjb": {
-   "source": "ndtv",
-   "createdUtc": 1796711716,
-   "code": "DgrXlW4uNjb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   },
   "Dgri1WRnwxx": {
    "source": "hindustantimes",
@@ -803,22 +550,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
   },
-  "DgrWNcen5De": {
-   "source": "hindustantimes",
-   "createdUtc": 1796710801,
-   "code": "DgrWNcen5De",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgrV7W5H8jM": {
-   "source": "hindustantimes",
-   "createdUtc": 1796710738,
-   "code": "DgrV7W5H8jM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
   "DgreO05p574": {
    "source": "indianexpress",
    "createdUtc": 1796714879,
@@ -834,14 +565,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DgrXo9KCKJA": {
-   "source": "indianexpress",
-   "createdUtc": 1796711598,
-   "code": "DgrXo9KCKJA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   },
   "DgrlatsNy5T": {
    "source": "timesnow",
@@ -1151,14 +874,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: crime accusations"
-  },
-  "DgrXhcICnXC": {
-   "source": "the_hindu",
-   "createdUtc": 1796711620,
-   "code": "DgrXhcICnXC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "Dgro1oZpS1D": {
    "source": "puthiyathalaimurai",
@@ -19845,6 +19560,328 @@
    "rising": true,
    "status": "skipped",
    "reason": "Global celebrity news outside Tamil Nadu."
+  },
+  "DgzGxSaBkW8": {
+   "source": "newindianexpress",
+   "createdUtc": 1796971235,
+   "code": "DgzGxSaBkW8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DgzDHXJhVQ5": {
+   "source": "newindianexpress",
+   "createdUtc": 1796969312,
+   "code": "DgzDHXJhVQ5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news"
+  },
+  "DgzAGyNhSry": {
+   "source": "newindianexpress",
+   "createdUtc": 1796967805,
+   "code": "DgzAGyNhSry",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news"
+  },
+  "Dgy-52khyeX": {
+   "source": "newindianexpress",
+   "createdUtc": 1796967064,
+   "code": "Dgy-52khyeX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news"
+  },
+  "Dgy37mhvyf9": {
+   "source": "newindianexpress",
+   "createdUtc": 1796963405,
+   "code": "Dgy37mhvyf9",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "india-eu-fta-signing",
+   "scene": "national",
+   "head": [
+    "India-EU FTA To Be Signed"
+   ],
+   "sub": "PM Modi starts a four-nation tour.",
+   "photo": "globe trade flags",
+   "caption": "India and the European Union are set to sign their long-delayed free trade agreement in Brussels! 🤝\n\n📌 Prime Minister Narendra Modi began a four-nation tour including Prague, Canada, and the G20 Leaders' Summit in Miami, with the FTA signing in Brussels scheduled for December 16.\n\nHow do you think this trade deal will impact the economy? 👇\n\n[India EU FTA, Narendra Modi tour, Chennai business news, Tamil Nadu economy, global trade]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "tags": [
+    "India EU FTA",
+    "Narendra Modi tour",
+    "Chennai business news",
+    "Tamil Nadu economy",
+    "global trade"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgy37mhvyf9.jpg",
+   "photoPage": "https://www.flickr.com/photos/41284017@N08/28312418945",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796971527/sreqzoq6qmvcqoqt2oiq.jpg",
+   "publishingAt": 1796971478
+  },
+  "Dgy0tfeBhc8": {
+   "source": "newindianexpress",
+   "createdUtc": 1796961718,
+   "code": "Dgy0tfeBhc8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece without factual reporting of an event."
+  },
+  "DgzHIJoDcof": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796971426,
+   "code": "DgzHIJoDcof",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzG8OUhfce": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796971332,
+   "code": "DgzG8OUhfce",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague"
+  },
+  "DgzGCFDlAKZ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796970869,
+   "code": "DgzGCFDlAKZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anbil-mahesh-bail",
+   "scene": "politics",
+   "head": [
+    "Anbil Mahesh Gets Bail"
+   ],
+   "sub": "Lawyer Wilson welcomes the court order.",
+   "photo": "court building law symbol",
+   "caption": "A conditional bail has been granted to former DMK minister Anbil Mahesh! ⚖️\n\n📌 Advocate Wilson stated in an interview that the complaint was filed only after a regime change and claimed there is an intention to bring a bad name to the DMK, adding that they welcome the court's verdict.\n\nWhat are your thoughts on this legal development? 👇",
+   "tags": [
+    "Anbil Mahesh",
+    "DMK news",
+    "Tamil Nadu politics",
+    "Chennai seithigal",
+    "bail news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgzGGs3kUzc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796970868,
+   "code": "DgzGGs3kUzc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DgzGCtUjqzu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796970811,
+   "code": "DgzGCtUjqzu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bmw-price-hike-2027",
+   "scene": "business",
+   "head": [
+    "BMW Cars Price Hike"
+   ],
+   "sub": "Prices to go up by 3% starting from January.",
+   "photo": "luxury car showroom Chennai",
+   "caption": "💔 Bad news for car lovers as prices are set to rise!\n\n🚗 BMW has announced that it will increase the prices of all its car models by up to 3% starting from January.\n\n📈 The company stated that the hike is due to rising costs of raw materials needed for production, along with increased transportation and freight handling expenses.\n\nWill this affect your dream car purchase? 👇",
+   "tags": [
+    "BMW price hike",
+    "Chennai business news",
+    "Tamil Nadu auto news",
+    "Car price increase",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DgzFZTOjsfH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796970473,
+   "code": "DgzFZTOjsfH",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Forest department continues search on the 7th day.",
+   "photo": "dense forest greenery Tamil Nadu",
+   "caption": "🐅 Is the search for the escaped tiger still ongoing?\n\n🌲 The forest department is continuing its search for the tiger that escaped from Vandalur in Chennai, now entering the 7th day of operations.\n\n📱 Former minister Ma. Subramanian shared a post on X clarifying an old photo from a foreign zoo trip to address confusion, stating it was not AI-generated.\n\nHave you been following this wildlife search? 👇",
+   "tags": [
+    "Vandalur tiger Chennai",
+    "Ma Subramanian",
+    "Chennai wildlife news",
+    "Tamil Nadu forest department",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgzEv-zD4Ha": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796970156,
+   "code": "DgzEv-zD4Ha",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Sensitive topic"
+  },
+  "DgzEVnQCdXj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796969948,
+   "code": "DgzEVnQCdXj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzGoYcG5ub": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796971112,
+   "code": "DgzGoYcG5ub",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzFTfJkQvw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796970454,
+   "code": "DgzFTfJkQvw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "DgzE9Y3kVvT": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796970274,
+   "code": "DgzE9Y3kVvT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzE6qaDWrF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796970233,
+   "code": "DgzE6qaDWrF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nellai-ice-cream-godown-fire"
+  },
+  "DgzD_FLjOoR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796969749,
+   "code": "DgzD_FLjOoR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-zoo-wall-maintenance",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Wall Issue"
+   ],
+   "sub": "Minister Nirmalkumar comments on Vandalur Zoo wall.",
+   "photo": "zoo park boundary wall",
+   "caption": "🐅 Minister Nirmalkumar states that the Vandalur Zoo compound wall was not maintained properly in the past!\n\n🌳 The remarks were made regarding the maintenance standards at the prominent park.\n\nHave you visited Vandalur Zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo Chennai",
+    "Tamil Nadu politics",
+    "Minister Nirmalkumar",
+    "Chennai news today",
+    "Vandalur park"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgzDs4vFOc-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796969602,
+   "code": "DgzDs4vFOc-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "nirmalkumar-dmk-delimitation",
+   "scene": "politics",
+   "head": [
+    "Delimitation Betrayal Claim"
+   ],
+   "sub": "Minister Nirmalkumar accuses DMK on delimitation.",
+   "photo": "political meeting podium",
+   "caption": "🗳️ Minister Nirmalkumar accuses the DMK of betraying India over the constituency delimitation issue!\n\n🗣️ The strong political statement was made during an address.\n\nWhat is your take on this issue? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "DMK news",
+    "Minister Nirmalkumar",
+    "Chennai political news",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "DgzCC57jWVi": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796968736,
+   "code": "DgzCC57jWVi",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bullet-train-trial-run",
+   "scene": "general",
+   "head": [
+    "Japan E5 Bullet Train"
+   ],
+   "sub": "Videos of the red livery train go viral.",
+   "photo": "bullet train on tracks",
+   "caption": "Videos of the new red-liveried Japan E5 Series Shinkansen bullet train have gone viral on social media! 🚄\n\n📌 The high-speed train is set to be brought in for trial runs on the Mumbai-Ahmedabad high-speed rail corridor.\n\nWould you want to travel on this bullet train? 👇",
+   "tags": [
+    "Bullet Train India",
+    "Mumbai Ahmedabad",
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Japan Shinkansen"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzBYrMjWTo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796968362,
+   "code": "DgzBYrMjWTo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
   }
  },
  "published": [
@@ -20646,5 +20683,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
