@@ -31,14 +31,6 @@
    "status": "skipped",
    "reason": "Lifestyle promo article"
   },
-  "DgqnTvnJc93": {
-   "source": "indianexpress",
-   "createdUtc": 1796689802,
-   "code": "DgqnTvnJc93",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "Dgq2cvlB5cp": {
    "source": "timesnow",
    "createdUtc": 1796694193,
@@ -20063,6 +20055,29 @@
    "code": "DgyDpTXEyN_",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgxy592yggl": {
+   "source": "indiatoday",
+   "createdUtc": 1796949003,
+   "code": "Dgxy592yggl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and outside local daily life scope"
+  },
+  "DgyVqgcjb6l": {
+   "source": "indiatoday",
+   "createdUtc": 1796945401,
+   "code": "DgyVqgcjb6l",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgxxzx0SI2n": {
+   "source": "indiatoday",
+   "createdUtc": 1796941804,
+   "code": "Dgxxzx0SI2n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu and outside local daily life scope"
   }
  },
  "published": [
@@ -20864,5 +20879,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
