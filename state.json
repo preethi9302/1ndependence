@@ -16,146 +16,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgrUMVzpLpY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796709789,
-   "code": "DgrUMVzpLpY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrUDg0JFb1": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796709766,
-   "code": "DgrUDg0JFb1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrUIxGprvA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796709760,
-   "code": "DgrUIxGprvA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrS0-KJzGM": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796709119,
-   "code": "DgrS0-KJzGM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine temple gathering without major impact or surprise."
-  },
-  "DgrSZbtC6nO": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796708866,
-   "code": "DgrSZbtC6nO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Local political speech criticism, routine party friction."
-  },
-  "DgrVPChPuu9": {
-   "source": "thanthitv",
-   "createdUtc": 1796710376,
-   "code": "DgrVPChPuu9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrVGC6AaFR": {
-   "source": "thanthitv",
-   "createdUtc": 1796710330,
-   "code": "DgrVGC6AaFR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrUo5UHMbd": {
-   "source": "thanthitv",
-   "createdUtc": 1796710043,
-   "code": "DgrUo5UHMbd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrUVrZByVj": {
-   "source": "thanthitv",
-   "createdUtc": 1796709866,
-   "code": "DgrUVrZByVj",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrUJU-Elkp": {
-   "source": "thanthitv",
-   "createdUtc": 1796709801,
-   "code": "DgrUJU-Elkp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrT-2xh-xS": {
-   "source": "thanthitv",
-   "createdUtc": 1796709720,
-   "code": "DgrT-2xh-xS",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Hunt On"
-   ],
-   "sub": "NSG commandos and fire vehicles deployed near Vandalur.",
-   "photo": "dense forest jungle aerial view",
-   "caption": "🐅 Is the big cat still hiding near Vandalur?\n\n🔍 Giant fire and rescue vehicles along with NSG commandos armed with weapons have been deployed in a high-alert search operation in Vandalur and Chengalpattu areas.\n\n🚨 Authorities are using specialized tracking methods as the search intensifies to locate the escaped animal safely.\n\nHave you heard any updates in your neighborhood? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur tiger",
-    "Tamil Nadu forest department",
-    "Chengalpattu",
-    "Escaped Tiger Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgrTv8ZRfK7": {
-   "source": "thanthitv",
-   "createdUtc": 1796709557,
-   "code": "DgrTv8ZRfK7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu and lacks local impact."
-  },
-  "DgrTsVeDWk4": {
-   "source": "thanthitv",
-   "createdUtc": 1796709550,
-   "code": "DgrTsVeDWk4",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Operation"
-   ],
-   "sub": "Officials deploy new tactics in the ongoing search.",
-   "photo": "wildlife rescue operation forest",
-   "caption": "🐅 How long can the search for the Vandalur tiger continue?\n\n🔍 Officials are deploying new tactics and strategies on the ground as the search near Vandalur Zoo in Chennai enters a crucial phase.\n\n⚠️ Forest and wildlife teams are continuously tracking movements while keeping a close watch on the surrounding areas.\n\nWhat do you think about the safety measures being taken? 👇",
-   "tags": [
-    "Chennai news",
-    "Vandalur Zoo",
-    "Tiger search Chennai",
-    "Tamil Nadu wildlife",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
   "DgrY11tkiQe": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796712260,
@@ -270,14 +130,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Dull or procedural"
-  },
-  "DgrVSElGR6j": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796710388,
-   "code": "DgrVSElGR6j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "DgrYzdXFFTq": {
    "source": "news18tamilnadu",
@@ -562,30 +414,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "world-chess-championship-gukesh"
-  },
-  "DgrVQsrS5sv": {
-   "source": "indiatoday",
-   "createdUtc": 1796710396,
-   "code": "DgrVQsrS5sv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrUCQsSHvm": {
-   "source": "indiatoday",
-   "createdUtc": 1796709757,
-   "code": "DgrUCQsSHvm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrT6dFSphO": {
-   "source": "indiatoday",
-   "createdUtc": 1796709642,
-   "code": "DgrT6dFSphO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrfLU9pg7q": {
    "source": "abpnadu",
@@ -895,13 +723,6 @@
    "status": "skipped",
    "reason": "not related to Chennai or Tamil Nadu"
   },
-  "DgrT2Ruh1l2": {
-   "source": "timesofindia",
-   "createdUtc": 1796709605,
-   "code": "DgrT2Ruh1l2",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgrg-tBBkTM": {
    "source": "ndtv",
    "createdUtc": 1796716531,
@@ -933,35 +754,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgrU5mGhXgY": {
-   "source": "ndtv",
-   "createdUtc": 1796710431,
-   "code": "DgrU5mGhXgY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Tiger Escapes Vandalur"
-   ],
-   "sub": "Escaped tiger spotted on Vandalur-Kelambakkam Road",
-   "photo": "Bengal tiger wildlife forest",
-   "caption": "🐅 A tiger escaped from a rehabilitation centre near Vandalur Zoo and wandered onto a road!\n\n🐾 The animal was spotted moving from the Wildlife Conservation Centre entrance onto the Vandalur-Kelambakkam Road in Chengalpattu district early on Tuesday.\n\n🛑 Traffic was immediately halted for public safety, and forest guards along with commandos deployed to tranquilise and capture the big cat.\n\n🌲 Officials later confirmed that the tiger has moved back into the forest area.\n\nHave you ever encountered wildlife unexpectedly in your area? 👇",
-   "tags": [
-    "Chennai tiger escape",
-    "Vandalur zoo news",
-    "Chengalpattu district",
-    "Tamil Nadu wildlife",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
   },
   "Dgri1WRnwxx": {
    "source": "hindustantimes",
@@ -1047,14 +839,6 @@
    "source": "indianexpress",
    "createdUtc": 1796711598,
    "code": "DgrXo9KCKJA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgrXSJDJXAO": {
-   "source": "indianexpress",
-   "createdUtc": 1796709501,
-   "code": "DgrXSJDJXAO",
    "rising": false,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
@@ -19878,6 +19662,189 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgy_09LDf8Y": {
+   "source": "the_hindu",
+   "createdUtc": 1796967544,
+   "code": "Dgy_09LDf8Y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Traced"
+   ],
+   "sub": "Tranquiliser dart fired at the escaped zoo tiger.",
+   "photo": "zoo enclosure forest",
+   "caption": "🐅 Veterinary teams fired a tranquiliser dart at the escaped tiger at Arignar Anna Zoological Park on Friday morning!\n\n🌳 The tiger ran into the thickets after being hit, prompting authorities to deploy two kumki elephants to track it down through the rescue centre.\n\n⏱️ Sources stated the operation involves administering a second tranquiliser shot to secure the animal as search efforts continue.\n\nDid you follow this rescue operation? 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Chennai zoo",
+    "Tamil Nadu wildlife",
+    "Arignar Anna Zoological Park",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgy4H8FjcAy": {
+   "source": "the_hindu",
+   "createdUtc": 1796963505,
+   "code": "Dgy4H8FjcAy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic news without local impact."
+  },
+  "DgzDLA9uCHs": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796969343,
+   "code": "DgzDLA9uCHs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Already handled by another post in the batch"
+  },
+  "DgzC-SbvkmX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796969217,
+   "code": "DgzC-SbvkmX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgzCwKOJilT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796969081,
+   "code": "DgzCwKOJilT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgzCQp5MjPx": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796968835,
+   "code": "DgzCQp5MjPx",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzCHKqhk3M": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796968805,
+   "code": "DgzCHKqhk3M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topics"
+  },
+  "DgzCGVqpRpL": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796968767,
+   "code": "DgzCGVqpRpL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Minister on Vandalur Tiger"
+   ],
+   "sub": "Efforts are underway to catch the escaped tiger.",
+   "photo": "forest search operation",
+   "caption": "🐅 Minister says teams are working on a war footing to catch the escaped tiger!\n\n🌿 Minister Nirmal Kumar stated that forest department officials and ministers are taking urgent actions to track and capture the animal that escaped near Vandalur.\n\n🔍 Search operations continue as authorities deploy teams to secure the area and locate the tiger safely.\n\nHave you heard updates about this in your area? 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Nirmal Kumar",
+    "Vandalur Zoo"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgzB8yupUGl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796968706,
+   "code": "DgzB8yupUGl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Tamilisai Soundararajan criticises the government on safety without a specific reported incident."
+  },
+  "DgzB2tfpTPJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796968610,
+   "code": "DgzB2tfpTPJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement by a leader."
+  },
+  "DgzDhXsNYFj": {
+   "source": "thanthitv",
+   "createdUtc": 1796969484,
+   "code": "DgzDhXsNYFj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgzDTuZB0SU": {
+   "source": "thanthitv",
+   "createdUtc": 1796969372,
+   "code": "DgzDTuZB0SU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull"
+  },
+  "DgzC0CRmcjq": {
+   "source": "thanthitv",
+   "createdUtc": 1796969150,
+   "code": "DgzC0CRmcjq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DgzCZqLkVK8": {
+   "source": "thanthitv",
+   "createdUtc": 1796968927,
+   "code": "DgzCZqLkVK8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Already handled by another post in the batch"
+  },
+  "DgzCU1eGiAF": {
+   "source": "thanthitv",
+   "createdUtc": 1796968854,
+   "code": "DgzCU1eGiAF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anbil-mahesh-bail"
+  },
+  "DgzB-eOicPj": {
+   "source": "thanthitv",
+   "createdUtc": 1796968711,
+   "code": "DgzB-eOicPj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political remarks without a clear decision or event."
+  },
+  "DgzB_weBBEC": {
+   "source": "thanthitv",
+   "createdUtc": 1796968684,
+   "code": "DgzB_weBBEC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine ministerial celebration event."
+  },
+  "DgzB3csNLEo": {
+   "source": "thanthitv",
+   "createdUtc": 1796968616,
+   "code": "DgzB3csNLEo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Global celebrity news outside Tamil Nadu."
   }
  },
  "published": [
@@ -20679,5 +20646,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
