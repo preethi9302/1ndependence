@@ -9,15 +9,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "uttar-pradesh-gold-seizure"
   },
-  "Dgs3hm4y7eh": {
-   "source": "indiatoday",
-   "createdUtc": 1796772603,
-   "code": "Dgs3hm4y7eh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mumbai-bmc-banner-removal"
-  },
   "DgtXc-MsRG6": {
    "source": "abpnadu",
    "createdUtc": 1796778605,
@@ -72,14 +63,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgtMAgphkJz": {
-   "source": "ndtv",
-   "createdUtc": 1796772604,
-   "code": "DgtMAgphkJz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgtWZVqEuqz": {
    "source": "hindustantimes",
    "createdUtc": 1796779800,
@@ -131,14 +114,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "deaths"
-  },
-  "DgswlXuEeJV": {
-   "source": "indianexpress",
-   "createdUtc": 1796772601,
-   "code": "DgswlXuEeJV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
   },
   "Dgtea-rCwTK": {
    "source": "timesnow",
@@ -21022,5 +20997,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
