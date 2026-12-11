@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dgsp4rdB1gs": {
-   "source": "cnnnews18",
-   "createdUtc": 1796754717,
-   "code": "Dgsp4rdB1gs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensationalism/minor entertainment news not meeting appeal threshold for Chennai audience."
-  },
-  "DgspY1Eks5C": {
-   "source": "cnnnews18",
-   "createdUtc": 1796754453,
-   "code": "DgspY1Eks5C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Transport rule change in Karnataka; does not affect daily life or interest in Chennai/Tamil Nadu."
-  },
-  "DgspqE9Ofn9": {
-   "source": "thanthitv",
-   "createdUtc": 1796754620,
-   "code": "DgspqE9Ofn9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgst7dZA_vn": {
    "source": "news18tamilnadu",
    "createdUtc": 1796756895,
@@ -36,22 +12,6 @@
    "source": "news18tamilnadu",
    "createdUtc": 1796755566,
    "code": "Dgsrb-AIMTG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsqSd8oJzK": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796754992,
-   "code": "DgsqSd8oJzK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgspEQTscGN": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796754348,
-   "code": "DgspEQTscGN",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -72,15 +32,6 @@
    "status": "skipped",
    "reason": "Children"
   },
-  "DgsqPjhyNWy": {
-   "source": "indiatoday",
-   "createdUtc": 1796755038,
-   "code": "DgsqPjhyNWy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
   "Dgswm1oB9Km": {
    "source": "ndtv",
    "createdUtc": 1796758203,
@@ -88,22 +39,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, and low local appeal"
-  },
-  "DgsrPWlBSt8": {
-   "source": "ndtv",
-   "createdUtc": 1796755385,
-   "code": "DgsrPWlBSt8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague human interest story without direct Chennai connection"
-  },
-  "DgsqvosMy_P": {
-   "source": "ndtv",
-   "createdUtc": 1796755224,
-   "code": "DgsqvosMy_P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National politics outside Tamil Nadu"
   },
   "DgsSJD7iXOG": {
    "source": "indianexpress",
@@ -19571,6 +19506,236 @@
    "rising": false,
    "status": "skipped",
    "reason": "Local library anecdote from Delhi, no impact on daily life in Chennai."
+  },
+  "Dg0YD1wJjF6": {
+   "source": "indianexpress",
+   "createdUtc": 1797013805,
+   "code": "Dg0YD1wJjF6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "Dg0KYoqkXmu": {
+   "source": "indianexpress",
+   "createdUtc": 1797006602,
+   "code": "Dg0KYoqkXmu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg0Fz4AETsU": {
+   "source": "indianexpress",
+   "createdUtc": 1797004801,
+   "code": "Dg0Fz4AETsU",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "rahul-gandhi-vrindavan",
+   "scene": "politics",
+   "head": [
+    "Rahul Visits Vrindavan"
+   ],
+   "sub": "Congress leader offers prayers at Banke Bihari temple.",
+   "photo": "temple lamps ritual",
+   "caption": "🛕 Congress leader Rahul Gandhi offered prayers at the Banke Bihari temple in Vrindavan on Friday.\n\n🕯️ He performed traditional rituals and lit a lamp during his visit to the spiritual destination.\n\n🎁 Temple authorities presented him with a traditional scarf and a silver flute during the occasion.\n\nHave you ever visited this famous temple? 👇",
+   "tags": [
+    "Rahul Gandhi Vrindavan",
+    "Banke Bihari temple",
+    "Indian politics",
+    "Chennai updates",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0W1-uh-J5": {
+   "source": "timesnow",
+   "createdUtc": 1797013202,
+   "code": "Dg0W1-uh-J5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0UDaJN6_e": {
+   "source": "timesnow",
+   "createdUtc": 1797011703,
+   "code": "Dg0UDaJN6_e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg0RTTtikHM": {
+   "source": "timesnow",
+   "createdUtc": 1797010260,
+   "code": "Dg0RTTtikHM",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "solang-valley-snowfall",
+   "scene": "weather",
+   "head": [
+    "Fresh Snow at Solang"
+   ],
+   "sub": "Solang Valley in Manali turns into a winter wonderland.",
+   "photo": "snow covered mountain peaks",
+   "caption": "❄️ Fresh snowfall has transformed the Solang Valley near Manali into a stunning winter wonderland!\n\n🏔️ Visitors are flocking to the Himalayan tourist destination to enjoy snow-covered mountain views and adventure activities.\n\n🏂 Popular outdoor experiences currently adding to the charm include ziplining, giant swings, and paragliding.\n\nWould you visit this snow-covered destination this winter? 👇",
+   "tags": [
+    "Solang Valley snow",
+    "Manali winter tourism",
+    "Himachal Pradesh weather",
+    "Chennai travellers",
+    "Tamil Nadu tourists"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg0Pc0lSke7": {
+   "source": "timesnow",
+   "createdUtc": 1797009289,
+   "code": "Dg0Pc0lSke7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0O58oSgIG": {
+   "source": "timesnow",
+   "createdUtc": 1797009005,
+   "code": "Dg0O58oSgIG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0NMHvp1Y_": {
+   "source": "timesnow",
+   "createdUtc": 1797008105,
+   "code": "Dg0NMHvp1Y_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punjab-bjp-sad-alliance"
+  },
+  "Dg0L-9uha3V": {
+   "source": "timesnow",
+   "createdUtc": 1797007472,
+   "code": "Dg0L-9uha3V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "suman-kumar-mandal-death"
+  },
+  "Dg0Loj_zgrz": {
+   "source": "timesnow",
+   "createdUtc": 1797007298,
+   "code": "Dg0Loj_zgrz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0W3KVBp01": {
+   "source": "cnnnews18",
+   "createdUtc": 1797013380,
+   "code": "Dg0W3KVBp01",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Escaped Chennai Tiger Hides"
+   ],
+   "sub": "Tranquillised Bengal tiger slips into thick vegetation.",
+   "photo": "dense forest trees",
+   "caption": "🐅 A tranquiliser dart hit Chennai's escaped tiger Kumar, but the big cat slipped into dense vegetation before forest officials could secure it.\n\n🌳 The 12-year-old Bengal tiger proved difficult to capture due to the time tranquilising drugs take to kick in and the challenges of tracking through thick forest cover.\n\n🎯 Forest officials continue operations to safely secure the animal.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur Zoo",
+    "Chennai tiger escape",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg0W2ZOHKEW": {
+   "source": "cnnnews18",
+   "createdUtc": 1797013236,
+   "code": "Dg0W2ZOHKEW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0U0_gRfSo": {
+   "source": "cnnnews18",
+   "createdUtc": 1797012248,
+   "code": "Dg0U0_gRfSo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0UigrDHSR": {
+   "source": "cnnnews18",
+   "createdUtc": 1797012022,
+   "code": "Dg0UigrDHSR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0ULWwk9fA": {
+   "source": "cnnnews18",
+   "createdUtc": 1797011842,
+   "code": "Dg0ULWwk9fA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0T2K1DWkI": {
+   "source": "cnnnews18",
+   "createdUtc": 1797011662,
+   "code": "Dg0T2K1DWkI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rajendra-pal-gautam-jinnah"
+  },
+  "Dg0TbhZHHpa": {
+   "source": "cnnnews18",
+   "createdUtc": 1797011415,
+   "code": "Dg0TbhZHHpa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not enough local Chennai or Tamil Nadu relevance"
+  },
+  "Dg0TMERCKyj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797011324,
+   "code": "Dg0TMERCKyj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-fta-signing",
+   "scene": "business",
+   "head": [
+    "Modi Canada Trade Deal"
+   ],
+   "sub": "PM Modi lands in Canada for a big-ticket trade pact.",
+   "photo": "cargo ships container port",
+   "caption": "🌍 Bharat is on a trade-deal spree across the globe!\n\n✈️ Prime Minister Modi has landed in Canada with a major trade deal in his briefcase, continuing an active diplomatic streak.\n\n🇬🇧 In under 18 months, India has sealed pacts with the UK, New Zealand, and the European Union, demonstrating global economic engagement.\n\n🤝 New Delhi's message to the world remains clear that it is open for business on its own terms.\n\nWhat are your thoughts on these global trade agreements? 👇",
+   "tags": [
+    "India trade deals",
+    "PM Modi Canada",
+    "bilateral trade",
+    "Chennai business",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -20438,5 +20603,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
