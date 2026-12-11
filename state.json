@@ -1,70 +1,5 @@
 {
  "posts": {
-  "Dgsm5o9tpn9": {
-   "source": "ndtv",
-   "createdUtc": 1796753228,
-   "code": "Dgsm5o9tpn9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgslpQzs1U3": {
-   "source": "ndtv",
-   "createdUtc": 1796752637,
-   "code": "DgslpQzs1U3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgskjNYnz_w": {
-   "source": "hindustantimes",
-   "createdUtc": 1796753701,
-   "code": "DgskjNYnz_w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsmTeekgk2": {
-   "source": "hindustantimes",
-   "createdUtc": 1796752802,
-   "code": "DgsmTeekgk2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "national terrorism case not involving Chennai or Tamil Nadu"
-  },
-  "Dgq3FFVNzFM": {
-   "source": "hindustantimes",
-   "createdUtc": 1796751901,
-   "code": "Dgq3FFVNzFM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgsnfniOmVD": {
-   "source": "timesnow",
-   "createdUtc": 1796753492,
-   "code": "DgsnfniOmVD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sabarimala-pilgrim-rush"
-  },
-  "DgslGSKoZO5": {
-   "source": "timesnow",
-   "createdUtc": 1796752205,
-   "code": "DgslGSKoZO5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Travel advisory for Maldives; does not affect daily life or news in Tamil Nadu."
-  },
-  "DgskmmfNeQh": {
-   "source": "timesnow",
-   "createdUtc": 1796752000,
-   "code": "DgskmmfNeQh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political panel discussion and opinions on Akhilesh Yadav's temple visit; routine debate."
-  },
   "Dgsp4rdB1gs": {
    "source": "cnnnews18",
    "createdUtc": 1796754717,
@@ -81,74 +16,6 @@
    "status": "skipped",
    "reason": "Transport rule change in Karnataka; does not affect daily life or interest in Chennai/Tamil Nadu."
   },
-  "DgsnWBTCAkX": {
-   "source": "cnnnews18",
-   "createdUtc": 1796753381,
-   "code": "DgsnWBTCAkX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bihar-boat-capssize-rohtas"
-  },
-  "DgsnI4AEcIx": {
-   "source": "cnnnews18",
-   "createdUtc": 1796753364,
-   "code": "DgsnI4AEcIx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International project audit report; lacks direct local relevance to Chennai or daily life."
-  },
-  "Dgsm3RoDHx4": {
-   "source": "cnnnews18",
-   "createdUtc": 1796753194,
-   "code": "Dgsm3RoDHx4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National court proceeding regarding 26/11 accused; routine legal update without immediate local impact."
-  },
-  "DgslW1BBoeh": {
-   "source": "cnnnews18",
-   "createdUtc": 1796752491,
-   "code": "DgslW1BBoeh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Hospital dispute in Greater Noida; sensitive medical/crime accusation topic."
-  },
-  "DgsnPZrANXN": {
-   "source": "polimernews",
-   "createdUtc": 1796753380,
-   "code": "DgsnPZrANXN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Movie event statement; fails to meet the threshold for major cinema news."
-  },
-  "DgskoqzNlmO": {
-   "source": "polimernews",
-   "createdUtc": 1796752006,
-   "code": "DgskoqzNlmO",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mr-bhaarath-ragawa-lawrance",
-   "scene": "cinema",
-   "head": [
-    "Ragawa Lawrance Dances"
-   ],
-   "sub": "Actor Ragawa Lawrance danced at the event.",
-   "photo": "stage dance performance lights",
-   "caption": "🎬 Actor Ragawa Lawrance surprised everyone by dancing enthusiastically on stage at the 'Mr. Bhaarath' movie event.\n\n📍 The event took place in Chennai, drawing attention from fans and film enthusiasts.\n\n✨ He joined the celebrations and showcased his dance moves during the gathering.\n\nHave you seen his dance performance yet? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Ragawa Lawrance",
-    "Mr Bhaarath",
-    "Lokesh Kanagaraj"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "DgspqE9Ofn9": {
    "source": "thanthitv",
    "createdUtc": 1796754620,
@@ -156,13 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgskydomouv": {
-   "source": "thanthitv",
-   "createdUtc": 1796752042,
-   "code": "Dgskydomouv",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dgst7dZA_vn": {
    "source": "news18tamilnadu",
@@ -196,14 +56,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgsn6N-tEET": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796753744,
-   "code": "Dgsn6N-tEET",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgs3f3vE_yO": {
    "source": "indiatoday",
    "createdUtc": 1796761801,
@@ -229,31 +81,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "tiger-escape-chennai"
   },
-  "DgsoiBny7It": {
-   "source": "indiatoday",
-   "createdUtc": 1796754148,
-   "code": "DgsoiBny7It",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgsoGI9SfU4": {
-   "source": "indiatoday",
-   "createdUtc": 1796753928,
-   "code": "DgsoGI9SfU4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgsmwGAjXar": {
-   "source": "indiatoday",
-   "createdUtc": 1796753070,
-   "code": "DgsmwGAjXar",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "admk-leaders-relief"
-  },
   "Dgswm1oB9Km": {
    "source": "ndtv",
    "createdUtc": 1796758203,
@@ -277,22 +104,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National politics outside Tamil Nadu"
-  },
-  "DgsoWVDvVcF": {
-   "source": "ndtv",
-   "createdUtc": 1796754066,
-   "code": "DgsoWVDvVcF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Cinema interview without direct Chennai or Tamil Nadu relevance"
-  },
-  "DgsoP7OPDEF": {
-   "source": "ndtv",
-   "createdUtc": 1796753975,
-   "code": "DgsoP7OPDEF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Telangana business event without Chennai or Tamil Nadu relevance"
   },
   "DgsSJD7iXOG": {
    "source": "indianexpress",
@@ -19602,6 +19413,164 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg0WZtKhTOF": {
+   "source": "timesofindia",
+   "createdUtc": 1797012979,
+   "code": "Dg0WZtKhTOF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0U56ngL0v": {
+   "source": "timesofindia",
+   "createdUtc": 1797012221,
+   "code": "Dg0U56ngL0v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0S9B3piYs": {
+   "source": "timesofindia",
+   "createdUtc": 1797011177,
+   "code": "Dg0S9B3piYs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0S-NVBg6E": {
+   "source": "timesofindia",
+   "createdUtc": 1797011104,
+   "code": "Dg0S-NVBg6E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0RZQGR1Y-": {
+   "source": "timesofindia",
+   "createdUtc": 1797010357,
+   "code": "Dg0RZQGR1Y-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sports profile feature, not a major Chennai or daily life impact story."
+  },
+  "Dg0QstvB4so": {
+   "source": "timesofindia",
+   "createdUtc": 1797009601,
+   "code": "Dg0QstvB4so",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Political event in Mathura without direct connection to Chennai or Tamil Nadu."
+  },
+  "Dg0MIgbSHqk": {
+   "source": "timesofindia",
+   "createdUtc": 1797007613,
+   "code": "Dg0MIgbSHqk",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg0INSSkvYt": {
+   "source": "timesofindia",
+   "createdUtc": 1797005492,
+   "code": "Dg0INSSkvYt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity visit in Mumbai, no direct connection to Chennai or Tamil Nadu."
+  },
+  "Dg0W3zdE19_": {
+   "source": "ndtv",
+   "createdUtc": 1797013180,
+   "code": "Dg0W3zdE19_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0VBSbhrQW": {
+   "source": "ndtv",
+   "createdUtc": 1797012509,
+   "code": "Dg0VBSbhrQW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0UXEivFI4": {
+   "source": "ndtv",
+   "createdUtc": 1797011903,
+   "code": "Dg0UXEivFI4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0TeWbvzxw": {
+   "source": "ndtv",
+   "createdUtc": 1797011612,
+   "code": "Dg0TeWbvzxw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0SpOzh0Wl": {
+   "source": "ndtv",
+   "createdUtc": 1797011136,
+   "code": "Dg0SpOzh0Wl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0RqCHE4oe": {
+   "source": "ndtv",
+   "createdUtc": 1797010446,
+   "code": "Dg0RqCHE4oe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, national politics routine visit."
+  },
+  "Dg0L2XKBFKn": {
+   "source": "ndtv",
+   "createdUtc": 1797007589,
+   "code": "Dg0L2XKBFKn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Personal interview about childhood experience in Canada, not relevant to Chennai."
+  },
+  "Dg0L4CERo-R": {
+   "source": "ndtv",
+   "createdUtc": 1797007488,
+   "code": "Dg0L4CERo-R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General aviation training simulator feature, no direct local news value."
+  },
+  "Dg0Wa1tn7zo": {
+   "source": "hindustantimes",
+   "createdUtc": 1797012902,
+   "code": "Dg0Wa1tn7zo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0RTFDTeP3": {
+   "source": "hindustantimes",
+   "createdUtc": 1797010206,
+   "code": "Dg0RTFDTeP3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Filmmaker interview about cinema and past films, no immediate local impact."
+  },
+  "Dg0MChQnxFr": {
+   "source": "hindustantimes",
+   "createdUtc": 1797007500,
+   "code": "Dg0MChQnxFr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National law enforcement operation across Maharashtra, Uttar Pradesh and Delhi."
+  },
+  "DgzoCmon0p-": {
+   "source": "hindustantimes",
+   "createdUtc": 1797004801,
+   "code": "DgzoCmon0p-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Local library anecdote from Delhi, no impact on daily life in Chennai."
   }
  },
  "published": [
@@ -20469,5 +20438,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
