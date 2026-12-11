@@ -1,103 +1,5 @@
 {
  "posts": {
-  "DgrR9mLHBh3": {
-   "source": "polimernews",
-   "createdUtc": 1796708643,
-   "code": "DgrR9mLHBh3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrRSlYlAA2": {
-   "source": "polimernews",
-   "createdUtc": 1796708292,
-   "code": "DgrRSlYlAA2",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrRT0uiUHY": {
-   "source": "polimernews",
-   "createdUtc": 1796708275,
-   "code": "DgrRT0uiUHY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrRRbAidAV": {
-   "source": "polimernews",
-   "createdUtc": 1796708255,
-   "code": "DgrRRbAidAV",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrQtoZDTGR": {
-   "source": "polimernews",
-   "createdUtc": 1796707988,
-   "code": "DgrQtoZDTGR",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrQpblDQDf": {
-   "source": "polimernews",
-   "createdUtc": 1796707967,
-   "code": "DgrQpblDQDf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrP2iLAsYT": {
-   "source": "polimernews",
-   "createdUtc": 1796707551,
-   "code": "DgrP2iLAsYT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrPB3KCWU5": {
-   "source": "polimernews",
-   "createdUtc": 1796707079,
-   "code": "DgrPB3KCWU5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrRzauIaVs": {
-   "source": "sunnews",
-   "createdUtc": 1796708608,
-   "code": "DgrRzauIaVs",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrQprBITWN": {
-   "source": "sunnews",
-   "createdUtc": 1796707984,
-   "code": "DgrQprBITWN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrPiV8I8lT": {
-   "source": "sunnews",
-   "createdUtc": 1796707391,
-   "code": "DgrPiV8I8lT",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrPTFaITL7": {
-   "source": "sunnews",
-   "createdUtc": 1796707383,
-   "code": "DgrPTFaITL7",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrO4oSHQax": {
-   "source": "sunnews",
-   "createdUtc": 1796707021,
-   "code": "DgrO4oSHQax",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrRGWvCYp8": {
-   "source": "the_hindu",
-   "createdUtc": 1796708211,
-   "code": "DgrRGWvCYp8",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgrVnn3JlGe": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796710538,
@@ -153,13 +55,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Local political speech criticism, routine party friction."
-  },
-  "DgrRMHIPw72": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796708228,
-   "code": "DgrRMHIPw72",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgrVPChPuu9": {
    "source": "thanthitv",
@@ -465,35 +360,6 @@
    "status": "skipped",
    "reason": "Involves elections, political actors, or restricted entities"
   },
-  "DgrQzVoByQ0": {
-   "source": "thenewsminute",
-   "createdUtc": 1796708010,
-   "code": "DgrQzVoByQ0",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Fear Grip Near Vandalur"
-   ],
-   "sub": "12-year-old tiger escapes from rescue centre.",
-   "photo": "dense forest village path",
-   "caption": "🚨 Fear grips villages near Vandalur as a tiger remains on the loose!\n\n🐾 A 12-year-old tiger escaped from its enclosure at the Wildlife Rescue and Rehabilitation Centre near Arignar Anna Zoological Park in Chennai's Vandalur, leaving residents terrified.\n\n🏡 Families in neighbouring villages, including Karanaipuducheri, are too scared to step out of their homes, send children to school, or go to work since the incident.\n\nHave you heard about this security concern in your neighbourhood? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu",
-    "Vandalur Zoo",
-    "Tiger escape",
-    "Chennai local news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "DgrcCg7hGqO": {
    "source": "news7tamil",
    "createdUtc": 1796713917,
@@ -717,14 +583,6 @@
    "source": "indiatoday",
    "createdUtc": 1796709642,
    "code": "DgrT6dFSphO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrQJOMyt6B": {
-   "source": "indiatoday",
-   "createdUtc": 1796707666,
-   "code": "DgrQJOMyt6B",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -1044,13 +902,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgrOxM8BbaH": {
-   "source": "timesofindia",
-   "createdUtc": 1796706905,
-   "code": "DgrOxM8BbaH",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgrg-tBBkTM": {
    "source": "ndtv",
    "createdUtc": 1796716531,
@@ -1111,14 +962,6 @@
     "dailyLife",
     "major"
    ]
-  },
-  "DgrRgumhFMm": {
-   "source": "ndtv",
-   "createdUtc": 1796708430,
-   "code": "DgrRgumhFMm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   },
   "Dgri1WRnwxx": {
    "source": "hindustantimes",
@@ -1213,14 +1056,6 @@
    "createdUtc": 1796709501,
    "code": "DgrXSJDJXAO",
    "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgrPlBBCYaM": {
-   "source": "indianexpress",
-   "createdUtc": 1796707371,
-   "code": "DgrPlBBCYaM",
-   "rising": true,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   },
@@ -19856,6 +19691,193 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensible policy/international trade discussion with no local impact or urgent event"
+  },
+  "Dgy_PONiO9d": {
+   "source": "cnnnews18",
+   "createdUtc": 1796967235,
+   "code": "Dgy_PONiO9d",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: cruelty to animals / puppy deaths"
+  },
+  "Dgy_NPsCFWU": {
+   "source": "cnnnews18",
+   "createdUtc": 1796967219,
+   "code": "Dgy_NPsCFWU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International diplomatic gesture in Canada"
+  },
+  "Dgy8xG2iOmf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796965940,
+   "code": "Dgy8xG2iOmf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgy7lw5hjbS": {
+   "source": "cnnnews18",
+   "createdUtc": 1796965485,
+   "code": "Dgy7lw5hjbS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgy6sFCNOCA": {
+   "source": "cnnnews18",
+   "createdUtc": 1796964955,
+   "code": "Dgy6sFCNOCA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths and suicide"
+  },
+  "Dgy23vniOt6": {
+   "source": "cnnnews18",
+   "createdUtc": 1796962848,
+   "code": "Dgy23vniOt6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgy1O0lCNkQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1796961989,
+   "code": "Dgy1O0lCNkQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgyyEamiCiK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796960331,
+   "code": "DgyyEamiCiK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzATUMiisK": {
+   "source": "polimernews",
+   "createdUtc": 1796967824,
+   "code": "DgzATUMiisK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine local religious ritual by government officials"
+  },
+  "DgzADzDAXD5": {
+   "source": "polimernews",
+   "createdUtc": 1796967695,
+   "code": "DgzADzDAXD5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzAGDNjRf9": {
+   "source": "polimernews",
+   "createdUtc": 1796967684,
+   "code": "DgzAGDNjRf9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine diplomatic meeting without local Chennai impact"
+  },
+  "Dgy_RRmtDCN": {
+   "source": "polimernews",
+   "createdUtc": 1796967255,
+   "code": "Dgy_RRmtDCN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgy-FEAhxRf": {
+   "source": "polimernews",
+   "createdUtc": 1796966758,
+   "code": "Dgy-FEAhxRf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate of Dgy_RRmtDCN"
+  },
+  "Dgy-M8gGXkr": {
+   "source": "polimernews",
+   "createdUtc": 1796966728,
+   "code": "Dgy-M8gGXkr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgy9XdBAMt9": {
+   "source": "polimernews",
+   "createdUtc": 1796966319,
+   "code": "Dgy9XdBAMt9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics not making the appeal threshold or specific local impact"
+  },
+  "Dgy64kFNZez": {
+   "source": "polimernews",
+   "createdUtc": 1796965020,
+   "code": "Dgy64kFNZez",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgy-xXvwpjY": {
+   "source": "sunnews",
+   "createdUtc": 1796967017,
+   "code": "Dgy-xXvwpjY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgy-JPiIU1r": {
+   "source": "sunnews",
+   "createdUtc": 1796966666,
+   "code": "Dgy-JPiIU1r",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate of Dgy_RRmtDCN"
+  },
+  "Dgy9LhBI66M": {
+   "source": "sunnews",
+   "createdUtc": 1796966286,
+   "code": "Dgy9LhBI66M",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgy9N-_IxeU": {
+   "source": "sunnews",
+   "createdUtc": 1796966263,
+   "code": "Dgy9N-_IxeU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgy7lbCof8a": {
+   "source": "sunnews",
+   "createdUtc": 1796965324,
+   "code": "Dgy7lbCof8a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and sensitive topics"
+  },
+  "Dgy6jMNok2K": {
+   "source": "sunnews",
+   "createdUtc": 1796964781,
+   "code": "Dgy6jMNok2K",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgy5uUWI04c": {
+   "source": "sunnews",
+   "createdUtc": 1796964458,
+   "code": "Dgy5uUWI04c",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgy5a7woNGL": {
+   "source": "sunnews",
+   "createdUtc": 1796964189,
+   "code": "Dgy5a7woNGL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20657,5 +20679,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
