@@ -18536,7 +18536,7 @@
    "createdUtc": 1796974626,
    "code": "DgzNVAvTGTp",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "vadipatti-farmers-protest",
    "scene": "politics",
@@ -19585,14 +19585,6 @@
  },
  "published": [
   {
-   "id": "DgrloRMpNb9",
-   "mediaId": "18506695357106031",
-   "story": "weather-depression-formation",
-   "source": "puthiyathalaimurai",
-   "scene": "weather",
-   "at": 1796724915
-  },
-  {
    "id": "DgrthUxH4U-",
    "mediaId": "18169591057531404",
    "story": "modi-punjab-drugs-vow",
@@ -19743,6 +19735,14 @@
    "source": "news18tamilnadu",
    "scene": "general",
    "at": 1796977023
+  },
+  {
+   "id": "DgzNVAvTGTp",
+   "mediaId": "17968220664229497",
+   "story": "vadipatti-farmers-protest",
+   "source": "jayaplusnews",
+   "scene": "politics",
+   "at": 1796984186
   }
  ],
  "log": [
@@ -20394,6 +20394,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796977012/dhtbgvkduck4wtqtcpuf.jpg",
    "permalink": "https://www.instagram.com/p/DgzR5JMGzHt/",
    "synced": true
+  },
+  {
+   "number": 60,
+   "at": 1796984186,
+   "headline": "Farmers Protest in Vadipatti",
+   "caption": "🌾 Tension erupts over Vaigai river water sharing in Madurai district!\n\n📍 Over 200 farmers staged a protest by surrounding the PWD office in Vadipatti.\n\n💧 The agitation was led over the Vaigai basin water sharing dispute affecting local agriculture.\n\nHave you faced water sharing issues in your area? 👇\n\n[Vadipatti protest, Madurai news, Tamil Nadu farmers, Vaigai water sharing, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Jaya Plus",
+   "sourceUrl": "https://www.instagram.com/p/DgzNVAvTGTp/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796984172/focoldh6gxnprmehk8zz.jpg",
+   "permalink": "https://www.instagram.com/p/DgzfjSKG-LW/",
+   "synced": false
   }
  ],
  "cursor": 9
