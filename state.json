@@ -1,141 +1,11 @@
 {
  "posts": {
-  "DgrA0LfkT0o": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796699657,
-   "code": "DgrA0LfkT0o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, memes, or fictional/satirical content not representing real news events"
-  },
-  "DgrAnMuDvrB": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796699549,
-   "code": "DgrAnMuDvrB",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Tiger on Vandalur Road"
-   ],
-   "sub": "Tiger spotted on road, returns to forest area",
-   "photo": "forest road wildlife tree",
-   "caption": "🐅 A tiger ran on the road during the early hours today!\n\n🐯 The tiger, which came out onto the road in Vandalur, has reportedly gone back inside the forest area. Intensive searches are underway to catch it safely, and authorities confirmed that no animals were harmed.\n\nHave you been following this alert near Vandalur? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur tiger",
-    "Chennai seithigal",
-    "Tamil Nadu wildlife",
-    "Chennai zoo tiger"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dgq_7FVmXrn": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796699267,
-   "code": "Dgq_7FVmXrn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political debates and opinion shows"
-  },
-  "Dgq_3tijD3w": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796699140,
-   "code": "Dgq_3tijD3w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq_yhqDHcj": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796699097,
-   "code": "Dgq_yhqDHcj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq_hFeDcGY": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796698983,
-   "code": "Dgq_hFeDcGY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq_MfDgFFl": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796698810,
-   "code": "Dgq_MfDgFFl",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq-uMbiQbp": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796698637,
-   "code": "Dgq-uMbiQbp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dgq_SgyGa6h": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796698851,
-   "code": "Dgq_SgyGa6h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq-QJaiTTx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796698284,
-   "code": "Dgq-QJaiTTx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
   "DgrBQLHhP-K": {
    "source": "news7tamil",
    "createdUtc": 1796699857,
    "code": "DgrBQLHhP-K",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgrAseaNnl8": {
-   "source": "news7tamil",
-   "createdUtc": 1796699599,
-   "code": "DgrAseaNnl8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq_SBthyml": {
-   "source": "news7tamil",
-   "createdUtc": 1796698824,
-   "code": "Dgq_SBthyml",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq9om7hbnW": {
-   "source": "news7tamil",
-   "createdUtc": 1796697960,
-   "code": "Dgq9om7hbnW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgrB2cZB6t5": {
    "source": "sathiyamnews",
@@ -162,22 +32,6 @@
    "reason": "Same story from several channels is posted once",
    "story": "tiger-escape-chennai"
   },
-  "Dgq__5EBUUh": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796699287,
-   "code": "Dgq__5EBUUh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq-H56hLmL": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796698289,
-   "code": "Dgq-H56hLmL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrF08TiWgm": {
    "source": "indiatoday",
    "createdUtc": 1796702292,
@@ -193,14 +47,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dgq-nPny73J": {
-   "source": "indiatoday",
-   "createdUtc": 1796698475,
-   "code": "Dgq-nPny73J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrGCoCp6M0": {
    "source": "abpnadu",
@@ -262,41 +108,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgrAD8rpDPE": {
-   "source": "abpnadu",
-   "createdUtc": 1796699233,
-   "code": "DgrAD8rpDPE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq-Dv8mQtQ": {
-   "source": "abpnadu",
-   "createdUtc": 1796698212,
-   "code": "Dgq-Dv8mQtQ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger CCTV Footage"
-   ],
-   "sub": "Forest department releases camera footage.",
-   "photo": "CCTV camera security device",
-   "caption": "📹 CCTV footage captures the tiger movement near Vandalur!\n\n🌲 The Forest Department has officially released video evidence showing the animal caught on camera.\n\n📍 The sighting has prompted heightened monitoring by forest officials in the Vandalur region.\n\nHave you seen the latest updates on this search? 👇",
-   "tags": [
-    "Vandalur tiger CCTV",
-    "Chennai forest department",
-    "Wildlife rescue Vandalur",
-    "Chennai animal sighting",
-    "Tamil Nadu forest news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
   },
   "DgrHjgszady": {
    "source": "jayaplusnews",
@@ -441,34 +252,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgrAlrUTBB0": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796699512,
-   "code": "DgrAlrUTBB0",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger on Road"
-   ],
-   "sub": "Exclusive video captures wildlife search operation.",
-   "photo": "forest road wildlife area",
-   "caption": "🐅 A tiger spotted moving along a road near Vandalur!\n\n📹 An exclusive video has emerged showing the search operation as authorities track the animal's movement.\n\n📍 The incident took place near Vandalur in the wildlife rehabilitation zone, drawing intensive search teams to the area.\n\nHave you heard about this sighting? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai wildlife",
-    "Tiger alert Chennai",
-    "Vandalur reserve news",
-    "Tamil Nadu wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
   "Dgq-_ErATpn": {
    "source": "timesofindia",
    "createdUtc": 1796704202,
@@ -483,14 +266,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgq-tKRyBIF": {
-   "source": "timesofindia",
-   "createdUtc": 1796698742,
-   "code": "Dgq-tKRyBIF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgrGLQUBpTA": {
    "source": "ndtv",
@@ -507,14 +282,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgq_TitBSyH": {
-   "source": "ndtv",
-   "createdUtc": 1796698805,
-   "code": "Dgq_TitBSyH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgrK6MqH149": {
    "source": "hindustantimes",
@@ -19907,6 +19674,130 @@
    "status": "skipped",
    "reason": "sensitive topics: crime accusations and children",
    "story": "kallakurichi-school-crime"
+  },
+  "DgyvDVSGozY": {
+   "source": "thanthitv",
+   "createdUtc": 1796958749,
+   "code": "DgyvDVSGozY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "child"
+  },
+  "Dgyt-cauzJE": {
+   "source": "thanthitv",
+   "createdUtc": 1796958187,
+   "code": "Dgyt-cauzJE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgytvCMGvB4": {
+   "source": "thanthitv",
+   "createdUtc": 1796958059,
+   "code": "DgytvCMGvB4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgytlgXD6gr": {
+   "source": "thanthitv",
+   "createdUtc": 1796958006,
+   "code": "DgytlgXD6gr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgytMA7tuyz": {
+   "source": "thanthitv",
+   "createdUtc": 1796957775,
+   "code": "DgytMA7tuyz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgys8IDtNrL": {
+   "source": "thanthitv",
+   "createdUtc": 1796957688,
+   "code": "Dgys8IDtNrL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgyszFgjotK": {
+   "source": "thanthitv",
+   "createdUtc": 1796957600,
+   "code": "DgyszFgjotK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgyrsOnBv3j": {
+   "source": "thanthitv",
+   "createdUtc": 1796956990,
+   "code": "DgyrsOnBv3j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgyu8rGDaHq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796958767,
+   "code": "Dgyu8rGDaHq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgytsbDs0ib": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796958130,
+   "code": "DgytsbDs0ib",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgytW0DhK35": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796957970,
+   "code": "DgytW0DhK35",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DgytULTgZuu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796957970,
+   "code": "DgytULTgZuu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "DgytKeoAcrT": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796957785,
+   "code": "DgytKeoAcrT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgysyj9FDXw": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796957669,
+   "code": "Dgysyj9FDXw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgyrc4aji5G": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796956870,
+   "code": "Dgyrc4aji5G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgyq_FmCJzo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1796956692,
+   "code": "Dgyq_FmCJzo",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20708,5 +20599,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
