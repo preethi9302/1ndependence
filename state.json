@@ -8,22 +8,6 @@
    "status": "skipped",
    "reason": "Children"
   },
-  "Dgswn3XBJaF": {
-   "source": "indiatoday",
-   "createdUtc": 1796758206,
-   "code": "Dgswn3XBJaF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Children"
-  },
-  "Dgswm1oB9Km": {
-   "source": "ndtv",
-   "createdUtc": 1796758203,
-   "code": "Dgswm1oB9Km",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, and low local appeal"
-  },
   "DgsSJD7iXOG": {
    "source": "indianexpress",
    "createdUtc": 1796765402,
@@ -31,14 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic: crime"
-  },
-  "Dgswl3rEXgn": {
-   "source": "indianexpress",
-   "createdUtc": 1796758201,
-   "code": "Dgswl3rEXgn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "Dgs-gJTjmmN": {
    "source": "polimernews",
@@ -19845,6 +19821,173 @@
    "rising": false,
    "status": "skipped",
    "reason": "politics (statements and reactions)"
+  },
+  "Dg0PgR3poAk": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797009320,
+   "code": "Dg0PgR3poAk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0PPj4p5Iz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797009184,
+   "code": "Dg0PPj4p5Iz",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "chennai-extra-water",
+   "scene": "chennai",
+   "head": [
+    "Extra 215M L Drinking Water"
+   ],
+   "sub": "Officials instructed to boost supply in Chennai.",
+   "photo": "Chennai water reservoir",
+   "caption": "💧 More drinking water is on the way for residents!\n\n🚰 Officials have been instructed to supply an additional 215 million litres of drinking water.\n\n📍 The announcement affects areas across Chennai as part of ongoing water management efforts.\n\n👇 Are you facing water supply issues in your street? Let us know below! 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu news, Metro Water, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Chennai water supply",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Metro Water",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0PPj4p5Iz.jpg",
+   "photoPage": "https://www.rawpixel.com/image/14323014/madras-beach",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797018362/u9pusq7kivkjx0liynij.jpg",
+   "publishingAt": 1797018301
+  },
+  "Dg0O7szMayi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797009106,
+   "code": "Dg0O7szMayi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings"
+  },
+  "Dg0Odq_koSO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797008772,
+   "code": "Dg0Odq_koSO",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-alternate-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Alternate Day Water Supply"
+   ],
+   "sub": "Check your zone and area schedule in Chennai.",
+   "photo": "water tanker truck Chennai",
+   "caption": "🚰 Is your area getting water today?\n\n📅 Metro Water has announced an alternate-day drinking water supply schedule.\n\n📍 The distribution plan specifies exact dates and timings for different zones and localities across Chennai.\n\n👇 Have you checked your zone's water schedule yet? Let us know in the comments! 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Metro Water Chennai",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg0OP9_p3UA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797008711,
+   "code": "Dg0OP9_p3UA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0N3I1yury": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797008538,
+   "code": "Dg0N3I1yury",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings"
+  },
+  "Dg0NbnRBAQj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797008290,
+   "code": "Dg0NbnRBAQj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption about political remarks with no clear factual event."
+  },
+  "Dg0M8GIpf4K": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797008025,
+   "code": "Dg0M8GIpf4K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague political commentary about a politician's demeanor."
+  },
+  "Dg0atbpgbCp": {
+   "source": "thanthitv",
+   "createdUtc": 1797015219,
+   "code": "Dg0atbpgbCp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0aOU5AVJX": {
+   "source": "thanthitv",
+   "createdUtc": 1797014938,
+   "code": "Dg0aOU5AVJX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Wishes"
+  },
+  "Dg0Z1SuhIS9": {
+   "source": "thanthitv",
+   "createdUtc": 1797014705,
+   "code": "Dg0Z1SuhIS9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Wishes"
+  },
+  "Dg0TZHpgSf2": {
+   "source": "thanthitv",
+   "createdUtc": 1797011357,
+   "code": "Dg0TZHpgSf2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "Dg0NSDKhG-f": {
+   "source": "thanthitv",
+   "createdUtc": 1797008156,
+   "code": "Dg0NSDKhG-f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption containing political statements and opinions without specific actionable news."
+  },
+  "Dg0MhDgv9Zd": {
+   "source": "thanthitv",
+   "createdUtc": 1797007846,
+   "code": "Dg0MhDgv9Zd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague political remarks and opinions by a party member."
+  },
+  "Dg0L-jLgpUD": {
+   "source": "thanthitv",
+   "createdUtc": 1797007526,
+   "code": "Dg0L-jLgpUD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague quote from an interview without enough context or specific news value."
   }
  },
  "published": [
@@ -20712,5 +20855,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
