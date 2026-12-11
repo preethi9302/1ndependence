@@ -1,195 +1,5 @@
 {
  "posts": {
-  "DgsLmbpSwYI": {
-   "source": "indiatoday",
-   "createdUtc": 1796738838,
-   "code": "DgsLmbpSwYI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgsLJEkGNOf": {
-   "source": "indiatoday",
-   "createdUtc": 1796738595,
-   "code": "DgsLJEkGNOf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgsJ5TkS6MX": {
-   "source": "indiatoday",
-   "createdUtc": 1796738067,
-   "code": "DgsJ5TkS6MX",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "stree-3-release-update",
-   "scene": "cinema",
-   "head": [
-    "Stree 3 Update Revealed"
-   ],
-   "sub": "Producer Dinesh Vijan shares major sequel details.",
-   "photo": "cinema film clapperboard",
-   "caption": "🎬 Is Stree 3 going to be the biggest film in the franchise?\n\n📝 Producer Dinesh Vijan has revealed that the writing for Stree 3 is complete and expects the film to arrive soon.\n\n🎥 Director Amar Kaushik will begin work on the sequel after completing Mahavatar, while the lead character's name was revealed as Eetha.\n\n🍿 Are you excited for the third instalment? 👇\n\n[Stree 3, Shraddha Kapoor movie, Dinesh Vijan, Bollywood news Chennai, Tamil Nadu cinema fans]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Stree 3",
-    "Shraddha Kapoor movie",
-    "Dinesh Vijan",
-    "Bollywood news Chennai",
-    "Tamil Nadu cinema fans"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgsJ5TkS6MX.jpg",
-   "photoPage": "https://www.rawpixel.com/image/6039525/photo-image-desktop-wallpaper-public-domain-white",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796741191/gxedw12hibxis7c4opxv.jpg",
-   "publishingAt": 1796741096
-  },
-  "DgsL1Klp7sI": {
-   "source": "abpnadu",
-   "createdUtc": 1796738957,
-   "code": "DgsL1Klp7sI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgsKUOqua3p": {
-   "source": "abpnadu",
-   "createdUtc": 1796738165,
-   "code": "DgsKUOqua3p",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsKT1Cpg33": {
-   "source": "abpnadu",
-   "createdUtc": 1796738160,
-   "code": "DgsKT1Cpg33",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensible topics or non-local routine news"
-  },
-  "DgsJ6qMAfVL": {
-   "source": "abpnadu",
-   "createdUtc": 1796737976,
-   "code": "DgsJ6qMAfVL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgsLGwvzkrv": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796738579,
-   "code": "DgsLGwvzkrv",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Search"
-   ],
-   "sub": "Forest Department tracks tiger near Vandalur Zoo.",
-   "photo": "forest trees wildlife search",
-   "caption": "🐅 Is a tiger roaming near Vandalur?\n\n🌳 The Tamil Nadu Forest Department is actively searching for a tiger near the Vandalur Zoo area.\n\n🔍 Officials are closely tracking the animal's movements to ensure public safety.\n\n👀 Have you heard any updates about this in your area? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tiger search Chennai",
-    "Tamil Nadu Forest Department",
-    "Chennai wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgsKx7Xz1wW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796738407,
-   "code": "DgsKx7Xz1wW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "rajiv-gandhi-bjp-stance",
-   "scene": "politics",
-   "head": [
-    "Rajiv Gandhi Slams BJP"
-   ],
-   "sub": "We will be the first to oppose BJP, says Rajiv Gandhi.",
-   "photo": "political meeting podium",
-   "caption": "🗳️ Will Congress oppose the BJP first?\n\n💬 Rajiv Gandhi stated that they would be the very first people to oppose the BJP.\n\n🏛️ The remark has sparked political discussions across Tamil Nadu regarding party alliances and opposition stands.\n\n💭 What do you think about this political stance? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Rajiv Gandhi Congress",
-    "BJP Tamil Nadu",
-    "Chennai political news",
-    "DMK alliance"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgsJ9iLTE9N": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796737979,
-   "code": "DgsJ9iLTE9N",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Located?"
-   ],
-   "sub": "Forest Department closing in on the escaped tiger.",
-   "photo": "forest trees path",
-   "caption": "🐅 Is the forest department getting closer to the tiger?\n\n🌳 Officials from the Forest Department have reportedly neared the tiger in the Vandalur Zoo area.\n\n🔍 Search operations are ongoing to safely secure the animal.\n\n👀 Have you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tiger search Chennai",
-    "Tamil Nadu Forest Department",
-    "Chennai animals"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgsKyUbEuaf": {
-   "source": "timesofindia",
-   "createdUtc": 1796738400,
-   "code": "DgsKyUbEuaf",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-moga-rally-punjab",
-   "scene": "politics",
-   "head": [
-    "Modi At Moga Rally"
-   ],
-   "sub": "PM Modi shared photos from the Sadbhavna Rally in Moga.",
-   "photo": "political rally crowd",
-   "caption": "🇮🇳 Prime Minister Narendra Modi addressed a gathering at the Sadbhavna Rally in Moga on Tuesday.\n\n🤝 He shared pictures from the event on social media, where he appeared alongside SAD chief Sukhbir Singh Badal.\n\n📍 The rally marked notable political engagements in Punjab.\n\nHave you been following these political updates? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Punjab politics",
-    "Moga rally",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgsNpZdu3jp": {
    "source": "ndtv",
    "createdUtc": 1796739986,
@@ -197,15 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsL_9CJTr8": {
-   "source": "ndtv",
-   "createdUtc": 1796739147,
-   "code": "DgsL_9CJTr8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
   },
   "DgsPhBejRsr": {
    "source": "hindustantimes",
@@ -222,22 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "children"
-  },
-  "DgsGhish9iO": {
-   "source": "hindustantimes",
-   "createdUtc": 1796739303,
-   "code": "DgsGhish9iO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsKziIH6Qa": {
-   "source": "hindustantimes",
-   "createdUtc": 1796738401,
-   "code": "DgsKziIH6Qa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgsOZ1WCAST": {
    "source": "indianexpress",
@@ -297,22 +82,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, international event"
   },
-  "DgsMDH-I_tg": {
-   "source": "timesnow",
-   "createdUtc": 1796739070,
-   "code": "DgsMDH-I_tg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "General viral video without specific location or Chennai connection"
-  },
-  "DgsL-jPNago": {
-   "source": "timesnow",
-   "createdUtc": 1796739070,
-   "code": "DgsL-jPNago",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened in Uttar Pradesh, no Chennai or Tamil Nadu connection"
-  },
   "DgsTD0zGfWC": {
    "source": "cnnnews18",
    "createdUtc": 1796742784,
@@ -352,14 +121,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "General report, no direct Chennai or Tamil Nadu daily impact"
-  },
-  "DgsJy_YDP3h": {
-   "source": "cnnnews18",
-   "createdUtc": 1796737890,
-   "code": "DgsJy_YDP3h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Happened in Maharashtra, no Chennai or Tamil Nadu connection"
   },
   "DgsWJwTE-ro": {
    "source": "polimernews",
@@ -474,13 +235,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgsLHhBoP8v": {
-   "source": "sunnews",
-   "createdUtc": 1796738654,
-   "code": "DgsLHhBoP8v",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsWAZ6DQT6": {
    "source": "the_hindu",
    "createdUtc": 1796744291,
@@ -504,15 +258,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsLNBfDfYv": {
-   "source": "the_hindu",
-   "createdUtc": 1796738627,
-   "code": "DgsLNBfDfYv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "telangana-nipah-outbreak"
   },
   "DgsZxbbpKyr": {
    "source": "puthiyathalaimurai",
@@ -688,22 +433,6 @@
    "status": "skipped",
    "reason": "Vague caption about rumors and speculation"
   },
-  "DgsM3HqhFFr": {
-   "source": "newindianexpress",
-   "createdUtc": 1796739498,
-   "code": "DgsM3HqhFFr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bihar-boat-capssize-rohtas"
-  },
-  "DgsLrgqiEQr": {
-   "source": "newindianexpress",
-   "createdUtc": 1796738908,
-   "code": "DgsLrgqiEQr",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsdDkMnGJa": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796747996,
@@ -878,65 +607,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgsM31diRvM": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796739503,
-   "code": "DgsM31diRvM",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "admk-leaders-relief",
-   "scene": "politics",
-   "head": [
-    "ADMK Leaders Removed"
-   ],
-   "sub": "Natham Viswanathan and S.P. Velumani relieved.",
-   "photo": "political leaders press meet",
-   "caption": "⚖️ Natham Viswanathan and S.P. Velumani have been relieved from their positions as AIADMK deputy general secretaries.\n\n📝 The order was issued by AIADMK General Secretary Edappadi K. Palaniswami.\n\n📍 The changes were announced in Tamil Nadu.\n\nWhat do you think about these party changes? 👇\n\n[Chennai seithigal, Tamil Nadu politics, Edappadi Palanisamy, ADMK updates, SP Velumani]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Chennai seithigal",
-    "Tamil Nadu politics",
-    "Edappadi Palanisamy",
-    "ADMK updates",
-    "SP Velumani"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ],
-   "proof": null,
-   "photoPage": "https://www.flickr.com/photos/66261959@N08/13991053318",
-   "credit": "Photo: Policy Exchange · CC BY 2.0 · Flickr",
-   "publishingAt": 1796748322
-  },
-  "DgsMAqKCaVq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796739050,
-   "code": "DgsMAqKCaVq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "CM Vijay in Norway"
-   ],
-   "sub": "Chief Minister Vijay visits Norway, meeting officials.",
-   "photo": "airport arrival",
-   "caption": "✈️ Chief Minister Vijay arrives in Norway!\n\n📍 Norway\n\n🌍 Chief Minister Vijay is currently on a visit to Norway, where he met with Gloria Gangte and other officials during the trip.\n\n💬 Did you expect this international visit? 👇",
-   "tags": [
-    "CM Vijay",
-    "Norway visit",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Gloria Gangte"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgsOFiBN6x9": {
    "source": "thenewsminute",
    "createdUtc": 1796740163,
@@ -1040,13 +710,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsMmIPhhnC": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796739360,
-   "code": "DgsMmIPhhnC",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgsfutOyvw6": {
    "source": "indiatoday",
@@ -19011,7 +18674,7 @@
    "createdUtc": 1796990831,
    "code": "DgzsPRQyPZR",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "bcci-denies-gambhir-warning",
    "scene": "cricket",
@@ -19020,7 +18683,7 @@
    ],
    "sub": "Board denies warning Gautam Gambhir or Virat Kohli",
    "photo": "cricket stadium pitch bat",
-   "caption": "🏏 BCCI denies reports of issuing warnings to Team India members!\n\n📋 BCCI sources have denied reports that the board issued a warning to Team India head coach Gautam Gambhir or instructed Virat Kohli to refrain from commenting publicly.\n\n🗣️ The controversy follows recent remarks made by Gautam Gambhir against former cricketers and commentators after the New Zealand Test series.\n\n🏏 Conflicting reports had emerged over the board's intervention as the team prepares for the upcoming ODI series against Sri Lanka.\n\nWhat do you think about this team update? 👇",
+   "caption": "🏏 BCCI denies reports of issuing warnings to Team India members!\n\n📋 BCCI sources have denied reports that the board issued a warning to Team India head coach Gautam Gambhir or instructed Virat Kohli to refrain from commenting publicly.\n\n🗣️ The controversy follows recent remarks made by Gautam Gambhir against former cricketers and commentators after the New Zealand Test series.\n\n🏏 Conflicting reports had emerged over the board's intervention as the team prepares for the upcoming ODI series against Sri Lanka.\n\nWhat do you think about this team update? 👇\n\n[BCCI, Gautam Gambhir, Virat Kohli, Chennai cricket news, Tamil Nadu sports]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "BCCI",
     "Gautam Gambhir",
@@ -19031,7 +18694,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzsPRQyPZR.jpg",
+   "photoPage": "https://www.flickr.com/photos/52111934@N00/3512230822",
+   "credit": "Photo: tedkerwin · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796998810/gfwyul5e4xcgmmzqd4e3.jpg",
+   "publishingAt": 1796998729
   },
   "DgzrruZwMaN": {
    "source": "timesnow",
@@ -19744,6 +19412,194 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz5kCNBVii": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796998633,
+   "code": "Dgz5kCNBVii",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: politics, political commentary"
+  },
+  "Dgz4DbNBOop": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796997213,
+   "code": "Dgz4DbNBOop",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: politics"
+  },
+  "Dgz29qBB_Oi": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796996635,
+   "code": "Dgz29qBB_Oi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results) or political speculation"
+  },
+  "Dgz2F7vBNgm": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796996206,
+   "code": "Dgz2F7vBNgm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results) or political speculation"
+  },
+  "Dgzz_ENh42C": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796995014,
+   "code": "Dgzz_ENh42C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzylYdBklp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796994447,
+   "code": "DgzylYdBklp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzvsrfBNhY": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796992742,
+   "code": "DgzvsrfBNhY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzunNyBa-W": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796992121,
+   "code": "DgzunNyBa-W",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dgz6G1syBIw": {
+   "source": "indiatoday",
+   "createdUtc": 1796998139,
+   "code": "Dgz6G1syBIw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Appeal rating is 1 (routine restaurant food safety inspection and statement)"
+  },
+  "Dgz5MhVGDaE": {
+   "source": "indiatoday",
+   "createdUtc": 1796997621,
+   "code": "Dgz5MhVGDaE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dgz3ncXyqQS": {
+   "source": "indiatoday",
+   "createdUtc": 1796996893,
+   "code": "Dgz3ncXyqQS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Appeal rating is 1 (routine diplomatic statements)"
+  },
+  "Dgz2X5pGLRp": {
+   "source": "indiatoday",
+   "createdUtc": 1796996142,
+   "code": "Dgz2X5pGLRp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz1uRNSv51": {
+   "source": "indiatoday",
+   "createdUtc": 1796995824,
+   "code": "Dgz1uRNSv51",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz02OzStSu": {
+   "source": "indiatoday",
+   "createdUtc": 1796995446,
+   "code": "Dgz02OzStSu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzzGfNCFn5": {
+   "source": "indiatoday",
+   "createdUtc": 1796994426,
+   "code": "DgzzGfNCFn5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzxtIODR4X": {
+   "source": "indiatoday",
+   "createdUtc": 1796993694,
+   "code": "DgzxtIODR4X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections (including results)"
+  },
+  "Dgz55EXuVMS": {
+   "source": "abpnadu",
+   "createdUtc": 1796997989,
+   "code": "Dgz55EXuVMS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz4h_UAghD": {
+   "source": "abpnadu",
+   "createdUtc": 1796997300,
+   "code": "Dgz4h_UAghD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgz4IT0SMnp": {
+   "source": "abpnadu",
+   "createdUtc": 1796997064,
+   "code": "Dgz4IT0SMnp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz4ICbOS3d": {
+   "source": "abpnadu",
+   "createdUtc": 1796997063,
+   "code": "Dgz4ICbOS3d",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz3jtwgXTq": {
+   "source": "abpnadu",
+   "createdUtc": 1796996788,
+   "code": "Dgz3jtwgXTq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgz1eAouFqH": {
+   "source": "abpnadu",
+   "createdUtc": 1796995670,
+   "code": "Dgz1eAouFqH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz1UVTCgQ4": {
+   "source": "abpnadu",
+   "createdUtc": 1796995611,
+   "code": "Dgz1UVTCgQ4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzzzm-OmUX": {
+   "source": "abpnadu",
+   "createdUtc": 1796994799,
+   "code": "Dgzzzm-OmUX",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20581,5 +20437,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
