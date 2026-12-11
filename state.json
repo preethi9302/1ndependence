@@ -1,44 +1,5 @@
 {
  "posts": {
-  "DgsWJwTE-ro": {
-   "source": "polimernews",
-   "createdUtc": 1796744438,
-   "code": "DgsWJwTE-ro",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsU24vifln": {
-   "source": "polimernews",
-   "createdUtc": 1796743690,
-   "code": "DgsU24vifln",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgsUg3IigFw": {
-   "source": "polimernews",
-   "createdUtc": 1796743545,
-   "code": "DgsUg3IigFw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsWdEVIbzE": {
-   "source": "sunnews",
-   "createdUtc": 1796744530,
-   "code": "DgsWdEVIbzE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgsWAZ6DQT6": {
-   "source": "the_hindu",
-   "createdUtc": 1796744291,
-   "code": "DgsWAZ6DQT6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsZxbbpKyr": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796746338,
@@ -96,14 +57,6 @@
    "reason": "Children",
    "story": "gingee-missing-girl-cbcid"
   },
-  "DgsWYqJJ8gT": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796744495,
-   "code": "DgsWYqJJ8gT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsaEITmjbb": {
    "source": "thanthitv",
    "createdUtc": 1796746419,
@@ -156,14 +109,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgsWubsB6c_": {
-   "source": "thanthitv",
-   "createdUtc": 1796744671,
-   "code": "DgsWubsB6c_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsYLRqh2IB": {
    "source": "newindianexpress",
    "createdUtc": 1796745432,
@@ -171,14 +116,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgsUBpbEpgI": {
-   "source": "newindianexpress",
-   "createdUtc": 1796743283,
-   "code": "DgsUBpbEpgI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Appeal rating too low"
   },
   "DgsdDkMnGJa": {
    "source": "newstamil24x7digital",
@@ -365,14 +302,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgsWWmAB7Ma": {
-   "source": "news7tamil",
-   "createdUtc": 1796744474,
-   "code": "DgsWWmAB7Ma",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsY9KEhMw2": {
    "source": "sathiyamnews",
    "createdUtc": 1796745974,
@@ -438,14 +367,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgsVnfYDaKc": {
-   "source": "indiatoday",
-   "createdUtc": 1796744087,
-   "code": "DgsVnfYDaKc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsayvrOLmm": {
    "source": "abpnadu",
    "createdUtc": 1796746803,
@@ -483,22 +404,6 @@
    "createdUtc": 1796744885,
    "code": "DgsXGXQDVQu",
    "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story already handled under tiger-escape-chennai"
-  },
-  "DgsWY0cAS-P": {
-   "source": "abpnadu",
-   "createdUtc": 1796744530,
-   "code": "DgsWY0cAS-P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsWMRrucBN": {
-   "source": "abpnadu",
-   "createdUtc": 1796744391,
-   "code": "DgsWMRrucBN",
-   "rising": true,
    "status": "skipped",
    "reason": "Duplicate story already handled under tiger-escape-chennai"
   },
@@ -625,14 +530,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsVJ-IBehE": {
-   "source": "timesofindia",
-   "createdUtc": 1796743805,
-   "code": "DgsVJ-IBehE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgsm5o9tpn9": {
    "source": "ndtv",
@@ -817,14 +714,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "DgsHazXkV1v": {
-   "source": "indianexpress",
-   "createdUtc": 1796743866,
-   "code": "DgsHazXkV1v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgsnfniOmVD": {
    "source": "timesnow",
@@ -19632,6 +19521,453 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations"
+  },
+  "Dg0FCNRiJph": {
+   "source": "cnnnews18",
+   "createdUtc": 1797003828,
+   "code": "Dg0FCNRiJph",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story or not Chennai/TN focused"
+  },
+  "Dg0EyslCT2o": {
+   "source": "cnnnews18",
+   "createdUtc": 1797003701,
+   "code": "Dg0EyslCT2o",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused"
+  },
+  "Dg0DDsXA6l6": {
+   "source": "cnnnews18",
+   "createdUtc": 1797002835,
+   "code": "Dg0DDsXA6l6",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rajinikanth-thoothukudi-banner",
+   "scene": "politics",
+   "head": [
+    "Rajini Fans Banner Hint"
+   ],
+   "sub": "A birthday banner sparks alliance rumors in Thoothukudi",
+   "photo": "political flex banner street",
+   "caption": "🔥 A birthday banner put up by Rajinikanth fans in Thoothukudi, Tamil Nadu, has sparked major political speculation.\n\n📍 The banner features a slogan hinting at a possible DMK-BJP alliance in 2029, catching the attention of locals and political observers.\n\n🗳️ Such fan-made displays often trigger discussions about future political realignments in the state.\n\n💬 Do you think political alliances will shift by 2029? 👇",
+   "tags": [
+    "Rajinikanth fans",
+    "Thoothukudi news",
+    "Tamil Nadu politics",
+    "DMK BJP alliance",
+    "Chennai political updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0AeW4mlqa": {
+   "source": "cnnnews18",
+   "createdUtc": 1797001461,
+   "code": "Dg0AeW4mlqa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz__O5mtw9": {
+   "source": "cnnnews18",
+   "createdUtc": 1797001208,
+   "code": "Dgz__O5mtw9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz64S9CNdA": {
+   "source": "cnnnews18",
+   "createdUtc": 1796998504,
+   "code": "Dgz64S9CNdA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "meetmaxxing-dating-trend",
+   "scene": "general",
+   "head": [
+    "Meetmaxxing Dating Trend"
+   ],
+   "sub": "Singles shift to face-to-face interactions in 2027",
+   "photo": "people talking cafe date",
+   "caption": "💬 Tired of endless swiping and dry conversations? Meetmaxxing is emerging as the dating reset singles need in 2027.\n\n🤝 The trend prioritizes face-to-face interactions over endless texting to give real-life chemistry a genuine chance.\n\n📱 Many are wondering if taking dating offline is the ultimate answer to dating app fatigue.\n\n💬 Would you prefer meeting people offline instead of using apps? 👇",
+   "tags": [
+    "Meetmaxxing trend",
+    "Modern dating 2027",
+    "Chennai lifestyle",
+    "Tamil Nadu relationships",
+    "Dating app fatigue"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dgz5F9iiCNI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796997568,
+   "code": "Dgz5F9iiCNI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "google-year-in-search-2026"
+  },
+  "Dgz4ZzjhZtO": {
+   "source": "cnnnews18",
+   "createdUtc": 1796997314,
+   "code": "Dgz4ZzjhZtO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "mumtaz-patel-patriarchy-politics",
+   "scene": "politics",
+   "head": [
+    "Mumtaz Patel on Politics"
+   ],
+   "sub": "Recalls her father Ahmed Patel's reaction to her entry",
+   "photo": "woman politician press conference",
+   "caption": "🏛️ \"Did you ask your husband?\" Mumtaz Patel recalled when expressing her desire to enter politics to her father, veteran Congress leader Ahmed Patel.\n\n⚖️ Sharing her personal experience with patriarchy at home, she highlighted the persistent gender barriers women encounter even within their own families.\n\n👥 Her remarks shed light on the challenges faced by women aspiring to step into public leadership roles.\n\n💬 What are your thoughts on breaking family barriers for women in leadership? 👇",
+   "tags": [
+    "Mumtaz Patel",
+    "Ahmed Patel daughter",
+    "Women in politics",
+    "Tamil Nadu politics",
+    "Chennai gender equality"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0EvLxihHc": {
+   "source": "polimernews",
+   "createdUtc": 1797003751,
+   "code": "Dg0EvLxihHc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manickam-tagore-dmk-bjp",
+   "scene": "politics",
+   "head": [
+    "Manickam Tagore Alleges"
+   ],
+   "sub": "Claims ED led to DMK compromise with BJP",
+   "photo": "politician speaking microphone press meet",
+   "caption": "⚠️ \"ED is the reason DMK surrendered to BJP like Ettappan did to the British,\" alleges Congress leader Manickam Tagore.\n\n🏛️ Speaking in Delhi, Manickam Tagore made strong remarks against the DMK regarding political developments.\n\n⚖️ He claimed that relief was given first to Anbil Mahesh, adding that more will follow as events unfold.\n\n🗣️ What are your thoughts on these political remarks? 👇",
+   "tags": [
+    "Manickam Tagore",
+    "DMK news today",
+    "Tamil Nadu politics",
+    "Congress party",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0DTabJeUF": {
+   "source": "polimernews",
+   "createdUtc": 1797002951,
+   "code": "Dg0DTabJeUF",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "sivakarthikeyan-phone-wish",
+   "scene": "cinema",
+   "head": [
+    "Sivakarthikeyan's Phone Wish"
+   ],
+   "sub": "Actor shares a fun update about calling his leader",
+   "photo": "kollywood actor press meet event",
+   "caption": "🎬 \"I will definitely call in the morning and wish the leader,\" shares actor Sivakarthikeyan in a recent statement.\n\n📍 The actor made this remark during a media interaction in Chennai regarding his upcoming projects.\n\n🎥 Fans are thrilled to hear updates about his upcoming film Mr Bhaarath.\n\n💬 Are you excited to watch his next movie on the big screen? 👇",
+   "tags": [
+    "Sivakarthikeyan",
+    "Mr Bhaarath movie",
+    "Chennai cinema news",
+    "Kollywood updates",
+    "Tamil Nadu entertainment"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg0DDeRHV-Q": {
+   "source": "polimernews",
+   "createdUtc": 1797002790,
+   "code": "Dg0DDeRHV-Q",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate story"
+  },
+  "Dg0CSmNkwzr": {
+   "source": "polimernews",
+   "createdUtc": 1797002413,
+   "code": "Dg0CSmNkwzr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused"
+  },
+  "Dg0Bdi4lSh9": {
+   "source": "polimernews",
+   "createdUtc": 1797002029,
+   "code": "Dg0Bdi4lSh9",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "traffic",
+   "head": [
+    "Tiger Evades Capture"
+   ],
+   "sub": "Vandalur-Kelambakkam road closed amid heavy jam.",
+   "photo": "heavy traffic road barricade police india",
+   "caption": "🐅 Entering its seventh day, the tiger continues to evade capture near Vandalur, causing severe traffic disruptions in the region.\n\n🚧 With the Vandalur-Kelambakkam road temporarily closed for safety, vehicles are being diverted via Perungalathur Sadanandapuram, leading to heavy congestion.\n\nAre you stuck in this traffic today? 👇",
+   "tags": [
+    "Chennai traffic updates",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "Missing Tiger",
+    "Chengalpattu"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg0BAQ0imYk": {
+   "source": "polimernews",
+   "createdUtc": 1797001756,
+   "code": "Dg0BAQ0imYk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "mariya-wilson-tvk-dmk",
+   "scene": "politics",
+   "head": [
+    "Karthi Chidambaram on TVK"
+   ],
+   "sub": "Congress leader speaks on political controversies.",
+   "photo": "politician speaking microphone press meet",
+   "caption": "🗳️ Are politicians consulting astrologers becoming a major political debate in Tamil Nadu?\n\n🗣️ Congress leader Karthi Chidambaram has stated that visits by astrologers and magicians to politicians are mere illusionary work and should not be made into a big issue. Speaking in Pudukkottai, he questioned whether Rathan Pandit was appointed to a government job, demanding that the TVK government clarify the matter.\n\n🤔 What are your thoughts on this political statement? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Karthi Chidambaram",
+    "TVK party",
+    "Pudukkottai news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgz_3j1AD9s": {
+   "source": "polimernews",
+   "createdUtc": 1797001154,
+   "code": "Dgz_3j1AD9s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "karur-traffic-inspection"
+  },
+  "Dgz_T51jqqE": {
+   "source": "polimernews",
+   "createdUtc": 1797000854,
+   "code": "Dgz_T51jqqE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-gandhi-karnataka-vote"
+  },
+  "Dg0Dr7kI7k7": {
+   "source": "sunnews",
+   "createdUtc": 1797003201,
+   "code": "Dg0Dr7kI7k7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pattinapakkam-hotels-seal",
+   "scene": "general",
+   "head": [
+    "Pattinapakkam Shops Sealed"
+   ],
+   "sub": "Loop Road shops removed following court orders.",
+   "photo": "coastal road street shops chennai",
+   "caption": "🌊 Fishermen in Chennai have expressed deep anguish after shops illegally constructed by encroaching on the Pattinapakkam Loop Road were removed and sealed following court orders.\n\n⚠️ Affected locals questioned the action, raising concerns over their livelihood and asking how they were left without protection.\n\nHave you visited this area recently? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu news",
+    "Pattinapakkam",
+    "Loop Road",
+    "Chennai fishermen"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg0DNiJorT6": {
+   "source": "sunnews",
+   "createdUtc": 1797002877,
+   "code": "Dg0DNiJorT6",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-school-holiday",
+   "scene": "weather",
+   "head": [
+    "Vandalur Holiday Extended"
+   ],
+   "sub": "Schools and colleges get holiday for 5th day.",
+   "photo": "school building gate closed india",
+   "caption": "🏫 A holiday has been officially announced for schools and colleges in Vandalur for the fifth consecutive day.\n\n🐅 The ongoing precautionary measure comes in the wake of the tiger escape situation in the area.\n\nDid this holiday affect your schedule? 👇",
+   "tags": [
+    "Chennai school holiday",
+    "Tamil Nadu news",
+    "Vandalur Zoo",
+    "Tiger escape Chennai",
+    "Vandalur holiday"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dg0An_Ykzve": {
+   "source": "sunnews",
+   "createdUtc": 1797001516,
+   "code": "Dg0An_Ykzve",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0AL-doDkJ": {
+   "source": "sunnews",
+   "createdUtc": 1797001291,
+   "code": "Dg0AL-doDkJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-school-holiday",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Closed Tomorrow"
+   ],
+   "sub": "Continuation of closure announced by authorities.",
+   "photo": "zoo entrance gate closed sign",
+   "caption": "🐅 Is Vandalur Zoo remaining closed for visitors tomorrow as well?\n\n🎫 Authorities have officially announced that the Arignar Anna Zoological Park in Vandalur will continue to remain closed tomorrow amid ongoing safety measures following the tiger escape incident.\n\n🎟️ Have you planned to visit the zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai zoo",
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dgz-654ofxg": {
+   "source": "sunnews",
+   "createdUtc": 1797000627,
+   "code": "Dgz-654ofxg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bbl-tickets-chennai",
+   "scene": "cricket",
+   "head": [
+    "BBL Tickets in Chennai"
+   ],
+   "sub": "Counter sales announced for tomorrow's match at Chepauk",
+   "photo": "cricket stadium ticket counter",
+   "caption": "🏏 Tickets for tomorrow's BBL match taking place in Chennai will be sold at physical counters, authorities have announced.\n\n📍 The sales will be held at the Chepauk Stadium counters for cricket fans looking to catch the action live.\n\n🎟️ Supporters can now purchase their passes directly from the venue ahead of the game.\n\n💬 Are you planning to watch the match live at the stadium? 👇",
+   "tags": [
+    "BBL tickets Chennai",
+    "Chepauk Stadium",
+    "Chennai cricket news",
+    "Tamil Nadu sports",
+    "Chennai match updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dgz-n7Loj2R": {
+   "source": "sunnews",
+   "createdUtc": 1797000603,
+   "code": "Dgz-n7Loj2R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz84VoohDf": {
+   "source": "sunnews",
+   "createdUtc": 1796999557,
+   "code": "Dgz84VoohDf",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "punjab-kings-bcci-purse",
+   "scene": "cricket",
+   "head": [
+    "PBKS Confirms BCCI Letter"
+   ],
+   "sub": "Mohit Burman asks to return 7 crores to purse.",
+   "photo": "cricket auction sign board",
+   "caption": "🏏 Did Punjab Kings officially write to the BCCI regarding the player auction purse?\n\n📝 Punjab co-owner Mohit Burman has confirmed writing a letter to the BCCI requesting them to return 7 crores to the team's auction purse.\n\n🏏 Are you following the IPL auction updates closely? 👇",
+   "tags": [
+    "IPL auction",
+    "Punjab Kings",
+    "BCCI news",
+    "Tamil Nadu sports",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dgz6ZMTIrhJ": {
+   "source": "sunnews",
+   "createdUtc": 1796998322,
+   "code": "Dgz6ZMTIrhJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "dharmapuri-tourist-bus-fire",
+   "scene": "general",
+   "head": [
+    "Tourist Bus Catches Fire"
+   ],
+   "sub": "70 passengers escape safely near Morappur in Dharmapuri",
+   "photo": "burned bus highway road",
+   "caption": "🔥 A tourist bus suddenly caught fire near Morappur in the Dharmapuri district, leading to tense moments.\n\n👥 Around 70 family members returning home after visiting a groom's house spotted smoke coming from the vehicle.\n\n🏃 Everyone managed to get down safely in time, and fire and rescue personnel successfully extinguished the flames with no casualties reported.\n\n💬 Have you ever witnessed an emergency travel situation like this? 👇",
+   "tags": [
+    "Dharmapuri bus fire",
+    "Morappur accident",
+    "Tamil Nadu news",
+    "Chennai to Dharmapuri highway",
+    "Tamil Nadu safety"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
   }
  },
  "published": [
@@ -20488,5 +20824,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
