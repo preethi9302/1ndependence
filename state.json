@@ -1,44 +1,5 @@
 {
  "posts": {
-  "Dgq-_ErATpn": {
-   "source": "timesofindia",
-   "createdUtc": 1796704202,
-   "code": "Dgq-_ErATpn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrK6MqH149": {
-   "source": "hindustantimes",
-   "createdUtc": 1796704919,
-   "code": "DgrK6MqH149",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, children, religion or caste conflict, elections"
-  },
-  "DgrKJ06n53j": {
-   "source": "hindustantimes",
-   "createdUtc": 1796704522,
-   "code": "DgrKJ06n53j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrJqrQCxP4": {
-   "source": "indianexpress",
-   "createdUtc": 1796704272,
-   "code": "DgrJqrQCxP4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgscAXFjWU1": {
-   "source": "indianexpress",
-   "createdUtc": 1796704202,
-   "code": "DgscAXFjWU1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgrOJKUhOFU": {
    "source": "timesnow",
    "createdUtc": 1796706614,
@@ -53,38 +14,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National security / international border tension outside Tamil Nadu scope."
-  },
-  "DgrLFmGB_1R": {
-   "source": "timesnow",
-   "createdUtc": 1796705013,
-   "code": "DgrLFmGB_1R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths."
-  },
-  "DgrKxfluuYY": {
-   "source": "timesnow",
-   "createdUtc": 1796704880,
-   "code": "DgrKxfluuYY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political meetings and statements."
-  },
-  "DgrIxujtOPx": {
-   "source": "timesnow",
-   "createdUtc": 1796703801,
-   "code": "DgrIxujtOPx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrIK7jNkzS": {
-   "source": "timesnow",
-   "createdUtc": 1796703483,
-   "code": "DgrIK7jNkzS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrOOGTiKIB": {
    "source": "cnnnews18",
@@ -125,22 +54,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu/Chennai scope; national political spat without local daily effect."
-  },
-  "DgrKfWQCGR1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796704699,
-   "code": "DgrKfWQCGR1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope; actor political speculation in Karnataka."
-  },
-  "DgrJOTGuQNs": {
-   "source": "cnnnews18",
-   "createdUtc": 1796704078,
-   "code": "DgrJOTGuQNs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrR9mLHBh3": {
    "source": "polimernews",
@@ -258,20 +171,6 @@
    "source": "the_hindu",
    "createdUtc": 1796708211,
    "code": "DgrRGWvCYp8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrK-H7iSSz": {
-   "source": "the_hindu",
-   "createdUtc": 1796705002,
-   "code": "DgrK-H7iSSz",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrImB_DV01": {
-   "source": "the_hindu",
-   "createdUtc": 1796703705,
-   "code": "DgrImB_DV01",
    "rising": false,
    "status": "unjudged"
   },
@@ -19747,6 +19646,164 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "pamban-fishermen-arrest"
+  },
+  "Dgy5QSjzgin": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796964150,
+   "code": "Dgy5QSjzgin",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgy5DyiT5OU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796964027,
+   "code": "Dgy5DyiT5OU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgy3X0nTSeD": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796963191,
+   "code": "Dgy3X0nTSeD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgy3MPITYVR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796963019,
+   "code": "Dgy3MPITYVR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dgy21zNTG5S": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796962921,
+   "code": "Dgy21zNTG5S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgy13qyztdr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796962326,
+   "code": "Dgy13qyztdr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgy0v25TIL9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796961767,
+   "code": "Dgy0v25TIL9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips"
+  },
+  "DgyzgMcTUT_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796961190,
+   "code": "DgyzgMcTUT_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgyze6QSSke": {
+   "source": "timesofindia",
+   "createdUtc": 1796961323,
+   "code": "Dgyze6QSSke",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries"
+  },
+  "Dgytt0NBXkZ": {
+   "source": "timesofindia",
+   "createdUtc": 1796958005,
+   "code": "Dgytt0NBXkZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgyq36KhUxB": {
+   "source": "timesofindia",
+   "createdUtc": 1796956613,
+   "code": "Dgyq36KhUxB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgymx3xEgSA": {
+   "source": "timesofindia",
+   "createdUtc": 1796954401,
+   "code": "Dgymx3xEgSA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgy4BhOnE-w": {
+   "source": "ndtv",
+   "createdUtc": 1796963401,
+   "code": "Dgy4BhOnE-w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos"
+  },
+  "Dgy0iI_nOQE": {
+   "source": "ndtv",
+   "createdUtc": 1796961623,
+   "code": "Dgy0iI_nOQE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries"
+  },
+  "DgyznNjBkn-": {
+   "source": "ndtv",
+   "createdUtc": 1796961129,
+   "code": "DgyznNjBkn-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgyx08hOLmD": {
+   "source": "ndtv",
+   "createdUtc": 1796960281,
+   "code": "Dgyx08hOLmD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dgyv_7nnKgC": {
+   "source": "ndtv",
+   "createdUtc": 1796959229,
+   "code": "Dgyv_7nnKgC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgymaB7vMN8": {
+   "source": "ndtv",
+   "createdUtc": 1796958003,
+   "code": "DgymaB7vMN8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "DgyqyDEnAN7": {
+   "source": "ndtv",
+   "createdUtc": 1796956502,
+   "code": "DgyqyDEnAN7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "DgypSAVtT1w": {
+   "source": "ndtv",
+   "createdUtc": 1796955844,
+   "code": "DgypSAVtT1w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20548,5 +20605,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
