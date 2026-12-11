@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dgs3f3vE_yO": {
-   "source": "indiatoday",
-   "createdUtc": 1796761801,
-   "code": "Dgs3f3vE_yO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Children"
-  },
   "DgsSJD7iXOG": {
    "source": "indianexpress",
    "createdUtc": 1796765402,
@@ -46,13 +38,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgs3OWoinOE": {
-   "source": "polimernews",
-   "createdUtc": 1796761747,
-   "code": "Dgs3OWoinOE",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgtS-O1E9rt": {
    "source": "indiatoday",
@@ -19989,6 +19974,63 @@
    "rising": false,
    "status": "skipped",
    "reason": "wishes"
+  },
+  "Dg0e-ggAt5f": {
+   "source": "indiatoday",
+   "createdUtc": 1797021001,
+   "code": "Dg0e-ggAt5f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0e_uBhFIX": {
+   "source": "indiatoday",
+   "createdUtc": 1797017405,
+   "code": "Dg0e_uBhFIX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0X7TYAmzQ": {
+   "source": "indiatoday",
+   "createdUtc": 1797013733,
+   "code": "Dg0X7TYAmzQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime accusations",
+   "story": "pune-metro-man-death"
+  },
+  "Dg0Wjxly6dB": {
+   "source": "indiatoday",
+   "createdUtc": 1797013057,
+   "code": "Dg0Wjxly6dB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0WEK8gouj": {
+   "source": "indiatoday",
+   "createdUtc": 1797012757,
+   "code": "Dg0WEK8gouj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0U-mKyISv": {
+   "source": "indiatoday",
+   "createdUtc": 1797012231,
+   "code": "Dg0U-mKyISv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0THnBSMu0": {
+   "source": "indiatoday",
+   "createdUtc": 1797011371,
+   "code": "Dg0THnBSMu0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -20867,5 +20909,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
