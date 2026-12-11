@@ -1,142 +1,10 @@
 {
  "posts": {
-  "DgsBzk5xeE0": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796733779,
-   "code": "DgsBzk5xeE0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgsBeh-JIEC": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796733631,
-   "code": "DgsBeh-JIEC",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsBjrKvbp_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796733585,
-   "code": "DgsBjrKvbp_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgsBb52SzVi": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796733532,
-   "code": "DgsBb52SzVi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgsAeq3BXoQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796733006,
-   "code": "DgsAeq3BXoQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsAOSrh2Lc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796732894,
-   "code": "DgsAOSrh2Lc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsAKdnJ0PW": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796732843,
-   "code": "DgsAKdnJ0PW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgr_zFAJFow": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796732651,
-   "code": "Dgr_zFAJFow",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsB47BGxg3": {
-   "source": "thanthitv",
-   "createdUtc": 1796733783,
-   "code": "DgsB47BGxg3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgsB55EB1eo": {
-   "source": "thanthitv",
-   "createdUtc": 1796733756,
-   "code": "DgsB55EB1eo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "wishes, promos, show clips, memes"
-  },
-  "DgsBn76Bje2": {
-   "source": "thanthitv",
-   "createdUtc": 1796733645,
-   "code": "DgsBn76Bje2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsBkI7vCBR": {
-   "source": "thanthitv",
-   "createdUtc": 1796733577,
-   "code": "DgsBkI7vCBR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsBUBdmnX4": {
-   "source": "thanthitv",
-   "createdUtc": 1796733442,
-   "code": "DgsBUBdmnX4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgsAzHhnL7Q": {
-   "source": "thanthitv",
-   "createdUtc": 1796733212,
-   "code": "DgsAzHhnL7Q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsAtWzGp7A": {
-   "source": "thanthitv",
-   "createdUtc": 1796733126,
-   "code": "DgsAtWzGp7A",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsAjMXNMcN": {
-   "source": "thanthitv",
-   "createdUtc": 1796733045,
-   "code": "DgsAjMXNMcN",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsFIm0BnKe": {
    "source": "newindianexpress",
    "createdUtc": 1796735449,
    "code": "DgsFIm0BnKe",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr_SfVDM3y": {
-   "source": "newindianexpress",
-   "createdUtc": 1796732407,
-   "code": "Dgr_SfVDM3y",
-   "rising": true,
    "status": "unjudged"
   },
   "DgsFfxiHAeM": {
@@ -174,27 +42,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgsBHXjhq8W": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796733473,
-   "code": "DgsBHXjhq8W",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsBGiOHF9g": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796733340,
-   "code": "DgsBGiOHF9g",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsAW3oDG0D": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796733001,
-   "code": "DgsAW3oDG0D",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsDGhuCRoD": {
    "source": "news18tamilnadu",
    "createdUtc": 1796734380,
@@ -207,41 +54,6 @@
    "createdUtc": 1796734284,
    "code": "DgsC6yaiSHj",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgsBOZ-ifLX": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796733396,
-   "code": "DgsBOZ-ifLX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsAUpZgSZj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796732952,
-   "code": "DgsAUpZgSZj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsAP0XTtyb": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796732886,
-   "code": "DgsAP0XTtyb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsAIFiiUai": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796732820,
-   "code": "DgsAIFiiUai",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr_IRYjlXy": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796732364,
-   "code": "Dgr_IRYjlXy",
-   "rising": false,
    "status": "unjudged"
   },
   "DgsIif2BG_U": {
@@ -665,14 +477,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "akhilesh-yadav-ayodhya-visit"
   },
-  "DgsAfbPhSZp": {
-   "source": "timesofindia",
-   "createdUtc": 1796733005,
-   "code": "DgsAfbPhSZp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "photo galleries"
-  },
   "DgsNpZdu3jp": {
    "source": "ndtv",
    "createdUtc": 1796739986,
@@ -721,14 +525,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "wishes"
-  },
-  "DgsAl64h1G4": {
-   "source": "ndtv",
-   "createdUtc": 1796732606,
-   "code": "DgsAl64h1G4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "show clips"
   },
   "DgsPhBejRsr": {
    "source": "hindustantimes",
@@ -786,14 +582,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu focus"
   },
-  "Dgr-0PHH8gJ": {
-   "source": "hindustantimes",
-   "createdUtc": 1796733002,
-   "code": "Dgr-0PHH8gJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
   "DgsOZ1WCAST": {
    "source": "indianexpress",
    "createdUtc": 1796740482,
@@ -809,14 +597,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Happened in Noida, Uttar Pradesh, no Chennai or Tamil Nadu connection"
-  },
-  "Dgr_KEdiRGR": {
-   "source": "indianexpress",
-   "createdUtc": 1796732356,
-   "code": "Dgr_KEdiRGR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened in Bengaluru, Karnataka"
   },
   "DgsSuJ6I1af": {
    "source": "timesnow",
@@ -19834,6 +19614,205 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations"
+  },
+  "DgzvjKVNLjP": {
+   "source": "sunnews",
+   "createdUtc": 1796992619,
+   "code": "DgzvjKVNLjP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips and interviews do not meet the appeal threshold."
+  },
+  "Dgzuej2o1Md": {
+   "source": "sunnews",
+   "createdUtc": 1796992080,
+   "code": "Dgzuej2o1Md",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzsGA8I_N3": {
+   "source": "sunnews",
+   "createdUtc": 1796990800,
+   "code": "DgzsGA8I_N3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dgzr6PHo5FE": {
+   "source": "sunnews",
+   "createdUtc": 1796990660,
+   "code": "Dgzr6PHo5FE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzq70ZIjsG": {
+   "source": "sunnews",
+   "createdUtc": 1796990229,
+   "code": "Dgzq70ZIjsG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgzqwC8IT3Q": {
+   "source": "sunnews",
+   "createdUtc": 1796990052,
+   "code": "DgzqwC8IT3Q",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "irulan-teaser",
+   "scene": "cinema",
+   "head": [
+    "Arun Vijay's Irulan Teaser"
+   ],
+   "sub": "Teaser to be released by actor Suriya tomorrow morning.",
+   "photo": "film slate cinema clapboard",
+   "caption": "🎬 Get ready for a brand new action teaser!\n\n🎥 The official teaser for the film 'Irulan', starring actor Arun Vijay and directed by Muthaiah, is set to be released tomorrow morning at 10 AM.\n\n⭐ Actor Suriya will be launching the teaser for fans.\n\nAre you excited for this new movie? 👇\n\n[Chennai cinema news, Tamil Nadu movies, Irulan teaser, Arun Vijay, Suriya]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "tags": [
+    "Chennai cinema news",
+    "Tamil Nadu movies",
+    "Irulan teaser",
+    "Arun Vijay",
+    "Suriya"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzqwC8IT3Q.jpg",
+   "photoPage": "https://www.flickr.com/photos/60291025@N05/13880957485",
+   "credit": "Photo: pavlinajane · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796993306/wmveeallxvj54ndiu9cj.jpg",
+   "publishingAt": 1796993217
+  },
+  "DgzqEbLIg7b": {
+   "source": "sunnews",
+   "createdUtc": 1796989694,
+   "code": "DgzqEbLIg7b",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzooT-IpyC": {
+   "source": "sunnews",
+   "createdUtc": 1796988991,
+   "code": "DgzooT-IpyC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzuBBHiQIV": {
+   "source": "the_hindu",
+   "createdUtc": 1796991874,
+   "code": "DgzuBBHiQIV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interviews and general discussions do not meet the appeal threshold."
+  },
+  "Dgzs_7XDb8L": {
+   "source": "the_hindu",
+   "createdUtc": 1796991227,
+   "code": "Dgzs_7XDb8L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime cases and trials outside Tamil Nadu are skipped."
+  },
+  "DgzqfhlianE": {
+   "source": "the_hindu",
+   "createdUtc": 1796990017,
+   "code": "DgzqfhlianE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzpZKWEs_E": {
+   "source": "the_hindu",
+   "createdUtc": 1796989336,
+   "code": "DgzpZKWEs_E",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzjiKNDbIj": {
+   "source": "the_hindu",
+   "createdUtc": 1796986264,
+   "code": "DgzjiKNDbIj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics and not local to Chennai or Tamil Nadu"
+  },
+  "DgzeXYoEgfO": {
+   "source": "the_hindu",
+   "createdUtc": 1796983555,
+   "code": "DgzeXYoEgfO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics and not local to Chennai or Tamil Nadu"
+  },
+  "DgzvLWTJ25y": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796992373,
+   "code": "DgzvLWTJ25y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzu3svh_QU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796992230,
+   "code": "Dgzu3svh_QU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption is too vague to determine what happened."
+  },
+  "Dgzu3How1_d": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796992204,
+   "code": "Dgzu3How1_d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General knowledge quiz posts are not news."
+  },
+  "Dgzt9wqpiMT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796991774,
+   "code": "Dgzt9wqpiMT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "anbil-mahesh-bail"
+  },
+  "DgztczGBzst": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796991477,
+   "code": "DgztczGBzst",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened."
+  },
+  "DgztdSWpG7N": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796991471,
+   "code": "DgztdSWpG7N",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzs-jgJTYo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796991219,
+   "code": "Dgzs-jgJTYo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzsOYryCk8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796990835,
+   "code": "DgzsOYryCk8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20660,5 +20639,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
