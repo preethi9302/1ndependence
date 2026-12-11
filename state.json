@@ -1,61 +1,5 @@
 {
  "posts": {
-  "Dgry6Rvhp6d": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796726141,
-   "code": "Dgry6Rvhp6d",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgryp7xhiBn": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796725760,
-   "code": "Dgryp7xhiBn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrySNzB0gO": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796725604,
-   "code": "DgrySNzB0gO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrxrC9hns2": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796725446,
-   "code": "DgrxrC9hns2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrxlZOB2jt": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796725198,
-   "code": "DgrxlZOB2jt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgryS3RyPtg": {
-   "source": "indiatoday",
-   "createdUtc": 1796725647,
-   "code": "DgryS3RyPtg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrzBPsuIcO": {
-   "source": "abpnadu",
-   "createdUtc": 1796725951,
-   "code": "DgrzBPsuIcO",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgryt8CpxOb": {
-   "source": "abpnadu",
-   "createdUtc": 1796725791,
-   "code": "Dgryt8CpxOb",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgr29brziab": {
    "source": "jayaplusnews",
    "createdUtc": 1796728206,
@@ -77,34 +21,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgr0MdSzXT_": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796726567,
-   "code": "Dgr0MdSzXT_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrzK8TTFvh": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796726030,
-   "code": "DgrzK8TTFvh",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgryH9JTVeS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796725527,
-   "code": "DgryH9JTVeS",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrxtVgzGjD": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796725324,
-   "code": "DgrxtVgzGjD",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgr2Lx8EnU8": {
    "source": "timesofindia",
    "createdUtc": 1796727607,
@@ -119,24 +35,10 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgrr83akoPI": {
-   "source": "timesofindia",
-   "createdUtc": 1796725802,
-   "code": "Dgrr83akoPI",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgr1_C-zWBy": {
    "source": "ndtv",
    "createdUtc": 1796727547,
    "code": "Dgr1_C-zWBy",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgrxl9xOdvv": {
-   "source": "ndtv",
-   "createdUtc": 1796725203,
-   "code": "Dgrxl9xOdvv",
    "rising": false,
    "status": "unjudged"
   },
@@ -156,34 +58,6 @@
    "status": "skipped",
    "reason": "Photo galleries and simple photo posts are skipped."
   },
-  "Dgr0S3ADvx4": {
-   "source": "hindustantimes",
-   "createdUtc": 1796726617,
-   "code": "Dgr0S3ADvx4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "NSG Help Sought for Tiger"
-   ],
-   "sub": "Tamil Nadu seeks NSG to trace escaped zoo tiger.",
-   "photo": "dense forest wildlife tracker",
-   "caption": "🐅 Will the missing tiger be tracked down soon?\n\n📍 The Tamil Nadu government has sought the assistance of the National Security Guards (NSG) to trace a missing 12-year-old male tiger.\n\n🌳 The animal escaped from the Arignar Anna Zoological Park near Chennai last week.\n\nHave you heard about this search operation? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo tiger",
-    "Chennai updates",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "Dgr2htikbIY": {
    "source": "indianexpress",
    "createdUtc": 1796727787,
@@ -191,15 +65,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries and simple photo posts are skipped."
-  },
-  "DgrobJRCE8B": {
-   "source": "indianexpress",
-   "createdUtc": 1796725752,
-   "code": "DgrobJRCE8B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "lalu-prasad-z-plus-security"
   },
   "Dgr60UtCB-f": {
    "source": "timesnow",
@@ -585,13 +450,6 @@
    "createdUtc": 1796728504,
    "code": "Dgr35QXk-_M",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgryzMNhqVe": {
-   "source": "newindianexpress",
-   "createdUtc": 1796725835,
-   "code": "DgryzMNhqVe",
-   "rising": false,
    "status": "unjudged"
   },
   "DgsFfxiHAeM": {
@@ -19581,6 +19439,194 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promo or informational video clip"
+  },
+  "DgzikkehWQt": {
+   "source": "news7tamil",
+   "createdUtc": 1796985762,
+   "code": "DgzikkehWQt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzhU-EB1T0": {
+   "source": "news7tamil",
+   "createdUtc": 1796985110,
+   "code": "DgzhU-EB1T0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgzhMjxK2_X": {
+   "source": "news7tamil",
+   "createdUtc": 1796985062,
+   "code": "DgzhMjxK2_X",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzgONChIHX": {
+   "source": "news7tamil",
+   "createdUtc": 1796984529,
+   "code": "DgzgONChIHX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgzfx7RB0sB": {
+   "source": "news7tamil",
+   "createdUtc": 1796984298,
+   "code": "Dgzfx7RB0sB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgzfp3ZBiMY": {
+   "source": "news7tamil",
+   "createdUtc": 1796984255,
+   "code": "Dgzfp3ZBiMY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzfiOkhUpW": {
+   "source": "news7tamil",
+   "createdUtc": 1796984169,
+   "code": "DgzfiOkhUpW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzfcSaJDWj": {
+   "source": "news7tamil",
+   "createdUtc": 1796984150,
+   "code": "DgzfcSaJDWj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgziThBBgdj": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796985714,
+   "code": "DgziThBBgdj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgzh6iwBBGh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796985515,
+   "code": "Dgzh6iwBBGh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tn-police-recruitment-change"
+  },
+  "DgzhjEfhyy-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796985262,
+   "code": "DgzhjEfhyy-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-traffic-accidents-explanation"
+  },
+  "DgzgnyhhZc-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796984826,
+   "code": "DgzgnyhhZc-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgzfSuwhKW8": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796984092,
+   "code": "DgzfSuwhKW8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-traffic-accidents-explanation"
+  },
+  "DgzeY0kBSKT": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796983641,
+   "code": "DgzeY0kBSKT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzdqLah_CU": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796983223,
+   "code": "DgzdqLah_CU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzcb21BtdH": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796982741,
+   "code": "Dgzcb21BtdH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgziJkUyLO0": {
+   "source": "indiatoday",
+   "createdUtc": 1796985695,
+   "code": "DgziJkUyLO0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgzgeSYNOti": {
+   "source": "indiatoday",
+   "createdUtc": 1796984701,
+   "code": "DgzgeSYNOti",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgzbrWGDQXq": {
+   "source": "indiatoday",
+   "createdUtc": 1796982145,
+   "code": "DgzbrWGDQXq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgzaqKlDcPx": {
+   "source": "indiatoday",
+   "createdUtc": 1796981611,
+   "code": "DgzaqKlDcPx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzZiJwBQfx": {
+   "source": "indiatoday",
+   "createdUtc": 1796981021,
+   "code": "DgzZiJwBQfx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive",
+   "story": "junagadh-woman-crime"
+  },
+  "DgzZAl_y4cR": {
+   "source": "indiatoday",
+   "createdUtc": 1796980841,
+   "code": "DgzZAl_y4cR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzWucaBaRL": {
+   "source": "indiatoday",
+   "createdUtc": 1796979549,
+   "code": "DgzWucaBaRL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive",
+   "story": "delhi-dowry-death-case"
+  },
+  "DgzVa57mAfy": {
+   "source": "indiatoday",
+   "createdUtc": 1796978865,
+   "code": "DgzVa57mAfy",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20407,5 +20453,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
