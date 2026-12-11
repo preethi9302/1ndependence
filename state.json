@@ -20016,6 +20016,135 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0vk3FlW2K": {
+   "source": "cnnnews18",
+   "createdUtc": 1797026165,
+   "code": "Dg0vk3FlW2K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensationalized diaspora event coverage without tangible local impact or surprising facts."
+  },
+  "Dg0rkFxE2v7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797024029,
+   "code": "Dg0rkFxE2v7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International politics outside Tamil Nadu and India."
+  },
+  "Dg0mpVXEwP7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797021450,
+   "code": "Dg0mpVXEwP7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic visit without local daily impact."
+  },
+  "Dg0kmvfAeEu": {
+   "source": "cnnnews18",
+   "createdUtc": 1797020404,
+   "code": "Dg0kmvfAeEu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic visit without direct local impact."
+  },
+  "Dg0u-pJhJgM": {
+   "source": "polimernews",
+   "createdUtc": 1797025853,
+   "code": "Dg0u-pJhJgM",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tn-theater-screen-rules",
+   "scene": "cinema",
+   "head": [
+    "TN Theater Screen Rules"
+   ],
+   "sub": "Government order revised for theater screenings.",
+   "photo": "cinema theater screen",
+   "caption": "🎬 Changes announced to the government order regulating theater screenings in Tamil Nadu!\n\n🏛️ The state government has issued an amendment regarding the regulations for screening schedules in theaters across the state.\n\n📝 The exact details of the revised rules have been noted through official administrative updates.\n\nWhat are your thoughts on this update for theaters? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai news today",
+    "TN cinemas",
+    "government order",
+    "theater screenings"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg0rbndhToz": {
+   "source": "polimernews",
+   "createdUtc": 1797024021,
+   "code": "Dg0rbndhToz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "erode-minister-inspection",
+   "scene": "politics",
+   "head": [
+    "Erode Minister Inspection"
+   ],
+   "sub": "Minister checks civic issues in Erode wards.",
+   "photo": "street drainage cleaning",
+   "caption": "🔍 Minister Vijay Balaji inspects civic issues across all 60 wards in Erode!\n\n📍 The inspection took place in Erode, covering drainage, streetlights, and traffic problems.\n\n🌙 During a night visit to the Sampath Nagar area, the minister instructed officials to clear stagnant sewage and reduce traffic congestion.\n\nHave you noticed similar inspections in your locality? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai seithigal",
+    "Erode news",
+    "Minister Vijay Balaji",
+    "civic issues"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0maX8Mdms": {
+   "source": "polimernews",
+   "createdUtc": 1797021398,
+   "code": "Dg0maX8Mdms",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kaavalan-thirumavalavan",
+   "scene": "cinema",
+   "head": [
+    "Thirumavalavan Praises Film"
+   ],
+   "sub": "VCK leader lauds Makkal Kaavalan movie.",
+   "photo": "film reel and clapperboard",
+   "caption": "🎬 VCK leader Thol. Thirumavalavan has praised the team behind the upcoming movie 'Makkal Kaavalan'!\n\n📍 The event took place in Chennai, where the leader appreciated a scene in the film where the hero refuses to change his father's name and stands against opposition.\n\n🗣️ He also raised concerns and condemned the actions of the censor board from a democratic standpoint.\n\nHave you watched the teaser or trailer of this film? 👇",
+   "tags": [
+    "Chennai cinema",
+    "Tamil Nadu news",
+    "Thirumavalavan",
+    "Makkal Kaavalan movie",
+    "VCK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg0k6bWOfRZ": {
+   "source": "polimernews",
+   "createdUtc": 1797020649,
+   "code": "Dg0k6bWOfRZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine film pre-release event statements."
+  },
+  "Dg0e3jBjdda": {
+   "source": "polimernews",
+   "createdUtc": 1797017412,
+   "code": "Dg0e3jBjdda",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate story already handled.",
+   "story": "makkal-kaavalan-thirumavalavan"
   }
  },
  "published": [
@@ -20894,5 +21023,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
