@@ -54,13 +54,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgs0qtIySyh": {
-   "source": "polimernews",
-   "createdUtc": 1796760433,
-   "code": "Dgs0qtIySyh",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgtS-O1E9rt": {
    "source": "indiatoday",
    "createdUtc": 1796776202,
@@ -19988,6 +19981,14 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague quote from an interview without enough context or specific news value."
+  },
+  "Dg0YLMlE88_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797013864,
+   "code": "Dg0YLMlE88_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
   }
  },
  "published": [
@@ -20866,5 +20867,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
