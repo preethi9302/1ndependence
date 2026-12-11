@@ -1,21 +1,5 @@
 {
  "posts": {
-  "DgropEjog9J": {
-   "source": "sunnews",
-   "createdUtc": 1796720511,
-   "code": "DgropEjog9J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgro1oZpS1D": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796720686,
-   "code": "Dgro1oZpS1D",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrrZ10mvh4": {
    "source": "thanthitv",
    "createdUtc": 1796721956,
@@ -24,101 +8,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "manamadurai-medical-waste-protest"
-  },
-  "DgrqFQtN9ZE": {
-   "source": "thanthitv",
-   "createdUtc": 1796721266,
-   "code": "DgrqFQtN9ZE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "cuddalore-fire-accident"
-  },
-  "DgrpxjutoUj": {
-   "source": "thanthitv",
-   "createdUtc": 1796721104,
-   "code": "DgrpxjutoUj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgrpfkHROD8": {
-   "source": "thanthitv",
-   "createdUtc": 1796720957,
-   "code": "DgrpfkHROD8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrpNNTgT4z": {
-   "source": "thanthitv",
-   "createdUtc": 1796720856,
-   "code": "DgrpNNTgT4z",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Rumour"
-   ],
-   "sub": "Ground updates emerge from the Red Zone.",
-   "photo": "zoo entrance gate",
-   "caption": "🐅 Ground reports emerge from inside the Red Zone regarding the Vandalur Zoo tiger situation.\n\n🌳 Authorities have been closely monitoring the area following concerns over the animal's movement.\n\n📍 The incident has drawn significant attention from residents around Vandalur and Tambaram.\n\nHave you heard about this situation near your neighbourhood? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur",
-    "Chennai wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dgro48oETbt": {
-   "source": "thanthitv",
-   "createdUtc": 1796720665,
-   "code": "Dgro48oETbt",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cauvery-water-release-recommendation",
-   "scene": "politics",
-   "head": [
-    "Cauvery Water Dispute"
-   ],
-   "sub": "High Court notice to TN govt over BJP petition.",
-   "photo": "court building law",
-   "caption": "⚖️ The Madras High Court has issued an order to the Tamil Nadu government regarding a petition filed by the BJP.\n\n🏛️ The legal action centres on water release for religious rituals in Mayiladuthurai district.\n\n📜 Further details are awaited as authorities prepare their responses for the court.\n\nShould religious events get priority in water allocation? 👇",
-   "tags": [
-    "Tamil Nadu government",
-    "BJP petition",
-    "Chennai High Court",
-    "Tamil Nadu politics",
-    "Cauvery news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgroWEFvKsR": {
-   "source": "thanthitv",
-   "createdUtc": 1796720354,
-   "code": "DgroWEFvKsR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgrn_fKBdHU": {
-   "source": "thanthitv",
-   "createdUtc": 1796720170,
-   "code": "Dgrn_fKBdHU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgrrTgKBIvk": {
    "source": "newindianexpress",
@@ -647,13 +536,6 @@
    "source": "timesofindia",
    "createdUtc": 1796723101,
    "code": "DgrtssWEkrX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrorFtErv1": {
-   "source": "timesofindia",
-   "createdUtc": 1796720524,
-   "code": "DgrorFtErv1",
    "rising": false,
    "status": "unjudged"
   },
@@ -19672,6 +19554,307 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzVxlTjNbO": {
+   "source": "polimernews",
+   "createdUtc": 1796979108,
+   "code": "DgzVxlTjNbO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime"
+  },
+  "DgzVY0pv6IK": {
+   "source": "polimernews",
+   "createdUtc": 1796978917,
+   "code": "DgzVY0pv6IK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vasantham-karthikeyan-case"
+  },
+  "DgzVcdaEbET": {
+   "source": "polimernews",
+   "createdUtc": 1796978901,
+   "code": "DgzVcdaEbET",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Minister Visits Vandalur"
+   ],
+   "sub": "Minister Vanni Arasu visits amid ongoing tiger search.",
+   "photo": "forest road checkpost",
+   "caption": "🚶‍♂️ Minister Vanni Arasu visited Vandalur as the operations to find the escaped tiger continue.\n\n🔍 Search teams are actively working on the ground to track down the animal.\n\nHave you heard updates on this search? 👇",
+   "tags": [
+    "Vanni Arasu",
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tiger search Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgzVLGwAdsj": {
+   "source": "polimernews",
+   "createdUtc": 1796978774,
+   "code": "DgzVLGwAdsj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-govt-vision",
+   "scene": "politics",
+   "head": [
+    "Viswanathan on Youth"
+   ],
+   "sub": "Minister Viswanathan praises Gen Z and new government.",
+   "photo": "government secretariat building",
+   "caption": "🗳️ Minister Viswanathan stated that Tamil Nadu youth are intelligent and chose a new government to prevent corruption.\n\n🏛️ He added that ministers have been trying to change the 60-year-old political situation in the state since taking office.\n\nWhat are your thoughts on this? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai political news",
+    "Minister Viswanathan",
+    "TVK Govt",
+    "Tamil Nadu youth"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DgzVK5poE6h": {
+   "source": "polimernews",
+   "createdUtc": 1796978734,
+   "code": "DgzVK5poE6h",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pattinapakkam-hotels-seal",
+   "scene": "business",
+   "head": [
+    "Tasmac Notice to Hotels"
+   ],
+   "sub": "Tasmac administration issues notice to star hotels.",
+   "photo": "luxury hotel building",
+   "caption": "🏨 The Tasmac administration has issued notices to prominent star hotels, including ITC Grand Chola and Westin.\n\n📋 The notices were served by the department authorities.\n\nHave you seen this development? 👇",
+   "tags": [
+    "Tasmac notice",
+    "Chennai hotels",
+    "ITC Grand Chola",
+    "Tamil Nadu business",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgzURXcPKFn": {
+   "source": "polimernews",
+   "createdUtc": 1796978266,
+   "code": "DgzURXcPKFn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "DgzTfyoBrt_": {
+   "source": "polimernews",
+   "createdUtc": 1796977924,
+   "code": "DgzTfyoBrt_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pattinapakkam-hotels-seal"
+  },
+  "DgzSO7ijGyj": {
+   "source": "polimernews",
+   "createdUtc": 1796977229,
+   "code": "DgzSO7ijGyj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-bike-race-appeal"
+  },
+  "DgzYEWyIPuZ": {
+   "source": "sunnews",
+   "createdUtc": 1796980257,
+   "code": "DgzYEWyIPuZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzXYLfItrx": {
+   "source": "sunnews",
+   "createdUtc": 1796979934,
+   "code": "DgzXYLfItrx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-zoo-wall-maintenance",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Wall Issue"
+   ],
+   "sub": "Minister Nirmal Kumar points out poor wall maintenance.",
+   "photo": "zoo entrance park",
+   "caption": "🐅 Minister Nirmal Kumar stated that the compound wall of Vandalur Zoo has not been properly maintained for many years.\n\n🌳 The remark comes amid ongoing efforts at the zoo.\n\nWhat are your thoughts on this? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Nirmal Kumar",
+    "Zoo maintenance"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DgzU0k-I8zk": {
+   "source": "sunnews",
+   "createdUtc": 1796978627,
+   "code": "DgzU0k-I8zk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips, memes or general wishes"
+  },
+  "DgzUcSkoQdr": {
+   "source": "sunnews",
+   "createdUtc": 1796978356,
+   "code": "DgzUcSkoQdr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips, memes or general wishes"
+  },
+  "DgzST4ZogwU": {
+   "source": "sunnews",
+   "createdUtc": 1796977238,
+   "code": "DgzST4ZogwU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzQunGoVEV": {
+   "source": "sunnews",
+   "createdUtc": 1796976410,
+   "code": "DgzQunGoVEV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Global Media on Tiger"
+   ],
+   "sub": "International media reports on Vandalur T37 tiger.",
+   "photo": "international news broadcast",
+   "caption": "🐅 International media outlets have started publishing reports regarding the escaped T37 tiger from Vandalur Zoo.\n\n🌍 The ongoing situation continues to attract widespread attention.\n\nHave you seen reports about this? 👇",
+   "tags": [
+    "Tiger T37",
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Global media news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DgzOAkFFKvV": {
+   "source": "sunnews",
+   "createdUtc": 1796974992,
+   "code": "DgzOAkFFKvV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips, memes or general wishes"
+  },
+  "DgzNgMEo-qC": {
+   "source": "sunnews",
+   "createdUtc": 1796974717,
+   "code": "DgzNgMEo-qC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzXU5clA1w": {
+   "source": "the_hindu",
+   "createdUtc": 1796979886,
+   "code": "DgzXU5clA1w",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Search"
+   ],
+   "sub": "Tiger vanishes into bushes after darting on day 7.",
+   "photo": "dense green forest bushes",
+   "caption": "🐅 The search for the tiger that escaped from Chennai's Vandalur Zoo entered its seventh day on Friday.\n\n🌿 A trap camera spotted the animal around 5:30 AM, and a veterinary team fired a tranquiliser dart at it, but the tiger vanished into thick bushes before it could be captured.\n\nHave you been following this search? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Tiger escape Chennai",
+    "Vandalur tiger hunt"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "DgzVHA3EtYp": {
+   "source": "the_hindu",
+   "createdUtc": 1796978702,
+   "code": "DgzVHA3EtYp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-dowry-death-case"
+  },
+  "DgzVAnnDvG7": {
+   "source": "the_hindu",
+   "createdUtc": 1796978686,
+   "code": "DgzVAnnDvG7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzNfK1Cn4f": {
+   "source": "the_hindu",
+   "createdUtc": 1796974760,
+   "code": "DgzNfK1Cn4f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzNYmSB9qt": {
+   "source": "the_hindu",
+   "createdUtc": 1796974652,
+   "code": "DgzNYmSB9qt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: death"
+  },
+  "DgzK5oLt9bv": {
+   "source": "the_hindu",
+   "createdUtc": 1796973349,
+   "code": "DgzK5oLt9bv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzE2BjCrpP": {
+   "source": "the_hindu",
+   "createdUtc": 1796970226,
+   "code": "DgzE2BjCrpP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, international relations policy issues involving sensitive groups"
   }
  },
  "published": [
@@ -20487,5 +20670,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
