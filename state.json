@@ -1,122 +1,5 @@
 {
  "posts": {
-  "Dgq82dkJcYl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796697579,
-   "code": "Dgq82dkJcYl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq8o0ABaTe": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796697453,
-   "code": "Dgq8o0ABaTe",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq8jBMpvVn": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796697392,
-   "code": "Dgq8jBMpvVn",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgq8MT0JDco": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796697206,
-   "code": "Dgq8MT0JDco",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq8ATLMeZ3": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796697139,
-   "code": "Dgq8ATLMeZ3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq7rVpPXyj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796696945,
-   "code": "Dgq7rVpPXyj",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgq6LLMpI30": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796696148,
-   "code": "Dgq6LLMpI30",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq8kOCjY1q": {
-   "source": "thanthitv",
-   "createdUtc": 1796697431,
-   "code": "Dgq8kOCjY1q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq8R3YhEEI": {
-   "source": "thanthitv",
-   "createdUtc": 1796697252,
-   "code": "Dgq8R3YhEEI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq71TtB_sW": {
-   "source": "thanthitv",
-   "createdUtc": 1796697042,
-   "code": "Dgq71TtB_sW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq7oV5hlxe": {
-   "source": "thanthitv",
-   "createdUtc": 1796696911,
-   "code": "Dgq7oV5hlxe",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq7VDAEaIF": {
-   "source": "thanthitv",
-   "createdUtc": 1796696808,
-   "code": "Dgq7VDAEaIF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq62rjkg2I": {
-   "source": "thanthitv",
-   "createdUtc": 1796696578,
-   "code": "Dgq62rjkg2I",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq6-Rahgzk": {
-   "source": "thanthitv",
-   "createdUtc": 1796696567,
-   "code": "Dgq6-Rahgzk",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgq601qBRSR": {
-   "source": "thanthitv",
-   "createdUtc": 1796696489,
-   "code": "Dgq601qBRSR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq8YjnnVjK": {
-   "source": "newindianexpress",
-   "createdUtc": 1796697305,
-   "code": "Dgq8YjnnVjK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrA0LfkT0o": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796699657,
@@ -222,24 +105,6 @@
    "reason": "Same story from several channels is posted once",
    "story": "tiger-escape-chennai"
   },
-  "Dgq8Q_yCY80": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796697242,
-   "code": "Dgq8Q_yCY80",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq7lLtjZ0l": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796696937,
-   "code": "Dgq7lLtjZ0l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
   "DgrBQLHhP-K": {
    "source": "news7tamil",
    "createdUtc": 1796699857,
@@ -271,46 +136,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq7wzzhrIL": {
-   "source": "news7tamil",
-   "createdUtc": 1796696979,
-   "code": "Dgq7wzzhrIL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq6OgkB6dV": {
-   "source": "news7tamil",
-   "createdUtc": 1796696173,
-   "code": "Dgq6OgkB6dV",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "manickam-tagore-congress-tvk",
-   "scene": "politics",
-   "head": [
-    "Manickam Tagore on DMK"
-   ],
-   "sub": "Congress leader speaks about respect and allies",
-   "photo": "political meeting podium",
-   "caption": "What is happening in Tamil Nadu politics today? 🏛️\n\n💬 Congress leader Manickam Tagore stated that Congress members only want respect, mentioning MK Stalin, DMK, and TVK.\n\n📍 The remarks were made in Tamil Nadu regarding current political dynamics.\n\n🤔 How do you view these political statements? 👇\n\n[Tamil Nadu politics, Manickam Tagore, Congress DMK, Chennai political news, TVK news]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Tamil Nadu politics",
-    "Manickam Tagore",
-    "Congress DMK",
-    "Chennai political news",
-    "TVK news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgq6OgkB6dV.jpg",
-   "photoPage": "",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796703352/ittmllj4sn0o5sdyo9zf.jpg",
-   "publishingAt": 1796703318
   },
   "DgrB2cZB6t5": {
    "source": "sathiyamnews",
@@ -353,69 +178,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgq9StXh3ap": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796697782,
-   "code": "Dgq9StXh3ap",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq8jjMBz2M": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796697588,
-   "code": "Dgq8jjMBz2M",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Update"
-   ],
-   "sub": "Forest Minister shares facts on the tiger returning",
-   "photo": "Vandalur zoo forest path",
-   "caption": "Have you heard about the tiger sighting near Vandalur? 🐅\n\n🌿 The Forest Minister has revealed the true facts about the tiger returning back into the forest area in Vandalur.\n\n📍 The incident involves the Vandalur forest area and the Forest Department.\n\n🤔 What are your thoughts on wildlife safety near the city? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news today",
-    "Tamil Nadu forest department",
-    "Vandalur zoo",
-    "Chennai wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgq7O20haKp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796696892,
-   "code": "Dgq7O20haKp",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Tiger Spotted on Road"
-   ],
-   "sub": "Captured coming onto the road and heading to forest",
-   "photo": "forest road wildlife",
-   "caption": "Did you see the frightening video from Vandalur? 🐅\n\n🌳 A tiger was spotted coming onto the road near Vandalur Zoo before returning back into the forest area.\n\n📍 The incident took place near Vandalur in Chennai, captured by onlookers and monitored by the Forest Department.\n\n🤔 Have you ever encountered wild animals near your area? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news",
-    "Vandalur tiger escape",
-    "Tamil Nadu wildlife",
-    "Chennai local news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking"
-   ]
-  },
   "DgrF08TiWgm": {
    "source": "indiatoday",
    "createdUtc": 1796702292,
@@ -436,14 +198,6 @@
    "source": "indiatoday",
    "createdUtc": 1796698475,
    "code": "Dgq-nPny73J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgq9KxUy27z": {
-   "source": "indiatoday",
-   "createdUtc": 1796697825,
-   "code": "Dgq9KxUy27z",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -543,14 +297,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "Dgq6_L4pcz9": {
-   "source": "abpnadu",
-   "createdUtc": 1796696572,
-   "code": "Dgq6_L4pcz9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgrHjgszady": {
    "source": "jayaplusnews",
@@ -746,14 +492,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgq7qZ3gyA-": {
-   "source": "timesofindia",
-   "createdUtc": 1796696997,
-   "code": "Dgq7qZ3gyA-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgrGLQUBpTA": {
    "source": "ndtv",
    "createdUtc": 1796703002,
@@ -774,14 +512,6 @@
    "source": "ndtv",
    "createdUtc": 1796698805,
    "code": "Dgq_TitBSyH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq65kKhKea": {
-   "source": "ndtv",
-   "createdUtc": 1796696564,
-   "code": "Dgq65kKhKea",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -818,14 +548,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgq5IhhBeVY": {
-   "source": "hindustantimes",
-   "createdUtc": 1796697002,
-   "code": "Dgq5IhhBeVY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrJqrQCxP4": {
    "source": "indianexpress",
    "createdUtc": 1796704272,
@@ -847,14 +569,6 @@
    "createdUtc": 1796700601,
    "code": "DgrCr2rkYQm",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgq71N_Jpau": {
-   "source": "indianexpress",
-   "createdUtc": 1796697006,
-   "code": "Dgq71N_Jpau",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -19989,6 +19703,210 @@
    "code": "Dgye617jkI9",
    "rising": false,
    "status": "unjudged"
+  },
+  "DgyrP5coGlL": {
+   "source": "sunnews",
+   "createdUtc": 1796956830,
+   "code": "DgyrP5coGlL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyqyjIiRzM": {
+   "source": "sunnews",
+   "createdUtc": 1796956515,
+   "code": "DgyqyjIiRzM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, crime accusations"
+  },
+  "DgyqiSWIpPQ": {
+   "source": "sunnews",
+   "createdUtc": 1796956409,
+   "code": "DgyqiSWIpPQ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Minister On Tiger Hunt"
+   ],
+   "sub": "Catching the escaped tiger alive is challenging.",
+   "photo": "forest wildlife rescue",
+   "caption": "🐅 Catching the escaped tiger alive remains a huge challenge!\n\n📍 Minister Ranjith Kumar stated that capturing the escaped tiger safely is proving to be difficult.\n\n🌲 Search operations and efforts by authorities are underway following the tiger's escape near Vandalur.\n\nHave you been following this wildlife alert? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dgyp17oI4lH": {
+   "source": "sunnews",
+   "createdUtc": 1796956022,
+   "code": "Dgyp17oI4lH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgyo7BTozu4": {
+   "source": "sunnews",
+   "createdUtc": 1796955540,
+   "code": "Dgyo7BTozu4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "international news not relevant to chennai or tamil nadu daily life"
+  },
+  "DgyoxRWIbDx": {
+   "source": "sunnews",
+   "createdUtc": 1796955460,
+   "code": "DgyoxRWIbDx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "too vague caption"
+  },
+  "DgymQqroMbE": {
+   "source": "sunnews",
+   "createdUtc": 1796954144,
+   "code": "DgymQqroMbE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-fishermen-arrest"
+  },
+  "DgylclSI8R_": {
+   "source": "sunnews",
+   "createdUtc": 1796953717,
+   "code": "DgylclSI8R_",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Update On Escaped Tiger"
+   ],
+   "sub": "Reports state tranquiliser given to Vandalur tiger.",
+   "photo": "zoo entrance park",
+   "caption": "🚨 Tranquiliser given to the tiger that escaped from Vandalur!\n\n📍 Reports emerged stating that the forest department successfully administered a tranquiliser to Tiger T37.\n\n🌲 Authorities are working round the clock to handle the situation safely.\n\nWhat are your thoughts on the rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai breaking news",
+    "Tamil Nadu forest department",
+    "Vandalur zoo",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "DgyrNMGpMUy": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796956783,
+   "code": "DgyrNMGpMUy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgyq6DNJ_sw": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796956696,
+   "code": "Dgyq6DNJ_sw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgyqBeeJFK8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796956288,
+   "code": "DgyqBeeJFK8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgyp8JtIXtE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796956088,
+   "code": "Dgyp8JtIXtE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgypN78z3ye": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796955709,
+   "code": "DgypN78z3ye",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgyo774JH6s": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796955575,
+   "code": "Dgyo774JH6s",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-urs-festival",
+   "scene": "general",
+   "head": [
+    "Faith In Supreme Court"
+   ],
+   "sub": "Dargah secretary expresses faith in judges for justice.",
+   "photo": "historic temple gateway",
+   "caption": "🏛️ Dargah secretary reposes faith in the judiciary!\n\n📍 Speaking in Madurai, Arif Khan, the Dargah school secretary, stated they have full faith in the honorable judges regarding the Thiruparankundram issue.\n\n⚖️ He expressed confidence that justice will certainly prevail.\n\nWhat are your thoughts on this legal matter? 👇",
+   "tags": [
+    "Madurai news",
+    "Tamil Nadu courts",
+    "Thiruparankundram",
+    "Supreme Court India",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DgyobknFJdZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796955346,
+   "code": "DgyobknFJdZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tranquiliser Administered"
+   ],
+   "sub": "Forest department confirms tranquiliser given to tiger.",
+   "photo": "forest wildlife rescue",
+   "caption": "🐅 Tranquiliser administered to the escaped tiger in Vandalur!\n\n📍 The forest department confirmed that a tranquiliser dose has been given to the animal.\n\n🚨 Live updates from the scene indicate intensive efforts are underway to safely secure the tiger.\n\nDid you expect this development in the rescue? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "DgyoLj_BYJq": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796955192,
+   "code": "DgyoLj_BYJq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topics: crime accusations and children",
+   "story": "kallakurichi-school-crime"
   }
  },
  "published": [
@@ -20790,5 +20708,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
