@@ -1,45 +1,5 @@
 {
  "posts": {
-  "Dgr60UtCB-f": {
-   "source": "timesnow",
-   "createdUtc": 1796730013,
-   "code": "Dgr60UtCB-f",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensory and international crime topic not relevant to Chennai or Tamil Nadu daily life."
-  },
-  "Dgr6k7cCNiv": {
-   "source": "timesnow",
-   "createdUtc": 1796729910,
-   "code": "Dgr6k7cCNiv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-up-2027"
-  },
-  "Dgr4Wxoz8Ks": {
-   "source": "timesnow",
-   "createdUtc": 1796728765,
-   "code": "Dgr4Wxoz8Ks",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, reviews, and promos are skipped."
-  },
-  "Dgr34qtCLk2": {
-   "source": "timesnow",
-   "createdUtc": 1796728526,
-   "code": "Dgr34qtCLk2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National art exhibition news without direct Chennai or Tamil Nadu daily impact."
-  },
-  "Dgr68qzjXRK": {
-   "source": "cnnnews18",
-   "createdUtc": 1796730131,
-   "code": "Dgr68qzjXRK",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgr-ZO2CrvW": {
    "source": "polimernews",
    "createdUtc": 1796731972,
@@ -108,20 +68,6 @@
    "createdUtc": 1796730477,
    "code": "Dgr7qKnk3Xn",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr57BYIvG3": {
-   "source": "sunnews",
-   "createdUtc": 1796729571,
-   "code": "Dgr57BYIvG3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr4Tu9owSq": {
-   "source": "sunnews",
-   "createdUtc": 1796728862,
-   "code": "Dgr4Tu9owSq",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgr9VGZiKPd": {
@@ -276,20 +222,6 @@
    "createdUtc": 1796730835,
    "code": "Dgr8RCIANMD",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr4UfcCaQJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796728782,
-   "code": "Dgr4UfcCaQJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr35QXk-_M": {
-   "source": "newindianexpress",
-   "createdUtc": 1796728504,
-   "code": "Dgr35QXk-_M",
-   "rising": true,
    "status": "unjudged"
   },
   "DgsFfxiHAeM": {
@@ -19640,6 +19572,144 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic / weather emergency outside Tamil Nadu without local daily life impact"
+  },
+  "DgzpD0lNKY8": {
+   "source": "ndtv",
+   "createdUtc": 1796989201,
+   "code": "DgzpD0lNKY8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local audience"
+  },
+  "DgzolIwHBQ1": {
+   "source": "ndtv",
+   "createdUtc": 1796988910,
+   "code": "DgzolIwHBQ1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzoEsFBPyY": {
+   "source": "ndtv",
+   "createdUtc": 1796988603,
+   "code": "DgzoEsFBPyY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery / show clip about tech demonstration without direct local impact"
+  },
+  "DgzmkiCT2CE": {
+   "source": "ndtv",
+   "createdUtc": 1796987894,
+   "code": "DgzmkiCT2CE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity visit gallery, lacks high local appeal for Chennai"
+  },
+  "Dgzior9TlHM": {
+   "source": "ndtv",
+   "createdUtc": 1796985828,
+   "code": "Dgzior9TlHM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzeKK7v72e": {
+   "source": "ndtv",
+   "createdUtc": 1796983758,
+   "code": "DgzeKK7v72e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgzbn9lgyDQ": {
+   "source": "ndtv",
+   "createdUtc": 1796982201,
+   "code": "Dgzbn9lgyDQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzaXS-hzTf": {
+   "source": "ndtv",
+   "createdUtc": 1796981405,
+   "code": "DgzaXS-hzTf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgymFzdPMAk": {
+   "source": "hindustantimes",
+   "createdUtc": 1796988601,
+   "code": "DgymFzdPMAk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Editorial opinion piece rather than a direct factual news report"
+  },
+  "DgznhO3tN1l": {
+   "source": "hindustantimes",
+   "createdUtc": 1796988454,
+   "code": "DgznhO3tN1l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery and event promo for literature festival"
+  },
+  "DgzlB63jKHi": {
+   "source": "hindustantimes",
+   "createdUtc": 1796987076,
+   "code": "DgzlB63jKHi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Reel/video promo without substantial news content"
+  },
+  "DgzksjuTb9N": {
+   "source": "hindustantimes",
+   "createdUtc": 1796986867,
+   "code": "DgzksjuTb9N",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political travel update without direct local impact"
+  },
+  "DgzkrMQlMT2": {
+   "source": "hindustantimes",
+   "createdUtc": 1796986863,
+   "code": "DgzkrMQlMT2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague trade negotiations update without specific local announcements"
+  },
+  "DgzjEfgH1I-": {
+   "source": "hindustantimes",
+   "createdUtc": 1796986021,
+   "code": "DgzjEfgH1I-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine diplomatic meeting photo gallery"
+  },
+  "DgzdyccnwCL": {
+   "source": "hindustantimes",
+   "createdUtc": 1796983202,
+   "code": "DgzdyccnwCL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgzYm7Xnxgd": {
+   "source": "hindustantimes",
+   "createdUtc": 1796980502,
+   "code": "DgzYm7Xnxgd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DgzgxJqi7cb": {
+   "source": "indianexpress",
+   "createdUtc": 1796984899,
+   "code": "DgzgxJqi7cb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20466,5 +20536,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
