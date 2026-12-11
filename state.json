@@ -19087,7 +19087,7 @@
    "createdUtc": 1796969749,
    "code": "DgzD_FLjOoR",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "vandalur-zoo-wall-maintenance",
    "scene": "general",
@@ -19849,14 +19849,6 @@
  },
  "published": [
   {
-   "id": "DgrcGrXDdRV",
-   "mediaId": "18384140176300296",
-   "story": "cm-vijay-norway-visit",
-   "source": "abpnadu",
-   "scene": "cinema",
-   "at": 1796717766
-  },
-  {
    "id": "DgrloRMpNb9",
    "mediaId": "18506695357106031",
    "story": "weather-depression-formation",
@@ -20007,6 +19999,14 @@
    "source": "newindianexpress",
    "scene": "national",
    "at": 1796971540
+  },
+  {
+   "id": "DgzD_FLjOoR",
+   "mediaId": "18363410413217501",
+   "story": "vandalur-zoo-wall-maintenance",
+   "source": "news18tamilnadu",
+   "scene": "general",
+   "at": 1796977023
   }
  ],
  "log": [
@@ -20647,6 +20647,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796971527/sreqzoq6qmvcqoqt2oiq.jpg",
    "permalink": "https://www.instagram.com/p/DgzHbkdjVR0/",
    "synced": true
+  },
+  {
+   "number": 59,
+   "at": 1796977023,
+   "headline": "Vandalur Zoo Wall Issue",
+   "caption": "🐅 Minister Nirmalkumar states that the Vandalur Zoo compound wall was not maintained properly in the past!\n\n🌳 The remarks were made regarding the maintenance standards at the prominent park.\n\nHave you visited Vandalur Zoo recently? 👇\n\n[Vandalur Zoo Chennai, Tamil Nadu politics, Minister Nirmalkumar, Chennai news today, Vandalur park]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "News18 Tamil Nadu",
+   "sourceUrl": "https://www.instagram.com/p/DgzD_FLjOoR/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796977012/dhtbgvkduck4wtqtcpuf.jpg",
+   "permalink": "https://www.instagram.com/p/DgzR5JMGzHt/",
+   "synced": false
   }
  ],
  "cursor": 17
