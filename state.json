@@ -20136,6 +20136,14 @@
    "status": "skipped",
    "reason": "Duplicate story already handled.",
    "story": "makkal-kaavalan-thirumavalavan"
+  },
+  "Dg0nwGqk9rN": {
+   "source": "thanthitv",
+   "createdUtc": 1797022231,
+   "code": "Dg0nwGqk9rN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -21014,5 +21022,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
