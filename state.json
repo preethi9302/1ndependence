@@ -1,108 +1,5 @@
 {
  "posts": {
-  "Dgq4e_KhCMf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796695300,
-   "code": "Dgq4e_KhCMf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgq26yZgrzR": {
-   "source": "cnnnews18",
-   "createdUtc": 1796694858,
-   "code": "Dgq26yZgrzR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgq2_txjren": {
-   "source": "cnnnews18",
-   "createdUtc": 1796694479,
-   "code": "Dgq2_txjren",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq5wi1l4Ez": {
-   "source": "polimernews",
-   "createdUtc": 1796695927,
-   "code": "Dgq5wi1l4Ez",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq5D50F5DP": {
-   "source": "polimernews",
-   "createdUtc": 1796695562,
-   "code": "Dgq5D50F5DP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq4JmCAJbb": {
-   "source": "polimernews",
-   "createdUtc": 1796695109,
-   "code": "Dgq4JmCAJbb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq3nVqCJLN": {
-   "source": "polimernews",
-   "createdUtc": 1796694839,
-   "code": "Dgq3nVqCJLN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq3KV6DBQi": {
-   "source": "polimernews",
-   "createdUtc": 1796694673,
-   "code": "Dgq3KV6DBQi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq51IPoepQ": {
-   "source": "sunnews",
-   "createdUtc": 1796695968,
-   "code": "Dgq51IPoepQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq4khRIeYQ": {
-   "source": "sunnews",
-   "createdUtc": 1796695349,
-   "code": "Dgq4khRIeYQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgq4Maeovvt": {
-   "source": "sunnews",
-   "createdUtc": 1796695140,
-   "code": "Dgq4Maeovvt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq3kTGIm62": {
-   "source": "sunnews",
-   "createdUtc": 1796694824,
-   "code": "Dgq3kTGIm62",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq3DafItYK": {
-   "source": "sunnews",
-   "createdUtc": 1796694559,
-   "code": "Dgq3DafItYK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "Dgq82dkJcYl": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796697579,
@@ -149,14 +46,6 @@
    "source": "puthiyathalaimurai",
    "createdUtc": 1796696148,
    "code": "Dgq6LLMpI30",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgq6BhtpkoZ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796696098,
-   "code": "Dgq6BhtpkoZ",
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
@@ -351,24 +240,6 @@
    "reason": "Same story from several channels is posted once",
    "story": "tiger-escape-chennai"
   },
-  "Dgq5BySCbZG": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796695544,
-   "code": "Dgq5BySCbZG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgq3c_Zk_QK": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796694740,
-   "code": "Dgq3c_Zk_QK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
   "DgrBQLHhP-K": {
    "source": "news7tamil",
    "createdUtc": 1796699857,
@@ -440,41 +311,6 @@
    "credit": "",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796703352/ittmllj4sn0o5sdyo9zf.jpg",
    "publishingAt": 1796703318
-  },
-  "Dgq6AAxBS0v": {
-   "source": "news7tamil",
-   "createdUtc": 1796696055,
-   "code": "Dgq6AAxBS0v",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq5GYghJdH": {
-   "source": "news7tamil",
-   "createdUtc": 1796695582,
-   "code": "Dgq5GYghJdH",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "manickam-tagore-congress-tvk",
-   "scene": "politics",
-   "head": [
-    "Congress on TVK Ties"
-   ],
-   "sub": "Manickam Tagore explains moving with TVK",
-   "photo": "politician speaking microphone",
-   "caption": "Why did the political discussions shift in Tamil Nadu? 🗳️\n\n🗣️ Congress leader Manickam Tagore stated that they went with TVK after informing everyone, mentioning MK Stalin and DMK.\n\n📍 The statement addresses political alignments involving Congress, DMK, and TVK.\n\n🤔 Will these alliances change the political landscape? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Congress TVK",
-    "Manickam Tagore",
-    "Chennai politics",
-    "DMK news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "DgrB2cZB6t5": {
    "source": "sathiyamnews",
@@ -611,14 +447,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgq3QHxy7bF": {
-   "source": "indiatoday",
-   "createdUtc": 1796694618,
-   "code": "Dgq3QHxy7bF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
   },
   "DgrGCoCp6M0": {
    "source": "abpnadu",
@@ -926,14 +754,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgq4cRsEjpd": {
-   "source": "timesofindia",
-   "createdUtc": 1796695201,
-   "code": "Dgq4cRsEjpd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgrGLQUBpTA": {
    "source": "ndtv",
    "createdUtc": 1796703002,
@@ -965,14 +785,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgq4bGlk3IG": {
-   "source": "ndtv",
-   "createdUtc": 1796695201,
-   "code": "Dgq4bGlk3IG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgrK6MqH149": {
    "source": "hindustantimes",
@@ -1010,14 +822,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796697002,
    "code": "Dgq5IhhBeVY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgq2qyLn7gP": {
-   "source": "hindustantimes",
-   "createdUtc": 1796694301,
-   "code": "Dgq2qyLn7gP",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -20087,6 +19891,104 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dgym_G1Oa-O": {
+   "source": "timesnow",
+   "createdUtc": 1796954520,
+   "code": "Dgym_G1Oa-O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news without local connection"
+  },
+  "DgyoAmniM2G": {
+   "source": "cnnnews18",
+   "createdUtc": 1796955056,
+   "code": "DgyoAmniM2G",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic / Celebrity news without local relevance"
+  },
+  "DgymjoWiN1L": {
+   "source": "cnnnews18",
+   "createdUtc": 1796954295,
+   "code": "DgymjoWiN1L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/International record news without local relevance"
+  },
+  "DgylRePMetV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796953625,
+   "code": "DgylRePMetV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu"
+  },
+  "DgykWHCyJl8": {
+   "source": "cnnnews18",
+   "createdUtc": 1796953247,
+   "code": "DgykWHCyJl8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside India"
+  },
+  "DgyncKuOS2-": {
+   "source": "polimernews",
+   "createdUtc": 1796954862,
+   "code": "DgyncKuOS2-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: Child crime and murder"
+  },
+  "DgynQXaBDcQ": {
+   "source": "polimernews",
+   "createdUtc": 1796954757,
+   "code": "DgynQXaBDcQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgynVwOI7dU": {
+   "source": "polimernews",
+   "createdUtc": 1796954707,
+   "code": "DgynVwOI7dU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgym4gcJaLr": {
+   "source": "polimernews",
+   "createdUtc": 1796954525,
+   "code": "Dgym4gcJaLr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgymmmyFLyV": {
+   "source": "polimernews",
+   "createdUtc": 1796954345,
+   "code": "DgymmmyFLyV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgymcOKCjdv": {
+   "source": "polimernews",
+   "createdUtc": 1796954263,
+   "code": "DgymcOKCjdv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgylbm7lNOM": {
+   "source": "polimernews",
+   "createdUtc": 1796953798,
+   "code": "Dgylbm7lNOM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgye617jkI9": {
+   "source": "polimernews",
+   "createdUtc": 1796950312,
+   "code": "Dgye617jkI9",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20888,5 +20790,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
