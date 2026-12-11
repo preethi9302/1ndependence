@@ -1,61 +1,5 @@
 {
  "posts": {
-  "DgsfutOyvw6": {
-   "source": "indiatoday",
-   "createdUtc": 1796749422,
-   "code": "DgsfutOyvw6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dgsfcx6TbxO": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796749208,
-   "code": "Dgsfcx6TbxO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "DgsfHo9T2FT": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796749143,
-   "code": "DgsfHo9T2FT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dgsey5xTFg9": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796749023,
-   "code": "Dgsey5xTFg9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "DgsekizT9kq": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796748854,
-   "code": "DgsekizT9kq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "DgseUP-zb47": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796748726,
-   "code": "DgseUP-zb47",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dgsd8S7TKTY": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796748494,
-   "code": "Dgsd8S7TKTY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
   "Dgsi55zkmgL": {
    "source": "timesofindia",
    "createdUtc": 1796751001,
@@ -63,34 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Karnataka school controversy outside Tamil Nadu and Chennai focus"
-  },
-  "DgsfbC4kqR5": {
-   "source": "timesofindia",
-   "createdUtc": 1796749201,
-   "code": "DgsfbC4kqR5",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Hunt On"
-   ],
-   "sub": "12-year-old tiger spotted outside rescue centre",
-   "photo": "dense forest road wildlife",
-   "caption": "🐅 A 12-year-old tiger that escaped from the Vandalur zoo has evaded capture for four days!\n\n🌳 The search operation involves hundreds of personnel, thermal drones, sniffer dogs, camera traps, and specially placed cages across a dense 92-hectare forest.\n\n🚶‍♂️ The hunt intensified after the big cat was spotted outside the campus walking along a road before darting back into the forest.\n\nHave you heard any updates about this search in your area? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur Zoo",
-    "Tiger search operation",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
   },
   "Dgsm5o9tpn9": {
    "source": "ndtv",
@@ -132,22 +48,6 @@
    "status": "skipped",
    "reason": "cinema awards news not involving Chennai or Tamil Nadu"
   },
-  "DgsgXDMsUP3": {
-   "source": "ndtv",
-   "createdUtc": 1796749871,
-   "code": "DgsgXDMsUP3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgsdpzpBRCB": {
-   "source": "ndtv",
-   "createdUtc": 1796748450,
-   "code": "DgsdpzpBRCB",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgskjNYnz_w": {
    "source": "hindustantimes",
    "createdUtc": 1796753701,
@@ -180,41 +80,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "frank-miller-death"
-  },
-  "DgsgkpJEqV_": {
-   "source": "hindustantimes",
-   "createdUtc": 1796749831,
-   "code": "DgsgkpJEqV_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsVLdoH3zD": {
-   "source": "hindustantimes",
-   "createdUtc": 1796749201,
-   "code": "DgsVLdoH3zD",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "salman-khan-interview",
-   "scene": "cinema",
-   "head": [
-    "Salman Hits Back At Critics"
-   ],
-   "sub": "Actor defends his acting and Sikandar performance.",
-   "photo": "Bollywood cinema hall",
-   "caption": "🎬 Bollywood actor Salman Khan has hit back at critics over his recent box office struggles and acting skills!\n\n💬 In a new interview with Variety India, the actor addressed the underwhelming response to his previous films Sikandar and Kisi Ka Bhai Kisi Ki Jaan.\n\n🎭 He revealed that he had to play it down intentionally in AR Murugadoss's film.\n\n🍿 Fans are eagerly waiting to see how his upcoming projects perform after this candid revelation.\n\nWhat do you think of his recent movies? 👇",
-   "tags": [
-    "Salman Khan",
-    "Sikandar movie",
-    "Bollywood news",
-    "Chennai cinema",
-    "Tamil Nadu entertainment"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dgsi33ZpMIT": {
    "source": "indianexpress",
@@ -417,149 +282,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "Dgsg3g9R7qz": {
-   "source": "polimernews",
-   "createdUtc": 1796750040,
-   "code": "Dgsg3g9R7qz",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Holiday"
-   ],
-   "sub": "Holiday declared for schools near Vandalur zoo.",
-   "photo": "dense forest trees",
-   "caption": "🐅 A holiday has been declared for all schools and colleges under the Vandalur circle tomorrow due to a tiger roaming after escaping from Vandalur.\n\n📍 The order was issued by the Chengalpattu District Collector considering the safety and welfare of students.\n\n⚠️ Authorities have taken note of the missing animal situation in the area.\n\nDid your school receive this holiday notice? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu school holiday",
-    "Vandalur Zoo",
-    "Tiger missing Chennai",
-    "Chengalpattu district"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgsf-6zCW82": {
-   "source": "polimernews",
-   "createdUtc": 1796749522,
-   "code": "Dgsf-6zCW82",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsfzEAFIwL": {
-   "source": "polimernews",
-   "createdUtc": 1796749455,
-   "code": "DgsfzEAFIwL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "minister-arun-raj-accident-help"
-  },
-  "DgseZdEj7Qt": {
-   "source": "polimernews",
-   "createdUtc": 1796748730,
-   "code": "DgseZdEj7Qt",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "mr-bhaarath-lokesh-kanagaraj",
-   "scene": "cinema",
-   "head": [
-    "Why 'Mr Bhaarath' Title?"
-   ],
-   "sub": "Director Lokesh Kanagaraj explains movie title.",
-   "photo": "film clapperboard on set",
-   "caption": "🎥 Director Lokesh Kanagaraj explained why he produced a film featuring a new actor and director using Rajinikanth's former movie title 'Mr. Bhaarath'.\n\n💬 He stated, 'I got ahead first... if not us, someone else would have done it.'\n\n📍 The discussion about the project took place in Chennai.\n\nWould you watch this new movie? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Lokesh Kanagaraj",
-    "Mr Bhaarath movie",
-    "Ragawa Lawrance"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgsd5ZBnMYx": {
-   "source": "polimernews",
-   "createdUtc": 1796748501,
-   "code": "Dgsd5ZBnMYx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "hockey-india-sekar-manoharan",
-   "scene": "general",
-   "head": [
-    "Hockey India Secretary"
-   ],
-   "sub": "Sekar Manoharan talks about hockey players.",
-   "photo": "hockey stick and ball field",
-   "caption": "🏑 Hockey India Treasurer Sekar Manoharan stated that hockey is a rich person's sport played by the poor, noting that many impoverished players come from villages.\n\n🗣️ He cited Karthi, who came from a humble background to play for India and now holds a good position in the Income Tax Department, as a prime example.\n\n📍 He shared these details during an interaction in Chennai after being appointed Hockey India Treasurer for the second time.\n\nDid you know about this player's background? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu sports",
-    "Hockey India",
-    "Sekar Manoharan",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgsd-O9IfzS": {
-   "source": "sunnews",
-   "createdUtc": 1796748574,
-   "code": "Dgsd-O9IfzS",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Escapes"
-   ],
-   "sub": "Forest department struggles to capture escaped tiger",
-   "photo": "zoo enclosure cage",
-   "caption": "🐅 Did you know the rules for handling injured tigers?\n\n🌲 Forest department officials are struggling to capture a tiger that escaped from its enclosure at the Vandalur Zoo in Chennai.\n\n❓ What steps are being taken to safely capture the animal and ensure public safety in the area?\n\nHave you heard about this incident near you? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tiger escape Chennai",
-    "Tamil Nadu forest department",
-    "Chennai wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgsgLycCNg5": {
-   "source": "the_hindu",
-   "createdUtc": 1796749677,
-   "code": "DgsgLycCNg5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgse09UiDU3": {
-   "source": "the_hindu",
-   "createdUtc": 1796748967,
-   "code": "Dgse09UiDU3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgsh2B8P5xp": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796750518,
@@ -589,38 +311,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgsgIQkJPaB": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796749601,
-   "code": "DgsgIQkJPaB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsfrX7JIQn": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796749366,
-   "code": "DgsfrX7JIQn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsejVmpslb": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796748776,
-   "code": "DgsejVmpslb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgseUj6JdLX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796748653,
-   "code": "DgseUj6JdLX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgspqE9Ofn9": {
    "source": "thanthitv",
    "createdUtc": 1796754620,
@@ -636,30 +326,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgsgk_BxARS": {
-   "source": "thanthitv",
-   "createdUtc": 1796749836,
-   "code": "Dgsgk_BxARS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crimes"
-  },
-  "DgsgQJVv5UO": {
-   "source": "thanthitv",
-   "createdUtc": 1796749668,
-   "code": "DgsgQJVv5UO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "Dgsd8r8hzXX": {
-   "source": "thanthitv",
-   "createdUtc": 1796748606,
-   "code": "Dgsd8r8hzXX",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsiUe9hy2K": {
    "source": "newindianexpress",
    "createdUtc": 1796750749,
@@ -668,14 +334,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "DgsfFvOgm88": {
-   "source": "newindianexpress",
-   "createdUtc": 1796749092,
-   "code": "DgsfFvOgm88",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgshrkyF0Cp": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796750420,
@@ -683,13 +341,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsgBl6DUYF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796749637,
-   "code": "DgsgBl6DUYF",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgst7dZA_vn": {
    "source": "news18tamilnadu",
@@ -19806,6 +19457,156 @@
     "chennai",
     "dailyLife"
    ]
+  },
+  "Dgz9QN9Ns2J": {
+   "source": "thenewsminute",
+   "createdUtc": 1796999832,
+   "code": "Dgz9QN9Ns2J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0KwXehiVZ": {
+   "source": "news7tamil",
+   "createdUtc": 1797006829,
+   "code": "Dg0KwXehiVZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0KgJiB7bC": {
+   "source": "news7tamil",
+   "createdUtc": 1797006696,
+   "code": "Dg0KgJiB7bC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manickam-tagore-dmk-bjp",
+   "scene": "politics",
+   "head": [
+    "Manickam Tagore on DMK"
+   ],
+   "sub": "Congress MP comments on DMK and BJP relations.",
+   "photo": "politicians talking in press meet",
+   "caption": "🤔 Is DMK surrendering to BJP?\n\n💬 Congress leader Manickam Tagore has made remarks regarding the relationship between the DMK and the BJP.\n\n📍 The statements were reported by News 7 Tamil.\n\n👇 What are your thoughts on this political statement?",
+   "tags": [
+    "Manickam Tagore",
+    "Tamil Nadu politics",
+    "DMK BJP news",
+    "Congress Tamil Nadu",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0KPfzBbrg": {
+   "source": "news7tamil",
+   "createdUtc": 1797006560,
+   "code": "Dg0KPfzBbrg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-protest",
+   "scene": "politics",
+   "head": [
+    "Karti Chidambaram Remark"
+   ],
+   "sub": "Comments made regarding Thiruparankundram worship site.",
+   "photo": "ancient temple entrance Madurai",
+   "caption": "🏛️ A new debate over Thiruparankundram?\n\n💬 Congress leader Karti Chidambaram has spoken about the place of worship for Jains regarding Thiruparankundram.\n\n📍 The remarks have drawn attention in Tamil Nadu politics.\n\n👇 Have you been following this issue? Let us know below! 👇",
+   "tags": [
+    "Thiruparankundram",
+    "Karti Chidambaram",
+    "Tamil Nadu news today",
+    "Madurai news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg0JSGVha3Z": {
+   "source": "news7tamil",
+   "createdUtc": 1797006056,
+   "code": "Dg0JSGVha3Z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0IbgcnEor": {
+   "source": "news7tamil",
+   "createdUtc": 1797005656,
+   "code": "Dg0IbgcnEor",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-drop-chennai",
+   "scene": "business",
+   "head": [
+    "Gold Price Drops Today"
+   ],
+   "sub": "Gold rates record a sharp fall in the market.",
+   "photo": "gold jewellery showroom display",
+   "caption": "📉 Is gold becoming more affordable?\n\n✨ Gold prices have seen a continuous drop, with a significant decrease recorded in just a single day.\n\n📍 The market update was reported by News 7 Tamil.\n\n👇 Are you planning to buy gold at this rate? Let us know! 👇",
+   "tags": [
+    "Gold rate today",
+    "Chennai gold market",
+    "Tamil Nadu news",
+    "Gold price drop",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg0Ib2sojt2": {
+   "source": "news7tamil",
+   "createdUtc": 1797005644,
+   "code": "Dg0Ib2sojt2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sensex-market-update",
+   "scene": "business",
+   "head": [
+    "Sensex Sudden Shift"
+   ],
+   "sub": "Major changes recorded in the stock market index.",
+   "photo": "stock market trading board graph",
+   "caption": "📈 Did you notice the market shift today?\n\n💼 The Sensex has witnessed major fluctuations in a single day, drawing the attention of investors across the region.\n\n📍 The financial update was shared by News 7 Tamil.\n\n👇 How has this market change affected your investments? 👇",
+   "tags": [
+    "Sensex today",
+    "Stock market Tamil Nadu",
+    "Chennai business news",
+    "Share market update",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg0GRaUh4fG": {
+   "source": "news7tamil",
+   "createdUtc": 1797004478,
+   "code": "Dg0GRaUh4fG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0Fw6Ahg7Q": {
+   "source": "news7tamil",
+   "createdUtc": 1797004212,
+   "code": "Dg0Fw6Ahg7Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20673,5 +20474,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
