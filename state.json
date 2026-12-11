@@ -1,28 +1,5 @@
 {
  "posts": {
-  "DgsSJD7iXOG": {
-   "source": "indianexpress",
-   "createdUtc": 1796765402,
-   "code": "DgsSJD7iXOG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: crime"
-  },
-  "Dgs-gJTjmmN": {
-   "source": "polimernews",
-   "createdUtc": 1796765619,
-   "code": "Dgs-gJTjmmN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgs9LHPDsnV": {
-   "source": "polimernews",
-   "createdUtc": 1796764899,
-   "code": "Dgs9LHPDsnV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgtS-O1E9rt": {
    "source": "indiatoday",
    "createdUtc": 1796776202,
@@ -20015,6 +19992,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg0e8Fkhr2j": {
+   "source": "ndtv",
+   "createdUtc": 1797017404,
+   "code": "Dg0e8Fkhr2j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0swsNpxXm": {
+   "source": "indianexpress",
+   "createdUtc": 1797024605,
+   "code": "Dg0swsNpxXm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0e7ZvJyL-": {
+   "source": "indianexpress",
+   "createdUtc": 1797017405,
+   "code": "Dg0e7ZvJyL-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20893,5 +20894,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
