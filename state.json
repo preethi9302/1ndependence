@@ -1,83 +1,5 @@
 {
  "posts": {
-  "Dgr-ZO2CrvW": {
-   "source": "polimernews",
-   "createdUtc": 1796731972,
-   "code": "Dgr-ZO2CrvW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr9x72EgNO": {
-   "source": "polimernews",
-   "createdUtc": 1796731650,
-   "code": "Dgr9x72EgNO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr9sK4CS2p": {
-   "source": "polimernews",
-   "createdUtc": 1796731543,
-   "code": "Dgr9sK4CS2p",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr80KCP6f0": {
-   "source": "polimernews",
-   "createdUtc": 1796731178,
-   "code": "Dgr80KCP6f0",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr83tWDyPN": {
-   "source": "polimernews",
-   "createdUtc": 1796731171,
-   "code": "Dgr83tWDyPN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr8OXDAp7j": {
-   "source": "polimernews",
-   "createdUtc": 1796730805,
-   "code": "Dgr8OXDAp7j",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr7kI7D-PW": {
-   "source": "polimernews",
-   "createdUtc": 1796730460,
-   "code": "Dgr7kI7D-PW",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr7P-am6T1": {
-   "source": "polimernews",
-   "createdUtc": 1796730288,
-   "code": "Dgr7P-am6T1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr8gt7IgLR": {
-   "source": "sunnews",
-   "createdUtc": 1796730979,
-   "code": "Dgr8gt7IgLR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr7qKnk3Xn": {
-   "source": "sunnews",
-   "createdUtc": 1796730477,
-   "code": "Dgr7qKnk3Xn",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr9VGZiKPd": {
-   "source": "the_hindu",
-   "createdUtc": 1796731416,
-   "code": "Dgr9VGZiKPd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsBzk5xeE0": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796733779,
@@ -217,13 +139,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgr8RCIANMD": {
-   "source": "newindianexpress",
-   "createdUtc": 1796730835,
-   "code": "Dgr8RCIANMD",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsFfxiHAeM": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796735644,
@@ -327,13 +242,6 @@
    "createdUtc": 1796732364,
    "code": "Dgr_IRYjlXy",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr8JErCZvm": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796730731,
-   "code": "Dgr8JErCZvm",
-   "rising": true,
    "status": "unjudged"
   },
   "DgsIif2BG_U": {
@@ -536,15 +444,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dgr-BvNyq_T": {
-   "source": "indiatoday",
-   "createdUtc": 1796731765,
-   "code": "Dgr-BvNyq_T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-punjab-drugs-vow"
   },
   "DgsL1Klp7sI": {
    "source": "abpnadu",
@@ -774,23 +673,6 @@
    "status": "skipped",
    "reason": "photo galleries"
   },
-  "DgrYniSgZGM": {
-   "source": "timesofindia",
-   "createdUtc": 1796731201,
-   "code": "DgrYniSgZGM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bhagirathpura-girl-crime"
-  },
-  "Dgr8daNHC3w": {
-   "source": "timesofindia",
-   "createdUtc": 1796730906,
-   "code": "Dgr8daNHC3w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos, show clips, memes"
-  },
   "DgsNpZdu3jp": {
    "source": "ndtv",
    "createdUtc": 1796739986,
@@ -847,14 +729,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "show clips"
-  },
-  "Dgr-LxnhRYw": {
-   "source": "ndtv",
-   "createdUtc": 1796732009,
-   "code": "Dgr-LxnhRYw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
   },
   "DgsPhBejRsr": {
    "source": "hindustantimes",
@@ -19710,6 +19584,256 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgzsgh-BbLs": {
+   "source": "timesnow",
+   "createdUtc": 1796990970,
+   "code": "Dgzsgh-BbLs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzsPRQyPZR": {
+   "source": "timesnow",
+   "createdUtc": 1796990831,
+   "code": "DgzsPRQyPZR",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bcci-denies-gambhir-warning",
+   "scene": "cricket",
+   "head": [
+    "BCCI Denies Gambhir Warning"
+   ],
+   "sub": "Board denies warning Gautam Gambhir or Virat Kohli",
+   "photo": "cricket stadium pitch bat",
+   "caption": "🏏 BCCI denies reports of issuing warnings to Team India members!\n\n📋 BCCI sources have denied reports that the board issued a warning to Team India head coach Gautam Gambhir or instructed Virat Kohli to refrain from commenting publicly.\n\n🗣️ The controversy follows recent remarks made by Gautam Gambhir against former cricketers and commentators after the New Zealand Test series.\n\n🏏 Conflicting reports had emerged over the board's intervention as the team prepares for the upcoming ODI series against Sri Lanka.\n\nWhat do you think about this team update? 👇",
+   "tags": [
+    "BCCI",
+    "Gautam Gambhir",
+    "Virat Kohli",
+    "Chennai cricket news",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzrruZwMaN": {
+   "source": "timesnow",
+   "createdUtc": 1796990634,
+   "code": "DgzrruZwMaN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "millennials-genz-mutual-funds",
+   "scene": "business",
+   "head": [
+    "Youth Driving Mutual Funds"
+   ],
+   "sub": "Millennials and Gen Z driving mutual fund growth",
+   "photo": "financial growth chart coins",
+   "caption": "📈 Millennials and Gen Z are leading a major shift in mutual funds!\n\n👥 Investors below 35 are now accounting for a growing share of new participation, emerging as the largest cohort of new customers in the mutual fund industry.\n\n💡 Dhirendra Kumar, Founder & CEO of Value Research, highlighted this generational shift at the India Economic Conclave 2026.\n\n📊 The trend reflects the growing interest of younger Indians in financial markets and investing.\n\nHave you started investing yet? 👇",
+   "tags": [
+    "mutual funds",
+    "India Economic Conclave",
+    "Chennai business",
+    "Tamil Nadu economy",
+    "investing"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzrSlbC4Co": {
+   "source": "timesnow",
+   "createdUtc": 1796990331,
+   "code": "DgzrSlbC4Co",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results)"
+  },
+  "Dgzp__luAEs": {
+   "source": "timesnow",
+   "createdUtc": 1796989672,
+   "code": "Dgzp__luAEs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzpuPHveso": {
+   "source": "timesnow",
+   "createdUtc": 1796989561,
+   "code": "DgzpuPHveso",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religion or caste conflict or sensitive topic"
+  },
+  "DgzowypNmMV": {
+   "source": "timesnow",
+   "createdUtc": 1796989055,
+   "code": "DgzowypNmMV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzohRrTuxp": {
+   "source": "timesnow",
+   "createdUtc": 1796988899,
+   "code": "DgzohRrTuxp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzsjcMvAeo": {
+   "source": "cnnnews18",
+   "createdUtc": 1796991017,
+   "code": "DgzsjcMvAeo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results)"
+  },
+  "DgzsPGvhtA5": {
+   "source": "cnnnews18",
+   "createdUtc": 1796990830,
+   "code": "DgzsPGvhtA5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "shalini-singh-wfi-vice-president"
+  },
+  "DgzqxXLCHLC": {
+   "source": "cnnnews18",
+   "createdUtc": 1796990059,
+   "code": "DgzqxXLCHLC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results)"
+  },
+  "DgznREZPCi-": {
+   "source": "cnnnews18",
+   "createdUtc": 1796988325,
+   "code": "DgznREZPCi-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "janhvi-kapoor-intruder",
+   "scene": "cinema",
+   "head": [
+    "Man Allegedly Enters Home"
+   ],
+   "sub": "Man allegedly enters Janhvi Kapoor's residence",
+   "photo": "modern apartment building exterior",
+   "caption": "🚨 Security breach reported at Janhvi Kapoor's Mumbai residence!\n\n🏠 A man allegedly posed as a scriptwriter to enter the actress's home, took a shower, changed into clothes worth ₹50,000, and spent nearly two hours inside.\n\n👮 Reports state he also referred to the actress as 'my wife' before the incident came to light.\n\nHave you ever faced a strange security lapse? 👇",
+   "tags": [
+    "Janhvi Kapoor",
+    "Mumbai security",
+    "Chennai cinema",
+    "Tamil Nadu entertainment",
+    "crime news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzmtKuxlxc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796988040,
+   "code": "DgzmtKuxlxc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: religion or caste conflict / cattle protection laws."
+  },
+  "DgzmJPSCJuV": {
+   "source": "cnnnews18",
+   "createdUtc": 1796987633,
+   "code": "DgzmJPSCJuV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: politics involving religious / community figures."
+  },
+  "DgzjDzbBNmK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796986061,
+   "code": "DgzjDzbBNmK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, low local appeal."
+  },
+  "Dgzil0MHRwb": {
+   "source": "cnnnews18",
+   "createdUtc": 1796985770,
+   "code": "Dgzil0MHRwb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National cricket news without direct Chennai or Tamil Nadu local impact, appeal below threshold."
+  },
+  "Dgzs5RMnbAT": {
+   "source": "polimernews",
+   "createdUtc": 1796991173,
+   "code": "Dgzs5RMnbAT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzsitHkXmu": {
+   "source": "polimernews",
+   "createdUtc": 1796991027,
+   "code": "DgzsitHkXmu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: elections (including results)"
+  },
+  "DgzpvyKCSoi": {
+   "source": "polimernews",
+   "createdUtc": 1796989546,
+   "code": "DgzpvyKCSoi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzpgeTAotw": {
+   "source": "polimernews",
+   "createdUtc": 1796989478,
+   "code": "DgzpgeTAotw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzoyVqmXMD": {
+   "source": "polimernews",
+   "createdUtc": 1796989075,
+   "code": "DgzoyVqmXMD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anbil-mahesh-bail"
+  },
+  "DgzovoHjyOU": {
+   "source": "polimernews",
+   "createdUtc": 1796989036,
+   "code": "DgzovoHjyOU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgzovK3nRSz": {
+   "source": "polimernews",
+   "createdUtc": 1796988993,
+   "code": "DgzovK3nRSz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgznYNbDJ2P": {
+   "source": "polimernews",
+   "createdUtc": 1796988335,
+   "code": "DgznYNbDJ2P",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
   }
  },
  "published": [
@@ -20536,5 +20660,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
