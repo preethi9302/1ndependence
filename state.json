@@ -1,122 +1,5 @@
 {
  "posts": {
-  "DgsZxbbpKyr": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796746338,
-   "code": "DgsZxbbpKyr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsZlzWpRxj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796746276,
-   "code": "DgsZlzWpRxj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsYbXep2-k": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796745564,
-   "code": "DgsYbXep2-k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsXjUBJZcm": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796745105,
-   "code": "DgsXjUBJZcm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsXcgCojI_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796745084,
-   "code": "DgsXcgCojI_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsXX7HpfIc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796745012,
-   "code": "DgsXX7HpfIc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsXOVNopmX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796744976,
-   "code": "DgsXOVNopmX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Children",
-   "story": "gingee-missing-girl-cbcid"
-  },
-  "DgsaEITmjbb": {
-   "source": "thanthitv",
-   "createdUtc": 1796746419,
-   "code": "DgsaEITmjbb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsZR0gRBrR": {
-   "source": "thanthitv",
-   "createdUtc": 1796746031,
-   "code": "DgsZR0gRBrR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsZL7DtWDp": {
-   "source": "thanthitv",
-   "createdUtc": 1796746008,
-   "code": "DgsZL7DtWDp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsYnWyB7C5": {
-   "source": "thanthitv",
-   "createdUtc": 1796745662,
-   "code": "DgsYnWyB7C5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsYBg9GiIt": {
-   "source": "thanthitv",
-   "createdUtc": 1796745349,
-   "code": "DgsYBg9GiIt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsXZn8v32A": {
-   "source": "thanthitv",
-   "createdUtc": 1796745094,
-   "code": "DgsXZn8v32A",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsXfMZMx-z": {
-   "source": "thanthitv",
-   "createdUtc": 1796745070,
-   "code": "DgsXfMZMx-z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsYLRqh2IB": {
-   "source": "newindianexpress",
-   "createdUtc": 1796745432,
-   "code": "DgsYLRqh2IB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgsdDkMnGJa": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796747996,
@@ -181,71 +64,6 @@
    "status": "skipped",
    "reason": "Routine cinema re-release fan reaction"
   },
-  "DgsaE7ODaxJ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796746425,
-   "code": "DgsaE7ODaxJ",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephant Sent"
-   ],
-   "sub": "Mudumalai elephant sent to catch escaped tiger.",
-   "photo": "elephant forest wildlife",
-   "caption": "🐘 A Kumki elephant named Giri has departed from the Mudumalai camp to catch the escaped tiger in Chennai.\n\n🐅 The elephant was dispatched from the Mudumalai elephant camp following an order to capture the big cat.\n\n📍 The operation takes place in Vandalur, Chennai.\n\nHave you heard about this tiger search operation? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur Tiger",
-    "Kumki Elephant",
-    "Mudumalai camp"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgsYpn7Daf5": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796745678,
-   "code": "DgsYpn7Daf5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: deaths of children",
-   "story": "bihar-boat-capssize-rohtas"
-  },
-  "DgsYgz0DZOC": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796745605,
-   "code": "DgsYgz0DZOC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandaloor Zoo Closed Again"
-   ],
-   "sub": "Zoo remains closed on Dec 9 due to safety reasons.",
-   "photo": "zoo entrance gate",
-   "caption": "🐅 Vandalur Zoo to remain closed tomorrow!\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n📅 December 9\n\n🛡️ The Arignar Anna Zoological Park in Vandalur has announced that it will remain closed for visitors tomorrow (December 9) as a precautionary safety measure.\n\n❓ Have you planned to visit the zoo recently? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai zoo closed",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Escaped tiger Chennai"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
   "DgsdlyNhzSf": {
    "source": "news7tamil",
    "createdUtc": 1796748269,
@@ -294,22 +112,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgsYDp1BcSi": {
-   "source": "news7tamil",
-   "createdUtc": 1796745367,
-   "code": "DgsYDp1BcSi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsY9KEhMw2": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796745974,
-   "code": "DgsY9KEhMw2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsfutOyvw6": {
    "source": "indiatoday",
    "createdUtc": 1796749422,
@@ -342,31 +144,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgsZEBzy_Am": {
-   "source": "indiatoday",
-   "createdUtc": 1796745896,
-   "code": "DgsZEBzy_Am",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgsYVZnGERn": {
-   "source": "indiatoday",
-   "createdUtc": 1796745512,
-   "code": "DgsYVZnGERn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bihar-boat-capssize-rohtas"
-  },
-  "DgsXn6KxPW2": {
-   "source": "indiatoday",
-   "createdUtc": 1796745198,
-   "code": "DgsXn6KxPW2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "DgsayvrOLmm": {
    "source": "abpnadu",
    "createdUtc": 1796746803,
@@ -382,30 +159,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsZk4FkyDb": {
-   "source": "abpnadu",
-   "createdUtc": 1796746163,
-   "code": "DgsZk4FkyDb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsXPqkOGNv": {
-   "source": "abpnadu",
-   "createdUtc": 1796744943,
-   "code": "DgsXPqkOGNv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsXGXQDVQu": {
-   "source": "abpnadu",
-   "createdUtc": 1796744885,
-   "code": "DgsXGXQDVQu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story already handled under tiger-escape-chennai"
   },
   "Dgsfcx6TbxO": {
    "source": "jayaplusnews",
@@ -519,14 +272,6 @@
    "source": "timesofindia",
    "createdUtc": 1796746859,
    "code": "DgsaxrpAKNb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsKz8HknNu": {
-   "source": "timesofindia",
-   "createdUtc": 1796745601,
-   "code": "DgsKz8HknNu",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -671,14 +416,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgsYjhdn4FW": {
-   "source": "hindustantimes",
-   "createdUtc": 1796745602,
-   "code": "DgsYjhdn4FW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "national diplomatic news not involving Chennai or Tamil Nadu"
-  },
   "Dgsi33ZpMIT": {
    "source": "indianexpress",
    "createdUtc": 1796751005,
@@ -687,33 +424,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "modi-moga-rally-punjab"
-  },
-  "DgsYoXbiiy6": {
-   "source": "indianexpress",
-   "createdUtc": 1796745833,
-   "code": "DgsYoXbiiy6",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "akhilesh-yadav-up-2027",
-   "scene": "politics",
-   "head": [
-    "SP To Continue PDA Strategy"
-   ],
-   "sub": "Akhilesh Yadav outlines alliance seat allocation plans.",
-   "photo": "election meeting India",
-   "caption": "🤝 SP Chief Akhilesh Yadav has announced that the INDIA alliance will continue with the PDA strategy for upcoming polls!\n\n🎯 Speaking on seat sharing, he stated that winnability alone is the sole criterion for allocation through mutual consultation.\n\n📍 The strategy aims to avoid vote division and jointly overpower opposition candidates across tough seats.\n\n📈 The alliance plans to contest maximum winnable seats rather than fighting to lose.\n\nWhat do you think of this alliance strategy? 👇",
-   "tags": [
-    "Akhilesh Yadav",
-    "INDIA alliance",
-    "Tamil Nadu politics",
-    "Chennai politics",
-    "SP news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "DgsnfniOmVD": {
    "source": "timesnow",
@@ -19674,7 +19384,7 @@
    "createdUtc": 1797002951,
    "code": "Dg0DTabJeUF",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "sivakarthikeyan-phone-wish",
    "scene": "cinema",
@@ -19683,7 +19393,7 @@
    ],
    "sub": "Actor shares a fun update about calling his leader",
    "photo": "kollywood actor press meet event",
-   "caption": "🎬 \"I will definitely call in the morning and wish the leader,\" shares actor Sivakarthikeyan in a recent statement.\n\n📍 The actor made this remark during a media interaction in Chennai regarding his upcoming projects.\n\n🎥 Fans are thrilled to hear updates about his upcoming film Mr Bhaarath.\n\n💬 Are you excited to watch his next movie on the big screen? 👇",
+   "caption": "🎬 \"I will definitely call in the morning and wish the leader,\" shares actor Sivakarthikeyan in a recent statement.\n\n📍 The actor made this remark during a media interaction in Chennai regarding his upcoming projects.\n\n🎥 Fans are thrilled to hear updates about his upcoming film Mr Bhaarath.\n\n💬 Are you excited to watch his next movie on the big screen? 👇\n\n[Sivakarthikeyan, Mr Bhaarath movie, Chennai cinema news, Kollywood updates, Tamil Nadu entertainment]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Sivakarthikeyan",
     "Mr Bhaarath movie",
@@ -19695,7 +19405,12 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0DTabJeUF.jpg",
+   "photoPage": "https://www.flickr.com/photos/10222491@N06/5327465471",
+   "credit": "Photo: Ashok666 · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797005750/m0wbdryhdpc0lrxjs231.jpg",
+   "publishingAt": 1797005684
   },
   "Dg0DDeRHV-Q": {
    "source": "polimernews",
@@ -19968,6 +19683,204 @@
    "flags": [
     "dailyLife"
    ]
+  },
+  "Dg0HgvfiHvS": {
+   "source": "the_hindu",
+   "createdUtc": 1797005179,
+   "code": "Dg0HgvfiHvS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0FGHfiTwl": {
+   "source": "the_hindu",
+   "createdUtc": 1797003935,
+   "code": "Dg0FGHfiTwl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope with low local appeal"
+  },
+  "Dg0CiM_CNqP": {
+   "source": "the_hindu",
+   "createdUtc": 1797002613,
+   "code": "Dg0CiM_CNqP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Informational health interview without urgent local daily impact"
+  },
+  "Dgz9Cm-iOmM": {
+   "source": "the_hindu",
+   "createdUtc": 1796999981,
+   "code": "Dgz9Cm-iOmM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General national defence update without immediate local daily impact"
+  },
+  "Dgz6vnQiUpc": {
+   "source": "the_hindu",
+   "createdUtc": 1796998543,
+   "code": "Dgz6vnQiUpc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz2IxGDWZD": {
+   "source": "the_hindu",
+   "createdUtc": 1796996018,
+   "code": "Dgz2IxGDWZD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-gandhi-karnataka-vote"
+  },
+  "Dg0IS2EJorI": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797005541,
+   "code": "Dg0IS2EJorI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0Huo7p_QJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797005245,
+   "code": "Dg0Huo7p_QJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0G6SjJbx7": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797004855,
+   "code": "Dg0G6SjJbx7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0GSNhpE7L": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797004487,
+   "code": "Dg0GSNhpE7L",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bbl-tickets-chennai",
+   "scene": "cricket",
+   "head": [
+    "BBL Match Timing Changed"
+   ],
+   "sub": "Big Bash League match timings have been updated.",
+   "photo": "cricket stadium match lights",
+   "caption": "🏏 Big Bash League match timing has officially been changed!\n\n🕒 The announcement was made regarding the upcoming schedule adjustments for the tournament.\n\n📍 The update applies to the ongoing league matches, drawing attention from cricket fans.\n\nHave you planned to watch the match? 👇",
+   "tags": [
+    "Big Bash League",
+    "Chennai news today",
+    "BBL 2026",
+    "Tamil Nadu sports",
+    "BBL match time"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg0GOyopvP6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797004460,
+   "code": "Dg0GOyopvP6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine local discovery lacking broader daily impact"
+  },
+  "Dg0Fej1JoC7": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797004064,
+   "code": "Dg0Fej1JoC7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by another post in the batch"
+  },
+  "Dg0FGNhpU_j": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797003972,
+   "code": "Dg0FGNhpU_j",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political reaction with low appeal"
+  },
+  "Dg0FRfvpxqP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797003958,
+   "code": "Dg0FRfvpxqP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by another post in the batch"
+  },
+  "Dg0IbkPhx7D": {
+   "source": "thanthitv",
+   "createdUtc": 1797005612,
+   "code": "Dg0IbkPhx7D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0IKn5GlVt": {
+   "source": "thanthitv",
+   "createdUtc": 1797005471,
+   "code": "Dg0IKn5GlVt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ambattur-bike-theft"
+  },
+  "Dg0HoXBCd9e": {
+   "source": "thanthitv",
+   "createdUtc": 1797005228,
+   "code": "Dg0HoXBCd9e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "puducherry-child-death"
+  },
+  "Dg0HLPhgHix": {
+   "source": "thanthitv",
+   "createdUtc": 1797005016,
+   "code": "Dg0HLPhgHix",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0HC7aOwaN": {
+   "source": "thanthitv",
+   "createdUtc": 1797005002,
+   "code": "Dg0HC7aOwaN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0GofhBD4g": {
+   "source": "thanthitv",
+   "createdUtc": 1797004669,
+   "code": "Dg0GofhBD4g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0GjQMMoxe": {
+   "source": "thanthitv",
+   "createdUtc": 1797004626,
+   "code": "Dg0GjQMMoxe",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement or visit with low appeal rating"
+  },
+  "Dg0GIKfGr1x": {
+   "source": "thanthitv",
+   "createdUtc": 1797004402,
+   "code": "Dg0GIKfGr1x",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20824,5 +20737,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
