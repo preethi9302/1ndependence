@@ -18674,7 +18674,7 @@
    "createdUtc": 1796990831,
    "code": "DgzsPRQyPZR",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "bcci-denies-gambhir-warning",
    "scene": "cricket",
@@ -19762,6 +19762,14 @@
    "source": "sunnews",
    "scene": "cinema",
    "at": 1796993317
+  },
+  {
+   "id": "DgzsPRQyPZR",
+   "mediaId": "17948516001391779",
+   "story": "bcci-denies-gambhir-warning",
+   "source": "timesnow",
+   "scene": "cricket",
+   "at": 1796998824
   }
  ],
  "log": [
@@ -20435,6 +20443,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796993306/wmveeallxvj54ndiu9cj.jpg",
    "permalink": "https://www.instagram.com/p/Dgzw-OBDH3G/",
    "synced": true
+  },
+  {
+   "number": 62,
+   "at": 1796998824,
+   "headline": "BCCI Denies Gambhir Warning",
+   "caption": "🏏 BCCI denies reports of issuing warnings to Team India members!\n\n📋 BCCI sources have denied reports that the board issued a warning to Team India head coach Gautam Gambhir or instructed Virat Kohli to refrain from commenting publicly.\n\n🗣️ The controversy follows recent remarks made by Gautam Gambhir against former cricketers and commentators after the New Zealand Test series.\n\n🏏 Conflicting reports had emerged over the board's intervention as the team prepares for the upcoming ODI series against Sri Lanka.\n\nWhat do you think about this team update? 👇\n\n[BCCI, Gautam Gambhir, Virat Kohli, Chennai cricket news, Tamil Nadu sports]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Times Now",
+   "sourceUrl": "https://www.instagram.com/p/DgzsPRQyPZR/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796998810/gfwyul5e4xcgmmzqd4e3.jpg",
+   "permalink": "https://www.instagram.com/p/Dgz7eNdDNQG/",
+   "synced": false
   }
  ],
  "cursor": 13
