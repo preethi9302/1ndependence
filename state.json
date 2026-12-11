@@ -1,50 +1,10 @@
 {
  "posts": {
-  "DgrBQLHhP-K": {
-   "source": "news7tamil",
-   "createdUtc": 1796699857,
-   "code": "DgrBQLHhP-K",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrB2cZB6t5": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796700325,
-   "code": "DgrB2cZB6t5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrBC9XBjYL": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796699874,
-   "code": "DgrBC9XBjYL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrBRdThdK4": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796699869,
-   "code": "DgrBRdThdK4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "tiger-escape-chennai"
-  },
   "DgrF08TiWgm": {
    "source": "indiatoday",
    "createdUtc": 1796702292,
    "code": "DgrF08TiWgm",
    "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgrDzbDy-yy": {
-   "source": "indiatoday",
-   "createdUtc": 1796701244,
-   "code": "DgrDzbDy-yy",
-   "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
@@ -55,59 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgrESA5To4v": {
-   "source": "abpnadu",
-   "createdUtc": 1796701446,
-   "code": "DgrESA5To4v",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Returns"
-   ],
-   "sub": "T37 tiger back after roaming public roads",
-   "photo": "zoo enclosure fence outdoor",
-   "caption": "🐾 Is the missing Vandalur tiger finally back?\n\n🐅 The T37 tiger that caused panic after escaping onto public roads has returned.\n\n📍 The wild animal had earlier triggered massive panic among the public near Vandalur before making its way back.\n\n💬 Were you worried about this incident? Tell us in the comments! 👇",
-   "tags": [
-    "Vandalur zoo tiger escape",
-    "Chennai news today",
-    "T37 tiger",
-    "Tamil Nadu wildlife",
-    "Tiger returns Vandalur"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgrDWgaRwRv": {
-   "source": "abpnadu",
-   "createdUtc": 1796700905,
-   "code": "DgrDWgaRwRv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrCHFLhvjo": {
-   "source": "abpnadu",
-   "createdUtc": 1796700306,
-   "code": "DgrCHFLhvjo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrA42blcI2": {
-   "source": "abpnadu",
-   "createdUtc": 1796699694,
-   "code": "DgrA42blcI2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrHjgszady": {
    "source": "jayaplusnews",
@@ -235,23 +142,6 @@
     "major"
    ]
   },
-  "DgrCrXszcv-": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796700605,
-   "code": "DgrCrXszcv-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "gingee-missing-girl-cbcid"
-  },
-  "DgrA-YbzODn": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796699713,
-   "code": "DgrA-YbzODn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgq-_ErATpn": {
    "source": "timesofindia",
    "createdUtc": 1796704202,
@@ -274,14 +164,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrEEujMsv0": {
-   "source": "ndtv",
-   "createdUtc": 1796701375,
-   "code": "DgrEEujMsv0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrK6MqH149": {
    "source": "hindustantimes",
@@ -307,14 +189,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgrA9q0H9PF": {
-   "source": "hindustantimes",
-   "createdUtc": 1796699700,
-   "code": "DgrA9q0H9PF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgrJqrQCxP4": {
    "source": "indianexpress",
    "createdUtc": 1796704272,
@@ -328,14 +202,6 @@
    "createdUtc": 1796704202,
    "code": "DgscAXFjWU1",
    "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrCr2rkYQm": {
-   "source": "indianexpress",
-   "createdUtc": 1796700601,
-   "code": "DgrCr2rkYQm",
-   "rising": true,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -391,14 +257,6 @@
    "createdUtc": 1796703275,
    "code": "DgrHxl2F5Sk",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrERsTsY_O": {
-   "source": "timesnow",
-   "createdUtc": 1796701442,
-   "code": "DgrERsTsY_O",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -19798,6 +19656,131 @@
    "code": "Dgyq_FmCJzo",
    "rising": true,
    "status": "unjudged"
+  },
+  "DgyymlQmxNu": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796960648,
+   "code": "DgyymlQmxNu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyxK6RiSkf": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796959860,
+   "code": "DgyxK6RiSkf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgywxY0CQEd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796959651,
+   "code": "DgywxY0CQEd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgysDEHibjr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796957175,
+   "code": "DgysDEHibjr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgysAkHCez0": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796957154,
+   "code": "DgysAkHCez0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgyporYDry5": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796955946,
+   "code": "DgyporYDry5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgyofeMCeyY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796955310,
+   "code": "DgyofeMCeyY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-fishermen-arrest"
+  },
+  "DgylvczCdcq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796953868,
+   "code": "DgylvczCdcq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgyuT2XhbY4": {
+   "source": "news7tamil",
+   "createdUtc": 1796958361,
+   "code": "DgyuT2XhbY4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgytyufhwEa": {
+   "source": "news7tamil",
+   "createdUtc": 1796958090,
+   "code": "DgytyufhwEa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgytXBiB43g": {
+   "source": "news7tamil",
+   "createdUtc": 1796957862,
+   "code": "DgytXBiB43g",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgytAamhHZv": {
+   "source": "news7tamil",
+   "createdUtc": 1796957678,
+   "code": "DgytAamhHZv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyrhrmhBnQ": {
+   "source": "news7tamil",
+   "createdUtc": 1796956902,
+   "code": "DgyrhrmhBnQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-fishermen-arrest"
+  },
+  "DgyrGgyBM3F": {
+   "source": "news7tamil",
+   "createdUtc": 1796956679,
+   "code": "DgyrGgyBM3F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyqiNghp9f": {
+   "source": "news7tamil",
+   "createdUtc": 1796956382,
+   "code": "DgyqiNghp9f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyoxbvhBvI": {
+   "source": "news7tamil",
+   "createdUtc": 1796955458,
+   "code": "DgyoxbvhBvI",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20599,5 +20582,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
