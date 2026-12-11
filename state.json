@@ -19598,7 +19598,7 @@
    "createdUtc": 1796963405,
    "code": "Dgy37mhvyf9",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "india-eu-fta-signing",
    "scene": "national",
@@ -19886,22 +19886,6 @@
  },
  "published": [
   {
-   "id": "Dgq6OgkB6dV",
-   "mediaId": "18121377071015815",
-   "story": "manickam-tagore-congress-tvk",
-   "source": "news7tamil",
-   "scene": "politics",
-   "at": 1796703366
-  },
-  {
-   "id": "DgrGnWpzlUU",
-   "mediaId": "18141691300646358",
-   "story": "world-chess-championship-gukesh",
-   "source": "jayaplusnews",
-   "scene": "cricket",
-   "at": 1796710637
-  },
-  {
    "id": "DgrcGrXDdRV",
    "mediaId": "18384140176300296",
    "story": "cm-vijay-norway-visit",
@@ -20052,6 +20036,14 @@
    "source": "polimernews",
    "scene": "weather",
    "at": 1796930200
+  },
+  {
+   "id": "Dgy37mhvyf9",
+   "mediaId": "17998874556068165",
+   "story": "india-eu-fta-signing",
+   "source": "newindianexpress",
+   "scene": "national",
+   "at": 1796971540
   }
  ],
  "log": [
@@ -20681,6 +20673,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796930182/ujmhqqgewqusk0z9c7xx.jpg",
    "permalink": "https://www.instagram.com/p/Dgx4kmMiZ8w/",
    "synced": true
+  },
+  {
+   "number": 58,
+   "at": 1796971540,
+   "headline": "India-EU FTA To Be Signed",
+   "caption": "India and the European Union are set to sign their long-delayed free trade agreement in Brussels! 🤝\n\n📌 Prime Minister Narendra Modi began a four-nation tour including Prague, Canada, and the G20 Leaders' Summit in Miami, with the FTA signing in Brussels scheduled for December 16.\n\nHow do you think this trade deal will impact the economy? 👇\n\n[India EU FTA, Narendra Modi tour, Chennai business news, Tamil Nadu economy, global trade]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "The New Indian Express",
+   "sourceUrl": "https://www.instagram.com/p/Dgy37mhvyf9/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796971527/sreqzoq6qmvcqoqt2oiq.jpg",
+   "permalink": "https://www.instagram.com/p/DgzHbkdjVR0/",
+   "synced": false
   }
  ],
  "cursor": 8
