@@ -1,60 +1,5 @@
 {
  "posts": {
-  "DgrOJKUhOFU": {
-   "source": "timesnow",
-   "createdUtc": 1796706614,
-   "code": "DgrOJKUhOFU",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrLwaaBUlE": {
-   "source": "timesnow",
-   "createdUtc": 1796705364,
-   "code": "DgrLwaaBUlE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National security / international border tension outside Tamil Nadu scope."
-  },
-  "DgrOOGTiKIB": {
-   "source": "cnnnews18",
-   "createdUtc": 1796706655,
-   "code": "DgrOOGTiKIB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, personal lives, or lack of direct local connection."
-  },
-  "DgrNGqbA8ad": {
-   "source": "cnnnews18",
-   "createdUtc": 1796706166,
-   "code": "DgrNGqbA8ad",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and lacks sufficient local appeal"
-  },
-  "DgrMmL5NAYR": {
-   "source": "cnnnews18",
-   "createdUtc": 1796705849,
-   "code": "DgrMmL5NAYR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope and lacks direct everyday impact on local residents."
-  },
-  "DgrMreSiIis": {
-   "source": "cnnnews18",
-   "createdUtc": 1796705847,
-   "code": "DgrMreSiIis",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict."
-  },
-  "DgrLzP9h-rq": {
-   "source": "cnnnews18",
-   "createdUtc": 1796705435,
-   "code": "DgrLzP9h-rq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope; national political spat without local daily effect."
-  },
   "DgrR9mLHBh3": {
    "source": "polimernews",
    "createdUtc": 1796708643,
@@ -143,27 +88,6 @@
    "source": "sunnews",
    "createdUtc": 1796707021,
    "code": "DgrO4oSHQax",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrNrUDo6yE": {
-   "source": "sunnews",
-   "createdUtc": 1796706375,
-   "code": "DgrNrUDo6yE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrNgixoXoR": {
-   "source": "sunnews",
-   "createdUtc": 1796706359,
-   "code": "DgrNgixoXoR",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrNkfqoQ6i": {
-   "source": "sunnews",
-   "createdUtc": 1796706318,
-   "code": "DgrNkfqoQ6i",
    "rising": false,
    "status": "unjudged"
   },
@@ -336,14 +260,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "DgrNH03hU4E": {
-   "source": "newindianexpress",
-   "createdUtc": 1796706082,
-   "code": "DgrNH03hU4E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not about Chennai or Tamil Nadu and lacks direct local impact."
   },
   "DgrY11tkiQe": {
    "source": "newstamil24x7digital",
@@ -19804,6 +19720,142 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dgy5rApTzJ7": {
+   "source": "hindustantimes",
+   "createdUtc": 1796964305,
+   "code": "Dgy5rApTzJ7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "Dgy0gxVn2NI": {
+   "source": "hindustantimes",
+   "createdUtc": 1796961601,
+   "code": "Dgy0gxVn2NI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgyvaS7EmdG": {
+   "source": "hindustantimes",
+   "createdUtc": 1796958902,
+   "code": "DgyvaS7EmdG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece/editorial with no local breaking news event"
+  },
+  "DgyqR15H5aT": {
+   "source": "hindustantimes",
+   "createdUtc": 1796956246,
+   "code": "DgyqR15H5aT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National court proceeding involving minor local parties with no Chennai connection"
+  },
+  "Dgy4M07iOvB": {
+   "source": "indianexpress",
+   "createdUtc": 1796963641,
+   "code": "Dgy4M07iOvB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgysyUkiyfA": {
+   "source": "indianexpress",
+   "createdUtc": 1796959803,
+   "code": "DgysyUkiyfA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news with no direct connection to Chennai or Tamil Nadu"
+  },
+  "DgyrV-lCDdX": {
+   "source": "indianexpress",
+   "createdUtc": 1796959202,
+   "code": "DgyrV-lCDdX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Newspaper promo/gallery post"
+  },
+  "DgxLOq0iNdL": {
+   "source": "indianexpress",
+   "createdUtc": 1796958001,
+   "code": "DgxLOq0iNdL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgyqQiQkYh3": {
+   "source": "indianexpress",
+   "createdUtc": 1796956202,
+   "code": "DgyqQiQkYh3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Exclusive profile piece rather than a direct breaking news event for Chennai"
+  },
+  "Dgy6Hl9OHYU": {
+   "source": "timesnow",
+   "createdUtc": 1796964551,
+   "code": "Dgy6Hl9OHYU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "Dgy5yMuQ5W_": {
+   "source": "timesnow",
+   "createdUtc": 1796964404,
+   "code": "Dgy5yMuQ5W_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kallakurichi-school-crime"
+  },
+  "Dgy3-VRTLr4": {
+   "source": "timesnow",
+   "createdUtc": 1796963439,
+   "code": "Dgy3-VRTLr4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "Dgy21TPO8HH": {
+   "source": "timesnow",
+   "createdUtc": 1796962830,
+   "code": "Dgy21TPO8HH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "Dgy2GPHBjV5": {
+   "source": "timesnow",
+   "createdUtc": 1796962443,
+   "code": "Dgy2GPHBjV5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "Dgy0bcxuECk": {
+   "source": "timesnow",
+   "createdUtc": 1796961569,
+   "code": "Dgy0bcxuECk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgyztJOnq5E": {
+   "source": "timesnow",
+   "createdUtc": 1796961223,
+   "code": "DgyztJOnq5E",
+   "rising": true,
+   "status": "skipped",
+   "reason": "children"
+  },
+  "DgyzI1KqY_U": {
+   "source": "timesnow",
+   "createdUtc": 1796960918,
+   "code": "DgyzI1KqY_U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensible policy/international trade discussion with no local impact or urgent event"
   }
  },
  "published": [
@@ -20605,5 +20657,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
