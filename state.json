@@ -1,37 +1,5 @@
 {
  "posts": {
-  "DgsNpZdu3jp": {
-   "source": "ndtv",
-   "createdUtc": 1796739986,
-   "code": "DgsNpZdu3jp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsPhBejRsr": {
-   "source": "hindustantimes",
-   "createdUtc": 1796740942,
-   "code": "DgsPhBejRsr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
-  "DgsOVU5n0AV": {
-   "source": "hindustantimes",
-   "createdUtc": 1796740268,
-   "code": "DgsOVU5n0AV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgsOZ1WCAST": {
-   "source": "indianexpress",
-   "createdUtc": 1796740482,
-   "code": "DgsOZ1WCAST",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
   "DgsSuJ6I1af": {
    "source": "timesnow",
    "createdUtc": 1796742569,
@@ -74,14 +42,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "modi-moga-rally-punjab"
   },
-  "DgsOQTmhmVd": {
-   "source": "timesnow",
-   "createdUtc": 1796740227,
-   "code": "DgsOQTmhmVd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, international event"
-  },
   "DgsTD0zGfWC": {
    "source": "cnnnews18",
    "createdUtc": 1796742784,
@@ -98,29 +58,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tiger-escape-chennai"
-  },
-  "DgsPRGiDNBw": {
-   "source": "cnnnews18",
-   "createdUtc": 1796740758,
-   "code": "DgsPRGiDNBw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsO9hVOVAc": {
-   "source": "cnnnews18",
-   "createdUtc": 1796740639,
-   "code": "DgsO9hVOVAc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local appeal."
-  },
-  "DgsNAGMiIda": {
-   "source": "cnnnews18",
-   "createdUtc": 1796739646,
-   "code": "DgsNAGMiIda",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General report, no direct Chennai or Tamil Nadu daily impact"
   },
   "DgsWJwTE-ro": {
    "source": "polimernews",
@@ -174,13 +111,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgsO_xAvYdb": {
-   "source": "polimernews",
-   "createdUtc": 1796740651,
-   "code": "DgsO_xAvYdb",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsWdEVIbzE": {
    "source": "sunnews",
    "createdUtc": 1796744530,
@@ -220,21 +150,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgsPFKcI_qX": {
-   "source": "sunnews",
-   "createdUtc": 1796740664,
-   "code": "DgsPFKcI_qX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsNdvXiW9r": {
-   "source": "sunnews",
-   "createdUtc": 1796739814,
-   "code": "DgsNdvXiW9r",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsWAZ6DQT6": {
    "source": "the_hindu",
    "createdUtc": 1796744291,
@@ -250,14 +165,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsOxWkiBXK": {
-   "source": "the_hindu",
-   "createdUtc": 1796740579,
-   "code": "DgsOxWkiBXK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgsZxbbpKyr": {
    "source": "puthiyathalaimurai",
@@ -416,22 +323,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths",
    "story": "bihar-boat-capssize-rohtas"
-  },
-  "DgsPe_0ByBe": {
-   "source": "newindianexpress",
-   "createdUtc": 1796740875,
-   "code": "DgsPe_0ByBe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: national security and cross-border tensions"
-  },
-  "DgsNs0GlTjM": {
-   "source": "newindianexpress",
-   "createdUtc": 1796739961,
-   "code": "DgsNs0GlTjM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Vague caption about rumors and speculation"
   },
   "DgsdDkMnGJa": {
    "source": "newstamil24x7digital",
@@ -599,22 +490,6 @@
     "politics"
    ]
   },
-  "DgsOSrwCrow": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796740287,
-   "code": "DgsOSrwCrow",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsOFiBN6x9": {
-   "source": "thenewsminute",
-   "createdUtc": 1796740163,
-   "code": "DgsOFiBN6x9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "DgsdlyNhzSf": {
    "source": "news7tamil",
    "createdUtc": 1796748269,
@@ -683,30 +558,6 @@
    "source": "sathiyamnews",
    "createdUtc": 1796745974,
    "code": "DgsY9KEhMw2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsNsuYhO6n": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796739938,
-   "code": "DgsNsuYhO6n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsNZgvBSg-": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796739875,
-   "code": "DgsNZgvBSg-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsM-3TBFZ9": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796739650,
-   "code": "DgsM-3TBFZ9",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -19600,6 +19451,221 @@
    "code": "Dgzzzm-OmUX",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dgz96-5TDNS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797000103,
+   "code": "Dgz96-5TDNS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "Dgz9RVpTSWj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796999851,
+   "code": "Dgz9RVpTSWj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "Dgz9VNKTqx4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796999793,
+   "code": "Dgz9VNKTqx4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo"
+  },
+  "Dgz8qVyTja8": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796999406,
+   "code": "Dgz8qVyTja8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague"
+  },
+  "Dgz7mO7zGvk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796998935,
+   "code": "Dgz7mO7zGvk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague"
+  },
+  "Dgz5KP1zY3z": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796997605,
+   "code": "Dgz5KP1zY3z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz4hYvzSmh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796997271,
+   "code": "Dgz4hYvzSmh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgz3QuqTUt3": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796996611,
+   "code": "Dgz3QuqTUt3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgz8zSjyddo": {
+   "source": "timesofindia",
+   "createdUtc": 1796999632,
+   "code": "Dgz8zSjyddo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague"
+  },
+  "Dgz5MNtEqSy": {
+   "source": "timesofindia",
+   "createdUtc": 1796997605,
+   "code": "Dgz5MNtEqSy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life."
+  },
+  "Dgz10PxB2Ug": {
+   "source": "timesofindia",
+   "createdUtc": 1796995804,
+   "code": "Dgz10PxB2Ug",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgzxt_lEsV5": {
+   "source": "timesofindia",
+   "createdUtc": 1796993701,
+   "code": "Dgzxt_lEsV5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzoDu3BmUH": {
+   "source": "timesofindia",
+   "createdUtc": 1796992666,
+   "code": "DgzoDu3BmUH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mig-21-heritage-flight",
+   "scene": "general",
+   "head": [
+    "MiG-21 Returns To Skies"
+   ],
+   "sub": "Legendary fighter jet to fly on December 12.",
+   "photo": "fighter jet in the sky",
+   "caption": "✈️ Ready to witness the legendary MiG-21 fly once again?\n\n🇮🇳 The iconic fighter jet will take to the skies on December 12 as part of the inaugural flypast of Heritage Flight 'B'.\n\n📍 This special event takes place during the Combined Graduation Parade (CGP) at the Air Force Academy.\n\n📅 Mark your calendars for December 12, 2026, for this historic aviation moment.\n\nHave you ever seen a MiG-21 fly in person? 👇",
+   "tags": [
+    "MiG-21",
+    "Indian Air Force",
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Aviation"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DgzrbjWh5tq": {
+   "source": "timesofindia",
+   "createdUtc": 1796990404,
+   "code": "DgzrbjWh5tq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rajendra-pal-gautam-jinnah",
+   "scene": "politics",
+   "head": [
+    "Congress Leader Jinnah Row"
+   ],
+   "sub": "BJP criticises tribute at Mathura rally.",
+   "photo": "political rally crowd India",
+   "caption": "⚡ A major political storm has erupted over a tribute paid at a rally in Mathura.\n\n🗣️ Uttar Pradesh Congress in-charge Rajendra Pal Gautam invoked Muhammad Ali Jinnah while opening his speech at Rahul Gandhi's rally on Friday.\n\n📍 The event took place in Mathura, Uttar Pradesh, where Gautam also named Gandhi, Nehru, Maulana Azad, and Sardar Patel.\n\n🏛️ The remark quickly drew sharp criticism from the BJP, sparking a heated political debate.\n\nWhat are your thoughts on this controversy? 👇",
+   "tags": [
+    "Rajendra Pal Gautam",
+    "Muhammad Ali Jinnah",
+    "Congress",
+    "Chennai politics",
+    "Tamil Nadu political news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dgz9aORBfGj": {
+   "source": "ndtv",
+   "createdUtc": 1796999926,
+   "code": "Dgz9aORBfGj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dgz5-Zlh3S5": {
+   "source": "ndtv",
+   "createdUtc": 1796998026,
+   "code": "Dgz5-Zlh3S5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips"
+  },
+  "Dgz5wWzsMPr": {
+   "source": "ndtv",
+   "createdUtc": 1796997960,
+   "code": "Dgz5wWzsMPr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos"
+  },
+  "Dgz5lJnkw_h": {
+   "source": "ndtv",
+   "createdUtc": 1796997823,
+   "code": "Dgz5lJnkw_h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips"
+  },
+  "Dgz2rDDOoAa": {
+   "source": "ndtv",
+   "createdUtc": 1796996375,
+   "code": "Dgz2rDDOoAa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague or opinion-based."
+  },
+  "Dgz2mNTvNQB": {
+   "source": "ndtv",
+   "createdUtc": 1796996285,
+   "code": "Dgz2mNTvNQB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgz0wAoHN6i": {
+   "source": "ndtv",
+   "createdUtc": 1796995291,
+   "code": "Dgz0wAoHN6i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dgzz1cDBdmN": {
+   "source": "ndtv",
+   "createdUtc": 1796994248,
+   "code": "Dgzz1cDBdmN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
   }
  },
  "published": [
@@ -20456,5 +20522,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
