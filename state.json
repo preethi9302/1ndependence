@@ -23,22 +23,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dgs7vryBT0Q": {
-   "source": "polimernews",
-   "createdUtc": 1796764152,
-   "code": "Dgs7vryBT0Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dgs6nOwgDqI": {
-   "source": "polimernews",
-   "createdUtc": 1796763522,
-   "code": "Dgs6nOwgDqI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgtS-O1E9rt": {
    "source": "indiatoday",
    "createdUtc": 1796776202,
@@ -20909,5 +20893,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
