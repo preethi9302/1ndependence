@@ -1,127 +1,5 @@
 {
  "posts": {
-  "DgrlatsNy5T": {
-   "source": "timesnow",
-   "createdUtc": 1796718838,
-   "code": "DgrlatsNy5T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National judiciary matter regarding civic bodies in other states with no direct connection to Tamil Nadu."
-  },
-  "DgrlFnQxvNM": {
-   "source": "timesnow",
-   "createdUtc": 1796718644,
-   "code": "DgrlFnQxvNM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrkfydsfOY": {
-   "source": "timesnow",
-   "createdUtc": 1796718334,
-   "code": "DgrkfydsfOY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrkOHEswN_": {
-   "source": "timesnow",
-   "createdUtc": 1796718190,
-   "code": "DgrkOHEswN_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensory-sensitive or personal health updates do not meet the local news criteria for Chennai."
-  },
-  "DgrjzJtTyhn": {
-   "source": "timesnow",
-   "createdUtc": 1796718018,
-   "code": "DgrjzJtTyhn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
-   "story": "akhilesh-yadav-up-2027"
-  },
-  "DgrmioulQ90": {
-   "source": "cnnnews18",
-   "createdUtc": 1796719406,
-   "code": "DgrmioulQ90",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensory-heavy or sensitive tragic road accident outside Tamil Nadu without direct local daily life impact."
-  },
-  "DgrlGADObH3": {
-   "source": "cnnnews18",
-   "createdUtc": 1796718651,
-   "code": "DgrlGADObH3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrjvlMoFMP": {
-   "source": "cnnnews18",
-   "createdUtc": 1796717939,
-   "code": "DgrjvlMoFMP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
-   "story": "akhilesh-yadav-up-2027"
-  },
-  "Dgrlm2sCY2g": {
-   "source": "polimernews",
-   "createdUtc": 1796718992,
-   "code": "Dgrlm2sCY2g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague consumer grievance post without enough verified official facts or wide enough impact."
-  },
-  "DgrlFO3jA3J": {
-   "source": "polimernews",
-   "createdUtc": 1796718663,
-   "code": "DgrlFO3jA3J",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgrkvszme0I": {
-   "source": "polimernews",
-   "createdUtc": 1796718503,
-   "code": "Dgrkvszme0I",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgrkbjmAnso": {
-   "source": "polimernews",
-   "createdUtc": 1796718335,
-   "code": "DgrkbjmAnso",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrkXIflYGb": {
-   "source": "polimernews",
-   "createdUtc": 1796718299,
-   "code": "DgrkXIflYGb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrkPhjgMVf": {
-   "source": "polimernews",
-   "createdUtc": 1796718240,
-   "code": "DgrkPhjgMVf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgrj_BjGXZo": {
-   "source": "polimernews",
-   "createdUtc": 1796718105,
-   "code": "Dgrj_BjGXZo",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgrj5SpEp_0": {
-   "source": "polimernews",
-   "createdUtc": 1796718042,
-   "code": "Dgrj5SpEp_0",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgropEjog9J": {
    "source": "sunnews",
    "createdUtc": 1796720511,
@@ -130,75 +8,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgrlg0GI0p0": {
-   "source": "sunnews",
-   "createdUtc": 1796718871,
-   "code": "Dgrlg0GI0p0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgrlQ2BAIcN": {
-   "source": "sunnews",
-   "createdUtc": 1796718736,
-   "code": "DgrlQ2BAIcN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrkRuOIyyP": {
-   "source": "sunnews",
-   "createdUtc": 1796718358,
-   "code": "DgrkRuOIyyP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dgrj6o7IJbb": {
-   "source": "sunnews",
-   "createdUtc": 1796718074,
-   "code": "Dgrj6o7IJbb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgrjuDaJoe3": {
-   "source": "sunnews",
-   "createdUtc": 1796717952,
-   "code": "DgrjuDaJoe3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgrjJXFCad9": {
-   "source": "the_hindu",
-   "createdUtc": 1796718436,
-   "code": "DgrjJXFCad9",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Tiger Escapes Near Chennai"
-   ],
-   "sub": "Vandalur rescue centre tiger triggers lockdown.",
-   "photo": "forest thermal drone camera",
-   "caption": "🐅 A tiger that escaped from the Vandalur rescue and rehabilitation centre near Chennai has triggered heightened security measures across the locality.\n\n🏫 Educational institutions including schools and colleges in Vandalur taluk have been closed, and public transport has been temporarily suspended along the Vandalur-Kelambakkam route.\n\n🔍 The forest department has deployed sniffer dogs, thermal-sensor drones, and camera traps to track down the animal.\n\nHave you heard any updates about this in your neighbourhood? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur tiger escape",
-    "Tamil Nadu forest department",
-    "Chennai local news",
-    "Vandalur Kelambakkam road"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dgro1oZpS1D": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796720686,
@@ -206,126 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgrmTzpJVqI": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796719317,
-   "code": "DgrmTzpJVqI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrlyChJTxx": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796719011,
-   "code": "DgrlyChJTxx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "selvaperundhagai-delimitation",
-   "scene": "politics",
-   "head": [
-    "EPS Calls TN Assembly Meet"
-   ],
-   "sub": "AIADMK leader demands session on delimitation.",
-   "photo": "Tamil Nadu assembly building",
-   "caption": "🏛️ AIADMK general secretary Edappadi K. Palaniswami has urged the Tamil Nadu government to immediately convene the State Assembly to pass a resolution approving the constituency delimitation.\n\n🗳️ The demand comes amid ongoing discussions concerning the delimitation process and its potential impact on Tamil Nadu and southern states.\n\n📋 The AIADMK leader stressed the need for a unified legislative stance on the matter.\n\nWhat are your thoughts on this demand? 👇",
-   "tags": [
-    "AIADMK",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Edappadi K Palaniswami",
-    "Delimitation Bill"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "DgrloRMpNb9": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796718931,
-   "code": "DgrloRMpNb9",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Fishing Ban Due to Storm"
-   ],
-   "sub": "Depression in Bay of Bengal prompts ban.",
-   "photo": "rough sea fishing boats",
-   "caption": "⚠️ A ban on fishing has been implemented in Ramanathapuram as a weather depression develops over the Bay of Bengal.\n\n🌊 Authorities issued the restriction to ensure the safety of fishermen as sea conditions turn rough along the coast.\n\n⛵ Fishermen have been strictly advised not to venture into the sea until further notice.\n\nHave you noticed any weather changes in your area? 👇\n\n[Ramanathapuram, Tamil Nadu weather, Chennai news today, Fishing ban, Bay of Bengal depression]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Ramanathapuram",
-    "Tamil Nadu weather",
-    "Chennai news today",
-    "Fishing ban",
-    "Bay of Bengal depression"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrloRMpNb9.jpg",
-   "photoPage": "",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796724898/sgqxcjkev4fjjtkr0t4b.jpg",
-   "publishingAt": 1796724883
-  },
-  "Dgrlb23puLg": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796718830,
-   "code": "Dgrlb23puLg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgrlWJ9oqtP": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796718797,
-   "code": "DgrlWJ9oqtP",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "viduthalai-rajendran-modi",
-   "scene": "politics",
-   "head": [
-    "Tamilisai Criticises Govt"
-   ],
-   "sub": "BJP leader slams governance in Tamil Nadu.",
-   "photo": "political meeting podium",
-   "caption": "🗣️ Senior BJP leader Tamilisai Soundararajan has strongly criticized the ruling administration, remarking that the tiger has become a brand ambassador for poor governance.\n\n💬 The comment was made in a political critique highlighting administrative challenges in the state.\n\nWhat is your take on this statement? 👇",
-   "tags": [
-    "Tamilisai Soundararajan",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "BJP Tamil Nadu",
-    "CM Vijay"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DgrkpXpoIAh": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796718431,
-   "code": "DgrkpXpoIAh",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrkNgyknbO": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796718184,
-   "code": "DgrkNgyknbO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgrrZ10mvh4": {
    "source": "thanthitv",
@@ -1001,20 +690,6 @@
    "createdUtc": 1796721759,
    "code": "Dgrqv0tBe5_",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgrmW-RE7T7": {
-   "source": "ndtv",
-   "createdUtc": 1796719310,
-   "code": "DgrmW-RE7T7",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrkeB0h9km": {
-   "source": "ndtv",
-   "createdUtc": 1796718348,
-   "code": "DgrkeB0h9km",
-   "rising": true,
    "status": "unjudged"
   },
   "Dgr25NFnwNn": {
@@ -19845,6 +19520,158 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece, not a news event"
+  },
+  "DgzPakUkUzk": {
+   "source": "indianexpress",
+   "createdUtc": 1796975716,
+   "code": "DgzPakUkUzk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzF_53iDZo": {
+   "source": "indianexpress",
+   "createdUtc": 1796970920,
+   "code": "DgzF_53iDZo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzAo-BEZ8u": {
+   "source": "indianexpress",
+   "createdUtc": 1796967970,
+   "code": "DgzAo-BEZ8u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzU2R_HT3h": {
+   "source": "timesnow",
+   "createdUtc": 1796978565,
+   "code": "DgzU2R_HT3h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzUNPBFSls": {
+   "source": "timesnow",
+   "createdUtc": 1796978250,
+   "code": "DgzUNPBFSls",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzS2VTO45C": {
+   "source": "timesnow",
+   "createdUtc": 1796977518,
+   "code": "DgzS2VTO45C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzR-GuuqEE": {
+   "source": "timesnow",
+   "createdUtc": 1796977057,
+   "code": "DgzR-GuuqEE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzRbXGTmCV": {
+   "source": "timesnow",
+   "createdUtc": 1796976791,
+   "code": "DgzRbXGTmCV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzQAQBh7dv": {
+   "source": "timesnow",
+   "createdUtc": 1796976051,
+   "code": "DgzQAQBh7dv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzNQYFhmrR": {
+   "source": "timesnow",
+   "createdUtc": 1796974620,
+   "code": "DgzNQYFhmrR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened, international news"
+  },
+  "DgzNCUMydC2": {
+   "source": "timesnow",
+   "createdUtc": 1796974505,
+   "code": "DgzNCUMydC2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements and political reactions"
+  },
+  "DgzT7gdBCMR": {
+   "source": "cnnnews18",
+   "createdUtc": 1796978173,
+   "code": "DgzT7gdBCMR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzSFFMiNmI": {
+   "source": "cnnnews18",
+   "createdUtc": 1796977113,
+   "code": "DgzSFFMiNmI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzP1kLh5Ux": {
+   "source": "cnnnews18",
+   "createdUtc": 1796975942,
+   "code": "DgzP1kLh5Ux",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
+  },
+  "DgzPJFbCMKc": {
+   "source": "cnnnews18",
+   "createdUtc": 1796975573,
+   "code": "DgzPJFbCMKc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: animal death, wildlife hunting"
+  },
+  "DgzOEqROPEK": {
+   "source": "cnnnews18",
+   "createdUtc": 1796975016,
+   "code": "DgzOEqROPEK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime, attempted murder"
+  },
+  "DgzNnwLRtC9": {
+   "source": "cnnnews18",
+   "createdUtc": 1796974817,
+   "code": "DgzNnwLRtC9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened, lacks local connection"
+  },
+  "DgzM3E4iIRN": {
+   "source": "cnnnews18",
+   "createdUtc": 1796974377,
+   "code": "DgzM3E4iIRN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political protest, procedural assembly events"
+  },
+  "DgzMHTWiCRf": {
+   "source": "cnnnews18",
+   "createdUtc": 1796973986,
+   "code": "DgzMHTWiCRf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -20660,5 +20487,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
