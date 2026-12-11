@@ -1,84 +1,5 @@
 {
  "posts": {
-  "DgrrZ10mvh4": {
-   "source": "thanthitv",
-   "createdUtc": 1796721956,
-   "code": "DgrrZ10mvh4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "manamadurai-medical-waste-protest"
-  },
-  "DgrrTgKBIvk": {
-   "source": "newindianexpress",
-   "createdUtc": 1796721906,
-   "code": "DgrrTgKBIvk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations and sensitive violence outside Tamil Nadu"
-  },
-  "DgrtbZRHOmh": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796723025,
-   "code": "DgrtbZRHOmh",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrsqRiuEMy": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796722688,
-   "code": "DgrsqRiuEMy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and local disputes"
-  },
-  "DgrsIhPiGvu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796722380,
-   "code": "DgrsIhPiGvu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine religious pilgrimage updates"
-  },
-  "Dgrr_fGAnDn": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796722304,
-   "code": "Dgrr_fGAnDn",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgrr2kUg_cC": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796722289,
-   "code": "Dgrr2kUg_cC",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgrq9iWPS_g": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796721873,
-   "code": "Dgrq9iWPS_g",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgrrDMZHLgZ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796721778,
-   "code": "DgrrDMZHLgZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgrqmbdnILz": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796721543,
-   "code": "DgrqmbdnILz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "avadi-drug-raid-thirumullaivoyal"
-  },
   "DgrwS3ZCQDh": {
    "source": "news18tamilnadu",
    "createdUtc": 1796724520,
@@ -134,22 +55,6 @@
    "createdUtc": 1796723749,
    "code": "DgruyA3jgSy",
    "rising": true,
-   "status": "skipped",
-   "reason": "Too vague"
-  },
-  "DgrrNcIiY2d": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796721854,
-   "code": "DgrrNcIiY2d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague"
-  },
-  "Dgrs6bkBz-a": {
-   "source": "thenewsminute",
-   "createdUtc": 1796722746,
-   "code": "Dgrs6bkBz-a",
-   "rising": false,
    "status": "skipped",
    "reason": "Too vague"
   },
@@ -236,42 +141,6 @@
     "Minister Ranjith Kumar",
     "Tamil Nadu news",
     "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgrtIuHBBnk": {
-   "source": "news7tamil",
-   "createdUtc": 1796722865,
-   "code": "DgrtIuHBBnk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrsiU7hAWH": {
-   "source": "news7tamil",
-   "createdUtc": 1796722551,
-   "code": "DgrsiU7hAWH",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephants for Tiger"
-   ],
-   "sub": "Trained elephants deployed for Vandalur search.",
-   "photo": "elephant forest rescue",
-   "caption": "🐘 Kumki elephants deployed to track the escaped tiger!\n\n🐅 Authorities have arranged for Kumki elephants to assist in the rescue operation and safely capture the animal.\n\n📍 The search is ongoing at the Vandalur Zoo and Vandalur Rescue Centre.\n\n🔍 Teams are utilizing all available resources to locate the tiger.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur tiger escape",
-    "Kumki elephants",
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tamil Nadu wildlife"
    ],
    "urgent": false,
    "flags": [
@@ -382,13 +251,6 @@
    "source": "indiatoday",
    "createdUtc": 1796723110,
    "code": "DgrtfKnRLwu",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrtBUjSCt9": {
-   "source": "indiatoday",
-   "createdUtc": 1796722806,
-   "code": "DgrtBUjSCt9",
    "rising": false,
    "status": "unjudged"
   },
@@ -567,13 +429,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgrqv0tBe5_": {
-   "source": "ndtv",
-   "createdUtc": 1796721759,
-   "code": "Dgrqv0tBe5_",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgr25NFnwNn": {
    "source": "hindustantimes",
    "createdUtc": 1796727979,
@@ -635,77 +490,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgrthUxH4U-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796723065,
-   "code": "DgrthUxH4U-",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "modi-punjab-drugs-vow",
-   "scene": "politics",
-   "head": [
-    "PM Modi Vows to End Drugs"
-   ],
-   "sub": "Prime Minister speaks on drug menace in Punjab.",
-   "photo": "political rally crowd India",
-   "caption": "🚨 A strong pledge against drugs in Punjab!\n\n📍 Prime Minister Narendra Modi vowed to end the drug menace in Punjab during his recent visit.\n\n🗣️ The Prime Minister stated his firm resolve to eliminate 'nashe ka khel' across the state.\n\nHow can drug issues be solved effectively? 👇\n\n[Narendra Modi, Punjab news, India politics, Chennai news today, Tamil Nadu updates]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Narendra Modi",
-    "Punjab news",
-    "India politics",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrthUxH4U-.jpg",
-   "photoPage": "https://www.flickr.com/photos/64596147@N00/8473066531",
-   "credit": "Photo: dying regime · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796732293/fb0rtkk4tlydztbyug7f.jpg",
-   "publishingAt": 1796732153
-  },
-  "DgrrNtmuLGA": {
-   "source": "hindustantimes",
-   "createdUtc": 1796721972,
-   "code": "DgrrNtmuLGA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-moga-rally-punjab",
-   "scene": "politics",
-   "head": [
-    "Modi Arrives in Moga"
-   ],
-   "sub": "SAD president welcomes PM for joint rally.",
-   "photo": "politicians greeting handshake",
-   "caption": "🤝 Political leaders meet in Punjab!\n\n📍 Shiromani Akali Dal president Sukhbir Singh Badal welcomed and felicitated Prime Minister Narendra Modi upon his arrival in Moga, Punjab.\n\n🇮🇳 The leaders gathered for a joint BJP-SAD rally in the region.\n\nWhat are your thoughts on this alliance? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Sukhbir Singh Badal",
-    "Punjab politics",
-    "Chennai news",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgrqNKxn4D8": {
-   "source": "hindustantimes",
-   "createdUtc": 1796721301,
-   "code": "DgrqNKxn4D8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ladakh-lahdc-polls-turnout"
-  },
   "Dgr2htikbIY": {
    "source": "indianexpress",
    "createdUtc": 1796727787,
@@ -722,31 +506,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "lalu-prasad-z-plus-security"
-  },
-  "Dgrrj7Mih3-": {
-   "source": "indianexpress",
-   "createdUtc": 1796722084,
-   "code": "Dgrrj7Mih3-",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "vincent-bollore-slapped-paris",
-   "scene": "general",
-   "head": [
-    "Bolloré Slapped in Paris"
-   ],
-   "sub": "French billionaire attacked outside court.",
-   "photo": "courthouse building exterior Paris",
-   "caption": "⚠️ A shocking incident outside a court in Paris!\n\n💶 French billionaire Vincent Bolloré was reportedly slapped outside a Paris court.\n\n⚖️ Further details regarding the confrontation are awaited.\n\nHave you been following this story? 👇",
-   "tags": [
-    "France news",
-    "Vincent Bollore",
-    "International news",
-    "Chennai updates",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dgr60UtCB-f": {
    "source": "timesnow",
@@ -873,13 +632,6 @@
    "createdUtc": 1796723245,
    "code": "DgrtxzmJyoh",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgrtRnXFYbJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796722936,
-   "code": "DgrtRnXFYbJ",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgr-ZO2CrvW": {
@@ -19855,6 +19607,167 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict, international relations policy issues involving sensitive groups"
+  },
+  "Dgzb0hvpEn_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796982224,
+   "code": "Dgzb0hvpEn_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzaq3HJQfx": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796981620,
+   "code": "Dgzaq3HJQfx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzalE3p3TZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796981573,
+   "code": "DgzalE3p3TZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzX2NFJGxj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796980229,
+   "code": "DgzX2NFJGxj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzYAIJJYJE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796980222,
+   "code": "DgzYAIJJYJE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzXqShp9Am": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796980043,
+   "code": "DgzXqShp9Am",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzW_ggJtfm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796979695,
+   "code": "DgzW_ggJtfm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzWi-GJbqh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1796979459,
+   "code": "DgzWi-GJbqh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgzb30bmsAb": {
+   "source": "thanthitv",
+   "createdUtc": 1796982248,
+   "code": "Dgzb30bmsAb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzbcPXEXTx": {
+   "source": "thanthitv",
+   "createdUtc": 1796982051,
+   "code": "DgzbcPXEXTx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzbbJCNXeu": {
+   "source": "thanthitv",
+   "createdUtc": 1796982017,
+   "code": "DgzbbJCNXeu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzaqQlmmZ8": {
+   "source": "thanthitv",
+   "createdUtc": 1796981613,
+   "code": "DgzaqQlmmZ8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzakGhCNmB": {
+   "source": "thanthitv",
+   "createdUtc": 1796981601,
+   "code": "DgzakGhCNmB",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzaYmPR_eO": {
+   "source": "thanthitv",
+   "createdUtc": 1796981470,
+   "code": "DgzaYmPR_eO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzaSq8h85O": {
+   "source": "thanthitv",
+   "createdUtc": 1796981422,
+   "code": "DgzaSq8h85O",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzaKcJh9Kr": {
+   "source": "thanthitv",
+   "createdUtc": 1796981399,
+   "code": "DgzaKcJh9Kr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzb5QKBbr5": {
+   "source": "newindianexpress",
+   "createdUtc": 1796982262,
+   "code": "Dgzb5QKBbr5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzaQt5u0SJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1796981405,
+   "code": "DgzaQt5u0SJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzYJZihRWI": {
+   "source": "newindianexpress",
+   "createdUtc": 1796980297,
+   "code": "DgzYJZihRWI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzTec1BPdd": {
+   "source": "newindianexpress",
+   "createdUtc": 1796977881,
+   "code": "DgzTec1BPdd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzR0L9B_vE": {
+   "source": "newindianexpress",
+   "createdUtc": 1796977153,
+   "code": "DgzR0L9B_vE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzQY_OhexG": {
+   "source": "newindianexpress",
+   "createdUtc": 1796976230,
+   "code": "DgzQY_OhexG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzMFatjNtm": {
+   "source": "newindianexpress",
+   "createdUtc": 1796974003,
+   "code": "DgzMFatjNtm",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20670,5 +20583,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
