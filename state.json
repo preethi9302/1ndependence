@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dgrg-tBBkTM": {
-   "source": "ndtv",
-   "createdUtc": 1796716531,
-   "code": "Dgrg-tBBkTM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgri1WRnwxx": {
-   "source": "hindustantimes",
-   "createdUtc": 1796717462,
-   "code": "Dgri1WRnwxx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgq0rseOKNu": {
-   "source": "hindustantimes",
-   "createdUtc": 1796715903,
-   "code": "Dgq0rseOKNu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
   "DgrlatsNy5T": {
    "source": "timesnow",
    "createdUtc": 1796718838,
@@ -62,30 +38,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu and not relevant to Chennai daily life.",
    "story": "akhilesh-yadav-up-2027"
-  },
-  "Dgrh3yuSG2z": {
-   "source": "timesnow",
-   "createdUtc": 1796716961,
-   "code": "Dgrh3yuSG2z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life."
-  },
-  "Dgrh393hTtl": {
-   "source": "timesnow",
-   "createdUtc": 1796716959,
-   "code": "Dgrh393hTtl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Global news outside Tamil Nadu."
-  },
-  "Dgrhq-ltYAL": {
-   "source": "timesnow",
-   "createdUtc": 1796716853,
-   "code": "Dgrhq-ltYAL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and not relevant to Chennai daily life."
   },
   "DgrmioulQ90": {
    "source": "cnnnews18",
@@ -217,22 +169,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dgri8eLoEOH": {
-   "source": "sunnews",
-   "createdUtc": 1796717524,
-   "code": "Dgri8eLoEOH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgripRkoMtz": {
-   "source": "sunnews",
-   "createdUtc": 1796717367,
-   "code": "DgripRkoMtz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgrjJXFCad9": {
    "source": "the_hindu",
@@ -19151,7 +19087,7 @@
    "createdUtc": 1796969749,
    "code": "DgzD_FLjOoR",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "vandalur-zoo-wall-maintenance",
    "scene": "general",
@@ -19160,7 +19096,7 @@
    ],
    "sub": "Minister Nirmalkumar comments on Vandalur Zoo wall.",
    "photo": "zoo park boundary wall",
-   "caption": "🐅 Minister Nirmalkumar states that the Vandalur Zoo compound wall was not maintained properly in the past!\n\n🌳 The remarks were made regarding the maintenance standards at the prominent park.\n\nHave you visited Vandalur Zoo recently? 👇",
+   "caption": "🐅 Minister Nirmalkumar states that the Vandalur Zoo compound wall was not maintained properly in the past!\n\n🌳 The remarks were made regarding the maintenance standards at the prominent park.\n\nHave you visited Vandalur Zoo recently? 👇\n\n[Vandalur Zoo Chennai, Tamil Nadu politics, Minister Nirmalkumar, Chennai news today, Vandalur park]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Vandalur Zoo Chennai",
     "Tamil Nadu politics",
@@ -19173,7 +19109,12 @@
     "chennai",
     "politics",
     "breaking"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzD_FLjOoR.jpg",
+   "photoPage": "https://www.flickr.com/photos/28752865@N08/8728237803",
+   "credit": "Photo: Karen Roe · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796977012/dhtbgvkduck4wtqtcpuf.jpg",
+   "publishingAt": 1796976950
   },
   "DgzDs4vFOc-": {
    "source": "news18tamilnadu",
@@ -19713,6 +19654,197 @@
    "flags": [
     "politics"
    ]
+  },
+  "DgzRCg4jLH9": {
+   "source": "timesofindia",
+   "createdUtc": 1796976606,
+   "code": "DgzRCg4jLH9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and does not meet the high appeal threshold for general news."
+  },
+  "DgzQn7YlwQy": {
+   "source": "timesofindia",
+   "createdUtc": 1796976360,
+   "code": "DgzQn7YlwQy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo post."
+  },
+  "DgzNL0jSx46": {
+   "source": "timesofindia",
+   "createdUtc": 1796974618,
+   "code": "DgzNL0jSx46",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News from Jammu and Kashmir (Kathua), not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzLtuPHABL": {
+   "source": "timesofindia",
+   "createdUtc": 1796973814,
+   "code": "DgzLtuPHABL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News from Delhi, not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzLnrfk46j": {
+   "source": "timesofindia",
+   "createdUtc": 1796973762,
+   "code": "DgzLnrfk46j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political statement from Uttarakhand, not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzHwbLksOK": {
+   "source": "timesofindia",
+   "createdUtc": 1796971701,
+   "code": "DgzHwbLksOK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International wildlife news."
+  },
+  "DgzEYFggGd2": {
+   "source": "timesofindia",
+   "createdUtc": 1796969932,
+   "code": "DgzEYFggGd2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Mumbai restaurant news without connection to Chennai."
+  },
+  "DgzAYYhkuI1": {
+   "source": "timesofindia",
+   "createdUtc": 1796967834,
+   "code": "DgzAYYhkuI1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzN0k4B52V": {
+   "source": "ndtv",
+   "createdUtc": 1796974958,
+   "code": "DgzN0k4B52V",
+   "rising": true,
+   "status": "skipped",
+   "reason": "News from Bihar (Darbhanga), not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzKxCjnJfg": {
+   "source": "ndtv",
+   "createdUtc": 1796973279,
+   "code": "DgzKxCjnJfg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life and appeal is low for local audience."
+  },
+  "DgzJk2shGGM": {
+   "source": "ndtv",
+   "createdUtc": 1796972728,
+   "code": "DgzJk2shGGM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General international/national tech news without local connection."
+  },
+  "DgzGRQfBQMc": {
+   "source": "ndtv",
+   "createdUtc": 1796971067,
+   "code": "DgzGRQfBQMc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Event outside Tamil Nadu."
+  },
+  "DgzFuaZnDxh": {
+   "source": "ndtv",
+   "createdUtc": 1796970602,
+   "code": "DgzFuaZnDxh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Panel discussion without local impact."
+  },
+  "DgzFOwSnGKL": {
+   "source": "ndtv",
+   "createdUtc": 1796970377,
+   "code": "DgzFOwSnGKL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global health statistics report without direct local action or Chennai focus."
+  },
+  "DgzB3kIBynG": {
+   "source": "ndtv",
+   "createdUtc": 1796968656,
+   "code": "DgzB3kIBynG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nashik-truck-driver-suicide"
+  },
+  "Dgy9cgYuVRK": {
+   "source": "ndtv",
+   "createdUtc": 1796966375,
+   "code": "Dgy9cgYuVRK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzPllOn8af": {
+   "source": "hindustantimes",
+   "createdUtc": 1796975807,
+   "code": "DgzPllOn8af",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo post."
+  },
+  "DgzPNWQn0Bb": {
+   "source": "hindustantimes",
+   "createdUtc": 1796975608,
+   "code": "DgzPNWQn0Bb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime / legal case involving children, which falls under sensitive topics."
+  },
+  "DgylN5QxWFK": {
+   "source": "hindustantimes",
+   "createdUtc": 1796975103,
+   "code": "DgylN5QxWFK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece / article without direct local Chennai news relevance."
+  },
+  "DgzNmCzBwAk": {
+   "source": "hindustantimes",
+   "createdUtc": 1796974764,
+   "code": "DgzNmCzBwAk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo post."
+  },
+  "DgzJG60HyzU": {
+   "source": "hindustantimes",
+   "createdUtc": 1796972402,
+   "code": "DgzJG60HyzU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National politics/diplomacy without specific local impact."
+  },
+  "DgzFqoPOeKb": {
+   "source": "hindustantimes",
+   "createdUtc": 1796970673,
+   "code": "DgzFqoPOeKb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "North Indian state politics without relevance to Tamil Nadu."
+  },
+  "DgzD94Wn6vS": {
+   "source": "hindustantimes",
+   "createdUtc": 1796969701,
+   "code": "DgzD94Wn6vS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime incident in Delhi."
+  },
+  "Dgyk3citCjm": {
+   "source": "hindustantimes",
+   "createdUtc": 1796967004,
+   "code": "Dgyk3citCjm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece, not a news event"
   }
  },
  "published": [
@@ -20517,5 +20649,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
