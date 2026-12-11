@@ -1,71 +1,5 @@
 {
  "posts": {
-  "Dgr29brziab": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796728206,
-   "code": "Dgr29brziab",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr2OWUzhRD": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796727606,
-   "code": "Dgr2OWUzhRD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr1IY1zxhr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796727059,
-   "code": "Dgr1IY1zxhr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr2Lx8EnU8": {
-   "source": "timesofindia",
-   "createdUtc": 1796727607,
-   "code": "Dgr2Lx8EnU8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr1MR6krbV": {
-   "source": "timesofindia",
-   "createdUtc": 1796727087,
-   "code": "Dgr1MR6krbV",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr1_C-zWBy": {
-   "source": "ndtv",
-   "createdUtc": 1796727547,
-   "code": "Dgr1_C-zWBy",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr25NFnwNn": {
-   "source": "hindustantimes",
-   "createdUtc": 1796727979,
-   "code": "Dgr25NFnwNn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Delhi-specific excise policy has no direct effect on Tamil Nadu daily life."
-  },
-  "Dgr19Zwn35V": {
-   "source": "hindustantimes",
-   "createdUtc": 1796727489,
-   "code": "Dgr19Zwn35V",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries and simple photo posts are skipped."
-  },
-  "Dgr2htikbIY": {
-   "source": "indianexpress",
-   "createdUtc": 1796727787,
-   "code": "Dgr2htikbIY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries and simple photo posts are skipped."
-  },
   "Dgr60UtCB-f": {
    "source": "timesnow",
    "createdUtc": 1796730013,
@@ -99,77 +33,11 @@
    "status": "skipped",
    "reason": "National art exhibition news without direct Chennai or Tamil Nadu daily impact."
   },
-  "Dgr3kO8o6Qf": {
-   "source": "timesnow",
-   "createdUtc": 1796728332,
-   "code": "Dgr3kO8o6Qf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International entertainment news outside Chennai and Tamil Nadu."
-  },
-  "Dgr2z5wSNGS": {
-   "source": "timesnow",
-   "createdUtc": 1796727977,
-   "code": "Dgr2z5wSNGS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-up-2027"
-  },
-  "Dgr2uitST4n": {
-   "source": "timesnow",
-   "createdUtc": 1796727895,
-   "code": "Dgr2uitST4n",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr1d9eo2zb": {
-   "source": "timesnow",
-   "createdUtc": 1796727232,
-   "code": "Dgr1d9eo2zb",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "akhilesh-yadav-up-2027",
-   "scene": "politics",
-   "head": [
-    "Akhilesh Yadav in Ayodhya"
-   ],
-   "sub": "SP chief visited Ram Lalla Temple to offer prayers.",
-   "photo": "Hindu temple shrine Ayodhya",
-   "caption": "🙏 A spiritual journey to Ayodhya for Akhilesh Yadav and Dimple Yadav!\n\n🕉️ Samajwadi Party national president Akhilesh Yadav, along with his wife and party MP Dimple Yadav, visited the Ram Lalla Temple in Ayodhya, Uttar Pradesh.\n\n💐 The couple offered prayers and sought the blessings of Lord Ram at the revered shrine during their visit.\n\nHave you ever visited this temple? 👇",
-   "tags": [
-    "Uttar Pradesh politics",
-    "Akhilesh Yadav",
-    "Ayodhya news",
-    "Tamil Nadu updates",
-    "Chennai headlines"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "Dgr68qzjXRK": {
    "source": "cnnnews18",
    "createdUtc": 1796730131,
    "code": "Dgr68qzjXRK",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr3mKEDCAb": {
-   "source": "cnnnews18",
-   "createdUtc": 1796728347,
-   "code": "Dgr3mKEDCAb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr1e1Djr0E": {
-   "source": "cnnnews18",
-   "createdUtc": 1796727239,
-   "code": "Dgr1e1Djr0E",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgr-ZO2CrvW": {
@@ -253,34 +121,6 @@
    "source": "sunnews",
    "createdUtc": 1796728862,
    "code": "Dgr4Tu9owSq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr3uLkKvS-": {
-   "source": "sunnews",
-   "createdUtc": 1796728449,
-   "code": "Dgr3uLkKvS-",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgr2_6zormM": {
-   "source": "sunnews",
-   "createdUtc": 1796728187,
-   "code": "Dgr2_6zormM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr2mZhjYFR": {
-   "source": "sunnews",
-   "createdUtc": 1796727826,
-   "code": "Dgr2mZhjYFR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgr1wsIo7TT": {
-   "source": "sunnews",
-   "createdUtc": 1796727736,
-   "code": "Dgr1wsIo7TT",
    "rising": false,
    "status": "unjudged"
   },
@@ -19627,6 +19467,179 @@
    "code": "DgzVa57mAfy",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dgzk7dlOyvf": {
+   "source": "abpnadu",
+   "createdUtc": 1796986999,
+   "code": "Dgzk7dlOyvf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzkwj7D3-Q": {
+   "source": "abpnadu",
+   "createdUtc": 1796986946,
+   "code": "Dgzkwj7D3-Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzkNwyj4cZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796986658,
+   "code": "DgzkNwyj4cZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "police-bribery-viral-video"
+  },
+  "Dgzi8Jcutrq": {
+   "source": "abpnadu",
+   "createdUtc": 1796985956,
+   "code": "Dgzi8Jcutrq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgzi1aeFjEq": {
+   "source": "abpnadu",
+   "createdUtc": 1796985931,
+   "code": "Dgzi1aeFjEq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgzg14njPxF": {
+   "source": "abpnadu",
+   "createdUtc": 1796984871,
+   "code": "Dgzg14njPxF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzghsqgA7D": {
+   "source": "abpnadu",
+   "createdUtc": 1796984706,
+   "code": "DgzghsqgA7D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dgzf9IAAKa0": {
+   "source": "abpnadu",
+   "createdUtc": 1796984426,
+   "code": "Dgzf9IAAKa0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgzlXn8TmAw": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796987229,
+   "code": "DgzlXn8TmAw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzjScHT5bU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796986231,
+   "code": "DgzjScHT5bU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzhpsETdvc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796985311,
+   "code": "DgzhpsETdvc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzhNI0z25l": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796985010,
+   "code": "DgzhNI0z25l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgzgxmJTu2W": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796984821,
+   "code": "DgzgxmJTu2W",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgzgm4dTXqo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796984776,
+   "code": "Dgzgm4dTXqo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgzf4tjzulZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796984355,
+   "code": "Dgzf4tjzulZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DgzfRuhToyI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796984067,
+   "code": "DgzfRuhToyI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational stunt outside Chennai with no local impact"
+  },
+  "DgzkqkbhFMX": {
+   "source": "timesofindia",
+   "createdUtc": 1796986804,
+   "code": "DgzkqkbhFMX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzfgSNAgaJ": {
+   "source": "timesofindia",
+   "createdUtc": 1796985603,
+   "code": "DgzfgSNAgaJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ayodhya-child-crime-ayodhya"
+  },
+  "DgzeRVCEt4h": {
+   "source": "timesofindia",
+   "createdUtc": 1796983538,
+   "code": "DgzeRVCEt4h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/international news not affecting daily life in Chennai or Tamil Nadu"
+  },
+  "DgzZfj5yS4e": {
+   "source": "timesofindia",
+   "createdUtc": 1796981051,
+   "code": "DgzZfj5yS4e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzPy9GyT8v": {
+   "source": "timesofindia",
+   "createdUtc": 1796979303,
+   "code": "DgzPy9GyT8v",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-dowry-death-case"
+  },
+  "DgzSUd8Bhq9": {
+   "source": "timesofindia",
+   "createdUtc": 1796977205,
+   "code": "DgzSUd8Bhq9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic / weather emergency outside Tamil Nadu without local daily life impact"
   }
  },
  "published": [
@@ -20453,5 +20466,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
