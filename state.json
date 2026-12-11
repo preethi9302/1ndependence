@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dgsi55zkmgL": {
-   "source": "timesofindia",
-   "createdUtc": 1796751001,
-   "code": "Dgsi55zkmgL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Karnataka school controversy outside Tamil Nadu and Chennai focus"
-  },
   "Dgsm5o9tpn9": {
    "source": "ndtv",
    "createdUtc": 1796753228,
@@ -23,30 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgskGx_hQ8W": {
-   "source": "ndtv",
-   "createdUtc": 1796751833,
-   "code": "DgskGx_hQ8W",
-   "rising": false,
-   "status": "skipped",
-   "reason": "cinema awards news not involving Chennai or Tamil Nadu"
-  },
-  "DgsiLiEOJFk": {
-   "source": "ndtv",
-   "createdUtc": 1796750818,
-   "code": "DgsiLiEOJFk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgshgE7EwBV": {
-   "source": "ndtv",
-   "createdUtc": 1796750318,
-   "code": "DgshgE7EwBV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "cinema awards news not involving Chennai or Tamil Nadu"
   },
   "DgskjNYnz_w": {
    "source": "hindustantimes",
@@ -72,24 +40,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgskZRpkkd4": {
-   "source": "hindustantimes",
-   "createdUtc": 1796751835,
-   "code": "DgskZRpkkd4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "frank-miller-death"
-  },
-  "Dgsi33ZpMIT": {
-   "source": "indianexpress",
-   "createdUtc": 1796751005,
-   "code": "Dgsi33ZpMIT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-moga-rally-punjab"
-  },
   "DgsnfniOmVD": {
    "source": "timesnow",
    "createdUtc": 1796753492,
@@ -114,65 +64,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Political panel discussion and opinions on Akhilesh Yadav's temple visit; routine debate."
-  },
-  "DgskTwJI8TI": {
-   "source": "timesnow",
-   "createdUtc": 1796751790,
-   "code": "DgskTwJI8TI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsjzoJhVMF": {
-   "source": "timesnow",
-   "createdUtc": 1796751592,
-   "code": "DgsjzoJhVMF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsjkPHBeF0": {
-   "source": "timesnow",
-   "createdUtc": 1796751460,
-   "code": "DgsjkPHBeF0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsjLpDhRAV": {
-   "source": "timesnow",
-   "createdUtc": 1796751274,
-   "code": "DgsjLpDhRAV",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "akhilesh-yadav-ayodhya-visit",
-   "scene": "politics",
-   "head": [
-    "Akhilesh Yadav at Ram Mandir"
-   ],
-   "sub": "SP chief offers prayers at the Ram Mandir.",
-   "photo": "temple architecture exterior",
-   "caption": "🏛️ SP Chief Akhilesh Yadav offered prayers at the Ram Mandir in Ayodhya.\n\n🗣️ SP National Spokesperson Juhi Singh stated that Akhilesh had said he would visit when called by Lord Ram, noting they have won a Faizabad/Ayodhya seat before.\n\n💬 BJP National Spokesperson Tuhin Sinha criticized the visit, remarking that it is too late and the events of 1990 cannot be forgotten.\n\nWhat are your thoughts on this temple visit? 👇",
-   "tags": [
-    "Akhilesh Yadav",
-    "Ram Mandir",
-    "Ayodhya news",
-    "Tamil Nadu politics",
-    "Chennai politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgsi1DviKd1": {
-   "source": "timesnow",
-   "createdUtc": 1796751001,
-   "code": "Dgsi1DviKd1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgsp4rdB1gs": {
    "source": "cnnnews18",
@@ -223,22 +114,6 @@
    "status": "skipped",
    "reason": "Hospital dispute in Greater Noida; sensitive medical/crime accusation topic."
   },
-  "Dgsj6AZjG2A": {
-   "source": "cnnnews18",
-   "createdUtc": 1796751629,
-   "code": "Dgsj6AZjG2A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A decision with real effects, a record, a first, a big upcoming vote or release"
-  },
-  "DgsiB58Ek1e": {
-   "source": "cnnnews18",
-   "createdUtc": 1796750669,
-   "code": "DgsiB58Ek1e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A decision with real effects, a record, a first, a big upcoming vote or release"
-  },
   "DgsnPZrANXN": {
    "source": "polimernews",
    "createdUtc": 1796753380,
@@ -274,43 +149,6 @@
     "chennai"
    ]
   },
-  "DgshXzyh2Hu": {
-   "source": "polimernews",
-   "createdUtc": 1796750254,
-   "code": "DgshXzyh2Hu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgsh2B8P5xp": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796750518,
-   "code": "Dgsh2B8P5xp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgshwlpJuTI": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796750456,
-   "code": "DgshwlpJuTI",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgshfcqJg1X": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796750316,
-   "code": "DgshfcqJg1X",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgshFIMpd6k": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796750100,
-   "code": "DgshFIMpd6k",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgspqE9Ofn9": {
    "source": "thanthitv",
    "createdUtc": 1796754620,
@@ -325,22 +163,6 @@
    "code": "Dgskydomouv",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgsiUe9hy2K": {
-   "source": "newindianexpress",
-   "createdUtc": 1796750749,
-   "code": "DgsiUe9hy2K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgshrkyF0Cp": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796750420,
-   "code": "DgshrkyF0Cp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgst7dZA_vn": {
    "source": "news18tamilnadu",
@@ -381,64 +203,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgsiToViS3g": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796750740,
-   "code": "DgsiToViS3g",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "tiruchanur-brahmotsavam",
-   "scene": "general",
-   "head": [
-    "Tiruchanur Brahmotsavam"
-   ],
-   "sub": "Karthika Brahmotsavam begins at Padmavathi temple",
-   "photo": "Hindu temple festival lights",
-   "caption": "✨ Tiruchanur Padmavathi temple Karthika Brahmotsavam has begun with grand celebrations.\n\n🛕 The grand festival is taking place at the Tiruchanur Padmavathi temple, drawing numerous devotees to witness the sacred rituals and celebrations.\n\n🙏 Have you visited the temple for the festival? 👇",
-   "tags": [
-    "Tiruchanur temple",
-    "Tamil Nadu news",
-    "Karthika Brahmotsavam",
-    "Chennai updates",
-    "Padmavathi temple"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgsiMeWEWtu": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796750715,
-   "code": "DgsiMeWEWtu",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "srirangam-vaikunta-ekadasi",
-   "scene": "general",
-   "head": [
-    "Srirangam Vaikunta Ekadasi"
-   ],
-   "sub": "Temple Rajagopuram illuminated for festival",
-   "photo": "illuminated temple tower",
-   "caption": "✨ Srirangam temple is getting ready for the Vaikunta Ekadasi festival starting tomorrow.\n\n🏮 The iconic Rajagopuram of the temple has been illuminated with bright lights, glowing brilliantly ahead of the grand celebrations in Trichy.\n\n🙌 Are you planning to visit Srirangam this festival season? 👇",
-   "tags": [
-    "Srirangam temple",
-    "Tamil Nadu news",
-    "Vaikunta Ekadasi",
-    "Chennai spiritual",
-    "Trichy news"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgsh25-jQMx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796750505,
-   "code": "Dgsh25-jQMx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "Dgs3f3vE_yO": {
    "source": "indiatoday",
@@ -19607,6 +19371,237 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0PERbhfcd": {
+   "source": "indiatoday",
+   "createdUtc": 1797009036,
+   "code": "Dg0PERbhfcd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: children, crime accusations",
+   "story": "kallakurichi-school-crime"
+  },
+  "Dg0LuLQSsHI": {
+   "source": "indiatoday",
+   "createdUtc": 1797007338,
+   "code": "Dg0LuLQSsHI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0LQlLgvTx": {
+   "source": "indiatoday",
+   "createdUtc": 1797007092,
+   "code": "Dg0LQlLgvTx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics: crime accusations"
+  },
+  "Dg0Ju6MEe3o": {
+   "source": "indiatoday",
+   "createdUtc": 1797006292,
+   "code": "Dg0Ju6MEe3o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0JDiWy1WA": {
+   "source": "indiatoday",
+   "createdUtc": 1797005939,
+   "code": "Dg0JDiWy1WA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0IbSuAqeq": {
+   "source": "indiatoday",
+   "createdUtc": 1797005607,
+   "code": "Dg0IbSuAqeq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bcci-denies-gambhir-warning",
+   "scene": "cricket",
+   "head": [
+    "BCCI Advises Virat Kohli"
+   ],
+   "sub": "Board asks Kohli to avoid comments on Gambhir.",
+   "photo": "cricket pitch stadium",
+   "caption": "⚠️ Did the BCCI step in to maintain dressing room harmony?\n\n🏏 The BCCI has reportedly asked Virat Kohli to remain calm and refrain from making public comments on Gautam Gambhir's controversial press conference following India's Test series against New Zealand.\n\n🏏 The board aims to prevent the issue from escalating ahead of India's upcoming ODI series against Sri Lanka.\n\n🏏 Gambhir's earlier remarks about former cricketers and commentators had triggered heavy backlash and sparked speculation regarding his equation with Kohli.\n\nWhat are your thoughts on this situation? 👇",
+   "tags": [
+    "Virat Kohli",
+    "Gautam Gambhir",
+    "BCCI",
+    "Chennai news today",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg0GYeQyjAo": {
+   "source": "indiatoday",
+   "createdUtc": 1797004540,
+   "code": "Dg0GYeQyjAo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0FKlDDUOB": {
+   "source": "indiatoday",
+   "createdUtc": 1797003897,
+   "code": "Dg0FKlDDUOB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0MK_3lhuP": {
+   "source": "abpnadu",
+   "createdUtc": 1797007572,
+   "code": "Dg0MK_3lhuP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0MEUkl-pN": {
+   "source": "abpnadu",
+   "createdUtc": 1797007517,
+   "code": "Dg0MEUkl-pN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0L95dFK0A": {
+   "source": "abpnadu",
+   "createdUtc": 1797007464,
+   "code": "Dg0L95dFK0A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0GeGrk6E-": {
+   "source": "abpnadu",
+   "createdUtc": 1797004581,
+   "code": "Dg0GeGrk6E-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0FkTWONjt": {
+   "source": "abpnadu",
+   "createdUtc": 1797004110,
+   "code": "Dg0FkTWONjt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-school-holiday",
+   "scene": "weather",
+   "head": [
+    "Vandalur Schools Holiday"
+   ],
+   "sub": "Colleges and schools in Vandalur closed on Dec 12.",
+   "photo": "empty school gate",
+   "caption": "🏫 Are schools and colleges closed in your area due to the ongoing safety operations?\n\n🌧️ The district administration has announced a holiday for all schools and colleges within the Vandalur taluk limits for tomorrow, December 12.\n\n🐾 The precautionary closure has been extended as rescue teams continue operations following recent developments in the Vandalur region.\n\nDid this holiday affect your plans for the day? 👇",
+   "tags": [
+    "Vandalur school holiday",
+    "Chengalpattu district",
+    "Chennai news today",
+    "Tamil Nadu education",
+    "Vandalur tiger rescue"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg0FeqXFOVi": {
+   "source": "abpnadu",
+   "createdUtc": 1797004078,
+   "code": "Dg0FeqXFOVi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dg0EKHck12B": {
+   "source": "abpnadu",
+   "createdUtc": 1797003369,
+   "code": "Dg0EKHck12B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0D_hfEgV9": {
+   "source": "abpnadu",
+   "createdUtc": 1797003301,
+   "code": "Dg0D_hfEgV9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0LIBFTQwM": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797007025,
+   "code": "Dg0LIBFTQwM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topics: children, crime",
+   "story": "ayodhya-child-crime-ayodhya"
+  },
+  "Dg0K21YTZ_g": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797006993,
+   "code": "Dg0K21YTZ_g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg0JSc2zT5z": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797006151,
+   "code": "Dg0JSc2zT5z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0IBmhTEr4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797005524,
+   "code": "Dg0IBmhTEr4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0HhHdTsBR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797005201,
+   "code": "Dg0HhHdTsBR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0HR5iTtFy": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797005082,
+   "code": "Dg0HR5iTtFy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0G7ILTCz8": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797004891,
+   "code": "Dg0G7ILTCz8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg0GzdmTZdw": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797004832,
+   "code": "Dg0GzdmTZdw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20474,5 +20469,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
