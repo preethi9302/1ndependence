@@ -1,13 +1,5 @@
 {
  "posts": {
-  "DgqpCEBk7Eq": {
-   "source": "indiatoday",
-   "createdUtc": 1796687102,
-   "code": "DgqpCEBk7Eq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, routine meeting"
-  },
   "DgqxOTpTbRS": {
    "source": "jayaplusnews",
    "createdUtc": 1796691479,
@@ -20872,5 +20864,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
