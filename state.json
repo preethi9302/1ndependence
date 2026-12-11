@@ -1,82 +1,5 @@
 {
  "posts": {
-  "DgsIif2BG_U": {
-   "source": "news7tamil",
-   "createdUtc": 1796737259,
-   "code": "DgsIif2BG_U",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes",
-   "story": "cuddalore-fire-accident"
-  },
-  "DgsH_o5BMS0": {
-   "source": "news7tamil",
-   "createdUtc": 1796736946,
-   "code": "DgsH_o5BMS0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsGUiFo11L": {
-   "source": "news7tamil",
-   "createdUtc": 1796736086,
-   "code": "DgsGUiFo11L",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsGOkCJLPz": {
-   "source": "news7tamil",
-   "createdUtc": 1796736050,
-   "code": "DgsGOkCJLPz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-dargah-petition"
-  },
-  "DgsF8MCBHYL": {
-   "source": "news7tamil",
-   "createdUtc": 1796735869,
-   "code": "DgsF8MCBHYL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsJEZbhTfV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796737699,
-   "code": "DgsJEZbhTfV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsGpGaBSDh": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796737552,
-   "code": "DgsGpGaBSDh",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsIhD0hN57": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796737323,
-   "code": "DgsIhD0hN57",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgsHaECB6f5": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796736736,
-   "code": "DgsHaECB6f5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsF7n6BeSY": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796735904,
-   "code": "DgsF7n6BeSY",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgsLmbpSwYI": {
    "source": "indiatoday",
    "createdUtc": 1796738838,
@@ -125,30 +48,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796741191/gxedw12hibxis7c4opxv.jpg",
    "publishingAt": 1796741096
   },
-  "DgsJi9oStGh": {
-   "source": "indiatoday",
-   "createdUtc": 1796737811,
-   "code": "DgsJi9oStGh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsGp_5yf2v": {
-   "source": "indiatoday",
-   "createdUtc": 1796736562,
-   "code": "DgsGp_5yf2v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsFp0YyHPQ": {
-   "source": "indiatoday",
-   "createdUtc": 1796735720,
-   "code": "DgsFp0YyHPQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "DgsL1Klp7sI": {
    "source": "abpnadu",
    "createdUtc": 1796738957,
@@ -180,28 +79,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "DgsIip3Jhfu": {
-   "source": "abpnadu",
-   "createdUtc": 1796737233,
-   "code": "DgsIip3Jhfu",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsHdM6uHYG": {
-   "source": "abpnadu",
-   "createdUtc": 1796736666,
-   "code": "DgsHdM6uHYG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsHT9siSmT": {
-   "source": "abpnadu",
-   "createdUtc": 1796736612,
-   "code": "DgsHT9siSmT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgsLGwvzkrv": {
    "source": "jayaplusnews",
@@ -286,46 +163,6 @@
     "dailyLife"
    ]
   },
-  "DgsJmeAT2bV": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796737791,
-   "code": "DgsJmeAT2bV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsJUVtzLHN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796737642,
-   "code": "DgsJUVtzLHN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgsJIzDzCm6": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796737547,
-   "code": "DgsJIzDzCm6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsIR8FTQmo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796737098,
-   "code": "DgsIR8FTQmo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgsHbluTNhW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796736606,
-   "code": "DgsHbluTNhW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgsKyUbEuaf": {
    "source": "timesofindia",
    "createdUtc": 1796738400,
@@ -353,15 +190,6 @@
     "politics"
    ]
   },
-  "DgsHWzjBy9b": {
-   "source": "timesofindia",
-   "createdUtc": 1796736606,
-   "code": "DgsHWzjBy9b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
-  },
   "DgsNpZdu3jp": {
    "source": "ndtv",
    "createdUtc": 1796739986,
@@ -378,22 +206,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "akhilesh-yadav-ayodhya-visit"
-  },
-  "DgsJtFhE7eJ": {
-   "source": "ndtv",
-   "createdUtc": 1796737841,
-   "code": "DgsJtFhE7eJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsHb6QB5bc": {
-   "source": "ndtv",
-   "createdUtc": 1796736604,
-   "code": "DgsHb6QB5bc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
   },
   "DgsPhBejRsr": {
    "source": "hindustantimes",
@@ -427,30 +239,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgsIaGCn3Y-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796737161,
-   "code": "DgsIaGCn3Y-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
-  "DgsIX3vH6x4": {
-   "source": "hindustantimes",
-   "createdUtc": 1796737143,
-   "code": "DgsIX3vH6x4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrvYvVH1nh": {
-   "source": "hindustantimes",
-   "createdUtc": 1796735702,
-   "code": "DgrvYvVH1nh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
   "DgsOZ1WCAST": {
    "source": "indianexpress",
    "createdUtc": 1796740482,
@@ -458,14 +246,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgsHc0DpxfA": {
-   "source": "indianexpress",
-   "createdUtc": 1796736195,
-   "code": "DgsHc0DpxfA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened in Noida, Uttar Pradesh, no Chennai or Tamil Nadu connection"
   },
   "DgsSuJ6I1af": {
    "source": "timesnow",
@@ -580,22 +360,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Happened in Maharashtra, no Chennai or Tamil Nadu connection"
-  },
-  "DgsH-N4jgc8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796736933,
-   "code": "DgsH-N4jgc8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National news regarding Delhi High Court and National Herald case"
-  },
-  "DgsHb8zkbK4": {
-   "source": "cnnnews18",
-   "createdUtc": 1796736652,
-   "code": "DgsHb8zkbK4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Happened in Gujarat, no Chennai or Tamil Nadu connection"
   },
   "DgsWJwTE-ro": {
    "source": "polimernews",
@@ -19854,6 +19618,132 @@
    "code": "DgzwRJoleS1",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dgz3y3CzqRj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796996890,
+   "code": "Dgz3y3CzqRj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz3PW3Fc70": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796996622,
+   "code": "Dgz3PW3Fc70",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz2R0KGoMc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796996117,
+   "code": "Dgz2R0KGoMc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz2HAPCQ5Z": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796996004,
+   "code": "Dgz2HAPCQ5Z",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz06SrCTs7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796995376,
+   "code": "Dgz06SrCTs7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgzztxFDZ3S": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796994774,
+   "code": "DgzztxFDZ3S",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzzseCCdwW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796994738,
+   "code": "DgzzseCCdwW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgzzd58iYld": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1796994619,
+   "code": "Dgzzd58iYld",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgzwFOLh0OU": {
+   "source": "thenewsminute",
+   "createdUtc": 1796992844,
+   "code": "DgzwFOLh0OU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz3oDVBMoa": {
+   "source": "news7tamil",
+   "createdUtc": 1796996817,
+   "code": "Dgz3oDVBMoa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz2v4-PFCv": {
+   "source": "news7tamil",
+   "createdUtc": 1796996360,
+   "code": "Dgz2v4-PFCv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgz2MrDh0Lw": {
+   "source": "news7tamil",
+   "createdUtc": 1796996051,
+   "code": "Dgz2MrDh0Lw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz19gtRKGR": {
+   "source": "news7tamil",
+   "createdUtc": 1796995982,
+   "code": "Dgz19gtRKGR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgz1wYAh0FC": {
+   "source": "news7tamil",
+   "createdUtc": 1796995819,
+   "code": "Dgz1wYAh0FC",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgz1Xroq1t5": {
+   "source": "news7tamil",
+   "createdUtc": 1796995715,
+   "code": "Dgz1Xroq1t5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dgz1W7Fh7Qb": {
+   "source": "news7tamil",
+   "createdUtc": 1796995611,
+   "code": "Dgz1W7Fh7Qb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz0_g_hAg7": {
+   "source": "news7tamil",
+   "createdUtc": 1796995419,
+   "code": "Dgz0_g_hAg7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -20691,5 +20581,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
