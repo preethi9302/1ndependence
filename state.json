@@ -19835,7 +19835,7 @@
    "createdUtc": 1797009184,
    "code": "Dg0PPj4p5Iz",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-extra-water",
    "scene": "chennai",
@@ -19991,14 +19991,6 @@
   }
  },
  "published": [
-  {
-   "id": "DgsM31diRvM",
-   "mediaId": "18121055783465881",
-   "story": "admk-leaders-relief",
-   "source": "news18tamilnadu",
-   "scene": "politics",
-   "at": 1796748394
-  },
   {
    "id": "DgtbOl5FKxl",
    "mediaId": "18027199019940684",
@@ -20158,6 +20150,14 @@
    "source": "polimernews",
    "scene": "cinema",
    "at": 1797005762
+  },
+  {
+   "id": "Dg0PPj4p5Iz",
+   "mediaId": "18121761292812392",
+   "story": "chennai-extra-water",
+   "source": "puthiyathalaimurai",
+   "scene": "chennai",
+   "at": 1797018378
   }
  ],
  "log": [
@@ -20853,6 +20853,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797005750/m0wbdryhdpc0lrxjs231.jpg",
    "permalink": "https://www.instagram.com/p/Dg0ItRpDNuW/",
    "synced": true
+  },
+  {
+   "number": 64,
+   "at": 1797018378,
+   "headline": "Extra 215M L Drinking Water",
+   "caption": "💧 More drinking water is on the way for residents!\n\n🚰 Officials have been instructed to supply an additional 215 million litres of drinking water.\n\n📍 The announcement affects areas across Chennai as part of ongoing water management efforts.\n\n👇 Are you facing water supply issues in your street? Let us know below! 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu news, Metro Water, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/Dg0PPj4p5Iz/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797018362/u9pusq7kivkjx0liynij.jpg",
+   "permalink": "https://www.instagram.com/p/Dg0gwvijPjO/",
+   "synced": false
   }
  ],
  "cursor": 6
