@@ -1,117 +1,5 @@
 {
  "posts": {
-  "DgsdDkMnGJa": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747996,
-   "code": "DgsdDkMnGJa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and low local appeal"
-  },
-  "Dgscx-pFSui": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747897,
-   "code": "Dgscx-pFSui",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political reaction/statement with low appeal"
-  },
-  "DgscPJxhAcU": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747641,
-   "code": "DgscPJxhAcU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine viral video without major daily impact"
-  },
-  "DgscFthjz36": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747545,
-   "code": "DgscFthjz36",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Debate show topic with vague caption lacking specific facts"
-  },
-  "DgsbusJJ-pY": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747373,
-   "code": "DgsbusJJ-pY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Out of state news (Bengaluru) with low local appeal"
-  },
-  "Dgsb0A2Gv8J": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796747368,
-   "code": "Dgsb0A2Gv8J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine festival preparations with low appeal"
-  },
-  "Dgsa81HGRz7": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796746951,
-   "code": "Dgsa81HGRz7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Debate show topic with vague caption lacking specific facts"
-  },
-  "DgsaLnlhhDl": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796746574,
-   "code": "DgsaLnlhhDl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine cinema re-release fan reaction"
-  },
-  "DgsdlyNhzSf": {
-   "source": "news7tamil",
-   "createdUtc": 1796748269,
-   "code": "DgsdlyNhzSf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsdHQVBVEq": {
-   "source": "news7tamil",
-   "createdUtc": 1796748018,
-   "code": "DgsdHQVBVEq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgsc0kdhzEF": {
-   "source": "news7tamil",
-   "createdUtc": 1796747866,
-   "code": "Dgsc0kdhzEF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgscMs8hv-d": {
-   "source": "news7tamil",
-   "createdUtc": 1796747539,
-   "code": "DgscMs8hv-d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgscAx5BE_7": {
-   "source": "news7tamil",
-   "createdUtc": 1796747441,
-   "code": "DgscAx5BE_7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsbyIJh1Ca": {
-   "source": "news7tamil",
-   "createdUtc": 1796747321,
-   "code": "DgsbyIJh1Ca",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgsfutOyvw6": {
    "source": "indiatoday",
    "createdUtc": 1796749422,
@@ -119,46 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgsdRc9xQtJ": {
-   "source": "indiatoday",
-   "createdUtc": 1796748165,
-   "code": "DgsdRc9xQtJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgsbGptSRPa": {
-   "source": "indiatoday",
-   "createdUtc": 1796747014,
-   "code": "DgsbGptSRPa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgsaW4KyYWD": {
-   "source": "indiatoday",
-   "createdUtc": 1796746605,
-   "code": "DgsaW4KyYWD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsayvrOLmm": {
-   "source": "abpnadu",
-   "createdUtc": 1796746803,
-   "code": "DgsayvrOLmm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story already handled under tiger-escape-chennai"
-  },
-  "Dgsao0VGcMZ": {
-   "source": "abpnadu",
-   "createdUtc": 1796746755,
-   "code": "Dgsao0VGcMZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgsfcx6TbxO": {
    "source": "jayaplusnews",
@@ -208,22 +56,6 @@
    "status": "skipped",
    "reason": "vague caption"
   },
-  "DgscRmlTeyq": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796747705,
-   "code": "DgscRmlTeyq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dgsb_eHzHyw": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796747408,
-   "code": "Dgsb_eHzHyw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
   "Dgsi55zkmgL": {
    "source": "timesofindia",
    "createdUtc": 1796751001,
@@ -259,22 +91,6 @@
     "chennai",
     "major"
    ]
-  },
-  "Dgsb_Wphu3z": {
-   "source": "timesofindia",
-   "createdUtc": 1796747405,
-   "code": "Dgsb_Wphu3z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsaxrpAKNb": {
-   "source": "timesofindia",
-   "createdUtc": 1796746859,
-   "code": "DgsaxrpAKNb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgsm5o9tpn9": {
    "source": "ndtv",
@@ -331,14 +147,6 @@
    "code": "DgsdpzpBRCB",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgsbAB3kxlC": {
-   "source": "ndtv",
-   "createdUtc": 1796746909,
-   "code": "DgsbAB3kxlC",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgskjNYnz_w": {
    "source": "hindustantimes",
@@ -407,14 +215,6 @@
    "flags": [
     "major"
    ]
-  },
-  "DgsaS0HH-mu": {
-   "source": "hindustantimes",
-   "createdUtc": 1796747401,
-   "code": "DgsaS0HH-mu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dgsi33ZpMIT": {
    "source": "indianexpress",
@@ -744,30 +544,6 @@
     "chennai"
    ]
   },
-  "Dgsb8Jmo--p": {
-   "source": "sunnews",
-   "createdUtc": 1796747406,
-   "code": "Dgsb8Jmo--p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsalAzI8gm": {
-   "source": "sunnews",
-   "createdUtc": 1796746763,
-   "code": "DgsalAzI8gm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsaKOuoGwU": {
-   "source": "sunnews",
-   "createdUtc": 1796746515,
-   "code": "DgsaKOuoGwU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgsgLycCNg5": {
    "source": "the_hindu",
    "createdUtc": 1796749677,
@@ -783,61 +559,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgsdUDziobe": {
-   "source": "the_hindu",
-   "createdUtc": 1796748208,
-   "code": "DgsdUDziobe",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephant for Chennai"
-   ],
-   "sub": "Bomman sent from Mudumalai for tiger operation",
-   "photo": "elephant lorry transport",
-   "caption": "🐘 Bomman the kumki elephant is on the move!\n\n🚛 The elephant was loaded into a lorry at the Theppakadu Elephant Camp in Mudumalai on December 8 to be sent to Chennai.\n\n🎯 The kumki is being deployed to assist in the ongoing tiger capture operation.\n\nWhat do you think of this rescue effort? 👇",
-   "tags": [
-    "Chennai news today",
-    "Mudumalai elephant camp",
-    "Chennai tiger capture",
-    "Tamil Nadu wildlife",
-    "Kumki elephant Bomman"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgsboAiiqw-": {
-   "source": "the_hindu",
-   "createdUtc": 1796747317,
-   "code": "DgsboAiiqw-",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-moga-rally-punjab",
-   "scene": "politics",
-   "head": [
-    "Modi Addresses Moga Rally"
-   ],
-   "sub": "PM says he understands pain of Punjab farmers",
-   "photo": "political rally crowd",
-   "caption": "🌾 Prime Minister Narendra Modi addressed a public rally in Moga, Punjab.\n\n🗣️ He stated that he understood the pain and concerns of the State's farmers during his address.\n\n🙏 He appealed to the people of Punjab to give him an opportunity to serve the State.\n\nWill this appeal change political dynamics in the region? 👇",
-   "tags": [
-    "Narendra Modi Punjab",
-    "Moga rally",
-    "Punjab farmers news",
-    "Chennai politics update",
-    "Tamil Nadu national news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dgsh2B8P5xp": {
    "source": "puthiyathalaimurai",
@@ -19881,6 +19602,210 @@
    "code": "Dg0GIKfGr1x",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg0GmvcBxZa": {
+   "source": "newindianexpress",
+   "createdUtc": 1797004680,
+   "code": "Dg0GmvcBxZa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0EspZhqeV": {
+   "source": "newindianexpress",
+   "createdUtc": 1797003694,
+   "code": "Dg0EspZhqeV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nimisha-priya-yemen-prison"
+  },
+  "Dg0EcvGhuSB": {
+   "source": "newindianexpress",
+   "createdUtc": 1797003623,
+   "code": "Dg0EcvGhuSB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anbil-mahesh-bail"
+  },
+  "Dg0AxdzhXWw": {
+   "source": "newindianexpress",
+   "createdUtc": 1797001597,
+   "code": "Dg0AxdzhXWw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-gandhi-karnataka-vote"
+  },
+  "Dgz8Zbvhv51": {
+   "source": "newindianexpress",
+   "createdUtc": 1796999423,
+   "code": "Dgz8Zbvhv51",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic or outside local focus"
+  },
+  "Dg0L05wuJL7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797007463,
+   "code": "Dg0L05wuJL7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0KhvhyA3q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797006795,
+   "code": "Dg0KhvhyA3q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0JJ9aBT3a": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797006111,
+   "code": "Dg0JJ9aBT3a",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0I5h4AV8C": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797005925,
+   "code": "Dg0I5h4AV8C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0IthkHJJH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797005893,
+   "code": "Dg0IthkHJJH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0Ibzpu4j-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797005778,
+   "code": "Dg0Ibzpu4j-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0IhVfv-6w": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797005708,
+   "code": "Dg0IhVfv-6w",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg0HoFLSLZY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797005312,
+   "code": "Dg0HoFLSLZY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0L-GqmUQX": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797007495,
+   "code": "Dg0L-GqmUQX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
+  },
+  "Dg0LviqjahM": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797007384,
+   "code": "Dg0LviqjahM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg0G7wZyj6Y": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797004888,
+   "code": "Dg0G7wZyj6Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0G6xsHKkp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797004841,
+   "code": "Dg0G6xsHKkp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0GYB8Pzsj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797004593,
+   "code": "Dg0GYB8Pzsj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0FSXrRI_t": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797004018,
+   "code": "Dg0FSXrRI_t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg0FU4nDO8d": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797004007,
+   "code": "Dg0FU4nDO8d",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "punch-monkey-passes-away",
+   "scene": "general",
+   "head": [
+    "RIP Punch the monkey"
+   ],
+   "sub": "Sad news mourned online",
+   "photo": "Japanese macaque monkey",
+   "caption": "💔 Sad news from Japan as Punch passes away!\n\nNews channels and animal lovers are mourning the demise of Punch in Japan, sharing heartfelt tributes.\n\n🐵 Further details about the beloved animal's passing are awaited as fans express grief.\n\nHave you heard about this story? 👇",
+   "tags": [
+    "Punch monkey",
+    "Japan news",
+    "World news",
+    "Chennai trending",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg0ECELAeQI": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797003303,
+   "code": "Dg0ECELAeQI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-school-holiday",
+   "scene": "weather",
+   "head": [
+    "Vandalur schools closed"
+   ],
+   "sub": "Collector Veerappan declares holiday",
+   "photo": "heavy rain school closed",
+   "caption": "🌧️ Holiday declared for schools and colleges!\n\nChengalpattu Collector Veerappan has announced that all schools and colleges coming under the Vandalur taluk will remain closed tomorrow (Dec 12).\n\n🏫 Students and parents in the area are advised to take note of the holiday announcement.\n\nIs it raining in your area? 👇",
+   "tags": [
+    "Vandalur holiday",
+    "Chennai school holiday",
+    "Chengalpattu Collector",
+    "Tamil Nadu weather",
+    "Chennai rain news"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
   }
  },
  "published": [
@@ -20748,5 +20673,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
