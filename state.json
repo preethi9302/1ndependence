@@ -1,169 +1,11 @@
 {
  "posts": {
-  "DgrF08TiWgm": {
-   "source": "indiatoday",
-   "createdUtc": 1796702292,
-   "code": "DgrF08TiWgm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgrGCoCp6M0": {
-   "source": "abpnadu",
-   "createdUtc": 1796702368,
-   "code": "DgrGCoCp6M0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgrHjgszady": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796703252,
-   "code": "DgrHjgszady",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrG8FKTKpJ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796702840,
-   "code": "DgrG8FKTKpJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Cyclone Alert By IMD"
-   ],
-   "sub": "Low pressure area to intensify into a cyclone",
-   "photo": "dark storm clouds over ocean",
-   "caption": "⚠️ Will the upcoming cyclone affect your district tomorrow?\n\n🌧️ The Indian Meteorological Department has announced that a low-pressure system is expected to intensify into a cyclone tomorrow in the Bay of Bengal.\n\n📍 The weather system is currently being monitored closely across Tamil Nadu and coastal regions by IMD authorities.\n\n💬 Are you prepared for the heavy rains? Let us know below! 👇",
-   "tags": [
-    "Tamil Nadu weather",
-    "Chennai news today",
-    "IMD cyclone alert",
-    "Bay of Bengal low pressure",
-    "Weather update Tamil Nadu"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgrGnWpzlUU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796702670,
-   "code": "DgrGnWpzlUU",
-   "rising": true,
-   "status": "published",
-   "appeal": 3,
-   "story": "world-chess-championship-gukesh",
-   "scene": "cricket",
-   "head": [
-    "Gukesh Wins Chess Match"
-   ],
-   "sub": "Defeats Javokhir Sindarov in Round 11",
-   "photo": "chess board game pieces",
-   "caption": "🏆 Can anyone stop India's chess star right now?\n\n♟️ Indian chess player Gukesh secured a brilliant victory against Uzbekistan's Javokhir Sindarov in the 11th round of the World Chess Championship.\n\n📍 The high-stakes tournament match saw intense competition before the Indian contender emerged victorious.\n\n💬 Did you follow this exciting match? Tell us in the comments! 👇\n\n[Gukesh chess, World Chess Championship, Indian chess player, Chennai news today, Tamil Nadu sports news]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Gukesh chess",
-    "World Chess Championship",
-    "Indian chess player",
-    "Chennai news today",
-    "Tamil Nadu sports news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgrGnWpzlUU.jpg",
-   "photoPage": "",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796710624/dscf3obys8f6k5hzriwo.jpg",
-   "publishingAt": 1796710593
-  },
-  "DgrFb63TSR6": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796702052,
-   "code": "DgrFb63TSR6",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger EscapeMeet"
-   ],
-   "sub": "Forest Minister Ranjith Kumar leads emergency meet",
-   "photo": "dense forest wildlife trees",
-   "caption": "🐅 What is being done after the Vandalur tiger incident?\n\n📋 Forest Minister Ranjith Kumar is leading a high-level consultative meeting starting at 11 AM today following the tiger escape incident in Vandalur.\n\n📍 The meeting focuses on wildlife rescue operations and safety measures at the wildlife rehabilitation center.\n\n💬 Are you following updates on this situation? Share your thoughts below! 👇",
-   "tags": [
-    "Vandalur tiger escape",
-    "Chennai news today",
-    "Tamil Nadu wildlife rescue",
-    "Forest Minister Ranjith Kumar",
-    "Tiger alert Vandalur"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgrEu1RT-UW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796701683,
-   "code": "DgrEu1RT-UW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Tiger Spotted On Road"
-   ],
-   "sub": "Authorities confirm tiger ran on Kelambakkam road",
-   "photo": "empty asphalt road street",
-   "caption": "🚨 Have you heard about the tiger spotted moving near the road?\n\n🐅 Officials have officially confirmed that a tiger was seen running on the road near Kelambakkam, close to Vandalur.\n\n📍 The sighting has sparked widespread concern among residents in the area, prompting immediate wildlife rescue actions.\n\n💬 Did you see any alerts about this in your neighbourhood? Let us know below! 👇",
-   "tags": [
-    "Vandalur tiger escape",
-    "Kelambakkam tiger",
-    "Chennai news today",
-    "Tamil Nadu wildlife alert",
-    "Tiger running on road"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dgq-_ErATpn": {
    "source": "timesofindia",
    "createdUtc": 1796704202,
    "code": "Dgq-_ErATpn",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgrEf5mEqZH": {
-   "source": "timesofindia",
-   "createdUtc": 1796701501,
-   "code": "DgrEf5mEqZH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgrGLQUBpTA": {
-   "source": "ndtv",
-   "createdUtc": 1796703002,
-   "code": "DgrGLQUBpTA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgrK6MqH149": {
    "source": "hindustantimes",
@@ -180,14 +22,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgrGGs9n6qa": {
-   "source": "hindustantimes",
-   "createdUtc": 1796702400,
-   "code": "DgrGGs9n6qa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgrJqrQCxP4": {
    "source": "indianexpress",
@@ -252,14 +86,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgrHxl2F5Sk": {
-   "source": "timesnow",
-   "createdUtc": 1796703275,
-   "code": "DgrHxl2F5Sk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgrOOGTiKIB": {
    "source": "cnnnews18",
    "createdUtc": 1796706655,
@@ -313,14 +139,6 @@
    "createdUtc": 1796704078,
    "code": "DgrJOTGuQNs",
    "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgrHPoNiGuA": {
-   "source": "cnnnews18",
-   "createdUtc": 1796702997,
-   "code": "DgrHPoNiGuA",
-   "rising": true,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -454,13 +272,6 @@
    "source": "the_hindu",
    "createdUtc": 1796703705,
    "code": "DgrImB_DV01",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgrCvLxiKEI": {
-   "source": "the_hindu",
-   "createdUtc": 1796701633,
-   "code": "DgrCvLxiKEI",
    "rising": false,
    "status": "unjudged"
   },
@@ -634,14 +445,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not about Chennai or Tamil Nadu and lacks direct local impact."
-  },
-  "DgrG16dBSe2": {
-   "source": "newindianexpress",
-   "createdUtc": 1796702789,
-   "code": "DgrG16dBSe2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National political alliance friction without direct Tamil Nadu local impact."
   },
   "DgrY11tkiQe": {
    "source": "newstamil24x7digital",
@@ -19781,6 +19584,169 @@
    "code": "DgyoxbvhBvI",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dgyt2NBhpzB": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796958120,
+   "code": "Dgyt2NBhpzB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgyrTX3heOq": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796956786,
+   "code": "DgyrTX3heOq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International leadership change outside India and Tamil Nadu."
+  },
+  "DgypSjuBMmw": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796955731,
+   "code": "DgypSjuBMmw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kallakurichi-school-crime"
+  },
+  "DgynbcFhVPR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796954760,
+   "code": "DgynbcFhVPR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgykOsmhwSr": {
+   "source": "sathiyamnews",
+   "createdUtc": 1796953078,
+   "code": "DgykOsmhwSr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-fishermen-arrest"
+  },
+  "Dgy1gYQSJeO": {
+   "source": "indiatoday",
+   "createdUtc": 1796962136,
+   "code": "Dgy1gYQSJeO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgyxeibS653": {
+   "source": "indiatoday",
+   "createdUtc": 1796960062,
+   "code": "DgyxeibS653",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgywf8cyEh0": {
+   "source": "indiatoday",
+   "createdUtc": 1796959543,
+   "code": "Dgywf8cyEh0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgyr97QSF7H": {
+   "source": "indiatoday",
+   "createdUtc": 1796957204,
+   "code": "Dgyr97QSF7H",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Out-of-state assembly protest without direct impact on Tamil Nadu or Chennai."
+  },
+  "DgyqdrDDUxt": {
+   "source": "indiatoday",
+   "createdUtc": 1796956343,
+   "code": "DgyqdrDDUxt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news regarding Nobel Peace Prize reactions and the ICC."
+  },
+  "Dgym3dUS5oc": {
+   "source": "indiatoday",
+   "createdUtc": 1796954508,
+   "code": "Dgym3dUS5oc",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgymIIvE9w0": {
+   "source": "indiatoday",
+   "createdUtc": 1796954070,
+   "code": "DgymIIvE9w0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgykwr_NzOK": {
+   "source": "indiatoday",
+   "createdUtc": 1796953387,
+   "code": "Dgykwr_NzOK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dgy2ETDp9c-": {
+   "source": "abpnadu",
+   "createdUtc": 1796962428,
+   "code": "Dgy2ETDp9c-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgyxaMQpQ-m": {
+   "source": "abpnadu",
+   "createdUtc": 1796959985,
+   "code": "DgyxaMQpQ-m",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DgywgAdJUvw": {
+   "source": "abpnadu",
+   "createdUtc": 1796959509,
+   "code": "DgywgAdJUvw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DgywObdGO97": {
+   "source": "abpnadu",
+   "createdUtc": 1796959465,
+   "code": "DgywObdGO97",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DgyutQ6J-Mb": {
+   "source": "abpnadu",
+   "createdUtc": 1796958570,
+   "code": "DgyutQ6J-Mb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgyugkFJkyY": {
+   "source": "abpnadu",
+   "createdUtc": 1796958465,
+   "code": "DgyugkFJkyY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DgytpzeDLxZ": {
+   "source": "abpnadu",
+   "createdUtc": 1796958075,
+   "code": "DgytpzeDLxZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement without sufficient detail on the incident or local impact."
+  },
+  "DgyqcVQpOaL": {
+   "source": "abpnadu",
+   "createdUtc": 1796956334,
+   "code": "DgyqcVQpOaL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-fishermen-arrest"
   }
  },
  "published": [
@@ -20582,5 +20548,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
