@@ -19659,7 +19659,7 @@
    "createdUtc": 1796990052,
    "code": "DgzqwC8IT3Q",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "irulan-teaser",
    "scene": "cinema",
@@ -19817,14 +19817,6 @@
  },
  "published": [
   {
-   "id": "DgrthUxH4U-",
-   "mediaId": "18169591057531404",
-   "story": "modi-punjab-drugs-vow",
-   "source": "hindustantimes",
-   "scene": "politics",
-   "at": 1796732305
-  },
-  {
    "id": "DgsJ5TkS6MX",
    "mediaId": "18130402342857791",
    "story": "stree-3-release-update",
@@ -19975,6 +19967,14 @@
    "source": "jayaplusnews",
    "scene": "politics",
    "at": 1796984186
+  },
+  {
+   "id": "DgzqwC8IT3Q",
+   "mediaId": "18106008077534454",
+   "story": "irulan-teaser",
+   "source": "sunnews",
+   "scene": "cinema",
+   "at": 1796993317
   }
  ],
  "log": [
@@ -20637,6 +20637,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796984172/focoldh6gxnprmehk8zz.jpg",
    "permalink": "https://www.instagram.com/p/DgzfjSKG-LW/",
    "synced": true
+  },
+  {
+   "number": 61,
+   "at": 1796993317,
+   "headline": "Arun Vijay's Irulan Teaser",
+   "caption": "🎬 Get ready for a brand new action teaser!\n\n🎥 The official teaser for the film 'Irulan', starring actor Arun Vijay and directed by Muthaiah, is set to be released tomorrow morning at 10 AM.\n\n⭐ Actor Suriya will be launching the teaser for fans.\n\nAre you excited for this new movie? 👇\n\n[Chennai cinema news, Tamil Nadu movies, Irulan teaser, Arun Vijay, Suriya]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/DgzqwC8IT3Q/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796993306/wmveeallxvj54ndiu9cj.jpg",
+   "permalink": "https://www.instagram.com/p/Dgzw-OBDH3G/",
+   "synced": false
   }
  ],
  "cursor": 4
