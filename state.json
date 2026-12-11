@@ -1,64 +1,5 @@
 {
  "posts": {
-  "DgsSuJ6I1af": {
-   "source": "timesnow",
-   "createdUtc": 1796742569,
-   "code": "DgsSuJ6I1af",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgsRsj5uCGK": {
-   "source": "timesnow",
-   "createdUtc": 1796742117,
-   "code": "DgsRsj5uCGK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
-  },
-  "DgsRI5qStvx": {
-   "source": "timesnow",
-   "createdUtc": 1796741743,
-   "code": "DgsRI5qStvx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgsQMsJSIF9": {
-   "source": "timesnow",
-   "createdUtc": 1796741321,
-   "code": "DgsQMsJSIF9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgsQHVdypMz": {
-   "source": "timesnow",
-   "createdUtc": 1796741205,
-   "code": "DgsQHVdypMz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-moga-rally-punjab"
-  },
-  "DgsTD0zGfWC": {
-   "source": "cnnnews18",
-   "createdUtc": 1796742784,
-   "code": "DgsTD0zGfWC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks high enough regional or national appeal."
-  },
-  "DgsSFAkiOuR": {
-   "source": "cnnnews18",
-   "createdUtc": 1796742232,
-   "code": "DgsSFAkiOuR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
   "DgsWJwTE-ro": {
    "source": "polimernews",
    "createdUtc": 1796744438,
@@ -82,35 +23,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgsTGQGDnKp": {
-   "source": "polimernews",
-   "createdUtc": 1796742795,
-   "code": "DgsTGQGDnKp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgsTJIiCZNr": {
-   "source": "polimernews",
-   "createdUtc": 1796742790,
-   "code": "DgsTJIiCZNr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsRa8NJ5ph": {
-   "source": "polimernews",
-   "createdUtc": 1796741972,
-   "code": "DgsRa8NJ5ph",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsQTSdn6i2": {
-   "source": "polimernews",
-   "createdUtc": 1796741332,
-   "code": "DgsQTSdn6i2",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgsWdEVIbzE": {
    "source": "sunnews",
    "createdUtc": 1796744530,
@@ -119,50 +31,11 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgsTy0_oC9I": {
-   "source": "sunnews",
-   "createdUtc": 1796743135,
-   "code": "DgsTy0_oC9I",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgsSIiIIOiE": {
-   "source": "sunnews",
-   "createdUtc": 1796742265,
-   "code": "DgsSIiIIOiE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgsRah6ofLo": {
-   "source": "sunnews",
-   "createdUtc": 1796741888,
-   "code": "DgsRah6ofLo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsQM1RILWT": {
-   "source": "sunnews",
-   "createdUtc": 1796741251,
-   "code": "DgsQM1RILWT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgsWAZ6DQT6": {
    "source": "the_hindu",
    "createdUtc": 1796744291,
    "code": "DgsWAZ6DQT6",
    "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgsTFHFDTlk": {
-   "source": "the_hindu",
-   "createdUtc": 1796742757,
-   "code": "DgsTFHFDTlk",
-   "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -307,23 +180,6 @@
    "status": "skipped",
    "reason": "Appeal rating too low"
   },
-  "DgsQnqtkkwn": {
-   "source": "newindianexpress",
-   "createdUtc": 1796741498,
-   "code": "DgsQnqtkkwn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Appeal rating too low"
-  },
-  "DgsQNRCCbnb": {
-   "source": "newindianexpress",
-   "createdUtc": 1796741290,
-   "code": "DgsQNRCCbnb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths",
-   "story": "bihar-boat-capssize-rohtas"
-  },
   "DgsdDkMnGJa": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796747996,
@@ -451,43 +307,6 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
-  },
-  "DgsRhcXlX3o": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796741970,
-   "code": "DgsRhcXlX3o",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgsRTbGiVY4": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796741827,
-   "code": "DgsRTbGiVY4",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "selvaperundhagai-delimitation",
-   "scene": "politics",
-   "head": [
-    "DMK Public Meetings"
-   ],
-   "sub": "DMK announces massive public meetings on delimitation.",
-   "photo": "political meeting crowd",
-   "caption": "📢 The DMK has announced massive public explanatory meetings regarding constituency delimitation.\n\n🏛️ The meetings will be held under the title 'Delimitation: The 59 Won for Us by Leader M.K. Stalin', as announced by the party.\n\n📍 The events are organized across Tamil Nadu by the DMK.\n\nWhat are your thoughts on this political announcement? 👇",
-   "tags": [
-    "Chennai seithigal",
-    "Tamil Nadu politics",
-    "MK Stalin",
-    "DMK news",
-    "Delimitation"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
    ]
   },
   "DgsdlyNhzSf": {
@@ -812,14 +631,6 @@
    "createdUtc": 1796743805,
    "code": "DgsVJ-IBehE",
    "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgsOP1vBvvv": {
-   "source": "timesofindia",
-   "createdUtc": 1796742003,
-   "code": "DgsOP1vBvvv",
-   "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
@@ -19666,6 +19477,161 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "DgzyXIjH0do": {
+   "source": "hindustantimes",
+   "createdUtc": 1797002101,
+   "code": "DgzyXIjH0do",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Escaped Vandalur Tiger Found"
+   ],
+   "sub": "12-year-old tiger tracked down in Chennai.",
+   "photo": "Bengal tiger wildlife rescue forest",
+   "caption": "🐅 The 12-year-old male tiger that escaped from the Vandalur Wildlife Rescue and Rehabilitation Centre has been spotted!\n\n📍 The animal was captured on camera on Friday morning in Chennai, reportedly moments before being hit by a tranquilliser dart.\n\n🎯 A veterinary team administered a tranquilliser dart to the tiger at around 5 am.\n\n🌿 However, after being hit by the dart, the tiger moved away from the spot and entered a nearby thicket.\n\nHave you heard any updates about this in your area? 👇",
+   "tags": [
+    "Vandalur Tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Chennai rescue",
+    "Tiger escape Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg0MDLWTOEg": {
+   "source": "hindustantimes",
+   "createdUtc": 1797000358,
+   "code": "Dg0MDLWTOEg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz8qv-nxUb": {
+   "source": "hindustantimes",
+   "createdUtc": 1796999401,
+   "code": "Dgz8qv-nxUb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: sports federation disciplinary conflict / personal dispute"
+  },
+  "Dgz3LTph22_": {
+   "source": "hindustantimes",
+   "createdUtc": 1796996754,
+   "code": "Dgz3LTph22_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzyVOGTlFJ": {
+   "source": "hindustantimes",
+   "createdUtc": 1796994007,
+   "code": "DgzyVOGTlFJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzaWLwJeZO": {
+   "source": "indianexpress",
+   "createdUtc": 1796999401,
+   "code": "DgzaWLwJeZO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dgz8qfqJrHI": {
+   "source": "indianexpress",
+   "createdUtc": 1796995802,
+   "code": "Dgz8qfqJrHI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: unverified or misleading political claim / AI-generated or satirical context involving political figures"
+  },
+  "DgzyUjXETP4": {
+   "source": "indianexpress",
+   "createdUtc": 1796994001,
+   "code": "DgzyUjXETP4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DgzvxykJU4n": {
+   "source": "indianexpress",
+   "createdUtc": 1796992684,
+   "code": "DgzvxykJU4n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0B4qYBd0g": {
+   "source": "timesnow",
+   "createdUtc": 1797002177,
+   "code": "Dg0B4qYBd0g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg0B14KsmIk": {
+   "source": "timesnow",
+   "createdUtc": 1797002154,
+   "code": "Dg0B14KsmIk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dg0BLp5Ce2W": {
+   "source": "timesnow",
+   "createdUtc": 1797001898,
+   "code": "Dg0BLp5Ce2W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0BCeRhK1q": {
+   "source": "timesnow",
+   "createdUtc": 1797001754,
+   "code": "Dg0BCeRhK1q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dgz_hmQBQNL": {
+   "source": "timesnow",
+   "createdUtc": 1797000940,
+   "code": "Dgz_hmQBQNL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz_EDuhtvV": {
+   "source": "timesnow",
+   "createdUtc": 1797000732,
+   "code": "Dgz_EDuhtvV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dgz-a8PHODm": {
+   "source": "timesnow",
+   "createdUtc": 1797000361,
+   "code": "Dgz-a8PHODm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dgz-VTjQ8os": {
+   "source": "timesnow",
+   "createdUtc": 1797000315,
+   "code": "Dgz-VTjQ8os",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
   }
  },
  "published": [
@@ -20522,5 +20488,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
