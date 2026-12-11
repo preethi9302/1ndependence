@@ -1,28 +1,5 @@
 {
  "posts": {
-  "DgqxOTpTbRS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796691479,
-   "code": "DgqxOTpTbRS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, international incident without local relevance"
-  },
-  "DgqwjZLhOB4": {
-   "source": "ndtv",
-   "createdUtc": 1796691357,
-   "code": "DgqwjZLhOB4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, Goa welfare agenda"
-  },
-  "DgqxhL3Hx1L": {
-   "source": "hindustantimes",
-   "createdUtc": 1796691601,
-   "code": "DgqxhL3Hx1L",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgrJlWFkT7L": {
    "source": "indianexpress",
    "createdUtc": 1796693402,
@@ -20078,6 +20055,45 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu and outside local daily life scope"
+  },
+  "DgyewNHBu4O": {
+   "source": "abpnadu",
+   "createdUtc": 1796950205,
+   "code": "DgyewNHBu4O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Motivation post"
+  },
+  "DgyhXweTbvs": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796951628,
+   "code": "DgyhXweTbvs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DgyhEKjTdz4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796951419,
+   "code": "DgyhEKjTdz4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "DgydfxCDW0q": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796949545,
+   "code": "DgydfxCDW0q",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Roundup post"
+  },
+  "DgydV9JT0fj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1796949467,
+   "code": "DgydV9JT0fj",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20879,5 +20895,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
