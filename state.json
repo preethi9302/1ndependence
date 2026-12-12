@@ -1,198 +1,5 @@
 {
  "posts": {
-  "DgufxmlIMZb": {
-   "source": "cnnnews18",
-   "createdUtc": 1796816522,
-   "code": "DgufxmlIMZb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguesGphjhk": {
-   "source": "cnnnews18",
-   "createdUtc": 1796815993,
-   "code": "DguesGphjhk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bolivia-clinic-prison-break"
-  },
-  "DgueB6cDkSU": {
-   "source": "cnnnews18",
-   "createdUtc": 1796815641,
-   "code": "DgueB6cDkSU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
-  },
-  "Dguf30xmdj3": {
-   "source": "polimernews",
-   "createdUtc": 1796816596,
-   "code": "Dguf30xmdj3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgufOSJjuBo": {
-   "source": "polimernews",
-   "createdUtc": 1796816260,
-   "code": "DgufOSJjuBo",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "chathiram-bsf-fisherwoman-welcome",
-   "scene": "general",
-   "head": [
-    "Fisherwoman Joins BSF"
-   ],
-   "sub": "Grand welcome given to BSF recruit in Chengalpattu.",
-   "photo": "festive celebration crowd",
-   "caption": "🎉 Fisherwoman gets grand military welcome in Tamil Nadu!\n\n📍 Residents of Sathurangapattinam in Chengalpattu district gave an enthusiastic welcome to a local fisherwoman selected as a soldier in the Border Security Force.\n\n🎆 The celebration featured band music, firecrackers, and flower garlands to honor her achievement.\n\n🇮🇳 Family and locals gathered in large numbers to celebrate her selection into the armed forces.\n\nHave you witnessed such a proud local celebration? 👇\n\n[Chennai news today, Tamil Nadu updates, Chengalpattu news, BSF fisherwoman, Army women India]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Chengalpattu news",
-    "BSF fisherwoman",
-    "Army women India"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgufOSJjuBo.jpg",
-   "photoPage": "https://stocksnap.io/photo/balloons-people-79A4E09475",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796818546/m90wwyghvksfudbth1eb.jpg",
-   "publishingAt": 1796818500
-  },
-  "DgueyCkMxhi": {
-   "source": "polimernews",
-   "createdUtc": 1796816144,
-   "code": "DgueyCkMxhi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vasantham-karthikeyan-court-case"
-  },
-  "Dguei_TG5Ug": {
-   "source": "polimernews",
-   "createdUtc": 1796815937,
-   "code": "Dguei_TG5Ug",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Behaviour"
-   ],
-   "sub": "Wildlife expert shares insights on escaped T37 tiger.",
-   "photo": "wild tiger in forest",
-   "caption": "🐅 Is the escaped Vandalur tiger a man-eater?\n\n📍 Wildlife experts have shared new insights regarding the behavior of the T37 tiger currently being tracked near Vandalur Zoo in Chengalpattu district.\n\n🌿 Experts note that a tiger's natural instinct is to hide and hunt silently.\n\n🔍 Search and rescue operations continue in the area with heightened precautions.\n\nHave you been following updates on the tiger search? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo tiger",
-    "Chengalpattu forest",
-    "Tiger missing Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgueYsEhdCO": {
-   "source": "polimernews",
-   "createdUtc": 1796815796,
-   "code": "DgueYsEhdCO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "dindigul-weed-killer-tragedy"
-  },
-  "DgueFrrAhlZ": {
-   "source": "polimernews",
-   "createdUtc": 1796815698,
-   "code": "DgueFrrAhlZ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "admk-sengottaiyan-edappadi-clash",
-   "scene": "politics",
-   "head": [
-    "Sengottaiyan Slams EPS"
-   ],
-   "sub": "ADMK leader hits back at Edappadi Palaniswami.",
-   "photo": "political meeting podium",
-   "caption": "🗣️ Is internal friction growing within ADMK?\n\n📍 Speaking in Tiruppur, senior leader Sengottaiyan criticized Edappadi Palaniswami, stating that he does not even know how to run a party.\n\n⚡ He retorted that instead of offering advice, EPS should look at where his own party's influence is shrinking.\n\n🏛️ The remarks have added fuel to ongoing political discussions across Tamil Nadu.\n\nWhat do you make of these political exchanges? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "ADMK updates",
-    "Edappadi Palaniswami",
-    "Sengottaiyan speech"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgud1W8ia7l": {
-   "source": "polimernews",
-   "createdUtc": 1796815504,
-   "code": "Dgud1W8ia7l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgudLV1Eotz": {
-   "source": "polimernews",
-   "createdUtc": 1796815184,
-   "code": "DgudLV1Eotz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgufbmPIVWG": {
-   "source": "sunnews",
-   "createdUtc": 1796816489,
-   "code": "DgufbmPIVWG",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "coimbatore-gold-rhenium-adulteration",
-   "scene": "business",
-   "head": [
-    "Gold Adulteration Shock"
-   ],
-   "sub": "Tests confirm rhenim mixed in gold in Coimbatore.",
-   "photo": "gold jewellery store",
-   "caption": "🪙 Are you sure about the purity of the gold you buy?\n\n📍 Tests in Coimbatore have confirmed that rhenium is being mixed into gold, causing widespread shock among buyers.\n\n🔍 The finding highlights serious concerns for customers purchasing 22-carat gold in the region.\n\n⚠️ Experts advise buyers to be extremely cautious and verify purity testing methods before making purchases.\n\nDid you know about this new adulteration trick? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu gold rate",
-    "Coimbatore news",
-    "22 Carat gold purity",
-    "Gold testing Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgueGiZoA3L": {
-   "source": "sunnews",
-   "createdUtc": 1796815649,
-   "code": "DgueGiZoA3L",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "DguhzENC16w": {
    "source": "the_hindu",
    "createdUtc": 1796817679,
@@ -448,29 +255,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Political statements and challenges"
-  },
-  "Dgufp1XikXF": {
-   "source": "thanthitv",
-   "createdUtc": 1796816498,
-   "code": "Dgufp1XikXF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine court warnings and legal notices"
-  },
-  "DgufFG3DnX-": {
-   "source": "thanthitv",
-   "createdUtc": 1796816189,
-   "code": "DgufFG3DnX-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguehNRDxsU": {
-   "source": "newindianexpress",
-   "createdUtc": 1796815890,
-   "code": "DguehNRDxsU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations, stunts involving safety risks"
   },
   "DgumPi2E6qB": {
    "source": "newstamil24x7digital",
@@ -1020,30 +804,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DguftcFRonD": {
-   "source": "indiatoday",
-   "createdUtc": 1796816554,
-   "code": "DguftcFRonD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic / outside core Chennai focus"
-  },
-  "DgueUBDxj1j": {
-   "source": "indiatoday",
-   "createdUtc": 1796815795,
-   "code": "DgueUBDxj1j",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside core Chennai focus"
-  },
-  "DguctB9yAC4": {
-   "source": "indiatoday",
-   "createdUtc": 1796815044,
-   "code": "DguctB9yAC4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo / show clip"
-  },
   "DgutZBApNc-": {
    "source": "abpnadu",
    "createdUtc": 1796823661,
@@ -1236,27 +996,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DguefiQSQMt": {
-   "source": "timesofindia",
-   "createdUtc": 1796815929,
-   "code": "DguefiQSQMt",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DguUJGlhXe9": {
-   "source": "timesofindia",
-   "createdUtc": 1796815200,
-   "code": "DguUJGlhXe9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgudEWFABZR": {
-   "source": "timesofindia",
-   "createdUtc": 1796815105,
-   "code": "DgudEWFABZR",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguwJCNh2Ar": {
    "source": "ndtv",
    "createdUtc": 1796825154,
@@ -1306,13 +1045,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DguexXBBjna": {
-   "source": "ndtv",
-   "createdUtc": 1796815949,
-   "code": "DguexXBBjna",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguwiwTnwh5": {
    "source": "hindustantimes",
    "createdUtc": 1796825313,
@@ -1359,13 +1091,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796817602,
    "code": "Dguh8d4H4hB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgufw3aHx47": {
-   "source": "hindustantimes",
-   "createdUtc": 1796816515,
-   "code": "Dgufw3aHx47",
    "rising": false,
    "status": "unjudged"
   },
@@ -20901,6 +20626,190 @@
    "rising": false,
    "status": "skipped",
    "reason": "Corporate clean energy interview, no direct news event."
+  },
+  "Dg2OVHKJfxW": {
+   "source": "cnnnews18",
+   "createdUtc": 1797075811,
+   "code": "Dg2OVHKJfxW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2NFUOgcdO": {
+   "source": "cnnnews18",
+   "createdUtc": 1797075230,
+   "code": "Dg2NFUOgcdO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or generic explanatory pieces"
+  },
+  "Dg2L_SMiOgm": {
+   "source": "cnnnews18",
+   "createdUtc": 1797074583,
+   "code": "Dg2L_SMiOgm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2Lo_nMQcw": {
+   "source": "cnnnews18",
+   "createdUtc": 1797074444,
+   "code": "Dg2Lo_nMQcw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2Kp6GCE36": {
+   "source": "cnnnews18",
+   "createdUtc": 1797073884,
+   "code": "Dg2Kp6GCE36",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2Jb_mkttY": {
+   "source": "cnnnews18",
+   "createdUtc": 1797073286,
+   "code": "Dg2Jb_mkttY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2GRJSFQRd": {
+   "source": "cnnnews18",
+   "createdUtc": 1797071584,
+   "code": "Dg2GRJSFQRd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2F5Y9mXh-": {
+   "source": "cnnnews18",
+   "createdUtc": 1797071389,
+   "code": "Dg2F5Y9mXh-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "abhishek-banerjee-convoy-attack"
+  },
+  "Dg2Nt1lmgEa": {
+   "source": "polimernews",
+   "createdUtc": 1797075490,
+   "code": "Dg2Nt1lmgEa",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2MUv-DYVf": {
+   "source": "polimernews",
+   "createdUtc": 1797074787,
+   "code": "Dg2MUv-DYVf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2KtGDEm0V": {
+   "source": "polimernews",
+   "createdUtc": 1797073936,
+   "code": "Dg2KtGDEm0V",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2KKdODSUs": {
+   "source": "polimernews",
+   "createdUtc": 1797073666,
+   "code": "Dg2KKdODSUs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2JFStDiio": {
+   "source": "polimernews",
+   "createdUtc": 1797073124,
+   "code": "Dg2JFStDiio",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sekar-babu-tvk-attack"
+  },
+  "Dg2I5mGFW1C": {
+   "source": "polimernews",
+   "createdUtc": 1797073003,
+   "code": "Dg2I5mGFW1C",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2IBxQBa4y": {
+   "source": "polimernews",
+   "createdUtc": 1797072510,
+   "code": "Dg2IBxQBa4y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2HdD2Eei8": {
+   "source": "polimernews",
+   "createdUtc": 1797072244,
+   "code": "Dg2HdD2Eei8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2NsFjolIM": {
+   "source": "sunnews",
+   "createdUtc": 1797075479,
+   "code": "Dg2NsFjolIM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or sports scores outside local relevance"
+  },
+  "Dg2NScFoibJ": {
+   "source": "sunnews",
+   "createdUtc": 1797075269,
+   "code": "Dg2NScFoibJ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2NDZOyMmp": {
+   "source": "sunnews",
+   "createdUtc": 1797075173,
+   "code": "Dg2NDZOyMmp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2M26Qo163": {
+   "source": "sunnews",
+   "createdUtc": 1797075043,
+   "code": "Dg2M26Qo163",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2LDRzIvU3": {
+   "source": "sunnews",
+   "createdUtc": 1797074173,
+   "code": "Dg2LDRzIvU3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2KaGCoF9G": {
+   "source": "sunnews",
+   "createdUtc": 1797073759,
+   "code": "Dg2KaGCoF9G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2Jz_EoSte": {
+   "source": "sunnews",
+   "createdUtc": 1797073446,
+   "code": "Dg2Jz_EoSte",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2JKNYE8vM": {
+   "source": "sunnews",
+   "createdUtc": 1797073100,
+   "code": "Dg2JKNYE8vM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -21823,5 +21732,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
