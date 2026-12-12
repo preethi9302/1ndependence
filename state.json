@@ -20052,7 +20052,7 @@
    "createdUtc": 1797079147,
    "code": "Dg2UsCJuuor",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "kanimozhi-rajinikanth-birthday",
    "scene": "cinema",
@@ -20620,14 +20620,6 @@
  },
  "published": [
   {
-   "id": "Dgulsa1CSIa",
-   "mediaId": "18136494946772176",
-   "story": "madras-high-court-microplastic",
-   "source": "news18tamilnadu",
-   "scene": "general",
-   "at": 1796825805
-  },
-  {
    "id": "DgusLZ0ular",
    "mediaId": "18102984125234966",
    "story": "love-and-war-trailer",
@@ -20786,6 +20778,14 @@
    "source": "newstamil24x7digital",
    "scene": "cricket",
    "at": 1797081348
+  },
+  {
+   "id": "Dg2UsCJuuor",
+   "mediaId": "18150073285587715",
+   "story": "kanimozhi-rajinikanth-birthday",
+   "source": "abpnadu",
+   "scene": "cinema",
+   "at": 1797088558
   }
  ],
  "log": [
@@ -21547,6 +21547,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797081334/fnzjk4avruv4n4jioxgp.jpg",
    "permalink": "https://www.instagram.com/p/Dg2Y3xuDH4r/",
    "synced": true
+  },
+  {
+   "number": 70,
+   "at": 1797088558,
+   "headline": "KH x RK Wish Rajinikanth",
+   "caption": "🎬 The team behind KH x RK has released a special poster to wish Superstar Rajinikanth on his birthday!\n\n⭐ The celebratory post brought together fans and film enthusiasts to celebrate the iconic actor's special day.\n\n📍 The announcement was made across Tamil Nadu, delighting Kollywood fans.\n\n🤔 What is your favorite Rajinikanth movie of all time? 👇\n\n[Rajinikanth birthday, Chennai cinema, Kollywood news, Kamal Haasan, Tamil Nadu movies]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/Dg2UsCJuuor/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797088543/ehj4qihs1ush4lawerdy.jpg",
+   "permalink": "https://www.instagram.com/p/Dg2mn01mu0O/",
+   "synced": false
   }
  ],
  "cursor": 3
