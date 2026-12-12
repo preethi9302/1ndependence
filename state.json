@@ -1,144 +1,10 @@
 {
  "posts": {
-  "DgvCDCkSf_C": {
-   "source": "news7tamil",
-   "createdUtc": 1796834518,
-   "code": "DgvCDCkSf_C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvB-lKBj5o": {
-   "source": "news7tamil",
-   "createdUtc": 1796834455,
-   "code": "DgvB-lKBj5o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvBqItBDUO": {
-   "source": "news7tamil",
-   "createdUtc": 1796834287,
-   "code": "DgvBqItBDUO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvBZUGhtTG": {
-   "source": "news7tamil",
-   "createdUtc": 1796834150,
-   "code": "DgvBZUGhtTG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvBFugBN-9": {
-   "source": "news7tamil",
-   "createdUtc": 1796833989,
-   "code": "DgvBFugBN-9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvAxpHBn3m": {
-   "source": "news7tamil",
-   "createdUtc": 1796833825,
-   "code": "DgvAxpHBn3m",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvAmxLv_-Y": {
-   "source": "news7tamil",
-   "createdUtc": 1796833761,
-   "code": "DgvAmxLv_-Y",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvAjYXRWNA": {
-   "source": "news7tamil",
-   "createdUtc": 1796833731,
-   "code": "DgvAjYXRWNA",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvB-w4AOIx": {
-   "source": "indiatoday",
-   "createdUtc": 1796834510,
-   "code": "DgvB-w4AOIx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections (including results)"
-  },
-  "DgvB9dNnV5y": {
-   "source": "abpnadu",
-   "createdUtc": 1796834471,
-   "code": "DgvB9dNnV5y",
-   "rising": true,
-   "status": "skipped",
-   "reason": "One leader criticising another or routine political statements without major direct policy impact."
-  },
-  "Dgu_1oHuEbv": {
-   "source": "abpnadu",
-   "createdUtc": 1796833335,
-   "code": "Dgu_1oHuEbv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague; lacks specific area, district, or reason."
-  },
-  "Dgu_YUCuRSE": {
-   "source": "abpnadu",
-   "createdUtc": 1796833095,
-   "code": "Dgu_YUCuRSE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dgu-_PkkfJS": {
-   "source": "abpnadu",
-   "createdUtc": 1796832909,
-   "code": "Dgu-_PkkfJS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: US space mining plan is not relevant to Chennai or Tamil Nadu daily life and does not meet the appeal threshold."
-  },
   "DgvCelszh-R": {
    "source": "jayaplusnews",
    "createdUtc": 1796834719,
    "code": "DgvCelszh-R",
    "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened."
-  },
-  "DgvCEH3z_lK": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796834502,
-   "code": "DgvCEH3z_lK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and crime news violate skip rules."
-  },
-  "DgvBMxlTZUP": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796834049,
-   "code": "DgvBMxlTZUP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political opinion/statement without significant policy decision."
-  },
-  "DgvAFGNz-Ei": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796833462,
-   "code": "DgvAFGNz-Ei",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu_5Qdz-AQ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796833365,
-   "code": "Dgu_5Qdz-AQ",
-   "rising": true,
    "status": "skipped",
    "reason": "Caption too vague to tell what happened."
   },
@@ -149,14 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not related to Chennai or Tamil Nadu and lacks local relevance."
-  },
-  "Dgu9rBUAEzD": {
-   "source": "timesofindia",
-   "createdUtc": 1796833803,
-   "code": "Dgu9rBUAEzD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National appointment not specific to Chennai or Tamil Nadu daily life."
   },
   "DgvIrKgucuq": {
    "source": "ndtv",
@@ -189,38 +47,6 @@
    "code": "DgvEKiYJJpf",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgvCB7BsWmb": {
-   "source": "ndtv",
-   "createdUtc": 1796834639,
-   "code": "DgvCB7BsWmb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Politics outside Tamil Nadu/Chennai"
-  },
-  "DgvAYEnxJg3": {
-   "source": "ndtv",
-   "createdUtc": 1796833658,
-   "code": "DgvAYEnxJg3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgu_EehN9d-": {
-   "source": "ndtv",
-   "createdUtc": 1796833152,
-   "code": "Dgu_EehN9d-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgu_Fqhh-nj": {
-   "source": "ndtv",
-   "createdUtc": 1796832905,
-   "code": "Dgu_Fqhh-nj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgvHoW4n5Ds": {
    "source": "hindustantimes",
@@ -262,22 +88,6 @@
    "status": "skipped",
    "reason": "Vague caption"
   },
-  "Dgu5-X_H8IR": {
-   "source": "hindustantimes",
-   "createdUtc": 1796832901,
-   "code": "Dgu5-X_H8IR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgvOiPiEXH3": {
-   "source": "indianexpress",
-   "createdUtc": 1796833801,
-   "code": "DgvOiPiEXH3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgvLvJbgF0i": {
    "source": "timesnow",
    "createdUtc": 1796839635,
@@ -311,13 +121,6 @@
    "createdUtc": 1796834838,
    "code": "DgvCr0WPeGl",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgvA3pShFC7": {
-   "source": "timesnow",
-   "createdUtc": 1796833873,
-   "code": "DgvA3pShFC7",
-   "rising": true,
    "status": "unjudged"
   },
   "DgvLmoBIUh8": {
@@ -404,34 +207,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgvA9-tMfBw": {
-   "source": "polimernews",
-   "createdUtc": 1796834133,
-   "code": "DgvA9-tMfBw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvBKYRCZW5": {
-   "source": "polimernews",
-   "createdUtc": 1796834027,
-   "code": "DgvBKYRCZW5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvAFprMfMH": {
-   "source": "polimernews",
-   "createdUtc": 1796833552,
-   "code": "DgvAFprMfMH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvAGGGOWAk": {
-   "source": "polimernews",
-   "createdUtc": 1796833470,
-   "code": "DgvAGGGOWAk",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvCrPTInQQ": {
    "source": "sunnews",
    "createdUtc": 1796834824,
@@ -439,20 +214,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgvB1WME47H": {
-   "source": "sunnews",
-   "createdUtc": 1796834378,
-   "code": "DgvB1WME47H",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu_Od4oKa9": {
-   "source": "sunnews",
-   "createdUtc": 1796833016,
-   "code": "Dgu_Od4oKa9",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgvKQPwCNGr": {
    "source": "the_hindu",
@@ -492,15 +253,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "Dgu_aD2iHQp": {
-   "source": "the_hindu",
-   "createdUtc": 1796833484,
-   "code": "Dgu_aD2iHQp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
   },
   "DgvH-7EpfrA": {
    "source": "puthiyathalaimurai",
@@ -621,13 +373,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgvAxjXghVl": {
-   "source": "thanthitv",
-   "createdUtc": 1796833858,
-   "code": "DgvAxjXghVl",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgvRU8ozhTQ": {
    "source": "newindianexpress",
    "createdUtc": 1796842654,
@@ -652,68 +397,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts",
    "story": "delhi-boy-murder"
-  },
-  "DgvB4KcE82g": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834498,
-   "code": "DgvB4KcE82g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvB4M7D3iW": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834459,
-   "code": "DgvB4M7D3iW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvBlgXCQmS": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834321,
-   "code": "DgvBlgXCQmS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvBK2bjc6A": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834067,
-   "code": "DgvBK2bjc6A",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvBLDUl_Zc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834049,
-   "code": "DgvBLDUl_Zc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvBCvviNAg": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796834039,
-   "code": "DgvBCvviNAg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvAtMcjU5Q": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796833816,
-   "code": "DgvAtMcjU5Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvAaRrDveA": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796833760,
-   "code": "DgvAaRrDveA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgvKSBjtB7_": {
    "source": "news18tamilnadu",
@@ -20751,6 +20434,186 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dg2v6WJhU_I": {
+   "source": "news7tamil",
+   "createdUtc": 1797093418,
+   "code": "Dg2v6WJhU_I",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Holiday"
+   ],
+   "sub": "Vandalur Zoo remains closed tomorrow.",
+   "photo": "zoo entrance gate",
+   "caption": "🐅 Will Vandalur Zoo remain closed tomorrow too?\n\n🦁 The park holiday has been extended, according to the latest update.\n\n📍 Vandalur, Chennai, Tamil Nadu.\n\nHave you planned a visit to the zoo this week? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu updates",
+    "Zoo leave",
+    "Tiger escape Chennai"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg2vqHABCUf": {
+   "source": "news7tamil",
+   "createdUtc": 1797093285,
+   "code": "Dg2vqHABCUf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2vXf3BFMy": {
+   "source": "news7tamil",
+   "createdUtc": 1797093133,
+   "code": "Dg2vXf3BFMy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2ugn-CFzq": {
+   "source": "news7tamil",
+   "createdUtc": 1797092730,
+   "code": "Dg2ugn-CFzq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2uibVhLMS": {
+   "source": "news7tamil",
+   "createdUtc": 1797092698,
+   "code": "Dg2uibVhLMS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2thx3hhFg": {
+   "source": "news7tamil",
+   "createdUtc": 1797092168,
+   "code": "Dg2thx3hhFg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2tSavhbsr": {
+   "source": "news7tamil",
+   "createdUtc": 1797092043,
+   "code": "Dg2tSavhbsr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2sVyChpJ4": {
+   "source": "news7tamil",
+   "createdUtc": 1797091546,
+   "code": "Dg2sVyChpJ4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2e-2kBLwn": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797084865,
+   "code": "Dg2e-2kBLwn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2d118hWBG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797084002,
+   "code": "Dg2d118hWBG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2dPECheeJ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797083673,
+   "code": "Dg2dPECheeJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2cIUUBpxS": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797083090,
+   "code": "Dg2cIUUBpxS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2unyAyANY": {
+   "source": "indiatoday",
+   "createdUtc": 1797092792,
+   "code": "Dg2unyAyANY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2tdKPytR-": {
+   "source": "indiatoday",
+   "createdUtc": 1797092133,
+   "code": "Dg2tdKPytR-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic / border security conflict"
+  },
+  "Dg2tNb6SYXj": {
+   "source": "indiatoday",
+   "createdUtc": 1797092043,
+   "code": "Dg2tNb6SYXj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2qOuCEdWS": {
+   "source": "indiatoday",
+   "createdUtc": 1797090438,
+   "code": "Dg2qOuCEdWS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chamoli-wedding-vehicle-accident"
+  },
+  "Dg2pAkDCtqP": {
+   "source": "indiatoday",
+   "createdUtc": 1797089870,
+   "code": "Dg2pAkDCtqP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and attacks"
+  },
+  "Dg2nF4biG9j": {
+   "source": "indiatoday",
+   "createdUtc": 1797088824,
+   "code": "Dg2nF4biG9j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2mdYvSNq8": {
+   "source": "indiatoday",
+   "createdUtc": 1797088464,
+   "code": "Dg2mdYvSNq8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news without local relevance"
+  },
+  "Dg2kyIqSg3z": {
+   "source": "indiatoday",
+   "createdUtc": 1797087634,
+   "code": "Dg2kyIqSg3z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview / personal reflection without direct local impact"
   }
  },
  "published": [
@@ -21695,5 +21558,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
