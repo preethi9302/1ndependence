@@ -1,37 +1,5 @@
 {
  "posts": {
-  "Dgtea-rCwTK": {
-   "source": "timesnow",
-   "createdUtc": 1796782282,
-   "code": "Dgtea-rCwTK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
-  "Dgtb5npoDqX": {
-   "source": "timesnow",
-   "createdUtc": 1796780938,
-   "code": "Dgtb5npoDqX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgteK2jhyi2": {
-   "source": "cnnnews18",
-   "createdUtc": 1796782129,
-   "code": "DgteK2jhyi2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "Dgtc8iLBX3j": {
-   "source": "cnnnews18",
-   "createdUtc": 1796781487,
-   "code": "Dgtc8iLBX3j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topics"
-  },
   "Dgthx1jnJPf": {
    "source": "polimernews",
    "createdUtc": 1796784039,
@@ -226,49 +194,6 @@
    "createdUtc": 1796782556,
    "code": "Dgte-4_oJmZ",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgteVIio-nI": {
-   "source": "sunnews",
-   "createdUtc": 1796782283,
-   "code": "DgteVIio-nI",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo Raises Walls"
-   ],
-   "sub": "Zoo builds barriers after tiger movement reported.",
-   "photo": "zoo entrance wall",
-   "caption": "🐯 Vandalur zoo administration has increased the height of the boundary wall near the wildlife rehabilitation center entrance after tiger movement was reported nearby. \n\n🏗️ Intensive work to install fences and barriers is underway in areas surrounding the forest where the compound wall height is low.\n\nHave you visited the Vandalur zoo recently? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Tiger T37",
-    "Chennai wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgtc83SITaP": {
-   "source": "sunnews",
-   "createdUtc": 1796781487,
-   "code": "Dgtc83SITaP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: children"
-  },
-  "DgtcdeiIkgT": {
-   "source": "sunnews",
-   "createdUtc": 1796781234,
-   "code": "DgtcdeiIkgT",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -735,33 +660,6 @@
     "major"
    ]
   },
-  "DgtbdfoCUTU": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796780706,
-   "code": "DgtbdfoCUTU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "kharge-traitor-statement",
-   "scene": "politics",
-   "head": [
-    "Kharge Denies Traitor Tag"
-   ],
-   "sub": "Congress chief says no one was told to call names.",
-   "photo": "Mallikarjun Kharge speech",
-   "caption": "🗣️ \"I have never called anyone a traitor,\" says Mallikarjun Kharge!\n\n🏛️ Congress National President Mallikarjun Kharge stated that he has never called anyone a traitor and does not wish to do so either.\n\n📝 He further clarified that they have not instructed anyone to call others traitors or write such words on walls.\n\nWhat do you think about this statement? 👇",
-   "tags": [
-    "Mallikarjun Kharge",
-    "Congress Tamil Nadu",
-    "DMK politics",
-    "Tamil Nadu politics",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgtsxYiB5nd": {
    "source": "news7tamil",
    "createdUtc": 1796789782,
@@ -977,14 +875,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International news irrelevant to Chennai and Tamil Nadu."
-  },
-  "DgtejnPk4Wa": {
-   "source": "indiatoday",
-   "createdUtc": 1796782328,
-   "code": "DgtejnPk4Wa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National politics about Uttar Pradesh, not related to Chennai or Tamil Nadu."
   },
   "DgtvJ1kJVWa": {
    "source": "abpnadu",
@@ -1228,15 +1118,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine spiritual gathering outside Chennai with low local impact and appeal score below threshold."
-  },
-  "Dgr6vKog8YX": {
-   "source": "timesofindia",
-   "createdUtc": 1796781603,
-   "code": "Dgr6vKog8YX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bhagirathpura-girl-crime"
   },
   "DgtxzCXBHc_": {
    "source": "ndtv",
@@ -20303,6 +20184,265 @@
    "rising": false,
    "status": "skipped",
    "reason": "Notices, minor events"
+  },
+  "Dg1MwgTpqzy": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797041435,
+   "code": "Dg1MwgTpqzy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1MfCElsgA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797041306,
+   "code": "Dg1MfCElsgA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt"
+   ],
+   "sub": "Forest dept searches for tiger for 8 days.",
+   "photo": "forest trees wildlife",
+   "caption": "🐅 8 days and counting for the missing tiger!\n\n🌿 The search for the escaped tiger entered its 8th day near Vandalur, with forest department teams taking intensive steps to trace the animal.\n\n🔍 Authorities continue combing operations in the area.\n\nHave you heard any updates about this in your area? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Tamil Nadu wildlife",
+    "Chennai zoo news",
+    "Vandalur zoo tiger",
+    "Tamil Nadu seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg1Lyr5JjVG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040930,
+   "code": "Dg1Lyr5JjVG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "8th Day Tiger Search"
+   ],
+   "sub": "Intensive efforts on to catch the escaped tiger.",
+   "photo": "dense forest trees",
+   "caption": "🐅 Search operation enters the 8th day!\n\n🌳 Intensive measures are underway by the Vandalur Zoo and forest teams to safely capture the tiger that escaped near Vandalur.\n\n🔍 Officials are continuing their efforts in the surrounding region.\n\nWhat do you think about the forest team's efforts? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai tiger escape",
+    "Tamil Nadu wildlife",
+    "Vandalur search",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg1LT_YpAaK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040732,
+   "code": "Dg1LT_YpAaK",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "edappadi-rose-mynas",
+   "scene": "general",
+   "head": [
+    "Rose Mynas Flock Edappadi"
+   ],
+   "sub": "Over 3,000 rose mynas spotted flying together.",
+   "photo": "birds flying in sky",
+   "caption": "🐦 Over 3,000 rose mynas put up a stunning aerial show!\n\n🌆 More than 3,000 rose mynas gathered together and flew across the evening sky in Edappadi, Salem district.\n\n👥 Local residents stopped to watch and enjoy the amazing natural sight.\n\nHave you ever seen such a large bird flock in your town? 👇",
+   "tags": [
+    "Edappadi news",
+    "Salem birds",
+    "Tamil Nadu nature",
+    "Rose myna flock",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg1LILJBXh8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040602,
+   "code": "Dg1LILJBXh8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt"
+   ],
+   "sub": "Forest department searches for tiger for 8 days.",
+   "photo": "forest bushes wildlife",
+   "caption": "🐅 Day 8 of the Vandalur tiger search!\n\n🌲 The forest department is continuing its intensive search operations to trace the tiger near Vandalur Zoo.\n\n🔍 Teams are working around the clock to locate the animal safely.\n\nAre you following updates on this search? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai zoo",
+    "Tamil Nadu forest department",
+    "Vandalur escaped tiger",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg1KqVqhWTn": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040345,
+   "code": "Dg1KqVqhWTn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1KWtxyCHR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040196,
+   "code": "Dg1KWtxyCHR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "indian-stock-market-rise",
+   "scene": "business",
+   "head": [
+    "Indian Market Defies Drop"
+   ],
+   "sub": "How Indian stock market rose despite global slump.",
+   "photo": "stock market chart graph",
+   "caption": "📈 How did the Indian stock market defy global trends?\n\n💼 While international markets experienced a downturn, the Indian stock market managed to rise against the global slump.\n\n📊 Analysts are reviewing the economic factors behind this resilience.\n\nHave your investments been affected by market changes lately? 👇",
+   "tags": [
+    "Indian stock market",
+    "Sensex news",
+    "Business news India",
+    "Chennai business",
+    "Tamil Nadu economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg1KTX9JhVb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797040147,
+   "code": "Dg1KTX9JhVb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1MfdNu_KZ": {
+   "source": "thanthitv",
+   "createdUtc": 1797041295,
+   "code": "Dg1MfdNu_KZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rajinikanth-thoothukudi-banner",
+   "scene": "cinema",
+   "head": [
+    "Ramarajan Greets Rajini"
+   ],
+   "sub": "Actor Ramarajan sends birthday wishes to Rajinikanth.",
+   "photo": "cinema celebration birthday",
+   "caption": "🎬 Birthday wishes pour in for Superstar Rajinikanth!\n\n✨ Actor Ramarajan extended his heartfelt greetings to actor Rajinikanth on his birthday.\n\n🎉 Fans and cinema celebrities have been sharing wishes across Tamil Nadu.\n\nDid you wish your favourite star today? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Ramarajan news",
+    "Kollywood cinema",
+    "Chennai cinema news",
+    "Tamil Nadu film updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg1Lot2Nbk6": {
+   "source": "thanthitv",
+   "createdUtc": 1797040847,
+   "code": "Dg1Lot2Nbk6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1LF4qhAyt": {
+   "source": "thanthitv",
+   "createdUtc": 1797040563,
+   "code": "Dg1LF4qhAyt",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Kanimozhi Greets Rajini"
+   ],
+   "sub": "DMK MP Kanimozhi wishes Rajinikanth on birthday.",
+   "photo": "celebration flowers greeting",
+   "caption": "🎂 Birthday greetings from political leaders!\n\n✨ DMK leader and MP Kanimozhi extended her warm birthday wishes to actor Rajinikanth.\n\n🎉 Wishes have been pouring in from leaders and fans across Tamil Nadu for the superstar.\n\nDid you send a birthday message to your icon today? 👇",
+   "tags": [
+    "Kanimozhi Rajinikanth",
+    "Rajinikanth birthday",
+    "DMK news",
+    "Chennai cinema",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg1KUUmhhIi": {
+   "source": "thanthitv",
+   "createdUtc": 1797040189,
+   "code": "Dg1KUUmhhIi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1KL-BsGVq": {
+   "source": "thanthitv",
+   "createdUtc": 1797040087,
+   "code": "Dg1KL-BsGVq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1J7PCCBQ2": {
+   "source": "thanthitv",
+   "createdUtc": 1797039987,
+   "code": "Dg1J7PCCBQ2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1JdOwpY1J": {
+   "source": "thanthitv",
+   "createdUtc": 1797039792,
+   "code": "Dg1JdOwpY1J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1JZV3ibBw": {
+   "source": "thanthitv",
+   "createdUtc": 1797039742,
+   "code": "Dg1JZV3ibBw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -21200,5 +21340,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
