@@ -1,21 +1,5 @@
 {
  "posts": {
-  "DgvVZ7Jh-FM": {
-   "source": "ndtv",
-   "createdUtc": 1796844604,
-   "code": "DgvVZ7Jh-FM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
-  },
-  "Dgv3trMDeOr": {
-   "source": "indianexpress",
-   "createdUtc": 1796844601,
-   "code": "Dgv3trMDeOr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and out-of-state incidents are not covered."
-  },
   "DgvjTr8kuaP": {
    "source": "polimernews",
    "createdUtc": 1796851962,
@@ -21002,6 +20986,46 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg211k8hyo7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797096568,
+   "code": "Dg211k8hyo7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2zQsxCTq7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797095174,
+   "code": "Dg2zQsxCTq7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2zJWkiipr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797095151,
+   "code": "Dg2zJWkiipr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2y5jACTpr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797094986,
+   "code": "Dg2y5jACTpr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2yFN2HUj-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797094597,
+   "code": "Dg2yFN2HUj-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delimitation-2029-debate"
   }
  },
  "published": [
@@ -21957,5 +21981,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
