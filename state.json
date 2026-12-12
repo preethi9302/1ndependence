@@ -1,136 +1,5 @@
 {
  "posts": {
-  "DguG_P1hMU9": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796803716,
-   "code": "DguG_P1hMU9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguGNYLBrDk": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796803162,
-   "code": "DguGNYLBrDk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguFUdLBfD6": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796802735,
-   "code": "DguFUdLBfD6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DguEvp_ByN5": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796802436,
-   "code": "DguEvp_ByN5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DguH0aajVPl": {
-   "source": "indiatoday",
-   "createdUtc": 1796803962,
-   "code": "DguH0aajVPl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguGDgtyDVG": {
-   "source": "indiatoday",
-   "createdUtc": 1796803040,
-   "code": "DguGDgtyDVG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguFItGy7ZA": {
-   "source": "indiatoday",
-   "createdUtc": 1796802603,
-   "code": "DguFItGy7ZA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Gorakhpur, Uttar Pradesh is outside Chennai and Tamil Nadu and does not affect daily life there"
-  },
-  "DguH-hPpq1V": {
-   "source": "abpnadu",
-   "createdUtc": 1796804046,
-   "code": "DguH-hPpq1V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguHnNDparY": {
-   "source": "abpnadu",
-   "createdUtc": 1796803855,
-   "code": "DguHnNDparY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguHNeiplWm": {
-   "source": "abpnadu",
-   "createdUtc": 1796803644,
-   "code": "DguHNeiplWm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguG2UaCfyO": {
-   "source": "abpnadu",
-   "createdUtc": 1796803478,
-   "code": "DguG2UaCfyO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguGi25jPi0": {
-   "source": "abpnadu",
-   "createdUtc": 1796803321,
-   "code": "DguGi25jPi0",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Spotted"
-   ],
-   "sub": "A tiger at Vandalur Zoo was caught on camera.",
-   "photo": "zoo tiger enclosure",
-   "caption": "🐅 A tiger at Vandalur Zoo has been caught on camera again, with a video going viral.\n\n📍 The incident was reported at Vandalur Zoo in Tamil Nadu.\n\n📹 The animal was spotted by a camera, sparking widespread interest and viral circulation of the footage.\n\nWhat do you think about this wild sighting? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Vandalur Zoo",
-    "Tiger sighting",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DguGHokACdw": {
-   "source": "abpnadu",
-   "createdUtc": 1796803107,
-   "code": "DguGHokACdw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguFdL-juSU": {
-   "source": "abpnadu",
-   "createdUtc": 1796802763,
-   "code": "DguFdL-juSU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DguLpqIz3aU": {
    "source": "jayaplusnews",
    "createdUtc": 1796806017,
@@ -224,22 +93,6 @@
    "status": "skipped",
    "reason": "Sensitive topic: children"
   },
-  "DguGPZoT9VU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796803185,
-   "code": "DguGPZoT9VU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensory-heavy regional incident without major statewide impact or high appeal rating."
-  },
-  "DguF70_zgb2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796803064,
-   "code": "DguF70_zgb2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption is too vague and lacks details about what happened."
-  },
   "DguJq5kg01e": {
    "source": "timesofindia",
    "createdUtc": 1796805534,
@@ -279,22 +132,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DguGaYhh-cU": {
-   "source": "ndtv",
-   "createdUtc": 1796803205,
-   "code": "DguGaYhh-cU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Kerala temple news, not directly affecting daily life in Chennai or Tamil Nadu."
-  },
-  "DguF0L2Pd6T": {
-   "source": "ndtv",
-   "createdUtc": 1796803169,
-   "code": "DguF0L2Pd6T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DguZWyYn51a": {
    "source": "hindustantimes",
@@ -20098,6 +19935,223 @@
    "rising": false,
    "status": "skipped",
    "reason": "International diplomatic statements regarding India-Canada trade targets."
+  },
+  "Dg12IJQO-Ud": {
+   "source": "timesnow",
+   "createdUtc": 1797063187,
+   "code": "Dg12IJQO-Ud",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg12BO6p_oP": {
+   "source": "timesnow",
+   "createdUtc": 1797063077,
+   "code": "Dg12BO6p_oP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "maharashtra-acid-leak"
+  },
+  "Dg11ju7hHRc": {
+   "source": "timesnow",
+   "createdUtc": 1797062890,
+   "code": "Dg11ju7hHRc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg10ephI2TC": {
+   "source": "timesnow",
+   "createdUtc": 1797062307,
+   "code": "Dg10ephI2TC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg1zek3oNyU": {
+   "source": "timesnow",
+   "createdUtc": 1797061786,
+   "code": "Dg1zek3oNyU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg1zMk0ubPX": {
+   "source": "timesnow",
+   "createdUtc": 1797061605,
+   "code": "Dg1zMk0ubPX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg1y-MlBgcv": {
+   "source": "timesnow",
+   "createdUtc": 1797061524,
+   "code": "Dg1y-MlBgcv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg1y-uei4Hj": {
+   "source": "timesnow",
+   "createdUtc": 1797061496,
+   "code": "Dg1y-uei4Hj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "niagara-falls-modi-canada"
+  },
+  "Dg11truiONv": {
+   "source": "cnnnews18",
+   "createdUtc": 1797062905,
+   "code": "Dg11truiONv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope and lacks direct daily impact on local residents."
+  },
+  "Dg11THZxSxB": {
+   "source": "cnnnews18",
+   "createdUtc": 1797062722,
+   "code": "Dg11THZxSxB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg1ygUdBNoM": {
+   "source": "cnnnews18",
+   "createdUtc": 1797061296,
+   "code": "Dg1ygUdBNoM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International news outside Tamil Nadu/Chennai daily life scope."
+  },
+  "Dg1xwXMBltv": {
+   "source": "cnnnews18",
+   "createdUtc": 1797060833,
+   "code": "Dg1xwXMBltv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "maharashtra-acid-leak"
+  },
+  "Dg1xFBdhzBH": {
+   "source": "cnnnews18",
+   "createdUtc": 1797060632,
+   "code": "Dg1xFBdhzBH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg1t1HDErPw": {
+   "source": "cnnnews18",
+   "createdUtc": 1797058771,
+   "code": "Dg1t1HDErPw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1sdTqlfCM": {
+   "source": "cnnnews18",
+   "createdUtc": 1797058052,
+   "code": "Dg1sdTqlfCM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg1qQVoCN2e": {
+   "source": "cnnnews18",
+   "createdUtc": 1797056897,
+   "code": "Dg1qQVoCN2e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg12RKxHEIa": {
+   "source": "polimernews",
+   "createdUtc": 1797063227,
+   "code": "Dg12RKxHEIa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, religion or caste conflict, elections (including results), and general promos/wishes do not meet appeal standards."
+  },
+  "Dg12OP1hWo0": {
+   "source": "polimernews",
+   "createdUtc": 1797063175,
+   "code": "Dg12OP1hWo0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "world-oldest-person-passes-away"
+  },
+  "Dg11wonuxKQ": {
+   "source": "polimernews",
+   "createdUtc": 1797063014,
+   "code": "Dg11wonuxKQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-airport-railway-drug-check"
+  },
+  "Dg11gUhvJHZ": {
+   "source": "polimernews",
+   "createdUtc": 1797062878,
+   "code": "Dg11gUhvJHZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and reactions fall into appeal 1."
+  },
+  "Dg11GTJEva7": {
+   "source": "polimernews",
+   "createdUtc": 1797062619,
+   "code": "Dg11GTJEva7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-kanja-raid-hostels"
+  },
+  "Dg1z6xLBqGM": {
+   "source": "polimernews",
+   "createdUtc": 1797062074,
+   "code": "Dg1z6xLBqGM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "cuddalore-veeranam-protest",
+   "scene": "general",
+   "head": [
+    "Farmers Block Road"
+   ],
+   "sub": "Demand water from Veeranam Lake.",
+   "photo": "dry agricultural land farmers road",
+   "caption": "🌾 Crops are drying up in Cuddalore!\n\n🚜 Farmers in Cuddalore have launched a road blockade protest for the second consecutive day demanding the release of water from the Veeranam Lake to save their crops.\n\n📍 The protest is taking place in Cuddalore district as local farmers struggle to protect their wilting agricultural fields.\n\n💧 Authorities have not yet announced a release date from the reservoir, leaving farmers anxious about their livelihood.\n\nHave you seen similar protests in your area? 👇",
+   "tags": [
+    "Cuddalore news",
+    "Tamil Nadu farmers",
+    "Veeranam lake",
+    "Tamil Nadu news",
+    "Cuddalore protest"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg1zSWsDOwW": {
+   "source": "polimernews",
+   "createdUtc": 1797061671,
+   "code": "Dg1zSWsDOwW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1yaKElApG": {
+   "source": "polimernews",
+   "createdUtc": 1797061210,
+   "code": "Dg1yaKElApG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -20998,5 +21052,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
