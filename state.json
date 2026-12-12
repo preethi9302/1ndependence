@@ -8,22 +8,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgtsjADhedN": {
-   "source": "news7tamil",
-   "createdUtc": 1796789664,
-   "code": "DgtsjADhedN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtrlGABFGT": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796789221,
-   "code": "DgtrlGABFGT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political party internal actions"
-  },
   "DgtssEyCPfh": {
    "source": "indiatoday",
    "createdUtc": 1796789738,
@@ -32,30 +16,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   },
-  "Dgtr4-RSfTg": {
-   "source": "indiatoday",
-   "createdUtc": 1796789322,
-   "code": "Dgtr4-RSfTg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political greetings and statements"
-  },
-  "Dgtqk70SZIH": {
-   "source": "indiatoday",
-   "createdUtc": 1796788829,
-   "code": "Dgtqk70SZIH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National political controversy not affecting Tamil Nadu daily life"
-  },
-  "DgtpfNNywhY": {
-   "source": "indiatoday",
-   "createdUtc": 1796788102,
-   "code": "DgtpfNNywhY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
   "DgtvJ1kJVWa": {
    "source": "abpnadu",
    "createdUtc": 1796791031,
@@ -63,33 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgtpk9yiJoJ": {
-   "source": "abpnadu",
-   "createdUtc": 1796788205,
-   "code": "Dgtpk9yiJoJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Hunt Update"
-   ],
-   "sub": "Intense forest department search operations underway.",
-   "photo": "dense forest aerial view",
-   "caption": "🐅 What is happening in Vandalur right now?\n\n🌲 Forest department teams and specialized forces are actively conducting search operations following reports regarding a tiger in the Vandalur area.\n\n📍 The operations are centered around Vandalur and surrounding zones in Chengalpattu district, with authorities deploying advanced monitoring equipment including drones.\n\n❓ Have you heard about these search operations in your neighborhood? 👇",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur tiger",
-    "Chengalpattu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
   },
   "DgtvAvezdZM": {
    "source": "jayaplusnews",
@@ -178,23 +111,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "DgtsXALTqvO": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796789568,
-   "code": "DgtsXALTqvO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "DgtsQ3rzzLQ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796789542,
-   "code": "DgtsQ3rzzLQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgtuVvKkmYR": {
    "source": "timesofindia",
    "createdUtc": 1796790600,
@@ -202,14 +118,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dgtq9qThIye": {
-   "source": "timesofindia",
-   "createdUtc": 1796788805,
-   "code": "Dgtq9qThIye",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgtxzCXBHc_": {
    "source": "ndtv",
@@ -235,14 +143,6 @@
    "status": "skipped",
    "reason": "Not related to Chennai or Tamil Nadu; routine incident outside the region."
   },
-  "Dgtq7CMnMmP": {
-   "source": "ndtv",
-   "createdUtc": 1796788801,
-   "code": "Dgtq7CMnMmP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Distant event in Gulmarg with no direct connection to Tamil Nadu or Chennai."
-  },
   "DgtwHUin1Yh": {
    "source": "hindustantimes",
    "createdUtc": 1796791502,
@@ -259,14 +159,6 @@
    "status": "skipped",
    "reason": "Promos and channel requests are excluded under skip rules."
   },
-  "Dgtq88Kn-kc": {
-   "source": "hindustantimes",
-   "createdUtc": 1796788801,
-   "code": "Dgtq88Kn-kc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity wedding photos do not meet the appeal threshold for Chennai news."
-  },
   "DgsRHmZi1Uc": {
    "source": "indianexpress",
    "createdUtc": 1796792403,
@@ -274,14 +166,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime accusations are excluded under skip rules."
-  },
-  "DgtsERCEYWa": {
-   "source": "indianexpress",
-   "createdUtc": 1796788820,
-   "code": "DgtsERCEYWa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Procedural and distant news (Mumbai BMC) with low local appeal for Chennai."
   },
   "Dgt0aBIB2hV": {
    "source": "timesnow",
@@ -808,14 +692,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgtrnAIBOFh": {
-   "source": "newindianexpress",
-   "createdUtc": 1796789175,
-   "code": "DgtrnAIBOFh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results), and political party internal disagreements falling under general national politics without direct daily Tamil Nadu impact."
   },
   "Dgt9lrNCFC1": {
    "source": "newstamil24x7digital",
@@ -20060,6 +19936,144 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1ZV3ABnnK": {
+   "source": "timesofindia",
+   "createdUtc": 1797048004,
+   "code": "Dg1ZV3ABnnK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1V5p_kphs": {
+   "source": "timesofindia",
+   "createdUtc": 1797046201,
+   "code": "Dg1V5p_kphs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1UM_IBp2R": {
+   "source": "timesofindia",
+   "createdUtc": 1797045306,
+   "code": "Dg1UM_IBp2R",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1ShAUEhn4": {
+   "source": "timesofindia",
+   "createdUtc": 1797044402,
+   "code": "Dg1ShAUEhn4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2eC1Mhc2V": {
+   "source": "timesofindia",
+   "createdUtc": 1797040802,
+   "code": "Dg2eC1Mhc2V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1WlnoMv21": {
+   "source": "ndtv",
+   "createdUtc": 1797046629,
+   "code": "Dg1WlnoMv21",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1PnH5hs7D": {
+   "source": "ndtv",
+   "createdUtc": 1797042979,
+   "code": "Dg1PnH5hs7D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1MYuLBYsZ": {
+   "source": "ndtv",
+   "createdUtc": 1797041295,
+   "code": "Dg1MYuLBYsZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1KY-hho0h": {
+   "source": "ndtv",
+   "createdUtc": 1797040218,
+   "code": "Dg1KY-hho0h",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1IOoph3Ks": {
+   "source": "ndtv",
+   "createdUtc": 1797039006,
+   "code": "Dg1IOoph3Ks",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1ak0oH8W9": {
+   "source": "hindustantimes",
+   "createdUtc": 1797048663,
+   "code": "Dg1ak0oH8W9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1ZTPDz15h": {
+   "source": "hindustantimes",
+   "createdUtc": 1797048007,
+   "code": "Dg1ZTPDz15h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1QFqHstQI": {
+   "source": "hindustantimes",
+   "createdUtc": 1797045304,
+   "code": "Dg1QFqHstQI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1PEzeBFeK": {
+   "source": "hindustantimes",
+   "createdUtc": 1797042719,
+   "code": "Dg1PEzeBFeK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "niagara-falls-modi-canada"
+  },
+  "Dg1PCJJEkY5": {
+   "source": "hindustantimes",
+   "createdUtc": 1797042601,
+   "code": "Dg1PCJJEkY5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1N0tsOWtO": {
+   "source": "hindustantimes",
+   "createdUtc": 1797042369,
+   "code": "Dg1N0tsOWtO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1Lpg_pE6V": {
+   "source": "hindustantimes",
+   "createdUtc": 1797040929,
+   "code": "Dg1Lpg_pE6V",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1KkVUEulq": {
+   "source": "hindustantimes",
+   "createdUtc": 1797040284,
+   "code": "Dg1KkVUEulq",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20957,5 +20971,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
