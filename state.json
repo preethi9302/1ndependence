@@ -1,54 +1,5 @@
 {
  "posts": {
-  "Dgu2vwkGmcB": {
-   "source": "polimernews",
-   "createdUtc": 1796828592,
-   "code": "Dgu2vwkGmcB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu2M0_ipck": {
-   "source": "polimernews",
-   "createdUtc": 1796828310,
-   "code": "Dgu2M0_ipck",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu165YCQIR": {
-   "source": "polimernews",
-   "createdUtc": 1796828133,
-   "code": "Dgu165YCQIR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu1kAOEfAO": {
-   "source": "polimernews",
-   "createdUtc": 1796827968,
-   "code": "Dgu1kAOEfAO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu04SPlPg6": {
-   "source": "polimernews",
-   "createdUtc": 1796827648,
-   "code": "Dgu04SPlPg6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu3D9rIXx7": {
-   "source": "sunnews",
-   "createdUtc": 1796828735,
-   "code": "Dgu3D9rIXx7",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu2tqeoNny": {
-   "source": "sunnews",
-   "createdUtc": 1796828620,
-   "code": "Dgu2tqeoNny",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgu7alEBP7b": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796831036,
@@ -164,20 +115,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgu1sF4gO9K": {
-   "source": "thanthitv",
-   "createdUtc": 1796828048,
-   "code": "Dgu1sF4gO9K",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu1HBZOLQh": {
-   "source": "thanthitv",
-   "createdUtc": 1796827711,
-   "code": "Dgu1HBZOLQh",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgu6_A5BOAe": {
    "source": "newindianexpress",
    "createdUtc": 1796830790,
@@ -185,13 +122,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgu2wFLhxdJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796828570,
-   "code": "Dgu2wFLhxdJ",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dgu-DnKF_Gm": {
    "source": "newstamil24x7digital",
@@ -296,13 +226,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgu1BSdiZh5": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796827661,
-   "code": "Dgu1BSdiZh5",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvCDCkSf_C": {
    "source": "news7tamil",
    "createdUtc": 1796834518,
@@ -402,14 +325,6 @@
    "createdUtc": 1796829307,
    "code": "Dgu4KX5Qodv",
    "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgu1nWGD2DI": {
-   "source": "indiatoday",
-   "createdUtc": 1796827995,
-   "code": "Dgu1nWGD2DI",
-   "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
   },
@@ -20137,7 +20052,7 @@
    "createdUtc": 1797079147,
    "code": "Dg2UsCJuuor",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "kanimozhi-rajinikanth-birthday",
    "scene": "cinema",
@@ -20146,7 +20061,7 @@
    ],
    "sub": "Special birthday poster released for Superstar.",
    "photo": "cinema movie poster celebration",
-   "caption": "🎬 The team behind KH x RK has released a special poster to wish Superstar Rajinikanth on his birthday!\n\n⭐ The celebratory post brought together fans and film enthusiasts to celebrate the iconic actor's special day.\n\n📍 The announcement was made across Tamil Nadu, delighting Kollywood fans.\n\n🤔 What is your favorite Rajinikanth movie of all time? 👇",
+   "caption": "🎬 The team behind KH x RK has released a special poster to wish Superstar Rajinikanth on his birthday!\n\n⭐ The celebratory post brought together fans and film enthusiasts to celebrate the iconic actor's special day.\n\n📍 The announcement was made across Tamil Nadu, delighting Kollywood fans.\n\n🤔 What is your favorite Rajinikanth movie of all time? 👇\n\n[Rajinikanth birthday, Chennai cinema, Kollywood news, Kamal Haasan, Tamil Nadu movies]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Rajinikanth birthday",
     "Chennai cinema",
@@ -20157,7 +20072,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg2UsCJuuor.jpg",
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=57080807",
+   "credit": "Photo: Tuarojovarr · CC BY-SA 4.0 · Wikimedia Commons",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797088543/ehj4qihs1ush4lawerdy.jpg",
+   "publishingAt": 1797088487
   },
   "Dg2USRSOKXx": {
    "source": "abpnadu",
@@ -20508,6 +20428,194 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
+  },
+  "Dg2l0IgE3fs": {
+   "source": "polimernews",
+   "createdUtc": 1797088162,
+   "code": "Dg2l0IgE3fs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dg2lnoLhltG": {
+   "source": "polimernews",
+   "createdUtc": 1797088116,
+   "code": "Dg2lnoLhltG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salem-harassment-search"
+  },
+  "Dg2lMJQlYqW": {
+   "source": "polimernews",
+   "createdUtc": 1797087849,
+   "code": "Dg2lMJQlYqW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dg2kh6nAMsy": {
+   "source": "polimernews",
+   "createdUtc": 1797087517,
+   "code": "Dg2kh6nAMsy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "censor"
+  },
+  "Dg2kFZeAObw": {
+   "source": "polimernews",
+   "createdUtc": 1797087255,
+   "code": "Dg2kFZeAObw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dg2jsPFHQw0": {
+   "source": "polimernews",
+   "createdUtc": 1797087011,
+   "code": "Dg2jsPFHQw0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "dull or procedural"
+  },
+  "Dg2jb-qinTb": {
+   "source": "polimernews",
+   "createdUtc": 1797086951,
+   "code": "Dg2jb-qinTb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dg2iY21D1QH": {
+   "source": "polimernews",
+   "createdUtc": 1797086367,
+   "code": "Dg2iY21D1QH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dg2kllXo0WU": {
+   "source": "sunnews",
+   "createdUtc": 1797087555,
+   "code": "Dg2kllXo0WU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "politics"
+  },
+  "Dg2jg93I7eg": {
+   "source": "sunnews",
+   "createdUtc": 1797087058,
+   "code": "Dg2jg93I7eg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bbl-tickets-chennai",
+   "scene": "cricket",
+   "head": [
+    "BBL Opener in Chennai"
+   ],
+   "sub": "Fans react to the first match of the 2026-27 BBL series",
+   "photo": "Chepauk cricket stadium Chennai",
+   "caption": "🏏 Chennai cricket fans are thrilled as excitement builds for the upcoming tournament.\n\n🏟️ Fans in Chepauk noted that Chennai crowds always support good cricket when asked about the opening match of the 2026-27 BBL series.\n\n🏆 The upcoming matches have created immense anticipation among local sports enthusiasts.\n\nWill you be watching the BBL matches live from the stadium? 👇",
+   "tags": [
+    "Chennai cricket",
+    "Tamil Nadu",
+    "BBL 2027",
+    "Chepauk stadium",
+    "Chennai sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg2iGoCIEpn": {
+   "source": "sunnews",
+   "createdUtc": 1797086182,
+   "code": "Dg2iGoCIEpn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A statement and political challenge between leaders without immediate policy effect"
+  },
+  "Dg2h4SqI-qv": {
+   "source": "sunnews",
+   "createdUtc": 1797086136,
+   "code": "Dg2h4SqI-qv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A political statement and criticism between party leaders"
+  },
+  "Dg2g4oIoeRz": {
+   "source": "sunnews",
+   "createdUtc": 1797085626,
+   "code": "Dg2g4oIoeRz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A birthday wish video for a film actor"
+  },
+  "Dg2gfOqoOln": {
+   "source": "sunnews",
+   "createdUtc": 1797085335,
+   "code": "Dg2gfOqoOln",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A political statement regarding past remarks"
+  },
+  "Dg2f1ODIoti": {
+   "source": "sunnews",
+   "createdUtc": 1797085118,
+   "code": "Dg2f1ODIoti",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A political challenge and statement regarding a legislative bill"
+  },
+  "Dg2dSVzo_mV": {
+   "source": "sunnews",
+   "createdUtc": 1797083657,
+   "code": "Dg2dSVzo_mV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A political statement regarding a legislative bill"
+  },
+  "Dg2g88oCTlE": {
+   "source": "the_hindu",
+   "createdUtc": 1797086135,
+   "code": "Dg2g88oCTlE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A discussion video and commentary on a past film censorship issue"
+  },
+  "Dg2ejYHCJbM": {
+   "source": "the_hindu",
+   "createdUtc": 1797084435,
+   "code": "Dg2ejYHCJbM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Protest and clashes involving a political leader in West Bengal"
+  },
+  "Dg2bjs7CJvz": {
+   "source": "the_hindu",
+   "createdUtc": 1797082867,
+   "code": "Dg2bjs7CJvz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "A political clash and attack on a vehicle in West Bengal"
+  },
+  "Dg2Z5ozCJUU": {
+   "source": "the_hindu",
+   "createdUtc": 1797082167,
+   "code": "Dg2Z5ozCJUU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A political speech and criticism regarding religious sites and leaders"
+  },
+  "Dg2QwkJi-H2": {
+   "source": "the_hindu",
+   "createdUtc": 1797077960,
+   "code": "Dg2QwkJi-H2",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -21441,5 +21549,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
