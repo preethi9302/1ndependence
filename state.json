@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
   },
-  "DguT5X_n2f7": {
-   "source": "hindustantimes",
-   "createdUtc": 1796810294,
-   "code": "DguT5X_n2f7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgucGt8S4hz": {
    "source": "timesnow",
    "createdUtc": 1796814641,
@@ -129,22 +121,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tiger-escape-chennai"
-  },
-  "DguT_ZqR6-b": {
-   "source": "cnnnews18",
-   "createdUtc": 1796810347,
-   "code": "DguT_ZqR6-b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu news focus"
-  },
-  "DguTGLniL-A": {
-   "source": "cnnnews18",
-   "createdUtc": 1796809874,
-   "code": "DguTGLniL-A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu news focus"
   },
   "Dguf30xmdj3": {
    "source": "polimernews",
@@ -375,13 +351,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International crime news unrelated to Tamil Nadu or Chennai"
-  },
-  "DguUJiciFkL": {
-   "source": "the_hindu",
-   "createdUtc": 1796810489,
-   "code": "DguUJiciFkL",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgujCy0BUpe": {
    "source": "puthiyathalaimurai",
@@ -669,14 +638,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion pieces, blog posts"
-  },
-  "DguVAOKBTXk": {
-   "source": "newindianexpress",
-   "createdUtc": 1796810917,
-   "code": "DguVAOKBTXk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion commentary and analysis post without direct local news update"
   },
   "DgumPi2E6qB": {
    "source": "newstamil24x7digital",
@@ -20541,6 +20502,194 @@
    "rising": false,
    "status": "skipped",
    "reason": "too vague to tell what happened"
+  },
+  "Dg2D1Keh-cf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797070382,
+   "code": "Dg2D1Keh-cf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2CZ6bhsxQ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797069561,
+   "code": "Dg2CZ6bhsxQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2CBE8hCKp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797069389,
+   "code": "Dg2CBE8hCKp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg2A65XBJAh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797068952,
+   "code": "Dg2A65XBJAh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1_OhmBEKf": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797067938,
+   "code": "Dg1_OhmBEKf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "One leader criticising another"
+  },
+  "Dg1-nnchyVl": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797067577,
+   "code": "Dg1-nnchyVl",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg18ydghwxV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797066792,
+   "code": "Dg18ydghwxV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "Dg18-6NhxFe": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797066719,
+   "code": "Dg18-6NhxFe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "Dg2DamcSB7U": {
+   "source": "indiatoday",
+   "createdUtc": 1797070092,
+   "code": "Dg2DamcSB7U",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2CzwoEWVi": {
+   "source": "indiatoday",
+   "createdUtc": 1797069722,
+   "code": "Dg2CzwoEWVi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg19g5FS_uV": {
+   "source": "indiatoday",
+   "createdUtc": 1797067130,
+   "code": "Dg19g5FS_uV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg17oPfgq96": {
+   "source": "indiatoday",
+   "createdUtc": 1797066006,
+   "code": "Dg17oPfgq96",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg144TcSMap": {
+   "source": "indiatoday",
+   "createdUtc": 1797064587,
+   "code": "Dg144TcSMap",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promotional gallery without concrete news"
+  },
+  "Dg13ZdnkeX4": {
+   "source": "indiatoday",
+   "createdUtc": 1797063788,
+   "code": "Dg13ZdnkeX4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1zaV7idzF": {
+   "source": "indiatoday",
+   "createdUtc": 1797061733,
+   "code": "Dg1zaV7idzF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1xtKgSgOU": {
+   "source": "indiatoday",
+   "createdUtc": 1797060806,
+   "code": "Dg1xtKgSgOU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "duplicate"
+  },
+  "Dg2DzfdJSbT": {
+   "source": "abpnadu",
+   "createdUtc": 1797070294,
+   "code": "Dg2DzfdJSbT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2DQGkpNXe": {
+   "source": "abpnadu",
+   "createdUtc": 1797070004,
+   "code": "Dg2DQGkpNXe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2DELROhx8": {
+   "source": "abpnadu",
+   "createdUtc": 1797069908,
+   "code": "Dg2DELROhx8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "world-oldest-person-passes-away"
+  },
+  "Dg2C9frjtLO": {
+   "source": "abpnadu",
+   "createdUtc": 1797069878,
+   "code": "Dg2C9frjtLO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2CdMDpA9P": {
+   "source": "abpnadu",
+   "createdUtc": 1797069587,
+   "code": "Dg2CdMDpA9P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2CG9qgqAb": {
+   "source": "abpnadu",
+   "createdUtc": 1797069516,
+   "code": "Dg2CG9qgqAb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2BbCrOzh9": {
+   "source": "abpnadu",
+   "createdUtc": 1797069047,
+   "code": "Dg2BbCrOzh9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2BQhmGYDO": {
+   "source": "abpnadu",
+   "createdUtc": 1797068980,
+   "code": "Dg2BQhmGYDO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "One leader criticising another"
   }
  },
  "published": [
@@ -21444,5 +21593,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
