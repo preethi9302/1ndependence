@@ -1,45 +1,5 @@
 {
  "posts": {
-  "DguzAu3EaAw": {
-   "source": "indianexpress",
-   "createdUtc": 1796826601,
-   "code": "DguzAu3EaAw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery or promo post"
-  },
-  "Dgu0PG6SHaV": {
-   "source": "timesnow",
-   "createdUtc": 1796827323,
-   "code": "Dgu0PG6SHaV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and low local appeal"
-  },
-  "DguzO3fSWOs": {
-   "source": "timesnow",
-   "createdUtc": 1796826726,
-   "code": "DguzO3fSWOs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International sports news without local connection"
-  },
-  "DguzDCsnMV0": {
-   "source": "timesnow",
-   "createdUtc": 1796826626,
-   "code": "DguzDCsnMV0",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International wildlife story without local connection"
-  },
-  "DguzuHgDK8Q": {
-   "source": "cnnnews18",
-   "createdUtc": 1796826980,
-   "code": "DguzuHgDK8Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National legal news without direct local Chennai connection"
-  },
   "Dgu2vwkGmcB": {
    "source": "polimernews",
    "createdUtc": 1796828592,
@@ -75,27 +35,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dguz7TVClaG": {
-   "source": "polimernews",
-   "createdUtc": 1796827120,
-   "code": "Dguz7TVClaG",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dguz4u5j0Nr": {
-   "source": "polimernews",
-   "createdUtc": 1796827099,
-   "code": "Dguz4u5j0Nr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguzfMNkfr3": {
-   "source": "polimernews",
-   "createdUtc": 1796826883,
-   "code": "DguzfMNkfr3",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgu3D9rIXx7": {
    "source": "sunnews",
    "createdUtc": 1796828735,
@@ -108,27 +47,6 @@
    "createdUtc": 1796828620,
    "code": "Dgu2tqeoNny",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu0Xf5ILRY": {
-   "source": "sunnews",
-   "createdUtc": 1796827323,
-   "code": "Dgu0Xf5ILRY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguyW_KISD1": {
-   "source": "sunnews",
-   "createdUtc": 1796826269,
-   "code": "DguyW_KISD1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguzDF6CnHg": {
-   "source": "the_hindu",
-   "createdUtc": 1796826961,
-   "code": "DguzDF6CnHg",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgu7alEBP7b": {
@@ -260,20 +178,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgu0bV8kkNk": {
-   "source": "thanthitv",
-   "createdUtc": 1796827373,
-   "code": "Dgu0bV8kkNk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguzjo6Jp1y": {
-   "source": "thanthitv",
-   "createdUtc": 1796826945,
-   "code": "Dguzjo6Jp1y",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgu6_A5BOAe": {
    "source": "newindianexpress",
    "createdUtc": 1796830790,
@@ -287,20 +191,6 @@
    "createdUtc": 1796828570,
    "code": "Dgu2wFLhxdJ",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dguy_tTE6FN": {
-   "source": "newindianexpress",
-   "createdUtc": 1796826637,
-   "code": "Dguy_tTE6FN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguyo82h-Bp": {
-   "source": "newindianexpress",
-   "createdUtc": 1796826415,
-   "code": "Dguyo82h-Bp",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgu-DnKF_Gm": {
@@ -413,22 +303,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dguz0pliYoK": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796827033,
-   "code": "Dguz0pliYoK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguzxARCSa3": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796827003,
-   "code": "DguzxARCSa3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgvCDCkSf_C": {
    "source": "news7tamil",
    "createdUtc": 1796834518,
@@ -498,14 +372,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dguw8-wBJ4P": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796825823,
-   "code": "Dguw8-wBJ4P",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgvB-w4AOIx": {
    "source": "indiatoday",
@@ -703,13 +569,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Political speculation and routine statements by leaders without local impact."
-  },
-  "DguyQf-gF77": {
-   "source": "timesofindia",
-   "createdUtc": 1796826214,
-   "code": "DguyQf-gF77",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgvIrKgucuq": {
    "source": "ndtv",
@@ -20478,6 +20337,177 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "Dg1PEcGpcMl": {
+   "source": "indianexpress",
+   "createdUtc": 1797085801,
+   "code": "Dg1PEcGpcMl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2ahrqEUk-": {
+   "source": "indianexpress",
+   "createdUtc": 1797082201,
+   "code": "Dg2ahrqEUk-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu"
+  },
+  "Dg2TqR5JOQO": {
+   "source": "indianexpress",
+   "createdUtc": 1797078606,
+   "code": "Dg2TqR5JOQO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague or promo video"
+  },
+  "Dg2iZfLBOS8": {
+   "source": "timesnow",
+   "createdUtc": 1797086332,
+   "code": "Dg2iZfLBOS8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2iZLSI943": {
+   "source": "timesnow",
+   "createdUtc": 1797086330,
+   "code": "Dg2iZLSI943",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2gRW9yZU-": {
+   "source": "timesnow",
+   "createdUtc": 1797086254,
+   "code": "Dg2gRW9yZU-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2hwcFlHnx": {
+   "source": "timesnow",
+   "createdUtc": 1797086043,
+   "code": "Dg2hwcFlHnx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2hRYwRVHU": {
+   "source": "timesnow",
+   "createdUtc": 1797085781,
+   "code": "Dg2hRYwRVHU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2hPFyhbLY": {
+   "source": "timesnow",
+   "createdUtc": 1797085738,
+   "code": "Dg2hPFyhbLY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2g7O_o-GU": {
+   "source": "timesnow",
+   "createdUtc": 1797085560,
+   "code": "Dg2g7O_o-GU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg2gMN7Pk0h": {
+   "source": "timesnow",
+   "createdUtc": 1797085234,
+   "code": "Dg2gMN7Pk0h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo or show clip"
+  },
+  "Dg2h5mdCAtB": {
+   "source": "cnnnews18",
+   "createdUtc": 1797086071,
+   "code": "Dg2h5mdCAtB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2hD4XiO1s": {
+   "source": "cnnnews18",
+   "createdUtc": 1797085631,
+   "code": "Dg2hD4XiO1s",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "indian-army-snow-rescue",
+   "scene": "general",
+   "head": [
+    "Army Rescues Pregnant Woman"
+   ],
+   "sub": "Troops trek through snow in J&K's Baramulla.",
+   "photo": "snow covered mountains military",
+   "caption": "🏔️ Indian Army troops brave harsh weather and snow-covered terrain for a rescue!\n\n❄️ Soldiers from the Chinar Corps responded to an urgent distress call from the remote border village of Gagarhill in Jammu and Kashmir’s Baramulla district to help a pregnant woman in medical distress.\n\n🚶‍♂️ Braving deep snow, the troops trekked through tough conditions to safely carry the woman to a roadhead.\n\n🏥 The prompt evacuation ensured she reached the Primary Health Centre in Boniyar safely, earning heartfelt gratitude from her family.\n\nHave you seen community rescue efforts like this in your area? 👇",
+   "tags": [
+    "Jammu and Kashmir",
+    "Indian Army",
+    "Baramulla",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg2gXL5CG-I": {
+   "source": "cnnnews18",
+   "createdUtc": 1797085265,
+   "code": "Dg2gXL5CG-I",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu"
+  },
+  "Dg2d5TGBDBb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797084073,
+   "code": "Dg2d5TGBDBb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "hyderabad-student-squats-death"
+  },
+  "Dg2dqH_CLkR": {
+   "source": "cnnnews18",
+   "createdUtc": 1797083847,
+   "code": "Dg2dqH_CLkR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg2cU44hcwu": {
+   "source": "cnnnews18",
+   "createdUtc": 1797083175,
+   "code": "Dg2cU44hcwu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu"
+  },
+  "Dg2aUWTCh7-": {
+   "source": "cnnnews18",
+   "createdUtc": 1797082096,
+   "code": "Dg2aUWTCh7-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2ZhHBhNAp": {
+   "source": "cnnnews18",
+   "createdUtc": 1797081700,
+   "code": "Dg2ZhHBhNAp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
   }
  },
  "published": [
@@ -21411,5 +21441,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
