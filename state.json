@@ -1,128 +1,5 @@
 {
  "posts": {
-  "Dgu7alEBP7b": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796831036,
-   "code": "Dgu7alEBP7b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine police checks do not meet appeal threshold"
-  },
-  "Dgu7KkOJOJY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830885,
-   "code": "Dgu7KkOJOJY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu63aCBDjT": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830740,
-   "code": "Dgu63aCBDjT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "Dgu6lucpGsB": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830583,
-   "code": "Dgu6lucpGsB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu6dY7JOuF": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830515,
-   "code": "Dgu6dY7JOuF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgu6PXbpyph": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830399,
-   "code": "Dgu6PXbpyph",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "madras-high-court-microplastic",
-   "scene": "general",
-   "head": [
-    "Madras HC Vehicle Ban"
-   ],
-   "sub": "New parking restrictions announced in Chennai",
-   "photo": "Chennai high court building",
-   "caption": "🚫 Stopping vehicles banned near the court premises!\n\n⚖️ The Madras High Court has announced a restriction prohibiting the parking and stopping of vehicles in designated areas in Chennai.\n\n🏛️ Advocates and the public are required to follow the new rules implemented around the court zone.\n\n👇 Did this restriction affect your commute today?",
-   "tags": [
-    "Madras High Court",
-    "Chennai traffic news",
-    "Chennai parking ban",
-    "Tamil Nadu legal news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgu6PKmp_f8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830399,
-   "code": "Dgu6PKmp_f8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu55BpBHiJ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796830257,
-   "code": "Dgu55BpBHiJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu6t-Rmnit": {
-   "source": "thanthitv",
-   "createdUtc": 1796830648,
-   "code": "Dgu6t-Rmnit",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Promo or channel notice"
-  },
-  "Dgu6Ec2GhYY": {
-   "source": "thanthitv",
-   "createdUtc": 1796830308,
-   "code": "Dgu6Ec2GhYY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgu5HSDmooh": {
-   "source": "thanthitv",
-   "createdUtc": 1796829807,
-   "code": "Dgu5HSDmooh",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu4OFWmmGM": {
-   "source": "thanthitv",
-   "createdUtc": 1796829340,
-   "code": "Dgu4OFWmmGM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu6_A5BOAe": {
-   "source": "newindianexpress",
-   "createdUtc": 1796830790,
-   "code": "Dgu6_A5BOAe",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
   "Dgu-DnKF_Gm": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796832406,
@@ -219,13 +96,6 @@
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
   },
-  "Dgu5o5Ck14N": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796830107,
-   "code": "Dgu5o5Ck14N",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgvCDCkSf_C": {
    "source": "news7tamil",
    "createdUtc": 1796834518,
@@ -288,14 +158,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgu5uDLBj8f": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796830214,
-   "code": "Dgu5uDLBj8f",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgvB-w4AOIx": {
    "source": "indiatoday",
    "createdUtc": 1796834510,
@@ -311,22 +173,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: crimes"
-  },
-  "Dgu6s6eGCvS": {
-   "source": "indiatoday",
-   "createdUtc": 1796830639,
-   "code": "Dgu6s6eGCvS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "Dgu4KX5Qodv": {
-   "source": "indiatoday",
-   "createdUtc": 1796829307,
-   "code": "Dgu4KX5Qodv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
   },
   "DgvB9dNnV5y": {
    "source": "abpnadu",
@@ -438,21 +284,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes. Fan moment of Simbu in Bengaluru is routine."
   },
-  "Dgu6ZkSzYhS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796830484,
-   "code": "Dgu6ZkSzYhS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths."
-  },
-  "Dgu5O6vTsmN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796829872,
-   "code": "Dgu5O6vTsmN",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvEPN9Eue-": {
    "source": "timesofindia",
    "createdUtc": 1796835601,
@@ -476,14 +307,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: animal cruelty, crime accusations, violence."
-  },
-  "Dgu4gbYAPKB": {
-   "source": "timesofindia",
-   "createdUtc": 1796829491,
-   "code": "Dgu4gbYAPKB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political speculation and routine statements by leaders without local impact."
   },
   "DgvIrKgucuq": {
    "source": "ndtv",
@@ -20616,6 +20439,275 @@
    "code": "Dg2QwkJi-H2",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg2ohlHBgWK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797089561,
+   "code": "Dg2ohlHBgWK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Uttarakhand news lacks connection to daily life in Chennai or Tamil Nadu and falls below the appeal threshold."
+  },
+  "Dg2oMwjhN_h": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797089376,
+   "code": "Dg2oMwjhN_h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague; the caption only mentions a question about a Norway event without explaining what happened."
+  },
+  "Dg2lr3QtZTm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797088068,
+   "code": "Dg2lr3QtZTm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague; the caption only states criticism without detailing the context or facts."
+  },
+  "Dg2k3_GwJ8d": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797087678,
+   "code": "Dg2k3_GwJ8d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Karnataka assembly legislation is outside Tamil Nadu and fails the local appeal threshold."
+  },
+  "Dg2jIgcOP1P": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797086749,
+   "code": "Dg2jIgcOP1P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Historical trivia piece about a party building lacks urgent or high-appeal news value."
+  },
+  "Dg2i4tYpt9B": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797086591,
+   "code": "Dg2i4tYpt9B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague; the caption only quotes a statement about a bill without detailing the events."
+  },
+  "Dg2hfOiJpfu": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797085857,
+   "code": "Dg2hfOiJpfu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2hUXjzoTo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797085782,
+   "code": "Dg2hUXjzoTo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2hvpdGu26": {
+   "source": "thanthitv",
+   "createdUtc": 1797085990,
+   "code": "Dg2hvpdGu26",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promotional interview teaser; falls under the skip rule for promos and show clips."
+  },
+  "Dg2heU6DFqZ": {
+   "source": "thanthitv",
+   "createdUtc": 1797085920,
+   "code": "Dg2heU6DFqZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "Dg2hcqair34": {
+   "source": "thanthitv",
+   "createdUtc": 1797085873,
+   "code": "Dg2hcqair34",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dg2gkKHmgpv": {
+   "source": "thanthitv",
+   "createdUtc": 1797085372,
+   "code": "Dg2gkKHmgpv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg2gNyGgepN": {
+   "source": "thanthitv",
+   "createdUtc": 1797085238,
+   "code": "Dg2gNyGgepN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Tiger Hunt"
+   ],
+   "sub": "Forest department plans reopening after tiger search.",
+   "photo": "zoo enclosure tiger forest",
+   "caption": "🐅 Full search operation underway in Vandalur!\n\n🌳 The forest department has initiated a major operation involving a tiger in Vandalur, with officials planning to reopen the facility soon following safety checks.\n\n📍 The measures are currently underway within the Vandalur area in Chennai, Tamil Nadu.\n\n🔍 Authorities deployed specialized teams to track and secure the animal, ensuring visitor safety before welcoming the public back.\n\n📈 Officials are reviewing security protocols and monitoring the area closely to determine the exact timeline for the reopening.\n\nHave you visited Vandalur zoo recently? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Chennai tiger search",
+    "Vandalur updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg2fgEYmvaj": {
+   "source": "thanthitv",
+   "createdUtc": 1797084814,
+   "code": "Dg2fgEYmvaj",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "dhanush-om-movie-reaction",
+   "scene": "cinema",
+   "head": [
+    "Con Babu Teaser Out"
+   ],
+   "sub": "Natty stars in Con Babu teaser penned by H. Vinoth.",
+   "photo": "film reel cinema clapperboard",
+   "caption": "🎬 Tiger hunt begins in the new Con Babu teaser!\n\n🎥 The teaser for the upcoming film 'Con Babu' has officially been released, featuring actor Natty in the lead role with a story and production by H. Vinoth and directed by Brahma.\n\n🔥 Natty's striking dialogue \"Pulivettai Aarambam\" from the teaser has grabbed the attention of film enthusiasts across the state.\n\n⭐ The project brings together prominent names in Tamil cinema, generating significant excitement among fans.\n\n📈 Further details regarding the audio launch and theatrical release date are expected to be announced by the makers soon.\n\nAre you excited to watch Natty in this film? 👇",
+   "tags": [
+    "Con Babu teaser",
+    "Natty Natarajan",
+    "Tamil cinema news",
+    "Chennai entertainment",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg2eugSBKKO": {
+   "source": "thanthitv",
+   "createdUtc": 1797084452,
+   "code": "Dg2eugSBKKO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings"
+  },
+  "Dg2d81UCSp5": {
+   "source": "thanthitv",
+   "createdUtc": 1797084109,
+   "code": "Dg2d81UCSp5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2oRZwgcjU": {
+   "source": "newindianexpress",
+   "createdUtc": 1797089445,
+   "code": "Dg2oRZwgcjU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Canada diaspora event lacks sufficient local relevance to Tamil Nadu or Chennai."
+  },
+  "Dg2mTCfhxIs": {
+   "source": "newindianexpress",
+   "createdUtc": 1797088403,
+   "code": "Dg2mTCfhxIs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global affairs interview lacks direct local connection to Tamil Nadu."
+  },
+  "Dg2itB6BX5Z": {
+   "source": "newindianexpress",
+   "createdUtc": 1797086597,
+   "code": "Dg2itB6BX5Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Delhi award ceremony lacks local relevance to Tamil Nadu."
+  },
+  "Dg2fwCzhzgc": {
+   "source": "newindianexpress",
+   "createdUtc": 1797084987,
+   "code": "Dg2fwCzhzgc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2fkMdBWth": {
+   "source": "newindianexpress",
+   "createdUtc": 1797084860,
+   "code": "Dg2fkMdBWth",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2baZJBYTP": {
+   "source": "newindianexpress",
+   "createdUtc": 1797082673,
+   "code": "Dg2baZJBYTP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "Murmu Approves Women Bill"
+   ],
+   "sub": "Assent given to three laws for 33% women quota.",
+   "photo": "parliament building new delhi",
+   "caption": "🏛️ President gives assent to landmark women's reservation laws!\n\n📜 President Droupadi Murmu has given her official assent to three key legislations that pave the way for a 33 per cent reservation for women in the Lok Sabha and state Legislative Assemblies.\n\n📋 The approved measures include the Constitution (107th Amendment) Act, 2026, the Delimitation Act, 2026, and the Union Territories Laws (Amendment) Act, 2026.\n\n⚖️ These acts will officially come into force on specific dates that will be notified by the Centre following the upcoming delimitation exercise.\n\n📈 The legislation marks a significant step toward women's representation in legislative bodies across the country.\n\nWhat are your thoughts on this reservation rollout? 👇",
+   "tags": [
+    "Women reservation bill",
+    "Delimitation Act 2026",
+    "Tamil Nadu politics",
+    "Chennai political news",
+    "Indian parliament legislation"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg2Z0YMBo3i": {
+   "source": "newindianexpress",
+   "createdUtc": 1797081837,
+   "code": "Dg2Z0YMBo3i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Rajinikanth Turns 76"
+   ],
+   "sub": "Fans celebrate superstar's birthday across TN.",
+   "photo": "birthday cake celebration",
+   "caption": "🎂 Superstar Rajinikanth celebrates his 76th birthday today!\n\n🌟 Fans across Tamil Nadu marked the milestone occasion with grand celebrations, special film screenings, and prayers at temples, honoring his remarkable journey from a bus conductor in Bengaluru to a cinematic icon.\n\n🎉 Devoted admirers gathered outside his Poes Garden residence in Chennai, cutting cakes, distributing sweets, and exchanging joyous birthday wishes.\n\n🎊 Similar celebratory events were organized by fan clubs in different parts of Tamil Nadu to mark the superstar's special day.\n\n📈 Well-wishers from the film fraternity and public figures continue to share congratulatory messages.\n\nHow are you celebrating the superstar's birthday? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Superstar Rajinikanth",
+    "Chennai fans celebration",
+    "Tamil Nadu cinema",
+    "Poes Garden Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg2Y3SHBtrS": {
+   "source": "newindianexpress",
+   "createdUtc": 1797081486,
+   "code": "Dg2Y3SHBtrS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -21560,5 +21652,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
