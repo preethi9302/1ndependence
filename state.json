@@ -19618,7 +19618,7 @@
    "createdUtc": 1797087058,
    "code": "Dg2jg93I7eg",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "bbl-tickets-chennai",
    "scene": "cricket",
@@ -20681,14 +20681,6 @@
  },
  "published": [
   {
-   "id": "DgusLZ0ular",
-   "mediaId": "18102984125234966",
-   "story": "love-and-war-trailer",
-   "source": "abpnadu",
-   "scene": "cinema",
-   "at": 1796831359
-  },
-  {
    "id": "DgwTkUKDh28",
    "mediaId": "18078686579753626",
    "story": "gold-price-fluctuation",
@@ -20847,6 +20839,14 @@
    "source": "abpnadu",
    "scene": "cinema",
    "at": 1797088558
+  },
+  {
+   "id": "Dg2jg93I7eg",
+   "mediaId": "18112121675360962",
+   "story": "bbl-tickets-chennai",
+   "source": "sunnews",
+   "scene": "cricket",
+   "at": 1797095757
   }
  ],
  "log": [
@@ -21619,6 +21619,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797088543/ehj4qihs1ush4lawerdy.jpg",
    "permalink": "https://www.instagram.com/p/Dg2mn01mu0O/",
    "synced": true
+  },
+  {
+   "number": 71,
+   "at": 1797095757,
+   "headline": "BBL Opener in Chennai",
+   "caption": "🏏 Chennai cricket fans are thrilled as excitement builds for the upcoming tournament.\n\n🏟️ Fans in Chepauk noted that Chennai crowds always support good cricket when asked about the opening match of the 2026-27 BBL series.\n\n🏆 The upcoming matches have created immense anticipation among local sports enthusiasts.\n\nWill you be watching the BBL matches live from the stadium? 👇\n\n[Chennai cricket, Tamil Nadu, BBL 2027, Chepauk stadium, Chennai sports]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/Dg2jg93I7eg/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797095741/cd8lfumzgtoow7yodkno.jpg",
+   "permalink": "https://www.instagram.com/p/Dg20WbmjZBr/",
+   "synced": false
   }
  ],
  "cursor": 15
