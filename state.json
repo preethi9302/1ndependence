@@ -1,48 +1,5 @@
 {
  "posts": {
-  "DgvLvJbgF0i": {
-   "source": "timesnow",
-   "createdUtc": 1796839635,
-   "code": "DgvLvJbgF0i",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvLmoBIUh8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796839574,
-   "code": "DgvLmoBIUh8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvLT04jtuJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796839439,
-   "code": "DgvLT04jtuJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvK2TFCJh0": {
-   "source": "cnnnews18",
-   "createdUtc": 1796839104,
-   "code": "DgvK2TFCJh0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvKQPwCNGr": {
-   "source": "the_hindu",
-   "createdUtc": 1796839051,
-   "code": "DgvKQPwCNGr",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvJix5CXlQ": {
-   "source": "the_hindu",
-   "createdUtc": 1796838468,
-   "code": "DgvJix5CXlQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact."
-  },
   "DgvQsG7CEiP": {
    "source": "thanthitv",
    "createdUtc": 1796842200,
@@ -83,30 +40,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgvKP3sh9gz": {
-   "source": "newindianexpress",
-   "createdUtc": 1796838792,
-   "code": "DgvKP3sh9gz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes",
-   "story": "delhi-boy-murder"
-  },
-  "DgvKSBjtB7_": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796838871,
-   "code": "DgvKSBjtB7_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvJrXSmU0v": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796838529,
-   "code": "DgvJrXSmU0v",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgvOczLSN60": {
    "source": "indiatoday",
    "createdUtc": 1796841024,
@@ -115,14 +48,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "DgvJu1ojKbK": {
-   "source": "indiatoday",
-   "createdUtc": 1796838541,
-   "code": "DgvJu1ojKbK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgvVZ7Jh-FM": {
    "source": "ndtv",
@@ -139,22 +64,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old or routine global celebrity news"
-  },
-  "DgvLteIhk--": {
-   "source": "ndtv",
-   "createdUtc": 1796839695,
-   "code": "DgvLteIhk--",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not a Chennai or Tamil Nadu news story"
-  },
-  "DgvLcNoThOG": {
-   "source": "ndtv",
-   "createdUtc": 1796839468,
-   "code": "DgvLcNoThOG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu focus"
   },
   "DgwAUrSn6EX": {
    "source": "hindustantimes",
@@ -20623,6 +20532,319 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine interview and political statements without direct impact on Tamil Nadu or everyday life"
+  },
+  "Dg26KzoM8an": {
+   "source": "timesnow",
+   "createdUtc": 1797098819,
+   "code": "Dg26KzoM8an",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "U.S official hints at possible announcement at G20",
+   "photo": "US India flags trade meeting",
+   "caption": "🤝 Is a major trade breakthrough between India and the US coming soon?\n\n💼 A US official has expressed positive views on an India-US trade deal ahead of Prime Minister Narendra Modi's Miami visit for the G20 meeting.\n\n🌍 The official stated that both nations could announce the conclusion and completion of a trade deal during the summit, noting a good chance for an official announcement.\n\nWhat are your thoughts on this trade update? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business news",
+    "G20 Miami",
+    "Chennai business updates",
+    "US India relations"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg24hX-Iym8": {
+   "source": "timesnow",
+   "createdUtc": 1797097931,
+   "code": "Dg24hX-Iym8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg23mndI4kk": {
+   "source": "timesnow",
+   "createdUtc": 1797097450,
+   "code": "Dg23mndI4kk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "national",
+   "head": [
+    "PM Modi in Ottawa"
+   ],
+   "sub": "Arrives in Canadian capital after Toronto leg",
+   "photo": "Ottawa Parliament Hill Canada",
+   "caption": "✈️ Prime Minister Narendra Modi has arrived in Ottawa for the next phase of his official visit to Canada!\n\n🇨🇦 After concluding the Toronto leg of his trip, PM Modi was received at the airport by Canadian Finance Minister François-Philippe Champagne.\n\n🤝 The visit highlights ongoing diplomatic engagement and strengthening bilateral ties between India and Canada.\n\nHave you been following this international visit? 👇",
+   "tags": [
+    "PM Modi Canada visit",
+    "Tamil Nadu international news",
+    "Ottawa news",
+    "Chennai global updates",
+    "India Canada relations"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg22wgUo1Qq": {
+   "source": "timesnow",
+   "createdUtc": 1797097007,
+   "code": "Dg22wgUo1Qq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "national",
+   "head": [
+    "PM Modi in Ottawa"
+   ],
+   "sub": "Welcomed by Canadian Finance Minister",
+   "photo": "Ottawa airport terminal Canada",
+   "caption": "✈️ Prime Minister Narendra Modi reached Ottawa following the Toronto leg of his official visit to Canada!\n\n🇨🇦 He was received at the airport in the Canadian capital by Canadian Finance Minister François-Philippe Champagne.\n\n🤝 This marks the continuation of his official tour aimed at boosting diplomatic engagement between India and Canada.\n\nWhat do you think of these diplomatic ties? 👇",
+   "tags": [
+    "PM Modi Canada visit",
+    "Tamil Nadu global news",
+    "Ottawa update",
+    "Chennai world news",
+    "India Canada relations"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg22CURtmV1": {
+   "source": "timesnow",
+   "createdUtc": 1797096628,
+   "code": "Dg22CURtmV1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2x1wayUS_": {
+   "source": "timesnow",
+   "createdUtc": 1797094488,
+   "code": "Dg2x1wayUS_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results) / health emergency"
+  },
+  "Dg2xWCPI03n": {
+   "source": "timesnow",
+   "createdUtc": 1797094168,
+   "code": "Dg2xWCPI03n",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ak203-rifle-amethi"
+  },
+  "Dg2tGRdSXGN": {
+   "source": "timesnow",
+   "createdUtc": 1797092109,
+   "code": "Dg2tGRdSXGN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg253BUPIC2": {
+   "source": "cnnnews18",
+   "createdUtc": 1797098674,
+   "code": "Dg253BUPIC2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "Negotiations closer than ever for G20 announcement",
+   "photo": "Washington US Capitol building",
+   "caption": "🤝 A major trade breakthrough between India and the US could be just around the corner!\n\n🇺🇸 US Ambassador to India Sergio Gor announced that negotiations are closer than ever, hinting at a potential announcement during the G20 Leaders' Summit in Miami.\n\n💬 Ambassador Gor also described US President Donald Trump as a \"big fan\" of Prime Minister Narendra Modi, highlighting strong optimism for bilateral ties.\n\nDo you think this deal will boost the economy? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business news",
+    "Sergio Gor",
+    "Chennai market news",
+    "Modi Trump meet"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg23aXqiLQq": {
+   "source": "cnnnews18",
+   "createdUtc": 1797097350,
+   "code": "Dg23aXqiLQq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2z7GCuPE7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797095565,
+   "code": "Dg2z7GCuPE7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2zzthvJNn": {
+   "source": "cnnnews18",
+   "createdUtc": 1797095485,
+   "code": "Dg2zzthvJNn",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "national",
+   "head": [
+    "PM Modi Arrives in Ottawa"
+   ],
+   "sub": "Welcomed by Canada’s Finance Minister in Ottawa.",
+   "photo": "Ottawa airport Canadian flag",
+   "caption": "✈️ Prime Minister Narendra Modi has arrived in Ottawa after concluding the Toronto leg of his official Canada visit.\n\n🇨🇦 Canada’s Finance Minister François-Philippe Champagne welcomed him at the airport as the Prime Minister continued his engagements in the country.\n\nWhat are your thoughts on this diplomatic visit? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "PM Modi Canada",
+    "Ottawa visit",
+    "India Canada relations"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg2vtivvN0_": {
+   "source": "cnnnews18",
+   "createdUtc": 1797093356,
+   "code": "Dg2vtivvN0_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
+  },
+  "Dg2rXfbCIbZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797091035,
+   "code": "Dg2rXfbCIbZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Personal matter and social media controversy, not meeting local news relevance or impact criteria"
+  },
+  "Dg2odPQiDO7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797089509,
+   "code": "Dg2odPQiDO7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime-related legal update, skipped under sensitive crime and court case restrictions"
+  },
+  "Dg2n3TXh7tb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797089202,
+   "code": "Dg2n3TXh7tb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mp-stage-collapse"
+  },
+  "Dg26ry1lC6w": {
+   "source": "polimernews",
+   "createdUtc": 1797099094,
+   "code": "Dg26ry1lC6w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg22QQFs_oO": {
+   "source": "polimernews",
+   "createdUtc": 1797096796,
+   "code": "Dg22QQFs_oO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "Delimitation & 33% Quota"
+   ],
+   "sub": "Bills become law after President's approval",
+   "photo": "New Delhi Parliament building",
+   "caption": "📜 Major legislative updates have officially become law in the country!\n\n🏛️ The delimitation exercise and the 33% women's reservation bills have received approval from the President of the Republic.\n\n⚖️ Following this presidential assent, both bills have now officially become acts of law.\n\nWhat are your thoughts on this major development? 👇",
+   "tags": [
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Women Reservation",
+    "Chennai political news",
+    "President approval"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics",
+    "major"
+   ]
+  },
+  "Dg2zDBSMCBe": {
+   "source": "polimernews",
+   "createdUtc": 1797095256,
+   "code": "Dg2zDBSMCBe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2xzC1kUZi": {
+   "source": "polimernews",
+   "createdUtc": 1797094437,
+   "code": "Dg2xzC1kUZi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2w-JrE6BA": {
+   "source": "polimernews",
+   "createdUtc": 1797094031,
+   "code": "Dg2w-JrE6BA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2vyROjCKc": {
+   "source": "polimernews",
+   "createdUtc": 1797093389,
+   "code": "Dg2vyROjCKc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2tMSYnVos": {
+   "source": "polimernews",
+   "createdUtc": 1797091992,
+   "code": "Dg2tMSYnVos",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2rqUHlboe": {
+   "source": "polimernews",
+   "createdUtc": 1797091220,
+   "code": "Dg2rqUHlboe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement exchange without direct daily impact or breaking urgency"
   }
  },
  "published": [
@@ -21578,5 +21800,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
