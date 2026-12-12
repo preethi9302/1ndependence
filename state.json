@@ -1,28 +1,5 @@
 {
  "posts": {
-  "DgvQsG7CEiP": {
-   "source": "thanthitv",
-   "createdUtc": 1796842200,
-   "code": "DgvQsG7CEiP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgvQcKLAUA0": {
-   "source": "thanthitv",
-   "createdUtc": 1796842037,
-   "code": "DgvQcKLAUA0",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgvRU8ozhTQ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796842654,
-   "code": "DgvRU8ozhTQ",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvVZ7Jh-FM": {
    "source": "ndtv",
    "createdUtc": 1796844604,
@@ -38,15 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime accusations and out-of-state incidents are not covered."
-  },
-  "DgvQW04yUGp": {
-   "source": "timesnow",
-   "createdUtc": 1796841995,
-   "code": "DgvQW04yUGp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "telangana-nipah-outbreak"
   },
   "DgvjTr8kuaP": {
    "source": "polimernews",
@@ -20953,6 +20921,87 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2vlnZBIQx": {
+   "source": "newindianexpress",
+   "createdUtc": 1797093260,
+   "code": "Dg2vlnZBIQx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "abhishek-banerjee-convoy-attack"
+  },
+  "Dg2vW_1hU0G": {
+   "source": "newindianexpress",
+   "createdUtc": 1797093151,
+   "code": "Dg2vW_1hU0G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rohtas-leopard-capture"
+  },
+  "Dg2xlZIDz4B": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797094356,
+   "code": "Dg2xlZIDz4B",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2wmvkjrXF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093850,
+   "code": "Dg2wmvkjrXF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2we-3D3KI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093748,
+   "code": "Dg2we-3D3KI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2wSzopTuu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093659,
+   "code": "Dg2wSzopTuu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2wByHAXwP": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093544,
+   "code": "Dg2wByHAXwP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2wEIPEdBu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093531,
+   "code": "Dg2wEIPEdBu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2vlivjPBU": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093253,
+   "code": "Dg2vlivjPBU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2u9-Zl00d": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797093080,
+   "code": "Dg2u9-Zl00d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -21908,5 +21957,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
