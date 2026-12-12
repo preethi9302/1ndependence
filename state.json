@@ -1,29 +1,5 @@
 {
  "posts": {
-  "DgtZyvUBFWT": {
-   "source": "ndtv",
-   "createdUtc": 1796779805,
-   "code": "DgtZyvUBFWT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgtWZVqEuqz": {
-   "source": "hindustantimes",
-   "createdUtc": 1796779800,
-   "code": "DgtWZVqEuqz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgp3MY4EZGz": {
-   "source": "indianexpress",
-   "createdUtc": 1796779800,
-   "code": "Dgp3MY4EZGz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "Dgtea-rCwTK": {
    "source": "timesnow",
    "createdUtc": 1796782282,
@@ -39,14 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dgta40jhi_v": {
-   "source": "timesnow",
-   "createdUtc": 1796780413,
-   "code": "Dgta40jhi_v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
   },
   "DgteK2jhyi2": {
    "source": "cnnnews18",
@@ -303,39 +271,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgtbOl5FKxl": {
-   "source": "sunnews",
-   "createdUtc": 1796780583,
-   "code": "DgtbOl5FKxl",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "chennai",
-   "head": [
-    "Chennai Water Cut"
-   ],
-   "sub": "Alternate day water supply starting tomorrow.",
-   "photo": "water tap street",
-   "caption": "💧 Water storage levels in Chennai's drinking water reservoirs are continuing to see a steady decline.\n\n🚰 In response to the falling levels, the water board has announced that drinking water supply in the Chennai Corporation will shift to alternate days starting tomorrow.\n\nHow is the water supply in your area? 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu water, Chennai Lakes, Chennai Corporation]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Chennai water supply",
-    "Chennai news today",
-    "Tamil Nadu water",
-    "Chennai Lakes",
-    "Chennai Corporation"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgtbOl5FKxl.jpg",
-   "photoPage": "https://www.flickr.com/photos/28478778@N05/5729013960",
-   "credit": "Photo: espensorvik · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796784351/cdipwpggvknulebg8dob.jpg",
-   "publishingAt": 1796784289
   },
   "DgtlWnlpLDD": {
    "source": "puthiyathalaimurai",
@@ -1050,14 +985,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National politics about Uttar Pradesh, not related to Chennai or Tamil Nadu."
-  },
-  "DgtazzyyN-k": {
-   "source": "indiatoday",
-   "createdUtc": 1796780406,
-   "code": "DgtazzyyN-k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Event took place in Telangana, not relevant to Chennai or Tamil Nadu daily life."
   },
   "DgtvJ1kJVWa": {
    "source": "abpnadu",
@@ -20099,6 +20026,283 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu focused; concerns Bihar regional politics."
+  },
+  "Dg1F7Wuk0Qj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797037877,
+   "code": "Dg1F7Wuk0Qj",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-fta-signing",
+   "scene": "national",
+   "head": [
+    "Modi Welcomed In Canada"
+   ],
+   "sub": "PM Modi greeted by diaspora and leaders in Toronto",
+   "photo": "large stadium gathering",
+   "caption": "🇨🇦 Prime Minister Narendra Modi received a massive welcome abroad!\n\n🏟️ PM Modi arrived to a rapturous welcome from the Indian diaspora at the Rogers Centre in Toronto.\n\n🤝 Over 30,000 people gathered at the venue, alongside notable figures including Saskatchewan Premier Scott Moe, former Canadian PM Stephen Harper, and Foreign Minister S Jaishankar.\n\n🌐 Did you catch highlights of this visit? 👇",
+   "tags": [
+    "PM Modi Canada",
+    "Indian diaspora Toronto",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Modi foreign visit"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg1DjZOgvcy": {
+   "source": "cnnnews18",
+   "createdUtc": 1797036638,
+   "code": "Dg1DjZOgvcy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg1CSDYjyup": {
+   "source": "cnnnews18",
+   "createdUtc": 1797035940,
+   "code": "Dg1CSDYjyup",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg0_bExDz48": {
+   "source": "cnnnews18",
+   "createdUtc": 1797034441,
+   "code": "Dg0_bExDz48",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg09ATyDT5k": {
+   "source": "cnnnews18",
+   "createdUtc": 1797033173,
+   "code": "Dg09ATyDT5k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg07sE_nbVQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797032483,
+   "code": "Dg07sE_nbVQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg06DILhR-J": {
+   "source": "cnnnews18",
+   "createdUtc": 1797031664,
+   "code": "Dg06DILhR-J",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai, Tamil Nadu, or major national news with local daily impact"
+  },
+  "Dg03nGPGdsQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797030345,
+   "code": "Dg03nGPGdsQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International crime news outside India, not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg1JSdnlR7u": {
+   "source": "polimernews",
+   "createdUtc": 1797039639,
+   "code": "Dg1JSdnlR7u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: children"
+  },
+  "Dg1JGMUncIi": {
+   "source": "polimernews",
+   "createdUtc": 1797039585,
+   "code": "Dg1JGMUncIi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, crime accusations"
+  },
+  "Dg1IFBSD_zG": {
+   "source": "polimernews",
+   "createdUtc": 1797039015,
+   "code": "Dg1IFBSD_zG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1HkiTjVV6": {
+   "source": "polimernews",
+   "createdUtc": 1797038750,
+   "code": "Dg1HkiTjVV6",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rajinikanth-thoothukudi-banner",
+   "scene": "cinema",
+   "head": [
+    "Rajini Fans Celebration"
+   ],
+   "sub": "Midnight cake cutting and milk abhishekam for birthday",
+   "photo": "celebration cake and milk",
+   "caption": "🎉 Superstar fans are out in full force to celebrate a special day!\n\n🎂 Fans of actor Rajinikanth gathered in Chennai at midnight outside his residence to celebrate his birthday.\n\n🥛 The enthusiastic crowd cut cakes and performed milk abhishekam on his banner amidst loud cheers.\n\n🥳 Are you a fan of Thalaivar too? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Chennai news today",
+    "Tamil Nadu cinema",
+    "Rajini fans Chennai",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg1GwzCB2lA": {
+   "source": "polimernews",
+   "createdUtc": 1797038526,
+   "code": "Dg1GwzCB2lA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1Ge4nmfU8": {
+   "source": "polimernews",
+   "createdUtc": 1797038167,
+   "code": "Dg1Ge4nmfU8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1DuMxCpaJ": {
+   "source": "polimernews",
+   "createdUtc": 1797036696,
+   "code": "Dg1DuMxCpaJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1JcJGonn9": {
+   "source": "sunnews",
+   "createdUtc": 1797039696,
+   "code": "Dg1JcJGonn9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "taj-mahal-marble-london-auction",
+   "scene": "general",
+   "head": [
+    "Taj Mahal Marble Sold"
+   ],
+   "sub": "Auctioned for ₹1.23 crore in London",
+   "photo": "white marble slab",
+   "caption": "🏛️ Did you know a piece of the Taj Mahal was auctioned abroad?\n\n🪙 A marble slab taken from the Taj Mahal has been sold for Rs 1.23 crore at an auction held in London.\n\n📍 The historical piece was reportedly removed from the iconic monument years ago before making its way to the international auction block.\n\nWould you visit such historical artifacts in museums? 👇",
+   "tags": [
+    "Taj Mahal marble",
+    "London auction",
+    "historical news",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg1HV7gouZ5": {
+   "source": "sunnews",
+   "createdUtc": 1797038758,
+   "code": "Dg1HV7gouZ5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt On"
+   ],
+   "sub": "8th day of search operations for T37 tiger continues",
+   "photo": "forest search operation",
+   "caption": "🐅 The intense search for the missing big cat enters another day!\n\n🌲 Forest department teams are continuing their search operations for the T37 tiger near Vandalur for the 8th consecutive day.\n\n🔍 Officials are working tirelessly to trace and capture the animal safely as operations stretch on.\n\n⚠️ Have you been following this wildlife alert? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai tiger update",
+    "Tamil Nadu forest",
+    "Tiger T37 Chennai",
+    "Chennai news today"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg1GSPmoCcW": {
+   "source": "sunnews",
+   "createdUtc": 1797038043,
+   "code": "Dg1GSPmoCcW",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tiger Search Struggles"
+   ],
+   "sub": "Forest officials face difficulties on 8th day",
+   "photo": "dense forest search",
+   "caption": "🐅 Capturing the elusive big cat is proving to be a massive challenge!\n\n🌲 Forest department personnel are struggling to locate and catch the tiger on the 8th day of the search operation near Vandalur.\n\n🔍 Teams are deploying various strategies to track the animal as efforts continue around the clock.\n\n⚠️ What do you think is delaying the capture? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Chennai animal rescue",
+    "Tamil Nadu news",
+    "Tiger T37 updates",
+    "Chennai news today"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg1GCujoO37": {
+   "source": "sunnews",
+   "createdUtc": 1797037916,
+   "code": "Dg1GCujoO37",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg1FtXQITfX": {
+   "source": "sunnews",
+   "createdUtc": 1797037859,
+   "code": "Dg1FtXQITfX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "Dg1EKGbI-DI": {
+   "source": "sunnews",
+   "createdUtc": 1797036928,
+   "code": "Dg1EKGbI-DI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "Dg1DIOAoQIL": {
+   "source": "sunnews",
+   "createdUtc": 1797036389,
+   "code": "Dg1DIOAoQIL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
   }
  },
  "published": [
@@ -20996,5 +21200,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
