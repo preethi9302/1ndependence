@@ -21082,6 +21082,76 @@
    "rising": false,
    "status": "skipped",
    "reason": "International corporate investigations involving US chip smuggling and Chinese firms lack local relevance for Chennai readers."
+  },
+  "Dg27MsgKlC7": {
+   "source": "timesofindia",
+   "createdUtc": 1797099375,
+   "code": "Dg27MsgKlC7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo gallery post, not a substantial news story"
+  },
+  "Dg25eqEBNpf": {
+   "source": "timesofindia",
+   "createdUtc": 1797098568,
+   "code": "Dg25eqEBNpf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery post, not a substantial news story"
+  },
+  "Dg243xvpFtH": {
+   "source": "timesofindia",
+   "createdUtc": 1797098274,
+   "code": "Dg243xvpFtH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery post, not a substantial news story"
+  },
+  "Dg248eimchT": {
+   "source": "timesofindia",
+   "createdUtc": 1797098191,
+   "code": "Dg248eimchT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
+  },
+  "Dg230u0Pvl-": {
+   "source": "timesofindia",
+   "createdUtc": 1797097706,
+   "code": "Dg230u0Pvl-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery post, not a substantial news story"
+  },
+  "Dg288ugB9_t": {
+   "source": "ndtv",
+   "createdUtc": 1797105601,
+   "code": "Dg288ugB9_t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
+  },
+  "Dg2_5mKtUjY": {
+   "source": "ndtv",
+   "createdUtc": 1797101900,
+   "code": "Dg2_5mKtUjY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
+  },
+  "Dg2_HXzvevI": {
+   "source": "ndtv",
+   "createdUtc": 1797101427,
+   "code": "Dg2_HXzvevI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg28jrIOmZZ": {
+   "source": "ndtv",
+   "createdUtc": 1797100138,
+   "code": "Dg28jrIOmZZ",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -22037,5 +22107,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
