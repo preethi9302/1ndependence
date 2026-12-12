@@ -1,202 +1,5 @@
 {
  "posts": {
-  "Dgthx1jnJPf": {
-   "source": "polimernews",
-   "createdUtc": 1796784039,
-   "code": "Dgthx1jnJPf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgthURfCIyz": {
-   "source": "polimernews",
-   "createdUtc": 1796783811,
-   "code": "DgthURfCIyz",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Hunt"
-   ],
-   "sub": "Commandos search for T37 for 5th day",
-   "photo": "dense forest trees",
-   "caption": "🐅 Where is the elusive T37 hiding?\n\n📍 Vandalur Zoo and Chengalpattu area\n\n🕒 5th day of search operations\n\n👤 Commando teams and forest personnel\n\n🔍 Commandos continue intensive searches as the tiger evades capture for the fifth consecutive day\n\nWhat are your thoughts on this search operation? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Chengalpattu",
-    "Tiger missing"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgthQ_2Dqyi": {
-   "source": "polimernews",
-   "createdUtc": 1796783779,
-   "code": "DgthQ_2Dqyi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgtgnIIkuUZ": {
-   "source": "polimernews",
-   "createdUtc": 1796783444,
-   "code": "DgtgnIIkuUZ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Resident Fear"
-   ],
-   "sub": "Public demands urgent capture of the tiger",
-   "photo": "residential street india",
-   "caption": "😰 How long can we stay locked inside our homes?\n\n📍 Vandalur surrounding areas, Chengalpattu\n\n👤 Local residents\n\n🗣️ Residents express fear as they step outside, stating that children's education is affected and demanding the tiger be caught swiftly\n\nHave you heard about these safety concerns? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu residents",
-    "Chengalpattu",
-    "Tiger missing"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgtgG-DkrOF": {
-   "source": "polimernews",
-   "createdUtc": 1796783172,
-   "code": "DgtgG-DkrOF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgtfttolJag": {
-   "source": "polimernews",
-   "createdUtc": 1796782964,
-   "code": "DgtfttolJag",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Expert Advice On Tiger"
-   ],
-   "sub": "Call to deploy tribal trackers in Anamalai",
-   "photo": "forest tracker india",
-   "caption": "🐘 Can experienced trackers speed up the rescue?\n\n📍 Pollachi Anamalai Tiger Reserve and Chengalpattu\n\n👤 Wildlife activist\n\n💡 An expert suggests that utilizing experienced anti-poaching watchers and tribal people from Anamalai is essential to catch the tiger immediately\n\nDo you think local trackers will help find it? 👇",
-   "tags": [
-    "Coimbatore",
-    "Chennai news today",
-    "Tamil Nadu forest",
-    "Chengalpattu",
-    "Tiger missing"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgte-qpjdJ4": {
-   "source": "polimernews",
-   "createdUtc": 1796782614,
-   "code": "Dgte-qpjdJ4",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Search"
-   ],
-   "sub": "Thermal cameras and new strategies deployed",
-   "photo": "dense forest drone view",
-   "caption": "🔍 Where is the tiger hiding in the 3-layer canopy?\n\n📍 Vandalur forest area, Chengalpattu\n\n👤 Forest department\n\n📋 Officials review the current status, deployment of thermal cameras, planning for kumki elephants, and tackling challenges in the dense three-layer tree branches\n\nHave you been following this massive search? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu forest",
-    "Chengalpattu",
-    "Tiger missing"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgtfE25GBRt": {
-   "source": "polimernews",
-   "createdUtc": 1796782601,
-   "code": "DgtfE25GBRt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgthFJjjSzR": {
-   "source": "sunnews",
-   "createdUtc": 1796783652,
-   "code": "DgthFJjjSzR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "Dgtg5rAIiAt": {
-   "source": "sunnews",
-   "createdUtc": 1796783607,
-   "code": "Dgtg5rAIiAt",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "chennai",
-   "head": [
-    "Chennai Water Update"
-   ],
-   "sub": "TN govt announces plan amid monsoon deficit",
-   "photo": "water reservoir lake",
-   "caption": "💧 How will Chennai manage its drinking water needs?\n\n📍 Chennai\n\n🕒 Current monsoon season\n\n👤 Tamil Nadu government\n\n📋 The state government has announced a major update for Chennai residents following a northeast monsoon deficit\n\nHave you noticed any water supply changes in your area? 👇",
-   "tags": [
-    "Chennai news today",
-    "Chennai lakes",
-    "Tamil Nadu government",
-    "Drinking water",
-    "Chennai water supply"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgtfVnkhHLb": {
-   "source": "sunnews",
-   "createdUtc": 1796782765,
-   "code": "DgtfVnkhHLb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)"
-  },
-  "Dgte-4_oJmZ": {
-   "source": "sunnews",
-   "createdUtc": 1796782556,
-   "code": "Dgte-4_oJmZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgtlWnlpLDD": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796785996,
@@ -276,55 +79,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "show clip"
-  },
-  "DgthDEPpRlI": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796783713,
-   "code": "DgthDEPpRlI",
-   "rising": true,
-   "status": "published",
-   "appeal": 3,
-   "story": "big-bash-league-chennai",
-   "scene": "cricket",
-   "head": [
-    "Big Bash Stars In City"
-   ],
-   "sub": "Melbourne and Perth players arrive at Chepauk stadium.",
-   "photo": "cricket stadium Chennai",
-   "caption": "🏏 International cricketers have just landed in our city!\n\n🏏 Players from the Melbourne Renegades and Perth Scorchers teams have arrived in Chennai to participate in the Big Bash Premier T20 League matches taking place at the Chepauk stadium.\n\n🏏 Fans are excited to witness the international action unfold locally.\n\nAre you planning to watch the matches at Chepauk? 👇\n\n[Chennai cricket news, Big Bash League Chennai, Chepauk stadium, Tamil Nadu sports, Melbourne Renegades]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Chennai cricket news",
-    "Big Bash League Chennai",
-    "Chepauk stadium",
-    "Tamil Nadu sports",
-    "Melbourne Renegades"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgthDEPpRlI.jpg",
-   "photoPage": "https://www.flickr.com/photos/17381269@N00/258237637",
-   "credit": "Photo: Srini G · CC BY-SA 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796789888/yzhlef5k19t7tsmwnko3.jpg",
-   "publishingAt": 1796789816
-  },
-  "Dgtg1iupRzZ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796783649,
-   "code": "Dgtg1iupRzZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "one leader criticising another"
-  },
-  "DgtgUzJJv8M": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796783293,
-   "code": "DgtgUzJJv8M",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine statement"
   },
   "DgtlN8Fu-cG": {
    "source": "thanthitv",
@@ -423,22 +177,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "routine statement"
-  },
-  "Dgth6UrR2Fr": {
-   "source": "thanthitv",
-   "createdUtc": 1796784138,
-   "code": "Dgth6UrR2Fr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clip"
-  },
-  "DgthLrTghYl": {
-   "source": "newindianexpress",
-   "createdUtc": 1796783706,
-   "code": "DgthLrTghYl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local daily impact"
   },
   "DgtogfaBoNs": {
    "source": "newstamil24x7digital",
@@ -576,89 +314,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgtgO7-jZpD": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796783245,
-   "code": "DgtgO7-jZpD",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "melmalaiyanur-oonjal-utsavam",
-   "scene": "general",
-   "head": [
-    "Melmalaiyanur Utsavam"
-   ],
-   "sub": "Thousands of devotees gathered for the temple festival.",
-   "photo": "Hindu temple crowd festival",
-   "caption": "🙏 Thousands of devotees gather for a grand temple festival!\n\n🏛️ Devotees thronged the Angalammai Temple in Melmalaiyanur, Villupuram district, to witness and take part in the Oonjal Utsavam.\n\n✨ Thousands of worshippers offered prayers during the special rituals held as part of the festival.\n\nHave you ever attended this temple festival? 👇",
-   "tags": [
-    "Melmalaiyanur temple",
-    "Villupuram news",
-    "Tamil Nadu temples",
-    "Angalammai temple",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "breaking"
-   ]
-  },
-  "Dgtf1ReTxpw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796783001,
-   "code": "Dgtf1ReTxpw",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "kabaleeswarar-temple-tharpanam-fee",
-   "scene": "general",
-   "head": [
-    "Kabaleeswarar Fee Clarified"
-   ],
-   "sub": "HR&CE department clarifies Rs 150 fee is not new.",
-   "photo": "Chennai Kapaleeswarar temple",
-   "caption": "🏛️ Is the Rs 150 Tharpanam fee at Mylapore temple really a new rule?\n\n🛕 The HR&CE department has issued an official statement clarifying that the Rs 150 fee collected for performing Tharpanam near the Kapaleeswarar Temple in Chennai is not a new practice.\n\n📋 The clarification comes in response to discussions surrounding the charges near the Mylapore temple.\n\nDid you know about this rule? 👇",
-   "tags": [
-    "Kabaleeswarar Temple",
-    "Chennai news today",
-    "Mylapore Chennai",
-    "TN HRCE",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking"
-   ]
-  },
-  "Dgtfa09iTEf": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796782782,
-   "code": "Dgtfa09iTEf",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Kumki Elephants for Tiger"
-   ],
-   "sub": "Bomman and Giri arrive at Vandalur zoo today.",
-   "photo": "elephant in forest",
-   "caption": "🐅 Kumki elephants arrive to help capture the tiger!\n\n🐘 Bomman and Giri, the kumki elephants that helped capture the T37 tiger in Gudalur, are being brought to Vandalur Zoo today, December 9.\n\n📍 The elephants are brought to assist in the operations regarding the tiger.\n\nHave you heard about this operation? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tiger escaped Chennai",
-    "Kumki elephants",
-    "Chennai news",
-    "Tamil Nadu wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
   },
   "DgtsxYiB5nd": {
    "source": "news7tamil",
@@ -820,14 +475,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgtiHUgh1Vc": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796784272,
-   "code": "DgtiHUgh1Vc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgtssEyCPfh": {
    "source": "indiatoday",
    "createdUtc": 1796789738,
@@ -859,22 +506,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Outside Tamil Nadu"
-  },
-  "DgtgUyqCC-U": {
-   "source": "indiatoday",
-   "createdUtc": 1796783255,
-   "code": "DgtgUyqCC-U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life locally."
-  },
-  "DgtfDQBSRh7": {
-   "source": "indiatoday",
-   "createdUtc": 1796782591,
-   "code": "DgtfDQBSRh7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news irrelevant to Chennai and Tamil Nadu."
   },
   "DgtvJ1kJVWa": {
    "source": "abpnadu",
@@ -1111,14 +742,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgthL3_A7M7": {
-   "source": "timesofindia",
-   "createdUtc": 1796783750,
-   "code": "DgthL3_A7M7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine spiritual gathering outside Chennai with low local impact and appeal score below threshold."
-  },
   "DgtxzCXBHc_": {
    "source": "ndtv",
    "createdUtc": 1796792403,
@@ -1167,14 +790,6 @@
    "status": "skipped",
    "reason": "Cricket coach Jonty Rhodes speaking at an investment summit in Telangana, lacks local impact for Chennai"
   },
-  "DgtgrARhTkQ": {
-   "source": "ndtv",
-   "createdUtc": 1796783405,
-   "code": "DgtgrARhTkQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interview about the film RRR and its global success, does not meet appeal criteria or affect daily life"
-  },
   "DgtwHUin1Yh": {
    "source": "hindustantimes",
    "createdUtc": 1796791502,
@@ -1206,22 +821,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Opinion piece about international diplomacy, does not affect daily life in Chennai or Tamil Nadu"
-  },
-  "DgtdlnUB9Gx": {
-   "source": "hindustantimes",
-   "createdUtc": 1796783402,
-   "code": "DgtdlnUB9Gx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Roundup of multiple national and international stories, too broad and vague to cover as a single specific news item"
-  },
-  "DgtcnkKBda2": {
-   "source": "hindustantimes",
-   "createdUtc": 1796782509,
-   "code": "DgtcnkKBda2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Web series review of a German drama, not relevant to local news or daily life in Chennai"
   },
   "DgsRHmZi1Uc": {
    "source": "indianexpress",
@@ -20443,6 +20042,232 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1O_k2p_am": {
+   "source": "newindianexpress",
+   "createdUtc": 1797042605,
+   "code": "Dg1O_k2p_am",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Does not affect Tamil Nadu and lacks local connection"
+  },
+  "Dg1QA1Vmbbr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797043178,
+   "code": "Dg1QA1Vmbbr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: international conflict or political changes abroad without direct Chennai/Tamil Nadu link"
+  },
+  "Dg1P-iBjOIL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797043129,
+   "code": "Dg1P-iBjOIL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "niagara-falls-modi-canada",
+   "scene": "national",
+   "head": [
+    "Niagara Falls in Tricolour"
+   ],
+   "sub": "Lit up in Indian colours for PM Modi's Canada visit.",
+   "photo": "Niagara Falls illuminated",
+   "caption": "🇮🇳 Niagara Falls glows in the Indian tricolour!\n\n🌊 The famous Niagara Falls in Canada was illuminated in the colours of the Indian national flag to welcome Prime Minister Narendra Modi during his visit to Canada on 12 December 2026.\n\n✨ Have you ever seen Niagara Falls lit up like this? 👇",
+   "tags": [
+    "PM Modi",
+    "Niagara Falls",
+    "Canada visit",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg1PPiTjfUF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797042764,
+   "code": "Dg1PPiTjfUF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg1ORxthbro": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797042262,
+   "code": "Dg1ORxthbro",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "dhanush-om-movie-reaction",
+   "scene": "cinema",
+   "head": [
+    "Dhanush Thanks Fans for OM"
+   ],
+   "sub": "Reacts to questions about Vada Chennai 2.",
+   "photo": "cinema film projector",
+   "caption": "🎬 Dhanush thanks fans for the success of OM!\n\n🙏 Actor Dhanush has expressed his gratitude to fans following the successful release of the movie 'OM'.\n\n💬 His reaction to a question about 'Vada Chennai 2' and 'Pudhupettai 2' has also been going viral.\n\n✨ Are you excited for Vada Chennai 2? 👇",
+   "tags": [
+    "Dhanush",
+    "OM movie",
+    "Vada Chennai 2",
+    "Chennai cinema",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg1Nkd8jJ0T": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797041878,
+   "code": "Dg1Nkd8jJ0T",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-women-goat-farming-scheme",
+   "scene": "general",
+   "head": [
+    "Goat Farming Scheme Deadline"
+   ],
+   "sub": "Last date to apply for women is December 17.",
+   "photo": "goat farm rural",
+   "caption": "🐐 Last chance to apply for the women welfare scheme!\n\n📋 December 17 is the final date to apply for the Vetri Women Goat Farming Scheme and the free milch cow distribution scheme in Tamil Nadu.\n\n👩 Women and transgender persons aged between 18 and 60 can submit their applications online through tnahschemes.tn.gov.in.\n\n✨ Will you be applying for this scheme? 👇",
+   "tags": [
+    "Tamil Nadu welfare scheme",
+    "Goat farming scheme",
+    "Chennai women",
+    "TN govt schemes",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg1My09x57I": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797041502,
+   "code": "Dg1My09x57I",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1MsZYD7kG": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797041427,
+   "code": "Dg1MsZYD7kG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "niagara-falls-modi-canada",
+   "scene": "national",
+   "head": [
+    "Niagara Falls in Tricolour"
+   ],
+   "sub": "Lit up in Indian colours for PM Modi's Canada visit.",
+   "photo": "Niagara Falls illuminated",
+   "caption": "🇮🇳 Niagara Falls glows in the Indian tricolour!\n\n🌊 The famous Niagara Falls in Canada was illuminated in the colours of the Indian national flag to welcome Prime Minister Narendra Modi during his visit to Canada.\n\n✨ Have you ever seen Niagara Falls lit up like this? 👇",
+   "tags": [
+    "PM Modi",
+    "Niagara Falls",
+    "Canada visit",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg1LJQDjO1L": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797040608,
+   "code": "Dg1LJQDjO1L",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1O-wroaJ6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797042598,
+   "code": "Dg1O-wroaJ6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths and violence in international conflict"
+  },
+  "Dg1M1SaiAK0": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797041473,
+   "code": "Dg1M1SaiAK0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1KbQQitEc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797040212,
+   "code": "Dg1KbQQitEc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations and sensitive topics are skipped."
+  },
+  "Dg1Ho3hEpTd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797038783,
+   "code": "Dg1Ho3hEpTd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1EfmfCCzH": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797037101,
+   "code": "Dg1EfmfCCzH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Search Day 8"
+   ],
+   "sub": "Operations continue to trace the escaped animal.",
+   "photo": "dense forest search",
+   "caption": "🐅 Search enters the eighth day in Vandalur!\n\n🌲 The search operation to locate and capture the tiger that escaped in Vandalur has entered its eighth consecutive day.\n\n✨ Have you been following updates on this search? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai wildlife",
+    "Vandalur zoo",
+    "Chennai news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dg1DrfwCGUW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797036674,
+   "code": "Dg1DrfwCGUW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened / Promo link."
+  },
+  "Dg1DZfwiMc6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797036526,
+   "code": "Dg1DZfwiMc6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened."
   }
  },
  "published": [
@@ -21340,5 +21165,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
