@@ -1,40 +1,5 @@
 {
  "posts": {
-  "Dguw2_igF-j": {
-   "source": "timesofindia",
-   "createdUtc": 1796825483,
-   "code": "Dguw2_igF-j",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguwJCNh2Ar": {
-   "source": "ndtv",
-   "createdUtc": 1796825154,
-   "code": "DguwJCNh2Ar",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguv1roPUAe": {
-   "source": "ndtv",
-   "createdUtc": 1796824947,
-   "code": "Dguv1roPUAe",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguwiwTnwh5": {
-   "source": "hindustantimes",
-   "createdUtc": 1796825313,
-   "code": "DguwiwTnwh5",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgut4kQnxcO": {
-   "source": "hindustantimes",
-   "createdUtc": 1796823901,
-   "code": "Dgut4kQnxcO",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguzAu3EaAw": {
    "source": "indianexpress",
    "createdUtc": 1796826601,
@@ -42,15 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo gallery or promo post"
-  },
-  "DguvZC3Cdo4": {
-   "source": "indianexpress",
-   "createdUtc": 1796824803,
-   "code": "DguvZC3Cdo4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sabarimala-pilgrim-rush"
   },
   "Dgu0PG6SHaV": {
    "source": "timesnow",
@@ -76,46 +32,6 @@
    "status": "skipped",
    "reason": "International wildlife story without local connection"
   },
-  "Dguw3h4SB-J": {
-   "source": "timesnow",
-   "createdUtc": 1796825486,
-   "code": "Dguw3h4SB-J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "State event outside Tamil Nadu"
-  },
-  "Dguwv7jHs_o": {
-   "source": "timesnow",
-   "createdUtc": 1796825450,
-   "code": "Dguwv7jHs_o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Discussion clip without clear local news event"
-  },
-  "DguwjdapiJZ": {
-   "source": "timesnow",
-   "createdUtc": 1796825374,
-   "code": "DguwjdapiJZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Panel discussion clip"
-  },
-  "DguwXaaiMgL": {
-   "source": "timesnow",
-   "createdUtc": 1796825220,
-   "code": "DguwXaaiMgL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Museum feature outside Tamil Nadu"
-  },
-  "Dguu8I5Bhct": {
-   "source": "timesnow",
-   "createdUtc": 1796824472,
-   "code": "Dguu8I5Bhct",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "DguzuHgDK8Q": {
    "source": "cnnnews18",
    "createdUtc": 1796826980,
@@ -123,14 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National legal news without direct local Chennai connection"
-  },
-  "DguxAGTj4Hf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796825553,
-   "code": "DguxAGTj4Hf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "State politics outside Tamil Nadu"
   },
   "Dgu2vwkGmcB": {
    "source": "polimernews",
@@ -216,38 +124,10 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DguxL29o0il": {
-   "source": "sunnews",
-   "createdUtc": 1796825654,
-   "code": "DguxL29o0il",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguvKvAo973": {
-   "source": "sunnews",
-   "createdUtc": 1796824677,
-   "code": "DguvKvAo973",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguu957oT4U": {
-   "source": "sunnews",
-   "createdUtc": 1796824492,
-   "code": "Dguu957oT4U",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguzDF6CnHg": {
    "source": "the_hindu",
    "createdUtc": 1796826961,
    "code": "DguzDF6CnHg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguwD8dCMho": {
-   "source": "the_hindu",
-   "createdUtc": 1796825491,
-   "code": "DguwD8dCMho",
    "rising": false,
    "status": "unjudged"
   },
@@ -549,14 +429,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dguv37qILQl": {
-   "source": "thenewsminute",
-   "createdUtc": 1796825117,
-   "code": "Dguv37qILQl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgvCDCkSf_C": {
    "source": "news7tamil",
    "createdUtc": 1796834518,
@@ -635,30 +507,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DguwYhZhyHp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796825471,
-   "code": "DguwYhZhyHp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dguv7oZhJY2": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796825168,
-   "code": "Dguv7oZhJY2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dguuv4RhEYk": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796824590,
-   "code": "Dguuv4RhEYk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "captions too vague to tell what happened"
-  },
   "DgvB-w4AOIx": {
    "source": "indiatoday",
    "createdUtc": 1796834510,
@@ -698,29 +546,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DguxDv0SJfw": {
-   "source": "indiatoday",
-   "createdUtc": 1796825586,
-   "code": "DguxDv0SJfw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguwptPD6Ef": {
-   "source": "indiatoday",
-   "createdUtc": 1796825442,
-   "code": "DguwptPD6Ef",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
-  },
-  "DguvgHcsS3n": {
-   "source": "indiatoday",
-   "createdUtc": 1796824767,
-   "code": "DguvgHcsS3n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "DgvB9dNnV5y": {
    "source": "abpnadu",
@@ -20551,6 +20376,108 @@
    "code": "Dg2Sx7yTzG-",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg2cTQRkmK-": {
+   "source": "timesofindia",
+   "createdUtc": 1797083102,
+   "code": "Dg2cTQRkmK-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2YzdIhXnp": {
+   "source": "timesofindia",
+   "createdUtc": 1797081305,
+   "code": "Dg2YzdIhXnp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2Tty7Eo1-": {
+   "source": "timesofindia",
+   "createdUtc": 1797079501,
+   "code": "Dg2Tty7Eo1-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2RJ__g41n": {
+   "source": "timesofindia",
+   "createdUtc": 1797077297,
+   "code": "Dg2RJ__g41n",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2P6ttgKFc": {
+   "source": "timesofindia",
+   "createdUtc": 1797076687,
+   "code": "Dg2P6ttgKFc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and outside our core local focus."
+  },
+  "Dg2AdPPAhhl": {
+   "source": "timesofindia",
+   "createdUtc": 1797075003,
+   "code": "Dg2AdPPAhhl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "Dg2fw0EBTNM": {
+   "source": "ndtv",
+   "createdUtc": 1797084380,
+   "code": "Dg2fw0EBTNM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2ZkDuTIs4": {
+   "source": "ndtv",
+   "createdUtc": 1797081988,
+   "code": "Dg2ZkDuTIs4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2SdCKJy5T": {
+   "source": "ndtv",
+   "createdUtc": 1797078065,
+   "code": "Dg2SdCKJy5T",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2NfVvzC8V": {
+   "source": "ndtv",
+   "createdUtc": 1797075487,
+   "code": "Dg2NfVvzC8V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
+  },
+  "Dg2JbDYTWKu": {
+   "source": "hindustantimes",
+   "createdUtc": 1797083102,
+   "code": "Dg2JbDYTWKu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2HomTn7na": {
+   "source": "hindustantimes",
+   "createdUtc": 1797080402,
+   "code": "Dg2HomTn7na",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2SNP4xDhT": {
+   "source": "hindustantimes",
+   "createdUtc": 1797077846,
+   "code": "Dg2SNP4xDhT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2Oh6LHwY3": {
+   "source": "hindustantimes",
+   "createdUtc": 1797075902,
+   "code": "Dg2Oh6LHwY3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related."
   }
  },
  "published": [
@@ -21484,5 +21411,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
