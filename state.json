@@ -1,101 +1,5 @@
 {
  "posts": {
-  "Dgu-DnKF_Gm": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796832406,
-   "code": "Dgu-DnKF_Gm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine product launch without major local impact"
-  },
-  "Dgu91-pgYWo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796832318,
-   "code": "Dgu91-pgYWo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dgu9Y0JDWd8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796832086,
-   "code": "Dgu9Y0JDWd8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity casual remarks without significant news value"
-  },
-  "Dgu9Cs8Ew_r": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796831932,
-   "code": "Dgu9Cs8Ew_r",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political analysis and debate without new official decisions"
-  },
-  "Dgu82lMidt1": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796831891,
-   "code": "Dgu82lMidt1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political analysis without a concrete event"
-  },
-  "Dgu8i6gF6cF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796831614,
-   "code": "Dgu8i6gF6cF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dgu8IGuD5An": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796831425,
-   "code": "Dgu8IGuD5An",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu8ERwExX-": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796831396,
-   "code": "Dgu8ERwExX-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu94W2j4rM": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796832329,
-   "code": "Dgu94W2j4rM",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu92P-EaLt": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796832311,
-   "code": "Dgu92P-EaLt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgu9ejulVHc": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796832115,
-   "code": "Dgu9ejulVHc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu85xtCcs9": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796831793,
-   "code": "Dgu85xtCcs9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "DgvCDCkSf_C": {
    "source": "news7tamil",
    "createdUtc": 1796834518,
@@ -166,14 +70,6 @@
    "status": "skipped",
    "reason": "Elections (including results)"
   },
-  "Dgu-ajNsm3n": {
-   "source": "indiatoday",
-   "createdUtc": 1796832586,
-   "code": "Dgu-ajNsm3n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crimes"
-  },
   "DgvB9dNnV5y": {
    "source": "abpnadu",
    "createdUtc": 1796834471,
@@ -206,36 +102,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: US space mining plan is not relevant to Chennai or Tamil Nadu daily life and does not meet the appeal threshold."
-  },
-  "Dgu-zdBHyBz": {
-   "source": "abpnadu",
-   "createdUtc": 1796832812,
-   "code": "Dgu-zdBHyBz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political criticism between Annamalai and Kanimozhi is routine political statement with low appeal."
-  },
-  "Dgu9LaWkyiE": {
-   "source": "abpnadu",
-   "createdUtc": 1796831937,
-   "code": "Dgu9LaWkyiE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu9FBrE8fS": {
-   "source": "abpnadu",
-   "createdUtc": 1796831905,
-   "code": "Dgu9FBrE8fS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes. Actor Simbu photo session is not newsworthy enough."
-  },
-  "Dgu8b0ju8rm": {
-   "source": "abpnadu",
-   "createdUtc": 1796831550,
-   "code": "Dgu8b0ju8rm",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgvCelszh-R": {
    "source": "jayaplusnews",
@@ -276,14 +142,6 @@
    "status": "skipped",
    "reason": "Caption too vague to tell what happened."
   },
-  "Dgu8MyVTv_y": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796831427,
-   "code": "Dgu8MyVTv_y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes. Fan moment of Simbu in Bengaluru is routine."
-  },
   "DgvEPN9Eue-": {
    "source": "timesofindia",
    "createdUtc": 1796835601,
@@ -299,14 +157,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National appointment not specific to Chennai or Tamil Nadu daily life."
-  },
-  "Dgu8kk5AT8H": {
-   "source": "timesofindia",
-   "createdUtc": 1796831622,
-   "code": "Dgu8kk5AT8H",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: animal cruelty, crime accusations, violence."
   },
   "DgvIrKgucuq": {
    "source": "ndtv",
@@ -420,23 +270,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dgu-Mbckjn-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796832470,
-   "code": "Dgu-Mbckjn-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgu8k0qH6KV": {
-   "source": "hindustantimes",
-   "createdUtc": 1796831621,
-   "code": "Dgu8k0qH6KV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
-  },
   "DgvOiPiEXH3": {
    "source": "indianexpress",
    "createdUtc": 1796833801,
@@ -485,20 +318,6 @@
    "createdUtc": 1796833873,
    "code": "DgvA3pShFC7",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu-ecgH_u5": {
-   "source": "timesnow",
-   "createdUtc": 1796832638,
-   "code": "Dgu-ecgH_u5",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgu9y3WIkSz": {
-   "source": "timesnow",
-   "createdUtc": 1796832313,
-   "code": "Dgu9y3WIkSz",
-   "rising": false,
    "status": "unjudged"
   },
   "DgvLmoBIUh8": {
@@ -634,37 +453,6 @@
    "code": "Dgu_Od4oKa9",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dgu-ePBo8Dd": {
-   "source": "sunnews",
-   "createdUtc": 1796832664,
-   "code": "Dgu-ePBo8Dd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu9PI8oZq7": {
-   "source": "sunnews",
-   "createdUtc": 1796832018,
-   "code": "Dgu9PI8oZq7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgu81I3I0uN": {
-   "source": "sunnews",
-   "createdUtc": 1796831759,
-   "code": "Dgu81I3I0uN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgu7y2hE4Zx": {
-   "source": "sunnews",
-   "createdUtc": 1796831212,
-   "code": "Dgu7y2hE4Zx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political/leader appearance with no significant actionable news or impact on daily life."
   },
   "DgvKQPwCNGr": {
    "source": "the_hindu",
@@ -20708,6 +20496,261 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2tPUljLPc": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797092036,
+   "code": "Dg2tPUljLPc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Adds Gate"
+   ],
+   "sub": "New security steps taken after tiger escaped.",
+   "photo": "zoo entrance gate",
+   "caption": "🐅 A new inner gate is being installed at the main entrance of the Vandalur wildlife rehabilitation center following a tiger escape incident!\n\n🌳 The forest department is also setting up additional CCTV cameras to intensify the search along with the 75 cameras and 15 CCTV systems already deployed.\n\n📍 The measures are underway at the Vandalur Zoo in Tamil Nadu to enhance security and track the animal.\n\nHave you visited the zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Tiger search",
+    "Chennai animals"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg2tIEQibTz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797092030,
+   "code": "Dg2tIEQibTz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2r91MgHeO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797091561,
+   "code": "Dg2r91MgHeO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2rn_ijEQX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797091198,
+   "code": "Dg2rn_ijEQX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "indian-army-ai-translator",
+   "scene": "general",
+   "head": [
+    "Army Gets AI Translator"
+   ],
+   "sub": "DAO Bhasha Setu deployed on China border.",
+   "photo": "mountain military radar",
+   "caption": "🤖 The Indian Army has deployed a new artificial intelligence translation platform called 'DAO Bhasha Setu' along the India-China border areas!\n\n🌐 This system allows users to convert Chinese speech directly into English and Hindi without requiring an internet connection.\n\n🔒 Since the translation data operates entirely on the device itself, the risk of cyber eavesdropping is successfully avoided.\n\nWhat do you think of this technology? 👇",
+   "tags": [
+    "Indian Army",
+    "Tamil Nadu news",
+    "Chennai technology",
+    "AI Translator",
+    "India China border"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg2remfjwnN": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797091131,
+   "code": "Dg2remfjwnN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2q8CdiaYA": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797090875,
+   "code": "Dg2q8CdiaYA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "uthamapalayam-hospital-inspection",
+   "scene": "general",
+   "head": [
+    "MLA Inspects Hospital"
+   ],
+   "sub": "Beds and sheets found uncleaned in Theni.",
+   "photo": "government hospital ward",
+   "caption": "🏥 Cumbum MLA Jeganath Misra carried out a sudden inspection at the Uthamapalayam government hospital in Theni district!\n\n🛏️ Expressing deep grief after spotting uncleaned beds, mattresses, and bedsheets, the MLA strongly reprimanded the officials present.\n\n❓ Have you faced issues at local clinics? 👇",
+   "tags": [
+    "Uthamapalayam hospital",
+    "Tamil Nadu news",
+    "Chennai health",
+    "MLA inspection",
+    "Theni district"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg2q4zPjOcB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797090803,
+   "code": "Dg2q4zPjOcB",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tamil-nadu-debt-clarification",
+   "scene": "politics",
+   "head": [
+    "TN Denies Debt Figure"
+   ],
+   "sub": "Government rejects Rs 83k crore populist claim.",
+   "photo": "government office building",
+   "caption": "📊 The Tamil Nadu government has officially clarified that recent reports claiming it spent Rs 83,000 crore on populist schemes are entirely false!\n\n📢 The clarification was issued in a news update to correct data regarding state finances.\n\nWhat are your thoughts on state spending? 👇",
+   "tags": [
+    "Tamil Nadu debt",
+    "Chennai politics",
+    "TN government data",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg2qTSpDc5o": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797090635,
+   "code": "Dg2qTSpDc5o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2so32vU9B": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797091748,
+   "code": "Dg2so32vU9B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2maAsjav4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797088474,
+   "code": "Dg2maAsjav4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Manikandan Greets Rajini"
+   ],
+   "sub": "Actor praises superstar's lasting excitement.",
+   "photo": "cinema film reels",
+   "caption": "⭐ Actor Manikandan has extended warm birthday wishes to superstar Rajinikanth, stating that the excitement surrounding him has never faded from past to present!\n\n🎂 The heartfelt wish came as fans and celebrities celebrated the iconic actor's special day.\n\nAre you a fan of Rajinikanth movies? 👇",
+   "tags": [
+    "Superstar Rajinikanth",
+    "Chennai cinema",
+    "Tamil Nadu movies",
+    "Manikandan actor",
+    "Chennai entertainment"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg2jajzz2OP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797086894,
+   "code": "Dg2jajzz2OP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg2h78ZmR9j": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797086129,
+   "code": "Dg2h78ZmR9j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-tiruttani-speech"
+  },
+  "Dg2ddBQFKE8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797083779,
+   "code": "Dg2ddBQFKE8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "Udhayanidhi on Delimitation"
+   ],
+   "sub": "Says fair delimitation is DMK's core demand",
+   "photo": "microphone speech podium",
+   "caption": "⚠️ Fair constituency delimitation is DMK's prime demand, asserts Udhayanidhi Stalin\n\n📌 Addressing the public gathering in Tiruttani, the DMK leader spoke in detail about the ongoing delimitation bill discussions.\n\n🏛️ He emphasized that fair delimitation remains a necessary and just requirement for the state.\n\n💬 Do you think delimitation will impact southern states? 👇",
+   "tags": [
+    "Delimitation Bill",
+    "Udhayanidhi Stalin",
+    "DMK news",
+    "Tamil Nadu politics",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg2cEtjglCY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797083049,
+   "code": "Dg2cEtjglCY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "wishes, promos, show clips, memes"
+  },
+  "Dg2bgwDIJJj": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797082723,
+   "code": "Dg2bgwDIJJj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2brL9Ijbf": {
+   "source": "thenewsminute",
+   "createdUtc": 1797082807,
+   "code": "Dg2brL9Ijbf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2a9gfAwJD": {
+   "source": "thenewsminute",
+   "createdUtc": 1797082471,
+   "code": "Dg2a9gfAwJD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
   }
  },
  "published": [
@@ -21652,5 +21695,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
