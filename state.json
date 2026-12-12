@@ -19995,7 +19995,7 @@
    "createdUtc": 1797025853,
    "code": "Dg0u-pJhJgM",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "tn-theater-screen-rules",
    "scene": "cinema",
@@ -20293,6 +20293,14 @@
    "source": "puthiyathalaimurai",
    "scene": "chennai",
    "at": 1797018378
+  },
+  {
+   "id": "Dg0u-pJhJgM",
+   "mediaId": "17970704832249495",
+   "story": "tn-theater-screen-rules",
+   "source": "polimernews",
+   "scene": "cinema",
+   "at": 1797036350
   }
  ],
  "log": [
@@ -20999,6 +21007,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797018362/u9pusq7kivkjx0liynij.jpg",
    "permalink": "https://www.instagram.com/p/Dg0gwvijPjO/",
    "synced": true
+  },
+  {
+   "number": 65,
+   "at": 1797036350,
+   "headline": "TN Theater Screen Rules",
+   "caption": "🎬 Changes announced to the government order regulating theater screenings in Tamil Nadu!\n\n🏛️ The state government has issued an amendment regarding the regulations for screening schedules in theaters across the state.\n\n📝 The exact details of the revised rules have been noted through official administrative updates.\n\nWhat are your thoughts on this update for theaters? 👇\n\n[Tamil Nadu news, Chennai news today, TN cinemas, government order, theater screenings]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dg0u-pJhJgM/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797036336/z7cqtqljf66bgaa80gy5.jpg",
+   "permalink": "https://www.instagram.com/p/Dg1DC9HDMZd/",
+   "synced": false
   }
  ],
  "cursor": 16
