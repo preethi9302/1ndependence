@@ -1,37 +1,5 @@
 {
  "posts": {
-  "DgtxzCXBHc_": {
-   "source": "ndtv",
-   "createdUtc": 1796792403,
-   "code": "DgtxzCXBHc_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and child involvement are restricted under skip rules."
-  },
-  "DgtwvPuMi6Z": {
-   "source": "ndtv",
-   "createdUtc": 1796792079,
-   "code": "DgtwvPuMi6Z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Show clips, promos, and vague captions are excluded."
-  },
-  "DgtwHUin1Yh": {
-   "source": "hindustantimes",
-   "createdUtc": 1796791502,
-   "code": "DgtwHUin1Yh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, appeal is too low."
-  },
-  "DgsRHmZi1Uc": {
-   "source": "indianexpress",
-   "createdUtc": 1796792403,
-   "code": "DgsRHmZi1Uc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations are excluded under skip rules."
-  },
   "Dgt0aBIB2hV": {
    "source": "timesnow",
    "createdUtc": 1796793785,
@@ -73,38 +41,6 @@
    "urgent": false,
    "flags": []
   },
-  "DgtzKy_hXG_": {
-   "source": "timesnow",
-   "createdUtc": 1796793136,
-   "code": "DgtzKy_hXG_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Maharashtra state politics, outside Tamil Nadu focus"
-  },
-  "DgtzDIrBuyd": {
-   "source": "timesnow",
-   "createdUtc": 1796793073,
-   "code": "DgtzDIrBuyd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Wildlife news from Rajasthan, outside Tamil Nadu scope"
-  },
-  "Dgtx4MEz1qP": {
-   "source": "timesnow",
-   "createdUtc": 1796792458,
-   "code": "Dgtx4MEz1qP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Odisha state protest, outside Tamil Nadu scope"
-  },
-  "DgtxT44huaR": {
-   "source": "timesnow",
-   "createdUtc": 1796792161,
-   "code": "DgtxT44huaR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and wishes, low appeal"
-  },
   "Dgtz_yGhv-q": {
    "source": "cnnnews18",
    "createdUtc": 1796793600,
@@ -120,22 +56,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Bollywood celebrity news, not relevant to local Chennai daily life"
-  },
-  "DgtzSQLRuTx": {
-   "source": "cnnnews18",
-   "createdUtc": 1796793240,
-   "code": "DgtzSQLRuTx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Promos and general interview highlights, low urgency"
-  },
-  "DgtxhvGNmk4": {
-   "source": "cnnnews18",
-   "createdUtc": 1796792442,
-   "code": "DgtxhvGNmk4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomacy and diaspora event, outside local scope"
   },
   "Dgt2DPyAvZM": {
    "source": "polimernews",
@@ -213,34 +133,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu major local news scope"
   },
-  "Dgty1GkklIU": {
-   "source": "polimernews",
-   "createdUtc": 1796793018,
-   "code": "Dgty1GkklIU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "minister-arun-raj-accident-help",
-   "scene": "general",
-   "head": [
-    "Minister Arun Raj on Dengue"
-   ],
-   "sub": "Intensify preventive measures against dengue fever.",
-   "photo": "mosquito repellent spray",
-   "caption": "⚠️ Dengue fever can be life-threatening and demands immediate preventive action.\n\n🦟 Minister Arun Raj inaugurated an ongoing fever prevention and intensive mosquito eradication awareness camp in Coimbatore.\n\n🗣️ Stressing the severity of dengue, the Minister stated that preventative efforts must be further intensified to protect the public from the viral outbreak.\n\nHow do you protect your family from mosquitoes? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Coimbatore news",
-    "Minister Arun Raj",
-    "Dengue fever",
-    "Tamil Nadu health"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
   "Dgt6PWAotbi": {
    "source": "sunnews",
    "createdUtc": 1796796847,
@@ -271,42 +163,12 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgtzM5EIypG": {
-   "source": "sunnews",
-   "createdUtc": 1796793156,
-   "code": "DgtzM5EIypG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgtyEiToy5X": {
-   "source": "sunnews",
-   "createdUtc": 1796792564,
-   "code": "DgtyEiToy5X",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgtv8YdoHXR": {
-   "source": "sunnews",
-   "createdUtc": 1796791487,
-   "code": "Dgtv8YdoHXR",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgt3D6ViUes": {
    "source": "the_hindu",
    "createdUtc": 1796796188,
    "code": "Dgt3D6ViUes",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dgtx_MWiXbk": {
-   "source": "the_hindu",
-   "createdUtc": 1796792566,
-   "code": "Dgtx_MWiXbk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "selvaperundhagai-delimitation"
   },
   "Dgt6RHCJPJy": {
    "source": "puthiyathalaimurai",
@@ -20064,6 +19926,138 @@
    "code": "Dg1Tcr0sEtK",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg1eQlxD4t8": {
+   "source": "polimernews",
+   "createdUtc": 1797050662,
+   "code": "Dg1eQlxD4t8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1dz0bFzuI": {
+   "source": "polimernews",
+   "createdUtc": 1797050373,
+   "code": "Dg1dz0bFzuI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations, children"
+  },
+  "Dg1c5Zdihqa": {
+   "source": "polimernews",
+   "createdUtc": 1797049933,
+   "code": "Dg1c5Zdihqa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1cecajSy-": {
+   "source": "polimernews",
+   "createdUtc": 1797049709,
+   "code": "Dg1cecajSy-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1bofvuysF": {
+   "source": "polimernews",
+   "createdUtc": 1797049321,
+   "code": "Dg1bofvuysF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1bYzoFwED": {
+   "source": "polimernews",
+   "createdUtc": 1797049103,
+   "code": "Dg1bYzoFwED",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1awMHl8g3": {
+   "source": "polimernews",
+   "createdUtc": 1797048770,
+   "code": "Dg1awMHl8g3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1ZZ5WjTuc": {
+   "source": "polimernews",
+   "createdUtc": 1797048089,
+   "code": "Dg1ZZ5WjTuc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg1hlBUIifG": {
+   "source": "sunnews",
+   "createdUtc": 1797052438,
+   "code": "Dg1hlBUIifG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1hljfPzpr": {
+   "source": "sunnews",
+   "createdUtc": 1797052382,
+   "code": "Dg1hljfPzpr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1gFRwoqgf": {
+   "source": "sunnews",
+   "createdUtc": 1797051568,
+   "code": "Dg1gFRwoqgf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1dsGcIvRB": {
+   "source": "sunnews",
+   "createdUtc": 1797050313,
+   "code": "Dg1dsGcIvRB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1dW1LIGYq": {
+   "source": "sunnews",
+   "createdUtc": 1797050138,
+   "code": "Dg1dW1LIGYq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1cq6IoFzu": {
+   "source": "sunnews",
+   "createdUtc": 1797049779,
+   "code": "Dg1cq6IoFzu",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1bqoMIW55": {
+   "source": "sunnews",
+   "createdUtc": 1797049339,
+   "code": "Dg1bqoMIW55",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1Zv4hoiQO": {
+   "source": "sunnews",
+   "createdUtc": 1797048247,
+   "code": "Dg1Zv4hoiQO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg1fHn_jTQc": {
+   "source": "the_hindu",
+   "createdUtc": 1797051059,
+   "code": "Dg1fHn_jTQc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: children"
+  },
+  "Dg1VWVfkiJP": {
+   "source": "the_hindu",
+   "createdUtc": 1797045936,
+   "code": "Dg1VWVfkiJP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict"
   }
  },
  "published": [
@@ -20961,5 +20955,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
