@@ -1,32 +1,5 @@
 {
  "posts": {
-  "DgvjTr8kuaP": {
-   "source": "polimernews",
-   "createdUtc": 1796851962,
-   "code": "DgvjTr8kuaP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "minister-arun-raj-accident-help",
-   "scene": "politics",
-   "head": [
-    "Minister Arunraj Inspects"
-   ],
-   "sub": "Minister Arunraj checks Dharapuram hospital facilities.",
-   "photo": "government hospital building",
-   "caption": "🏥 Minister Arunraj inspects Dharapuram government hospital!\n\n📋 Minister Arunraj visited the Dharapuram government hospital along with Dharapuram Member of Legislative Assembly Sathyabhama to inspect medical infrastructure and patient care.\n\n🩺 During the visit, the minister inquired about the health of pregnant women, mothers, and patients, and reviewed dengue testing facilities while advising people to seek immediate treatment for fever symptoms.\n\nHave you visited this hospital recently? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "Dharapuram hospital",
-    "Minister Arunraj",
-    "Tamil Nadu health"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgvwzmuHYui": {
    "source": "indiatoday",
    "createdUtc": 1796859005,
@@ -42,42 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine national railway incident outside Tamil Nadu"
-  },
-  "DgvjE2Bx88q": {
-   "source": "indiatoday",
-   "createdUtc": 1796851806,
-   "code": "DgvjE2Bx88q",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Visits Norway"
-   ],
-   "sub": "Tamil Nadu CM visits the Norwegian Parliament in Oslo.",
-   "photo": "Norwegian Parliament building Oslo",
-   "caption": "🏛️ Tamil Nadu Chief Minister C. Joseph Vijay visited the Norwegian Parliament (Storting) in Oslo on Wednesday.\n\n🤝 During his visit, he met Storting President Masud Gharahkhani at the parliament.\n\n📱 Crowds of people also gathered around to catch a glimpse of the Chief Minister and take selfies with him during the official visit.\n\nHave you been following this visit? 👇",
-   "tags": [
-    "CM Vijay Norway visit",
-    "Tamil Nadu politics",
-    "Joseph Vijay Oslo",
-    "Norwegian Parliament",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "DgvjJZ4hzxF": {
-   "source": "indiatoday",
-   "createdUtc": 1796851805,
-   "code": "DgvjJZ4hzxF",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgvVV2CJEyL": {
    "source": "indianexpress",
@@ -21212,6 +21149,133 @@
    "code": "Dg28uAMo_HV",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg3SPE_iIxb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797111413,
+   "code": "Dg3SPE_iIxb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Canada Visit"
+   ],
+   "sub": "Canadian PM Mark Carney praises Modi in Ottawa.",
+   "photo": "Canadian Parliament building Ottawa",
+   "caption": "🤝 Canadian Prime Minister Mark Carney has praised Prime Minister Narendra Modi’s “We Dream, We Deliver” mantra during a visit to Ottawa.\n\n🏛️ Speaking alongside PM Modi at Parliament Hill, Carney highlighted that Canada and India are laying foundations for a deep strategic partnership covering trade, defence, security, technology, and culture.\n\n📈 The two leaders discussed giving fresh momentum to bilateral relations, with negotiations on a Comprehensive Economic Partnership Agreement nearing completion.\n\nHave you been following these international trade updates? 👇",
+   "tags": [
+    "India Canada relations",
+    "Narendra Modi",
+    "Mark Carney",
+    "Tamil Nadu politics",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg3PsqHFIr8": {
+   "source": "cnnnews18",
+   "createdUtc": 1797110107,
+   "code": "Dg3PsqHFIr8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
+   "story": "modi-canada-visit"
+  },
+  "Dg3OFxsEi6R": {
+   "source": "cnnnews18",
+   "createdUtc": 1797109239,
+   "code": "Dg3OFxsEi6R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
+   "story": "modi-canada-visit"
+  },
+  "Dg3GVtDFDXA": {
+   "source": "cnnnews18",
+   "createdUtc": 1797105176,
+   "code": "Dg3GVtDFDXA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
+  },
+  "Dg3CcfoiF3f": {
+   "source": "cnnnews18",
+   "createdUtc": 1797103168,
+   "code": "Dg3CcfoiF3f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
+   "story": "modi-canada-visit"
+  },
+  "Dg3ACrWkZXk": {
+   "source": "cnnnews18",
+   "createdUtc": 1797101902,
+   "code": "Dg3ACrWkZXk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
+   "story": "modi-canada-visit"
+  },
+  "Dg3SxzQAbYs": {
+   "source": "polimernews",
+   "createdUtc": 1797111737,
+   "code": "Dg3SxzQAbYs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine event involving a politician and students without significant impact or daily life disruption."
+  },
+  "Dg3RaA_FIMB": {
+   "source": "polimernews",
+   "createdUtc": 1797111000,
+   "code": "Dg3RaA_FIMB",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg3OPbXj2ke": {
+   "source": "polimernews",
+   "createdUtc": 1797109339,
+   "code": "Dg3OPbXj2ke",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3IWMOhS8D": {
+   "source": "polimernews",
+   "createdUtc": 1797106296,
+   "code": "Dg3IWMOhS8D",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2-8riDwOY": {
+   "source": "polimernews",
+   "createdUtc": 1797101335,
+   "code": "Dg2-8riDwOY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chengalpattu-school-food-market",
+   "scene": "general",
+   "head": [
+    "School Food Event"
+   ],
+   "sub": "Students market homemade food in Chengalpattu.",
+   "photo": "school children food exhibition",
+   "caption": "🍽️ Ever bought food made by school students?\n\n🎓 Private school students in Chengalpattu organized a special event to market food items they prepared themselves.\n\n👨‍🏫 Teachers, parents, and members of the public enthusiastically purchased and tasted the dishes prepared by the young students.\n\nWould you try food made by school students? 👇",
+   "tags": [
+    "Chengalpattu school news",
+    "Tamil Nadu school events",
+    "student food marketing",
+    "Chengalpattu local news",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": []
   }
  },
  "published": [
@@ -22167,5 +22231,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
