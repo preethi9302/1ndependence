@@ -1,21 +1,5 @@
 {
  "posts": {
-  "DgvCelszh-R": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796834719,
-   "code": "DgvCelszh-R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened."
-  },
-  "DgvEPN9Eue-": {
-   "source": "timesofindia",
-   "createdUtc": 1796835601,
-   "code": "DgvEPN9Eue-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu and lacks local relevance."
-  },
   "DgvIrKgucuq": {
    "source": "ndtv",
    "createdUtc": 1796838046,
@@ -33,21 +17,6 @@
    "reason": "Sensitive topics: deaths",
    "story": "job-aspirant-death"
   },
-  "DgvFQChT3ig": {
-   "source": "ndtv",
-   "createdUtc": 1796836211,
-   "code": "DgvFQChT3ig",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Vague caption"
-  },
-  "DgvEKiYJJpf": {
-   "source": "ndtv",
-   "createdUtc": 1796835792,
-   "code": "DgvEKiYJJpf",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvHoW4n5Ds": {
    "source": "hindustantimes",
    "createdUtc": 1796837400,
@@ -55,38 +24,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Politics outside Tamil Nadu/Chennai"
-  },
-  "DgvFyJ1ErP2": {
-   "source": "hindustantimes",
-   "createdUtc": 1796836449,
-   "code": "DgvFyJ1ErP2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgujp_Bn0BF": {
-   "source": "hindustantimes",
-   "createdUtc": 1796835601,
-   "code": "Dgujp_Bn0BF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, crime accusations",
-   "story": "delhi-boy-murder"
-  },
-  "DgvDt2cEvgv": {
-   "source": "hindustantimes",
-   "createdUtc": 1796835365,
-   "code": "DgvDt2cEvgv",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvCgwbkm35": {
-   "source": "hindustantimes",
-   "createdUtc": 1796834702,
-   "code": "DgvCgwbkm35",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption"
   },
   "DgvLvJbgF0i": {
    "source": "timesnow",
@@ -100,27 +37,6 @@
    "createdUtc": 1796837708,
    "code": "DgvIL0oCO0c",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgvFNbChS-d": {
-   "source": "timesnow",
-   "createdUtc": 1796836204,
-   "code": "DgvFNbChS-d",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvERVKIL4w": {
-   "source": "timesnow",
-   "createdUtc": 1796835711,
-   "code": "DgvERVKIL4w",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvCr0WPeGl": {
-   "source": "timesnow",
-   "createdUtc": 1796834838,
-   "code": "DgvCr0WPeGl",
-   "rising": false,
    "status": "unjudged"
   },
   "DgvLmoBIUh8": {
@@ -172,13 +88,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgvFhINRuY1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796836313,
-   "code": "DgvFhINRuY1",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgvIuA0Cvqd": {
    "source": "polimernews",
    "createdUtc": 1796838028,
@@ -192,28 +101,6 @@
    "code": "DgvIB7xtUNL",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgvDAC9HJ4z": {
-   "source": "polimernews",
-   "createdUtc": 1796835017,
-   "code": "DgvDAC9HJ4z",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvCv92BaWJ": {
-   "source": "polimernews",
-   "createdUtc": 1796834862,
-   "code": "DgvCv92BaWJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvCrPTInQQ": {
-   "source": "sunnews",
-   "createdUtc": 1796834824,
-   "code": "DgvCrPTInQQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgvKQPwCNGr": {
    "source": "the_hindu",
@@ -244,15 +131,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgvB6Fpi1h6": {
-   "source": "the_hindu",
-   "createdUtc": 1796834780,
-   "code": "DgvB6Fpi1h6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
   },
   "DgvH-7EpfrA": {
    "source": "puthiyathalaimurai",
@@ -292,29 +170,6 @@
    "code": "DgvF0XNpf-2",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgvFQpfpI9A": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796836263,
-   "code": "DgvFQpfpI9A",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvFXSXp4t1": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796836232,
-   "code": "DgvFXSXp4t1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvFKqUhNA_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796836146,
-   "code": "DgvFKqUhNA_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgvQsG7CEiP": {
    "source": "thanthitv",
@@ -365,14 +220,6 @@
    "status": "skipped",
    "reason": "Too vague to tell what happened"
   },
-  "DgvCax7mnSH": {
-   "source": "thanthitv",
-   "createdUtc": 1796834685,
-   "code": "DgvCax7mnSH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgvRU8ozhTQ": {
    "source": "newindianexpress",
    "createdUtc": 1796842654,
@@ -387,15 +234,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes",
-   "story": "delhi-boy-murder"
-  },
-  "DgvCaS3BzrN": {
-   "source": "newindianexpress",
-   "createdUtc": 1796834684,
-   "code": "DgvCaS3BzrN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
    "story": "delhi-boy-murder"
   },
   "DgvKSBjtB7_": {
@@ -444,28 +282,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgvEQc3CRom": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796835649,
-   "code": "DgvEQc3CRom",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvEygzhyfn": {
-   "source": "news7tamil",
-   "createdUtc": 1796835969,
-   "code": "DgvEygzhyfn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvEvh6wI6P": {
-   "source": "news7tamil",
-   "createdUtc": 1796835939,
-   "code": "DgvEvh6wI6P",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgvOczLSN60": {
    "source": "indiatoday",
@@ -19653,7 +19469,7 @@
    "createdUtc": 1797085631,
    "code": "Dg2hD4XiO1s",
    "rising": false,
-   "status": "waiting",
+   "status": "failed",
    "appeal": 3,
    "story": "indian-army-snow-rescue",
    "scene": "general",
@@ -19671,7 +19487,8 @@
     "Chennai updates"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "reason": "/home/runner/work/1ndependence/1ndependence/queue/Dg2hD4XiO1s.json: text is too long for the card; shorten the headline"
   },
   "Dg2gXL5CG-I": {
    "source": "cnnnews18",
@@ -19801,7 +19618,7 @@
    "createdUtc": 1797087058,
    "code": "Dg2jg93I7eg",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "bbl-tickets-chennai",
    "scene": "cricket",
@@ -19810,7 +19627,7 @@
    ],
    "sub": "Fans react to the first match of the 2026-27 BBL series",
    "photo": "Chepauk cricket stadium Chennai",
-   "caption": "🏏 Chennai cricket fans are thrilled as excitement builds for the upcoming tournament.\n\n🏟️ Fans in Chepauk noted that Chennai crowds always support good cricket when asked about the opening match of the 2026-27 BBL series.\n\n🏆 The upcoming matches have created immense anticipation among local sports enthusiasts.\n\nWill you be watching the BBL matches live from the stadium? 👇",
+   "caption": "🏏 Chennai cricket fans are thrilled as excitement builds for the upcoming tournament.\n\n🏟️ Fans in Chepauk noted that Chennai crowds always support good cricket when asked about the opening match of the 2026-27 BBL series.\n\n🏆 The upcoming matches have created immense anticipation among local sports enthusiasts.\n\nWill you be watching the BBL matches live from the stadium? 👇\n\n[Chennai cricket, Tamil Nadu, BBL 2027, Chepauk stadium, Chennai sports]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai cricket",
     "Tamil Nadu",
@@ -19822,7 +19639,12 @@
    "flags": [
     "chennai",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg2jg93I7eg.jpg",
+   "photoPage": "https://www.flickr.com/photos/17381269@N00/258237637",
+   "credit": "Photo: Srini G · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797095741/cd8lfumzgtoow7yodkno.jpg",
+   "publishingAt": 1797095680
   },
   "Dg2iGoCIEpn": {
    "source": "sunnews",
@@ -20614,6 +20436,247 @@
    "rising": false,
    "status": "skipped",
    "reason": "Interview / personal reflection without direct local impact"
+  },
+  "Dg2ynwhCuTm": {
+   "source": "abpnadu",
+   "createdUtc": 1797094910,
+   "code": "Dg2ynwhCuTm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, wishes, promos, or memes are skipped."
+  },
+  "Dg2xQNXjsaP": {
+   "source": "abpnadu",
+   "createdUtc": 1797094218,
+   "code": "Dg2xQNXjsaP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
+  },
+  "Dg2vzoipOSk": {
+   "source": "abpnadu",
+   "createdUtc": 1797093363,
+   "code": "Dg2vzoipOSk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened."
+  },
+  "Dg2u4YjlPUg": {
+   "source": "abpnadu",
+   "createdUtc": 1797092929,
+   "code": "Dg2u4YjlPUg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2uQ6sJAhp": {
+   "source": "abpnadu",
+   "createdUtc": 1797092555,
+   "code": "Dg2uQ6sJAhp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
+  },
+  "Dg2tdBOCavw": {
+   "source": "abpnadu",
+   "createdUtc": 1797092167,
+   "code": "Dg2tdBOCavw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Rajini's 76th Birthday"
+   ],
+   "sub": "Fans celebrate Superstar Rajinikanth's birthday",
+   "photo": "birthday celebration cake",
+   "caption": "🎉 How are you celebrating the Superstar's special day today?\n\n🎂 Celebrations are underway as actor Rajinikanth marks his 76th birthday with immense enthusiasm from fans across Tamil Nadu.\n\n🎊 Supporters have gathered to celebrate the milestone event with various festivities, wishing the iconic actor a wonderful year ahead.\n\nHave you seen any birthday banners in your area? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Superstar Rajinikanth",
+    "Chennai cinema",
+    "Tamil Nadu news",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg2r_10DgfR": {
+   "source": "abpnadu",
+   "createdUtc": 1797091438,
+   "code": "Dg2r_10DgfR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2rqHOp_he": {
+   "source": "abpnadu",
+   "createdUtc": 1797091188,
+   "code": "Dg2rqHOp_he",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thiruparankundram-urs-festival",
+   "scene": "general",
+   "head": [
+    "Mansoor Ali Khan Protests"
+   ],
+   "sub": "Actor Mansoor Ali Khan joins Madurai protest",
+   "photo": "protest crowd banner",
+   "caption": "📢 What led to this protest gathering in Madurai district?\n\n🚶‍♂️ Actor Mansoor Ali Khan participated in a demonstration held in Thiruparankundram, Madurai, drawing attention from locals and authorities.\n\n📍 The protest brought together various participants to raise specific local demands in the area.\n\nHave you noticed similar gatherings in your neighborhood? 👇",
+   "tags": [
+    "Mansoor Ali Khan",
+    "Madurai protest",
+    "Thiruparankundram news",
+    "Tamil Nadu local news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg2vYhbzThd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797093232,
+   "code": "Dg2vYhbzThd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "dindigul-temple-harmony"
+  },
+  "Dg2vg2qTiJq": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797093212,
+   "code": "Dg2vg2qTiJq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once."
+  },
+  "Dg2u86rTa2b": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797092917,
+   "code": "Dg2u86rTa2b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
+  },
+  "Dg2uKMQT6yL": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797092576,
+   "code": "Dg2uKMQT6yL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2tw_vzTGZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797092407,
+   "code": "Dg2tw_vzTGZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg2tCcazS42": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797091914,
+   "code": "Dg2tCcazS42",
+   "rising": false,
+   "status": "skipped",
+   "reason": "out of coverage area"
+  },
+  "Dg2sRJXzj_v": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797091597,
+   "code": "Dg2sRJXzj_v",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Rajini Fans Golden Chariot"
+   ],
+   "sub": "Fans pull golden chariot for Rajinikanth birthday",
+   "photo": "golden chariot temple",
+   "caption": "🌟 What a unique way to celebrate a birthday!\n\n🛕 Devotees and fans of actor Rajinikanth pulled a golden chariot to offer special prayers on the occasion of his birthday.\n\n🙏 Supporters gathered in large numbers to participate in the special worship rituals and pray for the actor's long life and good health.\n\nWould you join a celebration like this for your favorite star? 👇",
+   "tags": [
+    "Rajinikanth fans",
+    "Superstar Rajinikanth",
+    "Chennai news",
+    "Tamil Nadu culture",
+    "Rajini birthday"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg2ruMnzf5X": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797091251,
+   "code": "Dg2ruMnzf5X",
+   "rising": true,
+   "status": "skipped",
+   "reason": "out of coverage area"
+  },
+  "Dg2n-VfgUAL": {
+   "source": "timesofindia",
+   "createdUtc": 1797093902,
+   "code": "Dg2n-VfgUAL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "jharkhand-crime-incident"
+  },
+  "Dg2tblckqvw": {
+   "source": "timesofindia",
+   "createdUtc": 1797092102,
+   "code": "Dg2tblckqvw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "out of coverage area"
+  },
+  "Dg2slhRkmcq": {
+   "source": "timesofindia",
+   "createdUtc": 1797091674,
+   "code": "Dg2slhRkmcq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "out of coverage area"
+  },
+  "Dg2qCkJhbGo": {
+   "source": "timesofindia",
+   "createdUtc": 1797090303,
+   "code": "Dg2qCkJhbGo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "out of coverage area"
+  },
+  "Dg2mkt6hGWa": {
+   "source": "timesofindia",
+   "createdUtc": 1797088506,
+   "code": "Dg2mkt6hGWa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "abhishek-banerjee-convoy-attack"
+  },
+  "Dg2jMIAhuOC": {
+   "source": "timesofindia",
+   "createdUtc": 1797086705,
+   "code": "Dg2jMIAhuOC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local readers"
+  },
+  "Dg2fvoYkgad": {
+   "source": "timesofindia",
+   "createdUtc": 1797084902,
+   "code": "Dg2fvoYkgad",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery post, which is explicitly skipped under the rules"
   }
  },
  "published": [
@@ -21558,5 +21621,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
