@@ -1,22 +1,5 @@
 {
  "posts": {
-  "DguLpqIz3aU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796806017,
-   "code": "DguLpqIz3aU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "salem-school-student-attack"
-  },
-  "DguLAfLh-vS": {
-   "source": "ndtv",
-   "createdUtc": 1796806801,
-   "code": "DguLAfLh-vS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
   "DguZWyYn51a": {
    "source": "hindustantimes",
    "createdUtc": 1796813100,
@@ -40,14 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece without local or breaking news impact"
-  },
-  "DguOPchJSfn": {
-   "source": "indianexpress",
-   "createdUtc": 1796807329,
-   "code": "DguOPchJSfn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promotional event announcement for awards ceremony"
   },
   "DgucGt8S4hz": {
    "source": "timesnow",
@@ -19983,7 +19958,7 @@
    "createdUtc": 1797062074,
    "code": "Dg1z6xLBqGM",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "cuddalore-veeranam-protest",
    "scene": "general",
@@ -19992,7 +19967,7 @@
    ],
    "sub": "Demand water from Veeranam Lake.",
    "photo": "dry agricultural land farmers road",
-   "caption": "🌾 Crops are drying up in Cuddalore!\n\n🚜 Farmers in Cuddalore have launched a road blockade protest for the second consecutive day demanding the release of water from the Veeranam Lake to save their crops.\n\n📍 The protest is taking place in Cuddalore district as local farmers struggle to protect their wilting agricultural fields.\n\n💧 Authorities have not yet announced a release date from the reservoir, leaving farmers anxious about their livelihood.\n\nHave you seen similar protests in your area? 👇",
+   "caption": "🌾 Crops are drying up in Cuddalore!\n\n🚜 Farmers in Cuddalore have launched a road blockade protest for the second consecutive day demanding the release of water from the Veeranam Lake to save their crops.\n\n📍 The protest is taking place in Cuddalore district as local farmers struggle to protect their wilting agricultural fields.\n\n💧 Authorities have not yet announced a release date from the reservoir, leaving farmers anxious about their livelihood.\n\nHave you seen similar protests in your area? 👇\n\n[Cuddalore news, Tamil Nadu farmers, Veeranam lake, Tamil Nadu news, Cuddalore protest]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Cuddalore news",
     "Tamil Nadu farmers",
@@ -20003,7 +19978,11 @@
    "urgent": false,
    "flags": [
     "dailyLife"
-   ]
+   ],
+   "proof": null,
+   "photoPage": "https://www.flickr.com/photos/41284017@N08/27716541755",
+   "credit": "",
+   "publishingAt": 1797066913
   },
   "Dg1zSWsDOwW": {
    "source": "polimernews",
@@ -20182,6 +20161,248 @@
    "rising": false,
    "status": "skipped",
    "reason": "vague"
+  },
+  "Dg19JKHmnC7": {
+   "source": "thanthitv",
+   "createdUtc": 1797066800,
+   "code": "Dg19JKHmnC7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "junagadh-woman-crime"
+  },
+  "Dg186zcAE89": {
+   "source": "thanthitv",
+   "createdUtc": 1797066705,
+   "code": "Dg186zcAE89",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg18a_4jKhb": {
+   "source": "thanthitv",
+   "createdUtc": 1797066449,
+   "code": "Dg18a_4jKhb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "junagadh-woman-crime"
+  },
+  "Dg18ExQGqUK": {
+   "source": "thanthitv",
+   "createdUtc": 1797066240,
+   "code": "Dg18ExQGqUK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg15gDxmnZE": {
+   "source": "thanthitv",
+   "createdUtc": 1797064891,
+   "code": "Dg15gDxmnZE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg15KklPPYn": {
+   "source": "thanthitv",
+   "createdUtc": 1797064718,
+   "code": "Dg15KklPPYn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg15Bh1nD9M": {
+   "source": "thanthitv",
+   "createdUtc": 1797064678,
+   "code": "Dg15Bh1nD9M",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Hunt"
+   ],
+   "sub": "Drones and kumki elephants deployed to trace tiger.",
+   "photo": "vandalur zoo forest",
+   "caption": "🐅 Drones and trained elephants deployed in Vandalur!\n\n🚁 Authorities have launched a major operation using drones and kumki elephants to trace and capture the tiger that escaped from the Vandalur zoological park rehabilitation centre.\n\n📍 The search is actively underway inside the Vandalur area in Chennai, Tamil Nadu, with forest and zoo officials working on the ground.\n\n🔍 Officials are utilizing specialized tracking methods to locate the animal safely and secure the surrounding perimeter.\n\nWhat measures do you think authorities should take? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Chennai news today",
+    "Tamil Nadu",
+    "Tiger escape",
+    "Vandalur tiger"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg135dBmkIr": {
+   "source": "thanthitv",
+   "createdUtc": 1797064051,
+   "code": "Dg135dBmkIr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Report"
+   ],
+   "sub": "Central Zoo Authority submits inquiry report.",
+   "photo": "zoo wildlife inquiry",
+   "caption": "📋 Inquiry report submitted over Vandalur tiger escape!\n\n🐅 The Central Zoo Authority conducted an on-site investigation regarding the incident where a tiger escaped from the Vandalur zoological park rehabilitation centre.\n\n📍 Officials carried out a thorough inspection of the park and rehabilitation centre in Tamil Nadu before submitting their detailed inquiry report.\n\n🏛️ The findings have been officially submitted to the Union Minister of Environment, Forest and Climate Change and the Ministry of Home Affairs.\n\nDid you follow updates on this search? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Tamil Nadu news",
+    "Chennai",
+    "Tiger escape",
+    "Zoo Authority"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg11-goBIxK": {
+   "source": "newindianexpress",
+   "createdUtc": 1797063173,
+   "code": "Dg11-goBIxK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1wfibhuoh": {
+   "source": "newindianexpress",
+   "createdUtc": 1797060279,
+   "code": "Dg1wfibhuoh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Not relevant to Chennai audience"
+  },
+  "Dg1rajJBZ11": {
+   "source": "newindianexpress",
+   "createdUtc": 1797057599,
+   "code": "Dg1rajJBZ11",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Not relevant to Chennai audience"
+  },
+  "Dg175frDCRL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797066211,
+   "code": "Dg175frDCRL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg17lTNFj5A": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797066040,
+   "code": "Dg17lTNFj5A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg17i--kQsQ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797066001,
+   "code": "Dg17i--kQsQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "police-bribery-viral-video"
+  },
+  "Dg17GCWFUuw": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797065759,
+   "code": "Dg17GCWFUuw",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg14nozBf-2": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797064551,
+   "code": "Dg14nozBf-2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Politics content not meeting high appeal threshold or restricted category"
+  },
+  "Dg14HRmjMU-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797064168,
+   "code": "Dg14HRmjMU-",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "makkal-kaavalan-thirumavalavan",
+   "scene": "cinema",
+   "head": [
+    "H Vinoth Hails Victory"
+   ],
+   "sub": "Ambedkar name restored in Makkal Kaavalan.",
+   "photo": "film censor board",
+   "caption": "🎬 Ambedkar's name restored after a tough fight!\n\n✊ Director H. Vinoth has expressed his happiness after Ambedkar's name and photograph were successfully restored and used in the film 'Makkal Kaavalan' starring Vijay.\n\n📍 The update comes amid discussions regarding censor board procedures and the handling of film edits in Tamil Nadu.\n\n⚠️ Director H. Vinoth noted that Ambedkar's name and photo were previously removed from Vijay's film 'Jananayagan' as well, emphasizing that proper personnel should be appointed in the censor board.\n\nHave you watched this film yet? 👇",
+   "tags": [
+    "Makkal Kaavalan",
+    "Chennai cinema",
+    "Tamil Nadu",
+    "H Vinoth",
+    "CM Vijay"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg13YAljGoX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797063798,
+   "code": "Dg13YAljGoX",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Sivakarthikeyan's Wish"
+   ],
+   "sub": "Actor wishes Rajinikanth on his birthday.",
+   "photo": "birthday celebration",
+   "caption": "🎂 Sivakarthikeyan shares a heartfelt birthday wish!\n\n❤️ Actor Sivakarthikeyan took to social media to wish superstar Rajinikanth on his birthday with a special message reading, 'Then, now, and forever, I am your fan! Happy birthday Thalaivaaa'.\n\n🌟 The warm greeting was shared to celebrate the veteran actor's birthday on December 12, 2026, drawing immense attention from fans across Tamil Nadu.\n\nHave you sent your wishes to the superstar? 👇",
+   "tags": [
+    "Rajinikanth Birthday",
+    "Sivakarthikeyan",
+    "Chennai cinema",
+    "Tamil Nadu",
+    "Kollywood"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg13EMXDLUU": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797063633,
+   "code": "Dg13EMXDLUU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "bcci-denies-gambhir-warning",
+   "scene": "cricket",
+   "head": [
+    "Gambhir's Temper Scrutinized"
+   ],
+   "sub": "Former pacer speaks on Gautam Gambhir's temper.",
+   "photo": "cricket coach training",
+   "caption": "🏏 Did Gautam Gambhir's temper raise doubts?\n\n🗣️ Former Indian fast bowler Balwinder Singh Sandhu shared his views on Indian team head coach Gautam Gambhir, noting that he has a tendency to get angry over small things.\n\n🔍 According to the former pacer, doubts were raised when Gambhir took charge as head coach over whether he possessed the patience and temperament required to manage the national team.\n\nWhat are your thoughts on team India's coaching staff? 👇",
+   "tags": [
+    "Gautam Gambhir",
+    "Indian Cricket",
+    "Tamil Nadu sports",
+    "BCCI",
+    "Chennai sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
   }
  },
  "published": [
@@ -21082,5 +21303,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
