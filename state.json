@@ -1,124 +1,5 @@
 {
  "posts": {
-  "DgtsxYiB5nd": {
-   "source": "news7tamil",
-   "createdUtc": 1796789782,
-   "code": "DgtsxYiB5nd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtssEyCPfh": {
-   "source": "indiatoday",
-   "createdUtc": 1796789738,
-   "code": "DgtssEyCPfh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgtvJ1kJVWa": {
-   "source": "abpnadu",
-   "createdUtc": 1796791031,
-   "code": "DgtvJ1kJVWa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtvAvezdZM": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796791043,
-   "code": "DgtvAvezdZM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtuXPMzutR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796790751,
-   "code": "DgtuXPMzutR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgtt_EVzLdA": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796790493,
-   "code": "Dgtt_EVzLdA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "chennai",
-   "head": [
-    "Drinking Water Restriction"
-   ],
-   "sub": "Water supply restrictions announced ahead of summer.",
-   "photo": "water tap municipal supply",
-   "caption": "🚰 Drinking water supply restrictions have been announced four months ahead of summer!\n\n⚠️ Concerns are rising as authorities implement control measures over water distribution early due to seasonal expectations.\n\n💧 Residents across the affected regions are advised to use water judiciously to avoid shortages in the coming months.\n\nHave you noticed any change in your water supply? 👇",
-   "tags": [
-    "Chennai water supply",
-    "Water crisis Tamil Nadu",
-    "Chennai news today",
-    "Drinking water restriction",
-    "Chennai local news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgtuGvnzaZ4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796790484,
-   "code": "DgtuGvnzaZ4",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephants for Tiger"
-   ],
-   "sub": "Giri and Bomman brought from Mudumalai to catch tiger.",
-   "photo": "elephant in forest wildlife",
-   "caption": "🐘 Kumki elephants Giri and Bomman have arrived from Mudumalai to join the operation!\n\n🌳 The trained elephants were brought in from the Theppakadu camp to assist forest department teams in tracking and capturing the escaped tiger.\n\n🔍 Special teams and veterinary experts are continuously deployed on the ground to handle the search operation safely.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur tiger escape",
-    "Chennai news today",
-    "Kumki elephants",
-    "Mudumalai forest",
-    "Tamil Nadu wildlife"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dgtti9nz-KF": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796790190,
-   "code": "Dgtti9nz-KF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgtsoXiTsbX": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796789710,
-   "code": "DgtsoXiTsbX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgtuVvKkmYR": {
-   "source": "timesofindia",
-   "createdUtc": 1796790600,
-   "code": "DgtuVvKkmYR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgtxzCXBHc_": {
    "source": "ndtv",
    "createdUtc": 1796792403,
@@ -135,14 +16,6 @@
    "status": "skipped",
    "reason": "Show clips, promos, and vague captions are excluded."
   },
-  "DgtuV62B0wm": {
-   "source": "ndtv",
-   "createdUtc": 1796790605,
-   "code": "DgtuV62B0wm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu; routine incident outside the region."
-  },
   "DgtwHUin1Yh": {
    "source": "hindustantimes",
    "createdUtc": 1796791502,
@@ -150,14 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, appeal is too low."
-  },
-  "Dgtvt5Zn15M": {
-   "source": "hindustantimes",
-   "createdUtc": 1796791325,
-   "code": "Dgtvt5Zn15M",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos and channel requests are excluded under skip rules."
   },
   "DgsRHmZi1Uc": {
    "source": "indianexpress",
@@ -240,14 +105,6 @@
    "status": "skipped",
    "reason": "Routine political statements and wishes, low appeal"
   },
-  "DgtvQDPx_FQ": {
-   "source": "timesnow",
-   "createdUtc": 1796791102,
-   "code": "DgtvQDPx_FQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local audience"
-  },
   "Dgtz_yGhv-q": {
    "source": "cnnnews18",
    "createdUtc": 1796793600,
@@ -279,38 +136,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International diplomacy and diaspora event, outside local scope"
-  },
-  "Dgtvr5zsZMQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796791449,
-   "code": "Dgtvr5zsZMQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Incident on an interstate train outside Tamil Nadu regions, caption lacks specific local impact"
-  },
-  "DgtuAJtBuaQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796790546,
-   "code": "DgtuAJtBuaQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement/interview about heritage without immediate local impact"
-  },
-  "DgttG8ROHGa": {
-   "source": "cnnnews18",
-   "createdUtc": 1796790050,
-   "code": "DgttG8ROHGa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime incident outside Tamil Nadu (Madhya Pradesh temple theft)"
-  },
-  "Dgts6ExCNyv": {
-   "source": "cnnnews18",
-   "createdUtc": 1796789852,
-   "code": "Dgts6ExCNyv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime incident in West Bengal, outside Tamil Nadu"
   },
   "Dgt2DPyAvZM": {
    "source": "polimernews",
@@ -464,13 +289,6 @@
    "source": "sunnews",
    "createdUtc": 1796791487,
    "code": "Dgtv8YdoHXR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgtvvqjGxQP": {
-   "source": "sunnews",
-   "createdUtc": 1796791341,
-   "code": "DgtvvqjGxQP",
    "rising": false,
    "status": "unjudged"
   },
@@ -20074,6 +19892,178 @@
    "code": "Dg1KkVUEulq",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg1eJEDiwrd": {
+   "source": "indianexpress",
+   "createdUtc": 1797050552,
+   "code": "Dg1eJEDiwrd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DgzwJ79Cq0y": {
+   "source": "indianexpress",
+   "createdUtc": 1797049802,
+   "code": "DgzwJ79Cq0y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1V61MJ33s": {
+   "source": "indianexpress",
+   "createdUtc": 1797046206,
+   "code": "Dg1V61MJ33s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1PC0KpgGx": {
+   "source": "indianexpress",
+   "createdUtc": 1797042604,
+   "code": "Dg1PC0KpgGx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delimitation-2029-debate"
+  },
+  "Dg1c9BUFsQ_": {
+   "source": "timesnow",
+   "createdUtc": 1797049924,
+   "code": "Dg1c9BUFsQ_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1Z90NwfFo": {
+   "source": "timesnow",
+   "createdUtc": 1797048394,
+   "code": "Dg1Z90NwfFo",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1S6YOhd1U": {
+   "source": "timesnow",
+   "createdUtc": 1797044659,
+   "code": "Dg1S6YOhd1U",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1SD_hi3rH": {
+   "source": "timesnow",
+   "createdUtc": 1797044254,
+   "code": "Dg1SD_hi3rH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1QmvMJBIx": {
+   "source": "timesnow",
+   "createdUtc": 1797043512,
+   "code": "Dg1QmvMJBIx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg1QqrwzpBb": {
+   "source": "timesnow",
+   "createdUtc": 1797043511,
+   "code": "Dg1QqrwzpBb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg1QM0dSSKW": {
+   "source": "timesnow",
+   "createdUtc": 1797043249,
+   "code": "Dg1QM0dSSKW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "delhi-very-poor-aqi",
+   "scene": "weather",
+   "head": [
+    "Delhi AQI Hits 'Very Poor'"
+   ],
+   "sub": "Delhi's overall AQI rose to 315 on Saturday.",
+   "photo": "smog over city skyline",
+   "caption": "🌫️ Delhi's air quality worsens significantly!\n\nDelhi's air quality deteriorated to the 'very poor' category on Saturday, with the overall AQI rising to 315 from 265 a day earlier.\n\n📍 Sonia Vihar and Sirifort recorded the worst readings at 381, and levels are expected to remain 'very poor' over the next few days despite recent rainfall.\n\nHow is the air quality in your city? 👇",
+   "tags": [
+    "Delhi AQI",
+    "Delhi pollution",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "weather update"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg1Oif6h_LC": {
+   "source": "timesnow",
+   "createdUtc": 1797042366,
+   "code": "Dg1Oif6h_LC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg1aFWzBVbx": {
+   "source": "cnnnews18",
+   "createdUtc": 1797048605,
+   "code": "Dg1aFWzBVbx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "opinion"
+  },
+  "Dg1Zzobp3cc": {
+   "source": "cnnnews18",
+   "createdUtc": 1797048419,
+   "code": "Dg1Zzobp3cc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1Yq3Qh3G1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797047719,
+   "code": "Dg1Yq3Qh3G1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1XTncP9w4": {
+   "source": "cnnnews18",
+   "createdUtc": 1797046986,
+   "code": "Dg1XTncP9w4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mp-stage-collapse"
+  },
+  "Dg1W0R3oGai": {
+   "source": "cnnnews18",
+   "createdUtc": 1797046706,
+   "code": "Dg1W0R3oGai",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1WA2lBTEF": {
+   "source": "cnnnews18",
+   "createdUtc": 1797046288,
+   "code": "Dg1WA2lBTEF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg1VOJZIL4m": {
+   "source": "cnnnews18",
+   "createdUtc": 1797045869,
+   "code": "Dg1VOJZIL4m",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1Tcr0sEtK": {
+   "source": "cnnnews18",
+   "createdUtc": 1797045029,
+   "code": "Dg1Tcr0sEtK",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -20971,5 +20961,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
