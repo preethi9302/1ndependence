@@ -16,38 +16,12 @@
    "status": "skipped",
    "reason": "children"
   },
-  "DgvOGVTmVsE": {
-   "source": "thanthitv",
-   "createdUtc": 1796840836,
-   "code": "DgvOGVTmVsE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgvNh52CSv5": {
-   "source": "thanthitv",
-   "createdUtc": 1796840532,
-   "code": "DgvNh52CSv5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
-  },
   "DgvRU8ozhTQ": {
    "source": "newindianexpress",
    "createdUtc": 1796842654,
    "code": "DgvRU8ozhTQ",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgvOczLSN60": {
-   "source": "indiatoday",
-   "createdUtc": 1796841024,
-   "code": "DgvOczLSN60",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
   },
   "DgvVZ7Jh-FM": {
    "source": "ndtv",
@@ -56,22 +30,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu focus"
-  },
-  "DgvPZL2OfXw": {
-   "source": "ndtv",
-   "createdUtc": 1796841530,
-   "code": "DgvPZL2OfXw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old or routine global celebrity news"
-  },
-  "DgwAUrSn6EX": {
-   "source": "hindustantimes",
-   "createdUtc": 1796840101,
-   "code": "DgwAUrSn6EX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries and celebrity style posts are not covered."
   },
   "Dgv3trMDeOr": {
    "source": "indianexpress",
@@ -20845,6 +20803,156 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statement exchange without direct daily impact or breaking urgency"
+  },
+  "Dg2vuccIn4n": {
+   "source": "sunnews",
+   "createdUtc": 1797093397,
+   "code": "Dg2vuccIn4n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2vH-Oo2ap": {
+   "source": "sunnews",
+   "createdUtc": 1797093058,
+   "code": "Dg2vH-Oo2ap",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2u0Gfo-fI": {
+   "source": "sunnews",
+   "createdUtc": 1797092846,
+   "code": "Dg2u0Gfo-fI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2uwFYIsnV": {
+   "source": "sunnews",
+   "createdUtc": 1797092813,
+   "code": "Dg2uwFYIsnV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2tqOAoTQE": {
+   "source": "sunnews",
+   "createdUtc": 1797092280,
+   "code": "Dg2tqOAoTQE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2tNx5orll": {
+   "source": "sunnews",
+   "createdUtc": 1797092099,
+   "code": "Dg2tNx5orll",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2s0NyoD0h": {
+   "source": "sunnews",
+   "createdUtc": 1797091799,
+   "code": "Dg2s0NyoD0h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2saTQIduZ": {
+   "source": "sunnews",
+   "createdUtc": 1797091657,
+   "code": "Dg2saTQIduZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg23GUXCfdT": {
+   "source": "the_hindu",
+   "createdUtc": 1797097270,
+   "code": "Dg23GUXCfdT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2xxj7C8CX": {
+   "source": "the_hindu",
+   "createdUtc": 1797094494,
+   "code": "Dg2xxj7C8CX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
+  },
+  "Dg2qz5piVK-": {
+   "source": "the_hindu",
+   "createdUtc": 1797090852,
+   "code": "Dg2qz5piVK-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg24VCRs9mi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797097860,
+   "code": "Dg24VCRs9mi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg22HoYN04Y": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797096711,
+   "code": "Dg22HoYN04Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg20R4gJwGR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797095711,
+   "code": "Dg20R4gJwGR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg20AY0Bab9": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797095566,
+   "code": "Dg20AY0Bab9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2zzeYQUgR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797095475,
+   "code": "Dg2zzeYQUgR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2zzFYO4GN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797095469,
+   "code": "Dg2zzFYO4GN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2x-PphT-R": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797094499,
+   "code": "Dg2x-PphT-R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2xqR0I2M7": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797094356,
+   "code": "Dg2xqR0I2M7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -21800,5 +21908,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
