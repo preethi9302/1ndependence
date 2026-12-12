@@ -27,14 +27,6 @@
     "politics"
    ]
   },
-  "DgvZtinDKSw": {
-   "source": "polimernews",
-   "createdUtc": 1796846924,
-   "code": "DgvZtinDKSw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgvwzmuHYui": {
    "source": "indiatoday",
    "createdUtc": 1796859005,
@@ -21026,6 +21018,70 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "delimitation-2029-debate"
+  },
+  "Dg3DyTvhyoP": {
+   "source": "indiatoday",
+   "createdUtc": 1797103806,
+   "code": "Dg3DyTvhyoP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Uttar Pradesh state assembly news does not affect Chennai or Tamil Nadu and falls below the appeal threshold for local readers."
+  },
+  "Dg2_cRTy44p": {
+   "source": "indiatoday",
+   "createdUtc": 1797101672,
+   "code": "Dg2_cRTy44p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic statements and roundtable discussions lack direct daily impact on Chennai readers and fall below the local interest threshold."
+  },
+  "Dg289YmyRhK": {
+   "source": "indiatoday",
+   "createdUtc": 1797100368,
+   "code": "Dg289YmyRhK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Overseas diaspora discrimination reports do not directly affect daily life in Chennai or Tamil Nadu and lack sufficient local relevance."
+  },
+  "Dg284M9I-m4": {
+   "source": "indiatoday",
+   "createdUtc": 1797100215,
+   "code": "Dg284M9I-m4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Personal social media controversy involving a political family in Bihar lacks sufficient public interest and local relevance for Chennai readers."
+  },
+  "Dg28GmsSlpU": {
+   "source": "indiatoday",
+   "createdUtc": 1797099813,
+   "code": "Dg28GmsSlpU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Airport renaming decisions in Uttar Pradesh do not affect daily life or infrastructure in Chennai or Tamil Nadu."
+  },
+  "Dg23SXty7wD": {
+   "source": "indiatoday",
+   "createdUtc": 1797097324,
+   "code": "Dg23SXty7wD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National political criticism between parties regarding historical figures does not directly impact daily life in Chennai or Tamil Nadu."
+  },
+  "Dg219YctTBn": {
+   "source": "indiatoday",
+   "createdUtc": 1797096611,
+   "code": "Dg219YctTBn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Prime Minister international visits to Canada do not directly impact daily life or policy changes in Chennai or Tamil Nadu."
+  },
+  "Dg21pbWjbLu": {
+   "source": "indiatoday",
+   "createdUtc": 1797096424,
+   "code": "Dg21pbWjbLu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International corporate investigations involving US chip smuggling and Chinese firms lack local relevance for Chennai readers."
   }
  },
  "published": [
@@ -21981,5 +22037,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
