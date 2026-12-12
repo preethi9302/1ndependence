@@ -32,75 +32,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "DguD1lnBqiR": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796802130,
-   "code": "DguD1lnBqiR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguELxJhrhW": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796802059,
-   "code": "DguELxJhrhW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "dmk-delimitation-meetings",
-   "scene": "politics",
-   "head": [
-    "DMK Delimitation Meetings"
-   ],
-   "sub": "DMK announces explanatory meetings on delimitation.",
-   "photo": "political meeting hall",
-   "caption": "🗳️ DMK announces public meetings on delimitation!\n\nThe DMK has announced that explanatory meetings regarding the constituency delimitation issue will be held on December 12 and 13.\n\nWhat are your thoughts on constituency delimitation? 👇",
-   "tags": [
-    "DMK news",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Delimitation issue",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DguCeqkhacP": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796801246,
-   "code": "DguCeqkhacP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-dargah-petition",
-   "scene": "general",
-   "head": [
-    "Thiruparankundram Verdict"
-   ],
-   "sub": "Supreme Court verdict on Thiruparankundram Dargah.",
-   "photo": "Madurai temple tower",
-   "caption": "⚖️ Supreme Court verdict on Thiruparankundram Dargah!\n\nThe Supreme Court is set to deliver its verdict tomorrow regarding the flag hoisting and Kandoori festival at the Thiruparankundram Sikandar Dargah in Madurai.\n\nHave you visited Thiruparankundram? 👇",
-   "tags": [
-    "Madurai news",
-    "Thiruparankundram",
-    "Tamil Nadu news",
-    "Chennai news today",
-    "Supreme Court verdict"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DguCoiQBKel": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796801246,
-   "code": "DguCoiQBKel",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
   "DguH0aajVPl": {
    "source": "indiatoday",
    "createdUtc": 1796803962,
@@ -124,22 +55,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Gorakhpur, Uttar Pradesh is outside Chennai and Tamil Nadu and does not affect daily life there"
-  },
-  "DguDohEGJWN": {
-   "source": "indiatoday",
-   "createdUtc": 1796801767,
-   "code": "DguDohEGJWN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Supreme Court ruling on an IAS officer in Delhi does not affect Chennai or Tamil Nadu"
-  },
-  "DguBY--DQtt": {
-   "source": "indiatoday",
-   "createdUtc": 1796800591,
-   "code": "DguBY--DQtt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, international politics"
   },
   "DguH-hPpq1V": {
    "source": "abpnadu",
@@ -215,31 +130,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DguEedinEZY": {
-   "source": "abpnadu",
-   "createdUtc": 1796802234,
-   "code": "DguEedinEZY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiruchendur-aragaja-sale",
-   "scene": "general",
-   "head": [
-    "Aragaja Sold As Prasadam"
-   ],
-   "sub": "Young woman sells aragaja as Tiruchendur prasadam.",
-   "photo": "temple prashad offering",
-   "caption": "😲 Aragaja was sold as Tiruchendur prasadam!\n\nA young woman in Tamil Nadu was caught selling aragaja, claiming it was sacred prasadam from the Tiruchendur temple, shocking the temple administration.\n\nHave you ever encountered fake prasadam at temples? 👇",
-   "tags": [
-    "Tiruchendur news",
-    "Tamil Nadu news",
-    "Chennai news",
-    "Temple news",
-    "Tamil Nadu temples"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "DguLpqIz3aU": {
    "source": "jayaplusnews",
@@ -405,14 +295,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgt-8xODrQB": {
-   "source": "ndtv",
-   "createdUtc": 1796800801,
-   "code": "Dgt-8xODrQB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International entertainment news, not relevant to Chennai or Tamil Nadu."
   },
   "DguZWyYn51a": {
    "source": "hindustantimes",
@@ -20127,6 +20009,95 @@
    "flags": [
     "politics"
    ]
+  },
+  "Dg1yBeAhtlf": {
+   "source": "ndtv",
+   "createdUtc": 1797061021,
+   "code": "Dg1yBeAhtlf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Cultural exhibition piece about a historical scroll at an art show."
+  },
+  "Dg14RrXhPdh": {
+   "source": "ndtv",
+   "createdUtc": 1797057002,
+   "code": "Dg14RrXhPdh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Tech industry report about WhatsApp and AI restrictions without a direct local impact."
+  },
+  "Dg1d9JXh3Pp": {
+   "source": "ndtv",
+   "createdUtc": 1797053696,
+   "code": "Dg1d9JXh3Pp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Public health awareness initiative about diabetes and eye care."
+  },
+  "Dg1zHumHw4y": {
+   "source": "hindustantimes",
+   "createdUtc": 1797061501,
+   "code": "Dg1zHumHw4y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece about 19th-century history and liberalism, not a news event."
+  },
+  "Dg1t5foHzDb": {
+   "source": "hindustantimes",
+   "createdUtc": 1797058801,
+   "code": "Dg1t5foHzDb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "amit-shah-bihar-sugar-mills"
+  },
+  "Dg1oxs_n3bg": {
+   "source": "hindustantimes",
+   "createdUtc": 1797056102,
+   "code": "Dg1oxs_n3bg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Report on fake universities in Delhi continuing admissions."
+  },
+  "Dg1QVcnhO2a": {
+   "source": "hindustantimes",
+   "createdUtc": 1797053404,
+   "code": "Dg1QVcnhO2a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece about land excavation and forest boundaries."
+  },
+  "Dg1iELNhTgp": {
+   "source": "hindustantimes",
+   "createdUtc": 1797052651,
+   "code": "Dg1iELNhTgp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Columnist writing about film roundtable scheduling and production chaos."
+  },
+  "Dg1gCR0H2Hc": {
+   "source": "hindustantimes",
+   "createdUtc": 1797051539,
+   "code": "Dg1gCR0H2Hc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg1jrLTpHDE": {
+   "source": "indianexpress",
+   "createdUtc": 1797057002,
+   "code": "Dg1jrLTpHDE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sponsored health advisory video about blood sugar and waist circumference."
+  },
+  "Dg1jZ1iit_p": {
+   "source": "indianexpress",
+   "createdUtc": 1797053388,
+   "code": "Dg1jZ1iit_p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International diplomatic statements regarding India-Canada trade targets."
   }
  },
  "published": [
@@ -21027,5 +20998,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
