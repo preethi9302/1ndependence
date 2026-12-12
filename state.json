@@ -1,118 +1,5 @@
 {
  "posts": {
-  "DgtogfaBoNs": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796787620,
-   "code": "DgtogfaBoNs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
-  },
-  "Dgtn1gLBXnX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796787258,
-   "code": "Dgtn1gLBXnX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news"
-  },
-  "DgtnjDVF8ID": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796787051,
-   "code": "DgtnjDVF8ID",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political wishes"
-  },
-  "Dgtm-FrgRCx": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796786909,
-   "code": "Dgtm-FrgRCx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtnG_vF77e": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796786821,
-   "code": "DgtnG_vF77e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "DgtmghtpXXq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796786519,
-   "code": "DgtmghtpXXq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "nagapattinam-kidnap-investigation"
-  },
-  "DgtmKoeiLmT": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796786456,
-   "code": "DgtmKoeiLmT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political debate"
-  },
-  "DgtmU3ZjpD5": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796786439,
-   "code": "DgtmU3ZjpD5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "dindigul-anti-drugs-cycle-rally",
-   "scene": "general",
-   "head": [
-    "Anti-Drugs Cycle Rally"
-   ],
-   "sub": "3700 km journey gets grand welcome in Dindigul",
-   "photo": "cyclists on road",
-   "caption": "🚲 A massive 3,700 km cycle rally spreading the message 'Say No To Drugs' for a healthy India received a warm welcome.\n\n📍 Youths participating in the campaign from Kashmir to Kanyakumari were given an enthusiastic reception in Dindigul.\n\n🌟 The rally aims to create awareness against substance abuse among the younger generation across the country.\n\nDid you spot the rally passing through your town? 👇",
-   "tags": [
-    "Dindigul news",
-    "Tamil Nadu news",
-    "Say No To Drugs",
-    "Cycle rally Tamil Nadu",
-    "Dindigul updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgtnZ0JCWxY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796786967,
-   "code": "DgtnZ0JCWxY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Escape"
-   ],
-   "sub": "4-member special team formed to catch the tiger",
-   "photo": "zoo tiger forest",
-   "caption": "🐅 A tiger has reportedly escaped in Vandalur, triggering urgent security measures in the area.\n\n🔍 A special team consisting of 4 members has been formed to track down and secure the animal safely, according to reports from Vandalur.\n\n⚠️ Authorities are active on the ground as search operations continue to locate the escaped tiger.\n\nHave you heard about this in your area? 👇",
-   "tags": [
-    "Vandalur news",
-    "Chennai tiger escape",
-    "Tamil Nadu wildlife",
-    "Chennai news today",
-    "Vandalur zoo"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
-  },
   "DgtsxYiB5nd": {
    "source": "news7tamil",
    "createdUtc": 1796789782,
@@ -129,42 +16,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgtoAgMBeoM": {
-   "source": "news7tamil",
-   "createdUtc": 1796787285,
-   "code": "DgtoAgMBeoM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtmUypBPwB": {
-   "source": "news7tamil",
-   "createdUtc": 1796786402,
-   "code": "DgtmUypBPwB",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Seeman on Vandalur Tiger"
-   ],
-   "sub": "NTK leader demands safe capture of the animal",
-   "photo": "wildlife rescue operation forest",
-   "caption": "🐅 Should the tiger be captured alive?\n\n📢 NTK leader Seeman has made a statement regarding the tiger spotted near Vandalur, insisting that the animal must be caught alive safely.\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n🔍 What are your thoughts on this rescue effort? 👇",
-   "tags": [
-    "Seeman news",
-    "Vandalur Tiger",
-    "Chennai news today",
-    "NTK Tamil Nadu",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
   "DgtrlGABFGT": {
    "source": "sathiyamnews",
    "createdUtc": 1796789221,
@@ -172,66 +23,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine political party internal actions"
-  },
-  "DgtogzvBR4C": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796787648,
-   "code": "DgtogzvBR4C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtoHyWhb4A": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796787452,
-   "code": "DgtoHyWhb4A",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtnmRsh0p4": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796787154,
-   "code": "DgtnmRsh0p4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgtmyvahV7H": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796786832,
-   "code": "DgtmyvahV7H",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Alert"
-   ],
-   "sub": "Kumki elephants deployed for rescue operations",
-   "photo": "dense forest zoo enclosure",
-   "caption": "🐅 Is a tiger spotted near Vandalur zoo?\n\n🌲 Forest Department teams are active in Vandalur as a tiger sighting has created panic among residents, with Kumki elephants being brought in for the rescue operations.\n\n📍 Vandalur, Chennai, Tamil Nadu\n\n🔍 Have you heard about this wildlife alert in your area? 👇",
-   "tags": [
-    "Vandalur Tiger",
-    "Chennai news today",
-    "TN Forest Department",
-    "Tiger Alert Chennai",
-    "Tamil Nadu wildlife"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "breaking"
-   ]
-  },
-  "DgtmAOkhdO1": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796786299,
-   "code": "DgtmAOkhdO1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "DgtssEyCPfh": {
    "source": "indiatoday",
@@ -299,63 +90,6 @@
    "flags": [
     "chennai"
    ]
-  },
-  "DgtogR8BnvQ": {
-   "source": "abpnadu",
-   "createdUtc": 1796787545,
-   "code": "DgtogR8BnvQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgtnebjI0Pu": {
-   "source": "abpnadu",
-   "createdUtc": 1796787007,
-   "code": "DgtnebjI0Pu",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "admk-leaders-relief"
-  },
-  "Dgtm_LfjJ3S": {
-   "source": "abpnadu",
-   "createdUtc": 1796786806,
-   "code": "Dgtm_LfjJ3S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgtl30QFPoF": {
-   "source": "abpnadu",
-   "createdUtc": 1796786164,
-   "code": "Dgtl30QFPoF",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "gingee-missing-girl-cbcid",
-   "scene": "general",
-   "head": [
-    "Gingee Missing Girl Case 59"
-   ],
-   "sub": "CBCID investigation continues in Villupuram district.",
-   "photo": "police investigation files",
-   "caption": "🔍 What is the latest update in the Gingee missing case?\n\n📅 The investigation into the disappearance of Hemalatha has reached its 59th day with CBCID officials actively pursuing leads.\n\n📍 The case is being handled in Villupuram district, where authorities continue their efforts to locate the missing child.\n\n❓ Do you have any information regarding this ongoing investigation? 👇",
-   "tags": [
-    "Gingee missing girl",
-    "Villupuram news",
-    "Tamil Nadu police",
-    "CBCID investigation",
-    "Chennai headlines"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgtlx9qDovD": {
-   "source": "abpnadu",
-   "createdUtc": 1796786147,
-   "code": "Dgtlx9qDovD",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgtvAvezdZM": {
    "source": "jayaplusnews",
@@ -477,14 +211,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgtkH5Ggr60": {
-   "source": "timesofindia",
-   "createdUtc": 1796787002,
-   "code": "DgtkH5Ggr60",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgtxzCXBHc_": {
    "source": "ndtv",
    "createdUtc": 1796792403,
@@ -517,14 +243,6 @@
    "status": "skipped",
    "reason": "Distant event in Gulmarg with no direct connection to Tamil Nadu or Chennai."
   },
-  "Dgti_MaBwvJ": {
-   "source": "ndtv",
-   "createdUtc": 1796787002,
-   "code": "Dgti_MaBwvJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime and sensitive incidents involving minors are excluded under skip rules."
-  },
   "DgtwHUin1Yh": {
    "source": "hindustantimes",
    "createdUtc": 1796791502,
@@ -548,14 +266,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Celebrity wedding photos do not meet the appeal threshold for Chennai news."
-  },
-  "DgtlwjBEhTA": {
-   "source": "hindustantimes",
-   "createdUtc": 1796786102,
-   "code": "DgtlwjBEhTA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Opinion piece about international diplomacy, does not affect daily life in Chennai or Tamil Nadu"
   },
   "DgsRHmZi1Uc": {
    "source": "indianexpress",
@@ -895,14 +605,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "selvaperundhagai-delimitation"
-  },
-  "Dgtm6KuDTwe": {
-   "source": "the_hindu",
-   "createdUtc": 1796786707,
-   "code": "Dgtm6KuDTwe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgt6RHCJPJy": {
    "source": "puthiyathalaimurai",
@@ -20179,6 +19881,185 @@
    "rising": false,
    "status": "skipped",
    "reason": "Too vague caption"
+  },
+  "Dg1Up9ikT1i": {
+   "source": "indiatoday",
+   "createdUtc": 1797045573,
+   "code": "Dg1Up9ikT1i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Children",
+   "story": "puducherry-child-death"
+  },
+  "Dg1TwSJAvjF": {
+   "source": "indiatoday",
+   "createdUtc": 1797045100,
+   "code": "Dg1TwSJAvjF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1RTBRAjKh": {
+   "source": "indiatoday",
+   "createdUtc": 1797043812,
+   "code": "Dg1RTBRAjKh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1PrGXSryC": {
+   "source": "indiatoday",
+   "createdUtc": 1797043000,
+   "code": "Dg1PrGXSryC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1Nq_6yw2Y": {
+   "source": "indiatoday",
+   "createdUtc": 1797041996,
+   "code": "Dg1Nq_6yw2Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1MVC9S4Z6": {
+   "source": "indiatoday",
+   "createdUtc": 1797041278,
+   "code": "Dg1MVC9S4Z6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg1KToyyboF": {
+   "source": "indiatoday",
+   "createdUtc": 1797040201,
+   "code": "Dg1KToyyboF",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1I2opyONL": {
+   "source": "indiatoday",
+   "createdUtc": 1797039469,
+   "code": "Dg1I2opyONL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1UZB1JVop": {
+   "source": "abpnadu",
+   "createdUtc": 1797045435,
+   "code": "Dg1UZB1JVop",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1TLDzEqz9": {
+   "source": "abpnadu",
+   "createdUtc": 1797044829,
+   "code": "Dg1TLDzEqz9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations",
+   "story": "pune-metro-man-death"
+  },
+  "Dg1S0n9pG3g": {
+   "source": "abpnadu",
+   "createdUtc": 1797044612,
+   "code": "Dg1S0n9pG3g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1SQN-mcJW": {
+   "source": "abpnadu",
+   "createdUtc": 1797044371,
+   "code": "Dg1SQN-mcJW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1M42elvAQ": {
+   "source": "abpnadu",
+   "createdUtc": 1797041525,
+   "code": "Dg1M42elvAQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1McoJpLqT": {
+   "source": "abpnadu",
+   "createdUtc": 1797041270,
+   "code": "Dg1McoJpLqT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1KofLEYI7": {
+   "source": "abpnadu",
+   "createdUtc": 1797040350,
+   "code": "Dg1KofLEYI7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1J_q3pvZu": {
+   "source": "abpnadu",
+   "createdUtc": 1797039985,
+   "code": "Dg1J_q3pvZu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1XZO6TIvT": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797047012,
+   "code": "Dg1XZO6TIvT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1T0Hczc6M": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797045165,
+   "code": "Dg1T0Hczc6M",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1TRbKzbuI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797044851,
+   "code": "Dg1TRbKzbuI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1S-pjzduK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797044697,
+   "code": "Dg1S-pjzduK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1Sn27zlSr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797044511,
+   "code": "Dg1Sn27zlSr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1SL4qTl_G": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797044406,
+   "code": "Dg1SL4qTl_G",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1REQSzN7u": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797043694,
+   "code": "Dg1REQSzN7u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1QrjxzGGW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797043493,
+   "code": "Dg1QrjxzGGW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -21076,5 +20957,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
