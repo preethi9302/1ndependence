@@ -9,126 +9,10 @@
    "reason": "sensitive topic (keyword check)",
    "story": "salem-school-student-attack"
   },
-  "DguKnHKTfJo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796805429,
-   "code": "DguKnHKTfJo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DguKSKmz72U": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796805257,
-   "code": "DguKSKmz72U",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sikandardharghah-sandanakoodu",
-   "scene": "politics",
-   "head": [
-    "Stalin Slams TVK Govt"
-   ],
-   "sub": "MK Stalin criticises over the Sikandar Dargah issue.",
-   "photo": "historic Dargah gateway dome",
-   "caption": "🏛️ DMK President MK Stalin has hit out at the TVK government over the Sikandar Dargah Chandanakoodu festival case!\n\n📜 The criticism comes amid an ongoing legal dispute and public debate surrounding the festival arrangements and permissions.\n\n⚖️ The remarks have sparked fresh political discussions across the state regarding the handling of religious events by the administration.\n\nWhat are your thoughts on this political row? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "MK Stalin",
-    "TVK government",
-    "Sikandar Dargah",
-    "Chennai politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DguI0TczLjv": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796804703,
-   "code": "DguI0TczLjv",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Tamil Nadu Tiger Hunt"
-   ],
-   "sub": "Forest department searches for a tiger in the state.",
-   "photo": "dense forest green trees",
-   "caption": "🐅 A massive search for a tiger has become the most trending topic across Tamil Nadu!\n\n🌳 Forest department officials are actively tracking the animal following alerts and sightings linked to the Vandalur area.\n\n🔍 Authorities have urged residents to stay alert while teams work to locate and secure the animal safely.\n\nHave you heard any updates in your neighborhood? 👇\n\n[Tamil Nadu news, Vandalur tiger, Tamil Nadu forest department, Chennai animal rescue, Tiger alert Tamil Nadu]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Tamil Nadu news",
-    "Vandalur tiger",
-    "Tamil Nadu forest department",
-    "Chennai animal rescue",
-    "Tiger alert Tamil Nadu"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DguI0TczLjv.jpg",
-   "photoPage": "https://stocksnap.io/photo/winding-road-CKBWHDZT4F",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796807768/om7mdyy7lxfdrtufdbu1.jpg",
-   "publishingAt": 1796807717
-  },
-  "DguJHIBzyrA": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796804642,
-   "code": "DguJHIBzyrA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "coimbatore-police-case-tragedy"
-  },
-  "DguICWRT9qY": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796804102,
-   "code": "DguICWRT9qY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: children"
-  },
-  "DguJq5kg01e": {
-   "source": "timesofindia",
-   "createdUtc": 1796805534,
-   "code": "DguJq5kg01e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgtzKyIgeYW": {
-   "source": "timesofindia",
-   "createdUtc": 1796804401,
-   "code": "DgtzKyIgeYW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
   "DguLAfLh-vS": {
    "source": "ndtv",
    "createdUtc": 1796806801,
    "code": "DguLAfLh-vS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DguKaBxhj4a": {
-   "source": "ndtv",
-   "createdUtc": 1796805411,
-   "code": "DguKaBxhj4a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DguKDXdh8ac": {
-   "source": "ndtv",
-   "createdUtc": 1796805176,
-   "code": "DguKDXdh8ac",
    "rising": false,
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
@@ -156,22 +40,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece without local or breaking news impact"
-  },
-  "DguJ6PdH1oF": {
-   "source": "hindustantimes",
-   "createdUtc": 1796805001,
-   "code": "DguJ6PdH1oF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Canada visit does not affect daily life or local news in Chennai or Tamil Nadu to a degree required for high appeal, and falls outside local relevance."
-  },
-  "DguIFxjMvUd": {
-   "source": "hindustantimes",
-   "createdUtc": 1796804107,
-   "code": "DguIFxjMvUd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Partnered promotional masterclass"
   },
   "DguOPchJSfn": {
    "source": "indianexpress",
@@ -20152,6 +20020,168 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg15GMTomrI": {
+   "source": "sunnews",
+   "createdUtc": 1797064780,
+   "code": "Dg15GMTomrI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg14me-oK7F": {
+   "source": "sunnews",
+   "createdUtc": 1797064470,
+   "code": "Dg14me-oK7F",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg14Qw7IgV9": {
+   "source": "sunnews",
+   "createdUtc": 1797064245,
+   "code": "Dg14Qw7IgV9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg12CEpIMO4": {
+   "source": "sunnews",
+   "createdUtc": 1797063116,
+   "code": "Dg12CEpIMO4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg11egsoP73": {
+   "source": "sunnews",
+   "createdUtc": 1797062787,
+   "code": "Dg11egsoP73",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dg10QFGIEYS": {
+   "source": "sunnews",
+   "createdUtc": 1797062142,
+   "code": "Dg10QFGIEYS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg1yx5NIJ-l": {
+   "source": "sunnews",
+   "createdUtc": 1797061371,
+   "code": "Dg1yx5NIJ-l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dg1ypSeoTbe": {
+   "source": "sunnews",
+   "createdUtc": 1797061301,
+   "code": "Dg1ypSeoTbe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dg10QQ5iaP9": {
+   "source": "the_hindu",
+   "createdUtc": 1797062175,
+   "code": "Dg10QQ5iaP9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1yWGtitL4": {
+   "source": "the_hindu",
+   "createdUtc": 1797061258,
+   "code": "Dg1yWGtitL4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg1obc5iWRj": {
+   "source": "the_hindu",
+   "createdUtc": 1797056078,
+   "code": "Dg1obc5iWRj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg1nSVnDUgh": {
+   "source": "the_hindu",
+   "createdUtc": 1797055341,
+   "code": "Dg1nSVnDUgh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "elections"
+  },
+  "Dg1lVCaC-No": {
+   "source": "the_hindu",
+   "createdUtc": 1797054432,
+   "code": "Dg1lVCaC-No",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results) are skipped, and international diplomacy events without local impact lack appeal."
+  },
+  "Dg15AVrJJq2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797064633,
+   "code": "Dg15AVrJJq2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg14gBQplH4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797064370,
+   "code": "Dg14gBQplH4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg14EkpJjyz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797064199,
+   "code": "Dg14EkpJjyz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg13ov2JbXa": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797063963,
+   "code": "Dg13ov2JbXa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg13audps1U": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797063857,
+   "code": "Dg13audps1U",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg13OK8Js47": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797063698,
+   "code": "Dg13OK8Js47",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg13FPgp9c0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797063626,
+   "code": "Dg13FPgp9c0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg12oB8PyiU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797063412,
+   "code": "Dg12oB8PyiU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
   }
  },
  "published": [
@@ -21052,5 +21082,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
