@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Routine official meeting without direct local impact or urgency"
   },
-  "DgvqBvRD_T6": {
-   "source": "indiatoday",
-   "createdUtc": 1796855479,
-   "code": "DgvqBvRD_T6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine national railway incident outside Tamil Nadu"
-  },
   "DgvVV2CJEyL": {
    "source": "indianexpress",
    "createdUtc": 1796862602,
@@ -69,15 +61,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tenkasi-nimir-scheme"
-  },
-  "DgvpboHs_1K": {
-   "source": "polimernews",
-   "createdUtc": 1796855170,
-   "code": "DgvpboHs_1K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kodaikanal-drug-mushrooms"
   },
   "Dgv6LFvomtU": {
    "source": "sunnews",
@@ -21276,6 +21259,14 @@
    ],
    "urgent": false,
    "flags": []
+  },
+  "Dg3YaH1kb6u": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797114679,
+   "code": "Dg3YaH1kb6u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -22231,5 +22222,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
