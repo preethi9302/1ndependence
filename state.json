@@ -20757,7 +20757,7 @@
    "createdUtc": 1797064202,
    "code": "Dg1t7-ezxW6",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "uttarakhand-gangotri-snowfall",
    "scene": "weather",
@@ -21063,6 +21063,14 @@
    "source": "polimernews",
    "scene": "general",
    "at": 1797066996
+  },
+  {
+   "id": "Dg1t7-ezxW6",
+   "mediaId": "17999317578060193",
+   "story": "uttarakhand-gangotri-snowfall",
+   "source": "hindustantimes",
+   "scene": "weather",
+   "at": 1797074162
   }
  ],
  "log": [
@@ -21802,6 +21810,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/Dg19gZIDSUZ/",
    "synced": true
+  },
+  {
+   "number": 68,
+   "at": 1797074162,
+   "headline": "Heavy Snowfall In Gangotri",
+   "caption": "❄️ Heavy snowfall has been reported at Gangotri Dham in Uttarkashi district of Uttarakhand as weather conditions shift across the state.\n\n🌡️ Continuous rainfall in the hill regions has led to a sharp drop in temperatures, intensifying the cold wave across the area.\n\nAre you following the changing weather updates? 👇\n\n[Gangotri snowfall, Uttarakhand weather, Chennai weather, Tamil Nadu climate, hill station cold]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Hindustan Times",
+   "sourceUrl": "https://www.instagram.com/p/Dg1t7-ezxW6/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797074150/xiptpdzdif62g1wwqotr.jpg",
+   "permalink": "https://www.instagram.com/p/Dg2LK4Cmgl2/",
+   "synced": false
   }
  ],
  "cursor": 19
