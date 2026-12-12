@@ -1,59 +1,5 @@
 {
  "posts": {
-  "Dgt_Db2ieo9": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796799368,
-   "code": "Dgt_Db2ieo9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguAhx3Jn6B": {
-   "source": "news7tamil",
-   "createdUtc": 1796800177,
-   "code": "DguAhx3Jn6B",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DguAR7DIsFD": {
-   "source": "news7tamil",
-   "createdUtc": 1796800027,
-   "code": "DguAR7DIsFD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "Dgt-52pByqZ": {
-   "source": "news7tamil",
-   "createdUtc": 1796799288,
-   "code": "Dgt-52pByqZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes, promos, show clips, memes"
-  },
-  "Dgt-qkQhp1R": {
-   "source": "news7tamil",
-   "createdUtc": 1796799164,
-   "code": "Dgt-qkQhp1R",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt-e_fhfOK": {
-   "source": "news7tamil",
-   "createdUtc": 1796799083,
-   "code": "Dgt-e_fhfOK",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "Dgt99q4hfet": {
-   "source": "news7tamil",
-   "createdUtc": 1796798796,
-   "code": "Dgt99q4hfet",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguG_P1hMU9": {
    "source": "sathiyamnews",
    "createdUtc": 1796803716,
@@ -194,14 +140,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, international politics"
-  },
-  "DguANzJy5j1": {
-   "source": "indiatoday",
-   "createdUtc": 1796800076,
-   "code": "DguANzJy5j1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, national politics"
   },
   "DguH-hPpq1V": {
    "source": "abpnadu",
@@ -428,29 +366,6 @@
    "status": "skipped",
    "reason": "Not local or relevant to Chennai or Tamil Nadu daily life"
   },
-  "DguAJueklOU": {
-   "source": "timesofindia",
-   "createdUtc": 1796799901,
-   "code": "DguAJueklOU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt_B7eETjg": {
-   "source": "timesofindia",
-   "createdUtc": 1796799383,
-   "code": "Dgt_B7eETjg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgt-4cUkZQG": {
-   "source": "timesofindia",
-   "createdUtc": 1796799300,
-   "code": "Dgt-4cUkZQG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DguLAfLh-vS": {
    "source": "ndtv",
    "createdUtc": 1796806801,
@@ -498,14 +413,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "International entertainment news, not relevant to Chennai or Tamil Nadu."
-  },
-  "Dgt_jKBBnBK": {
-   "source": "ndtv",
-   "createdUtc": 1796799603,
-   "code": "Dgt_jKBBnBK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DguZWyYn51a": {
    "source": "hindustantimes",
@@ -19692,7 +19599,7 @@
    "createdUtc": 1797055789,
    "code": "Dg1oINzjATD",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "north-tamil-nadu-rainfall-december",
    "scene": "weather",
@@ -19701,7 +19608,7 @@
    ],
    "sub": "IMD reports below normal rainfall in December.",
    "photo": "dry cracked earth weather",
-   "caption": "🌧️ North Tamil Nadu is facing a dry spell as the northeast monsoon concludes!\n\n🌧️ The northeast monsoon extends until December 31 in Tamil Nadu, but officials from the India Meteorological Department report that there are no further chances of rain in Chennai and surrounding north Tamil Nadu regions.\n\n📊 Rainfall in north Tamil Nadu remained below average throughout December, with Chennai recording a meager 0.6 mm of rain according to IMD data.\n\nHave you noticed the dry weather in your area? 👇",
+   "caption": "🌧️ North Tamil Nadu is facing a dry spell as the northeast monsoon concludes!\n\n🌧️ The northeast monsoon extends until December 31 in Tamil Nadu, but officials from the India Meteorological Department report that there are no further chances of rain in Chennai and surrounding north Tamil Nadu regions.\n\n📊 Rainfall in north Tamil Nadu remained below average throughout December, with Chennai recording a meager 0.6 mm of rain according to IMD data.\n\nHave you noticed the dry weather in your area? 👇\n\n[Chennai weather, Tamil Nadu rain, IMD report, North Tamil Nadu, December weather]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Chennai weather",
     "Tamil Nadu rain",
@@ -19714,7 +19621,12 @@
     "chennai",
     "dailyLife",
     "breaking"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg1oINzjATD.jpg",
+   "photoPage": "https://www.flickr.com/photos/28920179@N03/2713114319",
+   "credit": "Photo: designshard · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797059746/gexlbngm12rns67vhb63.jpg",
+   "publishingAt": 1797059682
   },
   "Dg1nYDbhDdl": {
    "source": "newstamil24x7digital",
@@ -20026,6 +19938,195 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg1uuFyuM8B": {
+   "source": "abpnadu",
+   "createdUtc": 1797059241,
+   "code": "Dg1uuFyuM8B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1ulOmiupz": {
+   "source": "abpnadu",
+   "createdUtc": 1797059188,
+   "code": "Dg1ulOmiupz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1t4RLDqm_": {
+   "source": "abpnadu",
+   "createdUtc": 1797058822,
+   "code": "Dg1t4RLDqm_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1tKUxJB_e": {
+   "source": "abpnadu",
+   "createdUtc": 1797058422,
+   "code": "Dg1tKUxJB_e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1tFf8OHnl": {
+   "source": "abpnadu",
+   "createdUtc": 1797058385,
+   "code": "Dg1tFf8OHnl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption without enough context to tell what happened"
+  },
+  "Dg1qnzkutyA": {
+   "source": "abpnadu",
+   "createdUtc": 1797057092,
+   "code": "Dg1qnzkutyA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity birthday wish post"
+  },
+  "Dg1qhIrE9_C": {
+   "source": "abpnadu",
+   "createdUtc": 1797057057,
+   "code": "Dg1qhIrE9_C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity birthday celebration photo gallery"
+  },
+  "Dg1qa1QjSKW": {
+   "source": "abpnadu",
+   "createdUtc": 1797057009,
+   "code": "Dg1qa1QjSKW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague election promotional post without clear local event details"
+  },
+  "Dg1u8XyTu5P": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797059359,
+   "code": "Dg1u8XyTu5P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1uw-WTuKr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797059265,
+   "code": "Dg1uw-WTuKr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salem-harassment-search"
+  },
+  "Dg1uOeVTL0_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797059057,
+   "code": "Dg1uOeVTL0_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1t6xPzdFt": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797058863,
+   "code": "Dg1t6xPzdFt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1tuwoTP9o": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797058795,
+   "code": "Dg1tuwoTP9o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1tfqOzIMn": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797058599,
+   "code": "Dg1tfqOzIMn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1tHbBz_qg": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797058400,
+   "code": "Dg1tHbBz_qg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political criticism statement without specific new action"
+  },
+  "Dg1sVQdTWe_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797057989,
+   "code": "Dg1sVQdTWe_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement from another state"
+  },
+  "Dg1rYYHgCUq": {
+   "source": "timesofindia",
+   "createdUtc": 1797057555,
+   "code": "Dg1rYYHgCUq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1n6-VANH_": {
+   "source": "timesofindia",
+   "createdUtc": 1797055742,
+   "code": "Dg1n6-VANH_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery and diaspora event coverage"
+  },
+  "Dg1j1-dACTo": {
+   "source": "timesofindia",
+   "createdUtc": 1797053538,
+   "code": "Dg1j1-dACTo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "maharashtra-acid-leak"
+  },
+  "Dg1gN0ckib1": {
+   "source": "timesofindia",
+   "createdUtc": 1797051602,
+   "code": "Dg1gN0ckib1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo gallery of snowfall"
+  },
+  "Dg1cvYEhCAh": {
+   "source": "timesofindia",
+   "createdUtc": 1797049805,
+   "code": "Dg1cvYEhCAh",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "niagara-falls-modi-canada",
+   "scene": "general",
+   "head": [
+    "PM Modi's WhatsApp Joke"
+   ],
+   "sub": "PM Modi shared a WhatsApp joke with the Indian diaspora",
+   "photo": "Toronto cityscape Canadian flag",
+   "caption": "😄 PM Modi shares a light-hearted WhatsApp joke in Toronto!\n\n🇨🇦 During his address to the Indian diaspora in Toronto, Prime Minister Narendra Modi shared a light-hearted WhatsApp joke.\n\n⏰ He mentioned that Indians living abroad always have one extra time zone to keep track of, which is IST.\n\nWhat time zone do you track the most? 👇",
+   "tags": [
+    "PM Modi",
+    "Toronto",
+    "Canada visit",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -20923,5 +21024,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
