@@ -1,42 +1,10 @@
 {
  "posts": {
-  "DgvIrKgucuq": {
-   "source": "ndtv",
-   "createdUtc": 1796838046,
-   "code": "DgvIrKgucuq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption"
-  },
-  "DgvFrYLOo3h": {
-   "source": "ndtv",
-   "createdUtc": 1796836539,
-   "code": "DgvFrYLOo3h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths",
-   "story": "job-aspirant-death"
-  },
-  "DgvHoW4n5Ds": {
-   "source": "hindustantimes",
-   "createdUtc": 1796837400,
-   "code": "DgvHoW4n5Ds",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Politics outside Tamil Nadu/Chennai"
-  },
   "DgvLvJbgF0i": {
    "source": "timesnow",
    "createdUtc": 1796839635,
    "code": "DgvLvJbgF0i",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgvIL0oCO0c": {
-   "source": "timesnow",
-   "createdUtc": 1796837708,
-   "code": "DgvIL0oCO0c",
-   "rising": true,
    "status": "unjudged"
   },
   "DgvLmoBIUh8": {
@@ -60,48 +28,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgvIURiBhHE": {
-   "source": "cnnnews18",
-   "createdUtc": 1796837891,
-   "code": "DgvIURiBhHE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvIiOdAd74": {
-   "source": "cnnnews18",
-   "createdUtc": 1796837891,
-   "code": "DgvIiOdAd74",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvHGlaiOrm": {
-   "source": "cnnnews18",
-   "createdUtc": 1796837141,
-   "code": "DgvHGlaiOrm",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgvF4-iNRBC": {
-   "source": "cnnnews18",
-   "createdUtc": 1796836507,
-   "code": "DgvF4-iNRBC",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvIuA0Cvqd": {
-   "source": "polimernews",
-   "createdUtc": 1796838028,
-   "code": "DgvIuA0Cvqd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvIB7xtUNL": {
-   "source": "polimernews",
-   "createdUtc": 1796837672,
-   "code": "DgvIB7xtUNL",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgvKQPwCNGr": {
    "source": "the_hindu",
    "createdUtc": 1796839051,
@@ -116,60 +42,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact."
-  },
-  "DgvGVqUC28d": {
-   "source": "the_hindu",
-   "createdUtc": 1796837163,
-   "code": "DgvGVqUC28d",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgvFsnTix1L": {
-   "source": "the_hindu",
-   "createdUtc": 1796836509,
-   "code": "DgvFsnTix1L",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "DgvH-7EpfrA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796837605,
-   "code": "DgvH-7EpfrA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption is too vague to tell what happened."
-  },
-  "DgvH4LrJzVF": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796837550,
-   "code": "DgvH4LrJzVF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption is too vague to tell what happened."
-  },
-  "DgvG9Iop4bp": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796837066,
-   "code": "DgvG9Iop4bp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic involving a child."
-  },
-  "DgvF_QWzgN4": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796836576,
-   "code": "DgvF_QWzgN4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or reaction without sufficient new factual events."
-  },
-  "DgvF0XNpf-2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796836471,
-   "code": "DgvF0XNpf-2",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgvQsG7CEiP": {
    "source": "thanthitv",
@@ -200,22 +72,6 @@
    "source": "thanthitv",
    "createdUtc": 1796840532,
    "code": "DgvNh52CSv5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
-  },
-  "DgvILJjmuDd": {
-   "source": "thanthitv",
-   "createdUtc": 1796837703,
-   "code": "DgvILJjmuDd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgvG8OWGkkN": {
-   "source": "thanthitv",
-   "createdUtc": 1796837056,
-   "code": "DgvG8OWGkkN",
    "rising": false,
    "status": "skipped",
    "reason": "Too vague to tell what happened"
@@ -251,38 +107,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgvIz9At3-E": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796838093,
-   "code": "DgvIz9At3-E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvICXVKEUY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796837700,
-   "code": "DgvICXVKEUY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvHLuaBSGD": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796837247,
-   "code": "DgvHLuaBSGD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgvF7CFOzw3": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796836590,
-   "code": "DgvF7CFOzw3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgvOczLSN60": {
    "source": "indiatoday",
    "createdUtc": 1796841024,
@@ -296,23 +120,6 @@
    "source": "indiatoday",
    "createdUtc": 1796838541,
    "code": "DgvJu1ojKbK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgvJFvcy7y0": {
-   "source": "indiatoday",
-   "createdUtc": 1796838186,
-   "code": "DgvJFvcy7y0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "telangana-nipah-outbreak"
-  },
-  "DgvHik9Eec3": {
-   "source": "indiatoday",
-   "createdUtc": 1796837390,
-   "code": "DgvHik9Eec3",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -20677,6 +20484,145 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo gallery post, which is explicitly skipped under the rules"
+  },
+  "Dg2rwwlBTmJ": {
+   "source": "ndtv",
+   "createdUtc": 1797096602,
+   "code": "Dg2rwwlBTmJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "Dg2yFTVB77p": {
+   "source": "ndtv",
+   "createdUtc": 1797094503,
+   "code": "Dg2yFTVB77p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2sKcKhT__": {
+   "source": "ndtv",
+   "createdUtc": 1797091534,
+   "code": "Dg2sKcKhT__",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2kIOsOVni": {
+   "source": "ndtv",
+   "createdUtc": 1797087320,
+   "code": "Dg2kIOsOVni",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity sighting without impact on Chennai or daily life"
+  },
+  "Dg23yVGHzhs": {
+   "source": "hindustantimes",
+   "createdUtc": 1797096602,
+   "code": "Dg23yVGHzhs",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Still Free"
+   ],
+   "sub": "Escaped zoo tiger eludes forest officials for 8 days",
+   "photo": "dense forest trees",
+   "caption": "🐅 The 12-year-old tiger that escaped from Chennai's Vandalur Zoo remained elusive for the eighth consecutive day on Saturday, with officials believing that it may be surviving on smaller prey such as rabbits and other small animals.\n\n🌲 Identified as GFD-22/T37, the male tiger was spotted six to seven times on automatic cameras installed at different locations inside the centre between 10.15 pm on Friday and 5 am on Saturday. However, forest officials have not been able to get a safe opportunity to administer a second tranquiliser dose, despite the animal being spotted at close range.\n\nWould you visit the zoo once it reopens? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Escaped Tiger",
+    "Tamil Nadu wildlife",
+    "Chennai animals"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg2y1TZHzaV": {
+   "source": "hindustantimes",
+   "createdUtc": 1797094949,
+   "code": "Dg2y1TZHzaV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2eBXLn80u": {
+   "source": "hindustantimes",
+   "createdUtc": 1797093902,
+   "code": "Dg2eBXLn80u",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2rzgVBHwr": {
+   "source": "hindustantimes",
+   "createdUtc": 1797091311,
+   "code": "Dg2rzgVBHwr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "niagara-falls-modi-canada",
+   "scene": "national",
+   "head": [
+    "PM Modi Welcomed In Toronto"
+   ],
+   "sub": "Indian diaspora greets Prime Minister with chants",
+   "photo": "crowd cheering outdoors",
+   "caption": "🛬 Prime Minister Narendra Modi received a warm welcome from the Indian diaspora in Toronto, Canada, on Saturday.\n\n📿 Members of the community gathered to greet him, with the arrival marked by traditional \"Hare Krishna, Hare Rama\" chants.\n\nDid you catch updates on this visit? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Toronto Canada",
+    "Indian diaspora",
+    "Chennai updates",
+    "Tamil Nadu global"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg2d_moH2UC": {
+   "source": "hindustantimes",
+   "createdUtc": 1797091202,
+   "code": "Dg2d_moH2UC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, routine educational policy update from Delhi University"
+  },
+  "Dg2Y1eHH8kd": {
+   "source": "hindustantimes",
+   "createdUtc": 1797088501,
+   "code": "Dg2Y1eHH8kd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime investigation outside Chennai or Tamil Nadu without local relevance"
+  },
+  "Dg2pPouC57f": {
+   "source": "indianexpress",
+   "createdUtc": 1797096603,
+   "code": "Dg2pPouC57f",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2vNL3EfPa": {
+   "source": "indianexpress",
+   "createdUtc": 1797093001,
+   "code": "Dg2vNL3EfPa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2oQD7EdTI": {
+   "source": "indianexpress",
+   "createdUtc": 1797089400,
+   "code": "Dg2oQD7EdTI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine interview and political statements without direct impact on Tamil Nadu or everyday life"
   }
  },
  "published": [
@@ -21632,5 +21578,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
