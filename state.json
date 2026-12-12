@@ -1,245 +1,10 @@
 {
  "posts": {
-  "Dgt9n5InAet": {
-   "source": "thanthitv",
-   "createdUtc": 1796798643,
-   "code": "Dgt9n5InAet",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: crime involving a child",
-   "story": "erode-child-kidnap-attempt"
-  },
-  "Dgt9Fv_My3T": {
-   "source": "thanthitv",
-   "createdUtc": 1796798340,
-   "code": "Dgt9Fv_My3T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine international novelty, appeal below 2"
-  },
-  "Dgt87h3hnO-": {
-   "source": "thanthitv",
-   "createdUtc": 1796798293,
-   "code": "Dgt87h3hnO-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "Dgt8pn7jw8m": {
-   "source": "thanthitv",
-   "createdUtc": 1796798142,
-   "code": "Dgt8pn7jw8m",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: religious site dispute",
-   "story": "thiruparankundram-dargah-petition"
-  },
-  "Dgt8W58M2a8": {
-   "source": "thanthitv",
-   "createdUtc": 1796797956,
-   "code": "Dgt8W58M2a8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine court observation citing past ruling, appeal below 2"
-  },
-  "Dgt8LwotL_5": {
-   "source": "thanthitv",
-   "createdUtc": 1796797865,
-   "code": "Dgt8LwotL_5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgt7mmxspLY": {
-   "source": "thanthitv",
-   "createdUtc": 1796797560,
-   "code": "Dgt7mmxspLY",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "admk-leaders-relief",
-   "scene": "politics",
-   "head": [
-    "Sengottaiyan Slams EPS"
-   ],
-   "sub": "Minister Sengottaiyan hits back over party expulsions.",
-   "photo": "political meeting podium banner",
-   "caption": "🗣️ \"First remove Edappadi Palaniswami from AIADMK!\" — Minister Sengottaiyan\n\n🏛️ Minister Sengottaiyan has strongly criticized AIADMK General Secretary Edappadi Palaniswami, stating that if individuals must be removed for speaking with them, EPS should be the first to be expelled from the party.\n\n💬 The remarks come amidst ongoing political friction and expulsions within the AIADMK ranks in Tamil Nadu.\n\nWhat do you think of this political tussle? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "AIADMK",
-    "Sengottaiyan",
-    "Edappadi Palaniswami",
-    "Chennai political news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgt6_QNh4_a": {
-   "source": "thanthitv",
-   "createdUtc": 1796797239,
-   "code": "Dgt6_QNh4_a",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "sikandardharghah-sandanakoodu",
-   "scene": "general",
-   "head": [
-    "Supreme Court Upholds Urus"
-   ],
-   "sub": "Interim order allows Sandanakoodu festival at dargah.",
-   "photo": "historic shrine dome arch",
-   "caption": "🏛️ Supreme Court rules in favor of Sandanakoodu festival permission!\n\n⚖️ The Supreme Court has stated that permission is being granted for the Urus Sandanakoodu festival at the dargah, emphasizing that there is an interim order ensuring visits to the dargah should not be blocked.\n\n📜 The decision was delivered during hearings concerning the conduct of the traditional festival at the Sikandar Dargah.\n\nWhat are your thoughts on this court order? 👇\n\n[Supreme Court India, Sandanakoodu festival, Sikandar Dargah, Tamil Nadu legal news, Chennai updates]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Supreme Court India",
-    "Sandanakoodu festival",
-    "Sikandar Dargah",
-    "Tamil Nadu legal news",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgt6_QNh4_a.jpg",
-   "photoPage": "https://www.flickr.com/photos/50398299@N08/16596421016",
-   "credit": "Photo: Fæ · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796800565/tlnnde0mvtj3zqcpk3fs.jpg",
-   "publishingAt": 1796800505
-  },
-  "Dgt9kUaB7I9": {
-   "source": "newindianexpress",
-   "createdUtc": 1796798590,
-   "code": "Dgt9kUaB7I9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine memoir retrospective, appeal below 2"
-  },
-  "Dgt9lrNCFC1": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796798638,
-   "code": "Dgt9lrNCFC1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine weather alert outside Tamil Nadu, appeal below 2"
-  },
-  "Dgt9d4QCY5_": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796798594,
-   "code": "Dgt9d4QCY5_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine court criticism without an order, appeal below 2"
-  },
-  "Dgt9AwciNQM": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796798331,
-   "code": "Dgt9AwciNQM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine local allegation, appeal below 2"
-  },
-  "Dgt80XOFyqM": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796798203,
-   "code": "Dgt80XOFyqM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: religious site dispute",
-   "story": "thiruparankundram-dargah-petition"
-  },
-  "Dgt8J2Yjx2y": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796797878,
-   "code": "Dgt8J2Yjx2y",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgt7-MzMP74": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796797834,
-   "code": "Dgt7-MzMP74",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt7CUBnDap": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796797295,
-   "code": "Dgt7CUBnDap",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt63jMl_J5": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796797180,
-   "code": "Dgt63jMl_J5",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "admk-leaders-relief",
-   "scene": "politics",
-   "head": [
-    "Sengottaiyan Criticises EPS"
-   ],
-   "sub": "AIADMK leadership lacks forgiveness, says Sengottaiyan.",
-   "photo": "political speech microphone",
-   "caption": "⚠️ \"EPS should have been expelled!\" — Sengottaiyan lashes out\n\n🗳️ Senior leader Sengottaiyan has criticized AIADMK General Secretary Edappadi Palaniswami, stating that those who talk with individuals rejected by MGR and Jayalalithaa should have been collectively removed by everyone.\n\n📉 He remarked that some do not realize how much a party weakens with each expulsion, adding that a leader in a top position must first possess the quality of forgiveness following the removal of SP Velumani and others.\n\nWill this impact the party's future? 👇",
-   "tags": [
-    "AIADMK",
-    "Sengottaiyan",
-    "Edappadi Palaniswami",
-    "Tamil Nadu politics",
-    "Chennai political updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "Dgt_Db2ieo9": {
    "source": "news18tamilnadu",
    "createdUtc": 1796799368,
    "code": "Dgt_Db2ieo9",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt9W9eDTET": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796798510,
-   "code": "Dgt9W9eDTET",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt9H4qkw7D": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796798387,
-   "code": "Dgt9H4qkw7D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, or internal party conflicts and accusations"
-  },
-  "Dgt81igCb38": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796798205,
-   "code": "Dgt81igCb38",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt7N2_AQr2": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796797386,
-   "code": "Dgt7N2_AQr2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement by a political leader defending their party"
-  },
-  "Dgt6PwzmR85": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796796879,
-   "code": "Dgt6PwzmR85",
-   "rising": true,
    "status": "unjudged"
   },
   "DguAhx3Jn6B": {
@@ -286,21 +51,6 @@
    "source": "news7tamil",
    "createdUtc": 1796798796,
    "code": "Dgt99q4hfet",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt9k2xhcwu": {
-   "source": "news7tamil",
-   "createdUtc": 1796798593,
-   "code": "Dgt9k2xhcwu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes, promos, show clips, memes"
-  },
-  "Dgt9WAfhEHD": {
-   "source": "news7tamil",
-   "createdUtc": 1796798471,
-   "code": "Dgt9WAfhEHD",
    "rising": false,
    "status": "unjudged"
   },
@@ -452,22 +202,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, national politics"
-  },
-  "Dgt9VB5SM96": {
-   "source": "indiatoday",
-   "createdUtc": 1796798467,
-   "code": "Dgt9VB5SM96",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, Delhi air quality"
-  },
-  "Dgt7uENyLUx": {
-   "source": "indiatoday",
-   "createdUtc": 1796797642,
-   "code": "Dgt7uENyLUx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, entertainment/sports viral"
   },
   "DguH-hPpq1V": {
    "source": "abpnadu",
@@ -717,14 +451,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgt4sOwEvfw": {
-   "source": "timesofindia",
-   "createdUtc": 1796797801,
-   "code": "Dgt4sOwEvfw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, outside target region."
-  },
   "DguLAfLh-vS": {
    "source": "ndtv",
    "createdUtc": 1796806801,
@@ -780,14 +506,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgt9haNBpKz": {
-   "source": "ndtv",
-   "createdUtc": 1796798649,
-   "code": "Dgt9haNBpKz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, outside target region."
   },
   "DguZWyYn51a": {
    "source": "hindustantimes",
@@ -20122,6 +19840,192 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
+  },
+  "Dg1r6r4B1N6": {
+   "source": "news7tamil",
+   "createdUtc": 1797057770,
+   "code": "Dg1r6r4B1N6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1rqICIhwz": {
+   "source": "news7tamil",
+   "createdUtc": 1797057664,
+   "code": "Dg1rqICIhwz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1qmk8SxGl": {
+   "source": "news7tamil",
+   "createdUtc": 1797057116,
+   "code": "Dg1qmk8SxGl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1niskhIQo": {
+   "source": "news7tamil",
+   "createdUtc": 1797055475,
+   "code": "Dg1niskhIQo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1nKc8h0dX": {
+   "source": "news7tamil",
+   "createdUtc": 1797055277,
+   "code": "Dg1nKc8h0dX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1mrO3lH1K": {
+   "source": "news7tamil",
+   "createdUtc": 1797055021,
+   "code": "Dg1mrO3lH1K",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1jIpkB8tf": {
+   "source": "news7tamil",
+   "createdUtc": 1797053165,
+   "code": "Dg1jIpkB8tf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1h7SuBtma": {
+   "source": "news7tamil",
+   "createdUtc": 1797052532,
+   "code": "Dg1h7SuBtma",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1qgWdhhZg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797057342,
+   "code": "Dg1qgWdhhZg",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1pSQ0hy0d": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797056416,
+   "code": "Dg1pSQ0hy0d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1ofaFhjQN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797056054,
+   "code": "Dg1ofaFhjQN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1n_6thB0P": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797055717,
+   "code": "Dg1n_6thB0P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dg1nvWzhsPM": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797055609,
+   "code": "Dg1nvWzhsPM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1mvNrBRU1": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797055087,
+   "code": "Dg1mvNrBRU1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1mIDYhzmA": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797054756,
+   "code": "Dg1mIDYhzmA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1lT5EBNk3": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797054418,
+   "code": "Dg1lT5EBNk3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1pYToSzqf": {
+   "source": "indiatoday",
+   "createdUtc": 1797056479,
+   "code": "Dg1pYToSzqf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1mRVlAlol": {
+   "source": "indiatoday",
+   "createdUtc": 1797054808,
+   "code": "Dg1mRVlAlol",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1lOuLyeVV": {
+   "source": "indiatoday",
+   "createdUtc": 1797054265,
+   "code": "Dg1lOuLyeVV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
+  },
+  "Dg1koGrEdk-": {
+   "source": "indiatoday",
+   "createdUtc": 1797053946,
+   "code": "Dg1koGrEdk-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
+  },
+  "Dg1jUEYSBzM": {
+   "source": "indiatoday",
+   "createdUtc": 1797053261,
+   "code": "Dg1jUEYSBzM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1i2SWyB45": {
+   "source": "indiatoday",
+   "createdUtc": 1797053017,
+   "code": "Dg1i2SWyB45",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1gq54yjdH": {
+   "source": "indiatoday",
+   "createdUtc": 1797051875,
+   "code": "Dg1gq54yjdH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg1dwFlgv4C": {
+   "source": "indiatoday",
+   "createdUtc": 1797050342,
+   "code": "Dg1dwFlgv4C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   }
  },
  "published": [
@@ -21019,5 +20923,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
