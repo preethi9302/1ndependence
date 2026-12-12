@@ -1,45 +1,5 @@
 {
  "posts": {
-  "DgucGt8S4hz": {
-   "source": "timesnow",
-   "createdUtc": 1796814641,
-   "code": "DgucGt8S4hz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DgubC73yhIN": {
-   "source": "timesnow",
-   "createdUtc": 1796814051,
-   "code": "DgubC73yhIN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DguahR-y8U8": {
-   "source": "timesnow",
-   "createdUtc": 1796813769,
-   "code": "DguahR-y8U8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DguZh0wI-pH": {
-   "source": "timesnow",
-   "createdUtc": 1796813247,
-   "code": "DguZh0wI-pH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DguZXZBF7KS": {
-   "source": "timesnow",
-   "createdUtc": 1796813195,
-   "code": "DguZXZBF7KS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "DgufxmlIMZb": {
    "source": "cnnnews18",
    "createdUtc": 1796816522,
@@ -232,45 +192,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgucKkKIIPm": {
-   "source": "sunnews",
-   "createdUtc": 1796814635,
-   "code": "DgucKkKIIPm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgubJfFoYRf": {
-   "source": "sunnews",
-   "createdUtc": 1796814147,
-   "code": "DgubJfFoYRf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguayf9IaVE": {
-   "source": "sunnews",
-   "createdUtc": 1796813912,
-   "code": "Dguayf9IaVE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguaeYXIu5N": {
-   "source": "sunnews",
-   "createdUtc": 1796813747,
-   "code": "DguaeYXIu5N",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DguZjxvoJNG": {
-   "source": "sunnews",
-   "createdUtc": 1796813266,
-   "code": "DguZjxvoJNG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DguhzENC16w": {
    "source": "the_hindu",
@@ -550,14 +471,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations, stunts involving safety risks"
-  },
-  "DguafFijdfR": {
-   "source": "newindianexpress",
-   "createdUtc": 1796813775,
-   "code": "DguafFijdfR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   },
   "DgumPi2E6qB": {
    "source": "newstamil24x7digital",
@@ -1130,14 +1043,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promo / show clip"
-  },
-  "Dgub8cYBYjN": {
-   "source": "indiatoday",
-   "createdUtc": 1796814513,
-   "code": "Dgub8cYBYjN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity wishes / photo gallery"
   },
   "DgutZBApNc-": {
    "source": "abpnadu",
@@ -20730,6 +20635,272 @@
    "rising": false,
    "status": "skipped",
    "reason": "Entertainment controversy outside Tamil Nadu without local relevance"
+  },
+  "Dg2CjwgnxOC": {
+   "source": "hindustantimes",
+   "createdUtc": 1797073202,
+   "code": "Dg2CjwgnxOC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International politics regarding Israel, not relevant to Chennai."
+  },
+  "Dg2A2BhHyGJ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797070502,
+   "code": "Dg2A2BhHyGJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-bangladesh-ganga-water-treaty",
+   "scene": "general",
+   "head": [
+    "Ganga Water Treaty Ends"
+   ],
+   "sub": "30-year pact expires without immediate renewal.",
+   "photo": "river water flow",
+   "caption": "🌊 The 30-year India-Bangladesh Ganga Water Treaty has expired at midnight on Friday without a renewal or replacement arrangement.\n\n💧 The Indian government stated that such a lapse is not unprecedented. New Delhi indicated that any new pact must factor in increased water needs of Bihar, Jharkhand, Uttar Pradesh, and West Bengal, requirements of the Farakka Super Thermal Power Station and Kolkata port, and climate change impacts.\n\nWhat are your thoughts on this water sharing update? 👇",
+   "tags": [
+    "India Bangladesh water",
+    "Ganga Water Treaty",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "river water sharing"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg19XVSH1of": {
+   "source": "hindustantimes",
+   "createdUtc": 1797067801,
+   "code": "Dg19XVSH1of",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-fta-signing",
+   "scene": "business",
+   "head": [
+    "India-EU FTA To Be Signed"
+   ],
+   "sub": "PM Modi visiting Brussels on Dec 16 for the deal.",
+   "photo": "European Union flag",
+   "caption": "🤝 The India-EU Free Trade Agreement, known as the mother of all deals, will be signed next week during Prime Minister Narendra Modi’s visit to Brussels, European Commission President Ursula von der Leyen confirmed.\n\n✈️ PM Modi will travel to Brussels on December 16 as the final leg of his four-nation tour running from December 10 to December 17.\n\nAre you looking forward to this trade agreement? 👇",
+   "tags": [
+    "India EU FTA",
+    "PM Modi Brussels",
+    "Chennai business",
+    "Tamil Nadu economy",
+    "trade deal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg18g4dn2Pa": {
+   "source": "hindustantimes",
+   "createdUtc": 1797066470,
+   "code": "Dg18g4dn2Pa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "benjamin-netanyahu-inquiry",
+   "scene": "general",
+   "head": [
+    "Netanyahu Faces Inquiry"
+   ],
+   "sub": "New Israeli PM moves to probe October 7 failures.",
+   "photo": "government building exterior",
+   "caption": "⚖️ Benjamin Netanyahu, voted out as Israel's prime minister on Thursday, may now have to answer for security failures before the Hamas attack of October 7, 2023.\n\n🔍 His successor, Gadi Eisenkot, is moving to set up a state commission of inquiry into the attack, which marked the deadliest day in Israel's history.\n\nWhat are your thoughts on this investigation? 👇",
+   "tags": [
+    "Benjamin Netanyahu inquiry",
+    "Israel politics",
+    "Chennai news",
+    "Tamil Nadu updates",
+    "world news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg19bJxHy9C": {
+   "source": "hindustantimes",
+   "createdUtc": 1797066000,
+   "code": "Dg19bJxHy9C",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "thomas-begay-navajo-code",
+   "scene": "general",
+   "head": [
+    "Navajo Code Talker Story"
+   ],
+   "sub": "Thomas Begay used native language for secret codes.",
+   "photo": "historic archive book",
+   "caption": "📜 As a boy at a government boarding school, Thomas Begay was not allowed to speak Navajo, the language he grew up with. As a young Marine on Iwo Jima, he later used it to help send secret messages that Japanese forces could not decipher.\n\n🇺🇸 This unique piece of history highlights the vital role of code talkers during wartime operations.\n\nDid you know about this historical fact? 👇",
+   "tags": [
+    "Thomas Begay Navajo",
+    "code talkers history",
+    "Chennai news",
+    "Tamil Nadu updates",
+    "world history"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg1t7-ezxW6": {
+   "source": "hindustantimes",
+   "createdUtc": 1797064202,
+   "code": "Dg1t7-ezxW6",
+   "rising": true,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "uttarakhand-gangotri-snowfall",
+   "scene": "weather",
+   "head": [
+    "Heavy Snowfall In Gangotri"
+   ],
+   "sub": "Uttarkashi district hit by sharp drop in temperature.",
+   "photo": "snow covered mountain",
+   "caption": "❄️ Heavy snowfall has been reported at Gangotri Dham in Uttarkashi district of Uttarakhand as weather conditions shift across the state.\n\n🌡️ Continuous rainfall in the hill regions has led to a sharp drop in temperatures, intensifying the cold wave across the area.\n\nAre you following the changing weather updates? 👇\n\n[Gangotri snowfall, Uttarakhand weather, Chennai weather, Tamil Nadu climate, hill station cold]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Gangotri snowfall",
+    "Uttarakhand weather",
+    "Chennai weather",
+    "Tamil Nadu climate",
+    "hill station cold"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg1t7-ezxW6.jpg",
+   "photoPage": "https://www.rawpixel.com/image/8726119/snow-covered-mountains",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797074150/xiptpdzdif62g1wwqotr.jpg",
+   "publishingAt": 1797074082
+  },
+  "Dg2DU7CCge9": {
+   "source": "indianexpress",
+   "createdUtc": 1797073203,
+   "code": "Dg2DU7CCge9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Still Free"
+   ],
+   "sub": "Escaped zoo tiger evades capture for 8 days.",
+   "photo": "dense forest trees",
+   "caption": "🐅 A tiger that escaped from Vandalur Zoo has been on the move for eight days!\n\n🌲 Forest officials report that the 12-year-old animal remains healthy and active, evading capture despite being spotted multiple times on automatic cameras.\n\n🌿 Dense vegetation and unpredictable movements have made the search difficult for teams on the ground in Tamil Nadu.\n\n📉 Meanwhile, the continued closure of the zoo has caused significant revenue losses and impacted local businesses around the area.\n\nHave you been following this search operation? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Chennai animal escape",
+    "Vandalur forest search"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg2E5zOkQU5": {
+   "source": "indianexpress",
+   "createdUtc": 1797070868,
+   "code": "Dg2E5zOkQU5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg19vF8i7FE": {
+   "source": "indianexpress",
+   "createdUtc": 1797067210,
+   "code": "Dg19vF8i7FE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "abhishek-banerjee-convoy-attack"
+  },
+  "Dg12tQ0ibu-": {
+   "source": "indianexpress",
+   "createdUtc": 1797063528,
+   "code": "Dg12tQ0ibu-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2Kx1vhoRi": {
+   "source": "timesnow",
+   "createdUtc": 1797073971,
+   "code": "Dg2Kx1vhoRi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption about bilateral ties without concrete local impact."
+  },
+  "Dg2KmfDxEIr": {
+   "source": "timesnow",
+   "createdUtc": 1797073915,
+   "code": "Dg2KmfDxEIr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Expert panel discussion on AI jobs, no local event."
+  },
+  "Dg2JzsESFN4": {
+   "source": "timesnow",
+   "createdUtc": 1797073496,
+   "code": "Dg2JzsESFN4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Financial commentary, no direct local news event."
+  },
+  "Dg2Jb4jqZJk": {
+   "source": "timesnow",
+   "createdUtc": 1797073321,
+   "code": "Dg2Jb4jqZJk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Economic conference speech, no direct local news event."
+  },
+  "Dg2JSW5ybtU": {
+   "source": "timesnow",
+   "createdUtc": 1797073210,
+   "code": "Dg2JSW5ybtU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Policy discussion on manufacturing, no direct news event."
+  },
+  "Dg2I56KBvLQ": {
+   "source": "timesnow",
+   "createdUtc": 1797073028,
+   "code": "Dg2I56KBvLQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Astronaut speech segment, no breaking local news."
+  },
+  "Dg2IDMilswx": {
+   "source": "timesnow",
+   "createdUtc": 1797072555,
+   "code": "Dg2IDMilswx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Corporate executive interview, no direct local event."
+  },
+  "Dg2GyoFSE5a": {
+   "source": "timesnow",
+   "createdUtc": 1797071887,
+   "code": "Dg2GyoFSE5a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Corporate clean energy interview, no direct news event."
   }
  },
  "published": [
@@ -21633,5 +21804,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
