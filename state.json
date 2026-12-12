@@ -1,13 +1,5 @@
 {
  "posts": {
-  "DguZWyYn51a": {
-   "source": "hindustantimes",
-   "createdUtc": 1796813100,
-   "code": "DguZWyYn51a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "DgucGt8S4hz": {
    "source": "timesnow",
    "createdUtc": 1796814641,
@@ -48,30 +40,6 @@
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope"
   },
-  "DguYAmIo3Z8": {
-   "source": "timesnow",
-   "createdUtc": 1796812450,
-   "code": "DguYAmIo3Z8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DguWG9HyOnp": {
-   "source": "timesnow",
-   "createdUtc": 1796811493,
-   "code": "DguWG9HyOnp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
-  "DguWAvoBz29": {
-   "source": "timesnow",
-   "createdUtc": 1796811450,
-   "code": "DguWAvoBz29",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope"
-  },
   "DgufxmlIMZb": {
    "source": "cnnnews18",
    "createdUtc": 1796816522,
@@ -96,31 +64,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "akhilesh-yadav-ayodhya-visit"
-  },
-  "DguXaVgiHLt": {
-   "source": "cnnnews18",
-   "createdUtc": 1796812137,
-   "code": "DguXaVgiHLt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguW9SYDHcv": {
-   "source": "cnnnews18",
-   "createdUtc": 1796811899,
-   "code": "DguW9SYDHcv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu news focus"
-  },
-  "DguV9DRCNhu": {
-   "source": "cnnnews18",
-   "createdUtc": 1796811372,
-   "code": "DguV9DRCNhu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
   },
   "Dguf30xmdj3": {
    "source": "polimernews",
@@ -329,13 +272,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DguYthMIloi": {
-   "source": "sunnews",
-   "createdUtc": 1796812869,
-   "code": "DguYthMIloi",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguhzENC16w": {
    "source": "the_hindu",
    "createdUtc": 1796817679,
@@ -343,14 +279,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DguYzRYCu31": {
-   "source": "the_hindu",
-   "createdUtc": 1796813060,
-   "code": "DguYzRYCu31",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International crime news unrelated to Tamil Nadu or Chennai"
   },
   "DgujCy0BUpe": {
    "source": "puthiyathalaimurai",
@@ -630,14 +558,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DguW7s2Byy6": {
-   "source": "newindianexpress",
-   "createdUtc": 1796811889,
-   "code": "DguW7s2Byy6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion pieces, blog posts"
   },
   "DgumPi2E6qB": {
    "source": "newstamil24x7digital",
@@ -978,15 +898,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "DguWkaZB8KB": {
-   "source": "thenewsminute",
-   "createdUtc": 1796811821,
-   "code": "DguWkaZB8KB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bidar-rti-activist-murder"
   },
   "DgupnmzBglF": {
    "source": "news7tamil",
@@ -20690,6 +20601,135 @@
    "rising": false,
    "status": "skipped",
    "reason": "One leader criticising another"
+  },
+  "Dg2HFk9TvCQ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797072017,
+   "code": "Dg2HFk9TvCQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
+  },
+  "Dg2FL4eTkI2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797071043,
+   "code": "Dg2FL4eTkI2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2E6jYzldX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797070878,
+   "code": "Dg2E6jYzldX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2CTgFzqbb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797069510,
+   "code": "Dg2CTgFzqbb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2CAvwzpGU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797069394,
+   "code": "Dg2CAvwzpGU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2BhGIzbYo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797069124,
+   "code": "Dg2BhGIzbYo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2BkJ4zDgR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797069121,
+   "code": "Dg2BkJ4zDgR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2A3nFzZdE": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797068756,
+   "code": "Dg2A3nFzZdE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg15KpaAI0a": {
+   "source": "timesofindia",
+   "createdUtc": 1797068703,
+   "code": "Dg15KpaAI0a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg173dsy7A-": {
+   "source": "timesofindia",
+   "createdUtc": 1797066257,
+   "code": "Dg173dsy7A-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "No connection to Chennai or Tamil Nadu and lacks sufficient everyday impact for local audiences"
+  },
+  "Dg17IdDFE1T": {
+   "source": "timesofindia",
+   "createdUtc": 1797065769,
+   "code": "Dg17IdDFE1T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political visit with no direct connection to Chennai or Tamil Nadu"
+  },
+  "Dg16_w6AVQX": {
+   "source": "timesofindia",
+   "createdUtc": 1797065729,
+   "code": "Dg16_w6AVQX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "State-level political speech outside Tamil Nadu with no local impact"
+  },
+  "Dg1ztoAgzOj": {
+   "source": "timesofindia",
+   "createdUtc": 1797063902,
+   "code": "Dg1ztoAgzOj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Restaurant licence dispute in Mumbai with no connection to Chennai or Tamil Nadu"
+  },
+  "Dg2GvoST-5s": {
+   "source": "ndtv",
+   "createdUtc": 1797071867,
+   "code": "Dg2GvoST-5s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2AdyzBHi2": {
+   "source": "ndtv",
+   "createdUtc": 1797068613,
+   "code": "Dg2AdyzBHi2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "No connection to Chennai or Tamil Nadu and lacks sufficient everyday impact for local audiences"
+  },
+  "Dg15IwDhrb_": {
+   "source": "ndtv",
+   "createdUtc": 1797064740,
+   "code": "Dg15IwDhrb_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Entertainment controversy outside Tamil Nadu without local relevance"
   }
  },
  "published": [
@@ -21593,5 +21633,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
