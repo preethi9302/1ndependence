@@ -1,54 +1,5 @@
 {
  "posts": {
-  "DgupnmzBglF": {
-   "source": "news7tamil",
-   "createdUtc": 1796821684,
-   "code": "DgupnmzBglF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguo1c5hn1t": {
-   "source": "news7tamil",
-   "createdUtc": 1796821273,
-   "code": "Dguo1c5hn1t",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguoR4jhucY": {
-   "source": "news7tamil",
-   "createdUtc": 1796820982,
-   "code": "DguoR4jhucY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgunNVBhZxA": {
-   "source": "news7tamil",
-   "createdUtc": 1796820420,
-   "code": "DgunNVBhZxA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgum9F0h94r": {
-   "source": "news7tamil",
-   "createdUtc": 1796820287,
-   "code": "Dgum9F0h94r",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguoqrFBGwz": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796821359,
-   "code": "DguoqrFBGwz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgunOy1h1Y-": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796820556,
-   "code": "DgunOy1h1Y-",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgusWvAFTnY": {
    "source": "indiatoday",
    "createdUtc": 1796823154,
@@ -56,23 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Does not involve Chennai or Tamil Nadu"
-  },
-  "DguqT2jtzpf": {
-   "source": "indiatoday",
-   "createdUtc": 1796822045,
-   "code": "DguqT2jtzpf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "telangana-nipah-outbreak"
-  },
-  "DgunSQUMH7a": {
-   "source": "indiatoday",
-   "createdUtc": 1796820459,
-   "code": "DgunSQUMH7a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgutZBApNc-": {
    "source": "abpnadu",
@@ -150,14 +84,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DguoGwfAO8B": {
-   "source": "abpnadu",
-   "createdUtc": 1796820911,
-   "code": "DguoGwfAO8B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgusaHTT1nz": {
    "source": "jayaplusnews",
    "createdUtc": 1796823148,
@@ -206,30 +132,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DguowACzBNr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796821373,
-   "code": "DguowACzBNr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgun98HzAKB": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796821140,
-   "code": "Dgun98HzAKB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgunPNRzC-m": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796820437,
-   "code": "DgunPNRzC-m",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dguw2_igF-j": {
    "source": "timesofindia",
    "createdUtc": 1796825483,
@@ -248,13 +150,6 @@
    "source": "timesofindia",
    "createdUtc": 1796822307,
    "code": "DguqhuuA71r",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgunJRcAoGg": {
-   "source": "timesofindia",
-   "createdUtc": 1796820388,
-   "code": "DgunJRcAoGg",
    "rising": false,
    "status": "unjudged"
   },
@@ -279,13 +174,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dguoz8jHKee": {
-   "source": "ndtv",
-   "createdUtc": 1796821202,
-   "code": "Dguoz8jHKee",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguwiwTnwh5": {
    "source": "hindustantimes",
    "createdUtc": 1796825313,
@@ -307,20 +195,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DguZVBun8ig": {
-   "source": "hindustantimes",
-   "createdUtc": 1796821202,
-   "code": "DguZVBun8ig",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgunuIRHzj9": {
-   "source": "hindustantimes",
-   "createdUtc": 1796820687,
-   "code": "DgunuIRHzj9",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguzAu3EaAw": {
    "source": "indianexpress",
    "createdUtc": 1796826601,
@@ -337,14 +211,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "sabarimala-pilgrim-rush"
-  },
-  "DgupcgiCkYi": {
-   "source": "indianexpress",
-   "createdUtc": 1796821597,
-   "code": "DgupcgiCkYi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgu0PG6SHaV": {
    "source": "timesnow",
@@ -438,22 +304,6 @@
    "source": "cnnnews18",
    "createdUtc": 1796822119,
    "code": "DguqXK8BEI8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgupkrtiCEV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796821659,
-   "code": "DgupkrtiCEV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DguorjpCDTd": {
-   "source": "cnnnews18",
-   "createdUtc": 1796821191,
-   "code": "DguorjpCDTd",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -588,13 +438,6 @@
    "source": "the_hindu",
    "createdUtc": 1796823221,
    "code": "DgusjaMjZJo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgupppHCFOW": {
-   "source": "the_hindu",
-   "createdUtc": 1796821800,
-   "code": "DgupppHCFOW",
    "rising": false,
    "status": "unjudged"
   },
@@ -20424,7 +20267,7 @@
    "createdUtc": 1797078680,
    "code": "Dg2TxAMDF7J",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "shubman-gill-world-cups",
    "scene": "cricket",
@@ -20433,7 +20276,7 @@
    ],
    "sub": "Indian captain wants to win three ICC World Cups.",
    "photo": "cricket stadium pitch",
-   "caption": "🏏 Indian team captain Shubman Gill shares his ultimate career dream!\n\n🏆 The skipper stated that winning three ICC World Cups before his retirement would be an absolute dream come true moment for him.\n\n👇 Do you think India can lift the next trophy? Tell us below!",
+   "caption": "🏏 Indian team captain Shubman Gill shares his ultimate career dream!\n\n🏆 The skipper stated that winning three ICC World Cups before his retirement would be an absolute dream come true moment for him.\n\n👇 Do you think India can lift the next trophy? Tell us below!\n\n[Shubman Gill, Indian cricket team, World Cup cricket, Chennai sports news, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Shubman Gill",
     "Indian cricket team",
@@ -20444,7 +20287,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg2TxAMDF7J.jpg",
+   "photoPage": "https://www.flickr.com/photos/40837632@N05/16333115187",
+   "credit": "Photo: Gareth1953 All Right Now · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797081334/fnzjk4avruv4n4jioxgp.jpg",
+   "publishingAt": 1797081276
   },
   "Dg2TJvuAh2m": {
    "source": "newstamil24x7digital",
@@ -20564,6 +20412,158 @@
    "source": "news18tamilnadu",
    "createdUtc": 1797076566,
    "code": "Dg2PuEwgKJD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2UZeINF31": {
+   "source": "thenewsminute",
+   "createdUtc": 1797079053,
+   "code": "Dg2UZeINF31",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2Sqv0h3KJ": {
+   "source": "thenewsminute",
+   "createdUtc": 1797078086,
+   "code": "Dg2Sqv0h3KJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gem-granites-veeramani-case"
+  },
+  "Dg2GDkMhHQD": {
+   "source": "thenewsminute",
+   "createdUtc": 1797071522,
+   "code": "Dg2GDkMhHQD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2X3N7hW5s": {
+   "source": "news7tamil",
+   "createdUtc": 1797080810,
+   "code": "Dg2X3N7hW5s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2XNEWsucZ": {
+   "source": "news7tamil",
+   "createdUtc": 1797080515,
+   "code": "Dg2XNEWsucZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2XMUvIXLK": {
+   "source": "news7tamil",
+   "createdUtc": 1797080485,
+   "code": "Dg2XMUvIXLK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2WE-6BK7c": {
+   "source": "news7tamil",
+   "createdUtc": 1797079874,
+   "code": "Dg2WE-6BK7c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2VeJqHIMX": {
+   "source": "news7tamil",
+   "createdUtc": 1797079584,
+   "code": "Dg2VeJqHIMX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2VhKmBGFX": {
+   "source": "news7tamil",
+   "createdUtc": 1797079581,
+   "code": "Dg2VhKmBGFX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2UeQ2Bg46": {
+   "source": "news7tamil",
+   "createdUtc": 1797079033,
+   "code": "Dg2UeQ2Bg46",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2UO3FBOyl": {
+   "source": "news7tamil",
+   "createdUtc": 1797078907,
+   "code": "Dg2UO3FBOyl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2Xrwch58K": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797080815,
+   "code": "Dg2Xrwch58K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2XBmPhU35": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797080432,
+   "code": "Dg2XBmPhU35",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2Vk75Bi8o": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797079686,
+   "code": "Dg2Vk75Bi8o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2VHJ1BFAW": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797079467,
+   "code": "Dg2VHJ1BFAW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2UEUJh35l": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797079105,
+   "code": "Dg2UEUJh35l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2SkBihghV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797078133,
+   "code": "Dg2SkBihghV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2R2dth_Cn": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797077686,
+   "code": "Dg2R2dth_Cn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2RAbnBCjt": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797077307,
+   "code": "Dg2RAbnBCjt",
    "rising": true,
    "status": "unjudged"
   }
@@ -21488,5 +21488,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
