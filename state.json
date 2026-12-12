@@ -21152,6 +21152,66 @@
    "code": "Dg28jrIOmZZ",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg2ymVon4F1": {
+   "source": "hindustantimes",
+   "createdUtc": 1797099301,
+   "code": "Dg2ymVon4F1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3HzrOCTqf": {
+   "source": "indianexpress",
+   "createdUtc": 1797106023,
+   "code": "Dg3HzrOCTqf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
+  },
+  "Dg2833RkTWT": {
+   "source": "indianexpress",
+   "createdUtc": 1797100201,
+   "code": "Dg2833RkTWT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3LsmUCepp": {
+   "source": "timesnow",
+   "createdUtc": 1797108042,
+   "code": "Dg3LsmUCepp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3CqCpoy3S": {
+   "source": "timesnow",
+   "createdUtc": 1797103245,
+   "code": "Dg3CqCpoy3S",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3ATaUyVNY": {
+   "source": "timesnow",
+   "createdUtc": 1797102135,
+   "code": "Dg3ATaUyVNY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2_QyOI2le": {
+   "source": "timesnow",
+   "createdUtc": 1797101465,
+   "code": "Dg2_QyOI2le",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg28uAMo_HV": {
+   "source": "timesnow",
+   "createdUtc": 1797100132,
+   "code": "Dg28uAMo_HV",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -22107,5 +22167,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
