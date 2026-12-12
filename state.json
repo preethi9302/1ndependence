@@ -20119,6 +20119,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg06dpeBEZD": {
+   "source": "indiatoday",
+   "createdUtc": 1797031806,
+   "code": "Dg06dpeBEZD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg0zjI2AnQc": {
+   "source": "indiatoday",
+   "createdUtc": 1797028201,
+   "code": "Dg0zjI2AnQc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg0I902SReO": {
+   "source": "indiatoday",
+   "createdUtc": 1797024603,
+   "code": "Dg0I902SReO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -20997,5 +21021,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
