@@ -1,138 +1,5 @@
 {
  "posts": {
-  "Dgt0aBIB2hV": {
-   "source": "timesnow",
-   "createdUtc": 1796793785,
-   "code": "Dgt0aBIB2hV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime and sensitive topics"
-  },
-  "Dgt0TmnxEB9": {
-   "source": "timesnow",
-   "createdUtc": 1796793745,
-   "code": "Dgt0TmnxEB9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai"
-  },
-  "Dgtzke3pCk-": {
-   "source": "timesnow",
-   "createdUtc": 1796793345,
-   "code": "Dgtzke3pCk-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "sabarimala-pilgrim-rush",
-   "scene": "general",
-   "head": [
-    "Sabarimala Pilgrim Rush"
-   ],
-   "sub": "Devotees queue up for Lord Ayyappa darshan.",
-   "photo": "crowd at temple entrance",
-   "caption": "🙏 Heavy crowds continue at the Sabarimala Temple in Kerala as pilgrims wait for Lord Ayyappa's darshan.\n\n🚶‍♂️ Long queues have formed around the temple premises, but devotees remain steadfast in their faith and spiritual devotion despite the heavy rush.\n\n🛕 The massive gathering highlights the deep religious significance of the pilgrimage, undertaken with discipline and unwavering belief.\n\nHave you ever visited this temple during peak season? 👇",
-   "tags": [
-    "Sabarimala Temple",
-    "Lord Ayyappa darshan",
-    "Kerala pilgrimage",
-    "Chennai spiritual news",
-    "Tamil Nadu devotees"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgtz_yGhv-q": {
-   "source": "cnnnews18",
-   "createdUtc": 1796793600,
-   "code": "Dgtz_yGhv-q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai"
-  },
-  "Dgtzbs9iLUc": {
-   "source": "cnnnews18",
-   "createdUtc": 1796793273,
-   "code": "Dgtzbs9iLUc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Bollywood celebrity news, not relevant to local Chennai daily life"
-  },
-  "Dgt2DPyAvZM": {
-   "source": "polimernews",
-   "createdUtc": 1796794697,
-   "code": "Dgt2DPyAvZM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement by politician"
-  },
-  "Dgt16A1kjv7": {
-   "source": "polimernews",
-   "createdUtc": 1796794599,
-   "code": "Dgt16A1kjv7",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Tuticorin Boats Out"
-   ],
-   "sub": "1-day fishing allowed amid Kaani cyclone threat.",
-   "photo": "fishing boats harbour sea",
-   "caption": "⚠️ Are you following the weather updates in Tamil Nadu?\n\nFishermen in Tuticorin have headed back to sea after 6 days, according to reports from the fisheries department. This comes as the 'Kaani' cyclone formed over the Bay of Bengal and is expected to intensify further.\n\n⚓ The fisheries department has granted permission for fishing for just one day given the developing weather conditions.\n\nWhat are the weather conditions like in your coastal area? 👇",
-   "tags": [
-    "Tamil Nadu news",
-    "Tuticorin news",
-    "Kaani cyclone",
-    "Tamil Nadu weather",
-    "Fishermen news"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dgt173SCRpW": {
-   "source": "polimernews",
-   "createdUtc": 1796794586,
-   "code": "Dgt173SCRpW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations and sensitive topics"
-  },
-  "Dgt1HU0G59v": {
-   "source": "polimernews",
-   "createdUtc": 1796794213,
-   "code": "Dgt1HU0G59v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political argument"
-  },
-  "Dgt0RggEwBP": {
-   "source": "polimernews",
-   "createdUtc": 1796793754,
-   "code": "Dgt0RggEwBP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime and sensitive topics"
-  },
-  "DgtzxD7jMxr": {
-   "source": "polimernews",
-   "createdUtc": 1796793484,
-   "code": "DgtzxD7jMxr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political letter"
-  },
-  "DgtzfG8GbW_": {
-   "source": "polimernews",
-   "createdUtc": 1796793328,
-   "code": "DgtzfG8GbW_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu major local news scope"
-  },
   "Dgt6PWAotbi": {
    "source": "sunnews",
    "createdUtc": 1796796847,
@@ -146,21 +13,6 @@
    "createdUtc": 1796796392,
    "code": "Dgt5Un3I-1l",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dgt21BqooS9": {
-   "source": "sunnews",
-   "createdUtc": 1796795059,
-   "code": "Dgt21BqooS9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgt0Ph1FTRQ": {
-   "source": "sunnews",
-   "createdUtc": 1796793699,
-   "code": "Dgt0Ph1FTRQ",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgt3D6ViUes": {
@@ -348,31 +200,6 @@
    "status": "skipped",
    "reason": "Routine memoir retrospective, appeal below 2"
   },
-  "Dgt1lRihqhd": {
-   "source": "newindianexpress",
-   "createdUtc": 1796794427,
-   "code": "Dgt1lRihqhd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgt1KNvhN8f": {
-   "source": "newindianexpress",
-   "createdUtc": 1796794206,
-   "code": "Dgt1KNvhN8f",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "modi-moga-rally-punjab"
-  },
-  "Dgt0fhVhygr": {
-   "source": "newindianexpress",
-   "createdUtc": 1796793832,
-   "code": "Dgt0fhVhygr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgt9lrNCFC1": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796798638,
@@ -505,14 +332,6 @@
    "code": "Dgt4SbIIcdr",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dgt2jQEFL-5": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796794943,
-   "code": "Dgt2jQEFL-5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political challenge and criticism"
   },
   "DguAhx3Jn6B": {
    "source": "news7tamil",
@@ -20058,6 +19877,172 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
+  },
+  "Dg1lI7XpmFT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797054218,
+   "code": "Dg1lI7XpmFT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1k091pJm1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797054194,
+   "code": "Dg1k091pJm1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "manickam-tagore-dmk-bjp"
+  },
+  "Dg1kubmhSEc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797054015,
+   "code": "Dg1kubmhSEc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "villupuram-mla-election-case"
+  },
+  "Dg1kpmDp7i1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797053963,
+   "code": "Dg1kpmDp7i1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1ki2fJUSl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797053906,
+   "code": "Dg1ki2fJUSl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salem-harassment-search"
+  },
+  "Dg1joEcJGKz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797053469,
+   "code": "Dg1joEcJGKz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1iPKapBmQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797052696,
+   "code": "Dg1iPKapBmQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1iM4Uw5B8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797052691,
+   "code": "Dg1iM4Uw5B8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1kqYlmg0_": {
+   "source": "thanthitv",
+   "createdUtc": 1797053966,
+   "code": "Dg1kqYlmg0_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg1ki8FCXsD": {
+   "source": "thanthitv",
+   "createdUtc": 1797053928,
+   "code": "Dg1ki8FCXsD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1kZT7mtm9": {
+   "source": "thanthitv",
+   "createdUtc": 1797053826,
+   "code": "Dg1kZT7mtm9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "hyderabad-student-squats-death"
+  },
+  "Dg1kIxTg1-D": {
+   "source": "thanthitv",
+   "createdUtc": 1797053693,
+   "code": "Dg1kIxTg1-D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1jh05mvwO": {
+   "source": "thanthitv",
+   "createdUtc": 1797053371,
+   "code": "Dg1jh05mvwO",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1jNOzjZPY": {
+   "source": "thanthitv",
+   "createdUtc": 1797053235,
+   "code": "Dg1jNOzjZPY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1jPbagjSz": {
+   "source": "thanthitv",
+   "createdUtc": 1797053223,
+   "code": "Dg1jPbagjSz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1jDDihCY4": {
+   "source": "thanthitv",
+   "createdUtc": 1797053121,
+   "code": "Dg1jDDihCY4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1jl2YQa0m": {
+   "source": "newindianexpress",
+   "createdUtc": 1797053404,
+   "code": "Dg1jl2YQa0m",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg1gKtLBhF6": {
+   "source": "newindianexpress",
+   "createdUtc": 1797051609,
+   "code": "Dg1gKtLBhF6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1eBD_BarY": {
+   "source": "newindianexpress",
+   "createdUtc": 1797050571,
+   "code": "Dg1eBD_BarY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1ZY2FByHn": {
+   "source": "newindianexpress",
+   "createdUtc": 1797048077,
+   "code": "Dg1ZY2FByHn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1Xs6-BH0m": {
+   "source": "newindianexpress",
+   "createdUtc": 1797047173,
+   "code": "Dg1Xs6-BH0m",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics or not relevant enough to Chennai/Tamil Nadu daily life, national diaspora news without local impact."
   }
  },
  "published": [
@@ -20955,5 +20940,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
