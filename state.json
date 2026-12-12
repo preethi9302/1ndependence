@@ -1,43 +1,5 @@
 {
  "posts": {
-  "DgtXc-MsRG6": {
-   "source": "abpnadu",
-   "createdUtc": 1796778605,
-   "code": "DgtXc-MsRG6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgtVKT5BitF": {
-   "source": "abpnadu",
-   "createdUtc": 1796777404,
-   "code": "DgtVKT5BitF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
-  },
-  "DgtXk6sz1fG": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796778695,
-   "code": "DgtXk6sz1fG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement, low appeal and no daily life impact"
-  },
-  "DgtWFCiTs6c": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796777937,
-   "code": "DgtWFCiTs6c",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgtVAo6z8-G": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796777415,
-   "code": "DgtVAo6z8-G",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Local minor incident, low appeal"
-  },
   "DgtZyvUBFWT": {
    "source": "ndtv",
    "createdUtc": 1796779805,
@@ -53,34 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgtV-9gkjlU": {
-   "source": "hindustantimes",
-   "createdUtc": 1796777834,
-   "code": "DgtV-9gkjlU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "weather-depression-formation",
-   "scene": "weather",
-   "head": [
-    "Cyclone Kaani Forms"
-   ],
-   "sub": "IMD says severe storm expected by Wednesday evening.",
-   "photo": "heavy rain street",
-   "caption": "🌀 Cyclone Kaani has formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal! 🌊\n\n📌 The India Meteorological Department (IMD) announced on Tuesday that the new weather system developed over the region.\n\n⚠️ Officials stated that the system is likely to intensify further into a severe cyclonic storm by the evening of Wednesday.\n\nHave you prepared for the weather changes in your area? 👇",
-   "tags": [
-    "Chennai weather",
-    "Tamil Nadu news",
-    "Cyclone Kaani",
-    "IMD weather update",
-    "Bay of Bengal"
-   ],
-   "urgent": true,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
   },
   "Dgp3MY4EZGz": {
    "source": "indianexpress",
@@ -20123,6 +20057,48 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "Dg1FewZhytS": {
+   "source": "hindustantimes",
+   "createdUtc": 1797037673,
+   "code": "Dg1FewZhytS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: foreign politics and international leader visits are not relevant to Chennai daily life and fall outside local focus."
+  },
+  "Dg1Etj1TPUi": {
+   "source": "hindustantimes",
+   "createdUtc": 1797037207,
+   "code": "Dg1Etj1TPUi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "DgzrILeiU3k": {
+   "source": "indianexpress",
+   "createdUtc": 1797035401,
+   "code": "DgzrILeiU3k",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg06fBvkYF6": {
+   "source": "indianexpress",
+   "createdUtc": 1797031801,
+   "code": "Dg06fBvkYF6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused; high court ruling concerns Mumbai infrastructure."
+  },
+  "DgzuxjoiEKM": {
+   "source": "indianexpress",
+   "createdUtc": 1797028201,
+   "code": "DgzuxjoiEKM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused; concerns Bihar regional politics."
   }
  },
  "published": [
@@ -21020,5 +20996,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
