@@ -1,89 +1,5 @@
 {
  "posts": {
-  "Dgt6PWAotbi": {
-   "source": "sunnews",
-   "createdUtc": 1796796847,
-   "code": "Dgt6PWAotbi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgt5Un3I-1l": {
-   "source": "sunnews",
-   "createdUtc": 1796796392,
-   "code": "Dgt5Un3I-1l",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgt3D6ViUes": {
-   "source": "the_hindu",
-   "createdUtc": 1796796188,
-   "code": "Dgt3D6ViUes",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgt6RHCJPJy": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796796860,
-   "code": "Dgt6RHCJPJy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgt6BEeJqxD": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796796786,
-   "code": "Dgt6BEeJqxD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths"
-  },
-  "Dgt5ubmp3sP": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796796629,
-   "code": "Dgt5ubmp3sP",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgt5jwUp3cM": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796796490,
-   "code": "Dgt5jwUp3cM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgt3HisBcpz": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796795207,
-   "code": "Dgt3HisBcpz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgt3AtyhLt9": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796795151,
-   "code": "Dgt3AtyhLt9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgt200hJp93": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796795096,
-   "code": "Dgt200hJp93",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgt24lBprOr": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796795085,
-   "code": "Dgt24lBprOr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgt9n5InAet": {
    "source": "thanthitv",
    "createdUtc": 1796798643,
@@ -323,13 +239,6 @@
    "source": "news18tamilnadu",
    "createdUtc": 1796796879,
    "code": "Dgt6PwzmR85",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgt4SbIIcdr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796795851,
-   "code": "Dgt4SbIIcdr",
    "rising": true,
    "status": "unjudged"
   },
@@ -20043,6 +19952,176 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics or not relevant enough to Chennai/Tamil Nadu daily life, national diaspora news without local impact."
+  },
+  "Dg1ocbjR1D8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797056050,
+   "code": "Dg1ocbjR1D8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "Dg1oKt_kYmS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797055893,
+   "code": "Dg1oKt_kYmS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story"
+  },
+  "Dg1oINzjATD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797055789,
+   "code": "Dg1oINzjATD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "north-tamil-nadu-rainfall-december",
+   "scene": "weather",
+   "head": [
+    "No Rain in North TN"
+   ],
+   "sub": "IMD reports below normal rainfall in December.",
+   "photo": "dry cracked earth weather",
+   "caption": "🌧️ North Tamil Nadu is facing a dry spell as the northeast monsoon concludes!\n\n🌧️ The northeast monsoon extends until December 31 in Tamil Nadu, but officials from the India Meteorological Department report that there are no further chances of rain in Chennai and surrounding north Tamil Nadu regions.\n\n📊 Rainfall in north Tamil Nadu remained below average throughout December, with Chennai recording a meager 0.6 mm of rain according to IMD data.\n\nHave you noticed the dry weather in your area? 👇",
+   "tags": [
+    "Chennai weather",
+    "Tamil Nadu rain",
+    "IMD report",
+    "North Tamil Nadu",
+    "December weather"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dg1nYDbhDdl": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797055446,
+   "code": "Dg1nYDbhDdl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not local"
+  },
+  "Dg1nU5lD4Eg": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797055384,
+   "code": "Dg1nU5lD4Eg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "Dg1mkiDgqzs": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797055005,
+   "code": "Dg1mkiDgqzs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "Dg1mPYhh1G5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797054948,
+   "code": "Dg1mPYhh1G5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "Dg1mR6DDC_j": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797054833,
+   "code": "Dg1mR6DDC_j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg1oTVMgBAQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797055903,
+   "code": "Dg1oTVMgBAQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg1oE-YHCRL": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797055793,
+   "code": "Dg1oE-YHCRL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "not local"
+  },
+  "Dg1nhl_jnIb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797055466,
+   "code": "Dg1nhl_jnIb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "Dg1mIvOjDFE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797054738,
+   "code": "Dg1mIvOjDFE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1lHaMARUx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797054229,
+   "code": "Dg1lHaMARUx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg1kgIMkS1R": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797053903,
+   "code": "Dg1kgIMkS1R",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "d-gukesh-chess-championship",
+   "scene": "general",
+   "head": [
+    "D Gukesh Shows Great Heart"
+   ],
+   "sub": "Grandmaster wins hearts after chess loss",
+   "photo": "chess board and pieces",
+   "caption": "♟️ Indian Grandmaster D Gukesh wins hearts online with his humility after losing the 2026 World Chess Championship.\n\n🤝 Despite the heartbreak of losing his title, Gukesh showed great affection and respect towards Uzbekistan player Javokhir Sindarov's family.\n\n📸 Images of the moment have gone viral on the internet, drawing widespread appreciation from fans.\n\nWhat do you think of this gesture? 👇",
+   "tags": [
+    "D Gukesh",
+    "World Chess Championship",
+    "Chess news",
+    "Chennai news today",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg1j27vTZGy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797053652,
+   "code": "Dg1j27vTZGy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1je9GiF98": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797053371,
+   "code": "Dg1je9GiF98",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "serbia-factory-explosion"
   }
  },
  "published": [
@@ -20940,5 +21019,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
