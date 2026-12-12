@@ -16,14 +16,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgtZS_KBDJT": {
-   "source": "hindustantimes",
-   "createdUtc": 1796807703,
-   "code": "DgtZS_KBDJT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece without local or breaking news impact"
-  },
   "DgucGt8S4hz": {
    "source": "timesnow",
    "createdUtc": 1796814641,
@@ -20403,6 +20395,152 @@
    "flags": [
     "major"
    ]
+  },
+  "Dg2ARuipXdF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797068475,
+   "code": "Dg2ARuipXdF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg1_d1xCklP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797068048,
+   "code": "Dg1_d1xCklP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rk-nagar-furniture-fire"
+  },
+  "Dg18JgNFAo4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797066278,
+   "code": "Dg18JgNFAo4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "birthday wish"
+  },
+  "Dg178Vvzs8O": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797066199,
+   "code": "Dg178Vvzs8O",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic: death",
+   "story": "karur-temple-fire-death"
+  },
+  "Dg17q_gFI5a": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797066029,
+   "code": "Dg17q_gFI5a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine promo announcement (appeal below 2)"
+  },
+  "Dg16mvujBj3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797065470,
+   "code": "Dg16mvujBj3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: crime accusations",
+   "story": "dmk-mla-markandeyan-arrest-stay"
+  },
+  "Dg16V2riUIp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797065356,
+   "code": "Dg16V2riUIp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine political criticism (appeal below 2)"
+  },
+  "Dg16WM5lYRQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797065334,
+   "code": "Dg16WM5lYRQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "birthday wish"
+  },
+  "Dg2AHx4hL6k": {
+   "source": "thenewsminute",
+   "createdUtc": 1797068363,
+   "code": "Dg2AHx4hL6k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1_EEmhu_U": {
+   "source": "thenewsminute",
+   "createdUtc": 1797067808,
+   "code": "Dg1_EEmhu_U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2ANgrhZOl": {
+   "source": "news7tamil",
+   "createdUtc": 1797068410,
+   "code": "Dg2ANgrhZOl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1_9wQhCte": {
+   "source": "news7tamil",
+   "createdUtc": 1797068281,
+   "code": "Dg1_9wQhCte",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1_1y_hlgd": {
+   "source": "news7tamil",
+   "createdUtc": 1797068215,
+   "code": "Dg1_1y_hlgd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1_M2GhoyX": {
+   "source": "news7tamil",
+   "createdUtc": 1797067880,
+   "code": "Dg1_M2GhoyX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg1-kapBP72": {
+   "source": "news7tamil",
+   "createdUtc": 1797067549,
+   "code": "Dg1-kapBP72",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg198Hmh2h1": {
+   "source": "news7tamil",
+   "createdUtc": 1797067261,
+   "code": "Dg198Hmh2h1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg195giBVm7": {
+   "source": "news7tamil",
+   "createdUtc": 1797067197,
+   "code": "Dg195giBVm7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "too vague to tell what happened"
+  },
+  "Dg19V_ZBsx2": {
+   "source": "news7tamil",
+   "createdUtc": 1797066906,
+   "code": "Dg19V_ZBsx2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "too vague to tell what happened"
   }
  },
  "published": [
@@ -21306,5 +21444,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
