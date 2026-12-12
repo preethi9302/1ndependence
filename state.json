@@ -1,14 +1,5 @@
 {
  "posts": {
-  "DgtS-O1E9rt": {
-   "source": "indiatoday",
-   "createdUtc": 1796776202,
-   "code": "DgtS-O1E9rt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "uttar-pradesh-gold-seizure"
-  },
   "DgtXc-MsRG6": {
    "source": "abpnadu",
    "createdUtc": 1796778605,
@@ -46,14 +37,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Local minor incident, low appeal"
-  },
-  "DgtSWXOzDTU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796775906,
-   "code": "DgtSWXOzDTU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgtZyvUBFWT": {
    "source": "ndtv",
@@ -106,14 +89,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "DgtS-ubDW3w": {
-   "source": "indianexpress",
-   "createdUtc": 1796776202,
-   "code": "DgtS-ubDW3w",
-   "rising": true,
-   "status": "skipped",
-   "reason": "deaths"
   },
   "Dgtea-rCwTK": {
    "source": "timesnow",
@@ -20020,7 +19995,7 @@
    "createdUtc": 1797025853,
    "code": "Dg0u-pJhJgM",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "tn-theater-screen-rules",
    "scene": "cinema",
@@ -20029,7 +20004,7 @@
    ],
    "sub": "Government order revised for theater screenings.",
    "photo": "cinema theater screen",
-   "caption": "🎬 Changes announced to the government order regulating theater screenings in Tamil Nadu!\n\n🏛️ The state government has issued an amendment regarding the regulations for screening schedules in theaters across the state.\n\n📝 The exact details of the revised rules have been noted through official administrative updates.\n\nWhat are your thoughts on this update for theaters? 👇",
+   "caption": "🎬 Changes announced to the government order regulating theater screenings in Tamil Nadu!\n\n🏛️ The state government has issued an amendment regarding the regulations for screening schedules in theaters across the state.\n\n📝 The exact details of the revised rules have been noted through official administrative updates.\n\nWhat are your thoughts on this update for theaters? 👇\n\n[Tamil Nadu news, Chennai news today, TN cinemas, government order, theater screenings]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Tamil Nadu news",
     "Chennai news today",
@@ -20038,7 +20013,12 @@
     "theater screenings"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0u-pJhJgM.jpg",
+   "photoPage": "https://www.rawpixel.com/image/3371519/free-photo-image-classroom-screen-audience-auditorium",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797036336/z7cqtqljf66bgaa80gy5.jpg",
+   "publishingAt": 1797036273
   },
   "Dg0rbndhToz": {
    "source": "polimernews",
@@ -21021,5 +21001,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
