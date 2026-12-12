@@ -20267,7 +20267,7 @@
    "createdUtc": 1797078680,
    "code": "Dg2TxAMDF7J",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "shubman-gill-world-cups",
    "scene": "cricket",
@@ -20570,14 +20570,6 @@
  },
  "published": [
   {
-   "id": "DgufOSJjuBo",
-   "mediaId": "18102765926409216",
-   "story": "chathiram-bsf-fisherwoman-welcome",
-   "source": "polimernews",
-   "scene": "general",
-   "at": 1796818560
-  },
-  {
    "id": "Dgulsa1CSIa",
    "mediaId": "18136494946772176",
    "story": "madras-high-court-microplastic",
@@ -20736,6 +20728,14 @@
    "source": "hindustantimes",
    "scene": "weather",
    "at": 1797074162
+  },
+  {
+   "id": "Dg2TxAMDF7J",
+   "mediaId": "18458323423125301",
+   "story": "shubman-gill-world-cups",
+   "source": "newstamil24x7digital",
+   "scene": "cricket",
+   "at": 1797081348
   }
  ],
  "log": [
@@ -21486,6 +21486,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797074150/xiptpdzdif62g1wwqotr.jpg",
    "permalink": "https://www.instagram.com/p/Dg2LK4Cmgl2/",
    "synced": true
+  },
+  {
+   "number": 69,
+   "at": 1797081348,
+   "headline": "Shubman Gill World Cup Goal",
+   "caption": "🏏 Indian team captain Shubman Gill shares his ultimate career dream!\n\n🏆 The skipper stated that winning three ICC World Cups before his retirement would be an absolute dream come true moment for him.\n\n👇 Do you think India can lift the next trophy? Tell us below!\n\n[Shubman Gill, Indian cricket team, World Cup cricket, Chennai sports news, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/Dg2TxAMDF7J/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797081334/fnzjk4avruv4n4jioxgp.jpg",
+   "permalink": "https://www.instagram.com/p/Dg2Y3xuDH4r/",
+   "synced": false
   }
  ],
  "cursor": 11
