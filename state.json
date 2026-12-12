@@ -53,15 +53,6 @@
     "major"
    ]
   },
-  "Dgvr4XntdNp": {
-   "source": "polimernews",
-   "createdUtc": 1796856467,
-   "code": "Dgvr4XntdNp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tenkasi-nimir-scheme"
-  },
   "Dgv6LFvomtU": {
    "source": "sunnews",
    "createdUtc": 1796864369,
@@ -22222,5 +22213,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
