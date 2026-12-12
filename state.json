@@ -1,155 +1,9 @@
 {
  "posts": {
-  "DgusWvAFTnY": {
-   "source": "indiatoday",
-   "createdUtc": 1796823154,
-   "code": "DgusWvAFTnY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Does not involve Chennai or Tamil Nadu"
-  },
-  "DgutZBApNc-": {
-   "source": "abpnadu",
-   "createdUtc": 1796823661,
-   "code": "DgutZBApNc-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgusDzimozU": {
-   "source": "abpnadu",
-   "createdUtc": 1796823058,
-   "code": "DgusDzimozU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgusLZ0ular": {
-   "source": "abpnadu",
-   "createdUtc": 1796823027,
-   "code": "DgusLZ0ular",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "love-and-war-trailer",
-   "scene": "cinema",
-   "head": [
-    "Love and War Trailer Out"
-   ],
-   "sub": "Sanjay Leela Bhansali's film trailer drops tomorrow.",
-   "photo": "cinema film clapperboard",
-   "caption": "🎬 Sanjay Leela Bhansali's highly anticipated film 'Love and War' is gearing up for a major update!\n\n⏰ The official trailer for the movie is scheduled to release tomorrow afternoon at 1 PM.\n\nAre you excited to watch this upcoming Bollywood movie? 👇\n\n[Love and War trailer, Sanjay Leela Bhansali, Bollywood news, Tamil Nadu cinema, Chennai entertainment]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Love and War trailer",
-    "Sanjay Leela Bhansali",
-    "Bollywood news",
-    "Tamil Nadu cinema",
-    "Chennai entertainment"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgusLZ0ular.jpg",
-   "photoPage": "https://www.rawpixel.com/image/6039525/photo-image-desktop-wallpaper-public-domain-white",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796831343/jbrfkhbwxtclj6yyltmp.jpg",
-   "publishingAt": 1796831272
-  },
-  "Dgur9l5gVrd": {
-   "source": "abpnadu",
-   "createdUtc": 1796822937,
-   "code": "Dgur9l5gVrd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguqjeGJ9K4": {
-   "source": "abpnadu",
-   "createdUtc": 1796822174,
-   "code": "DguqjeGJ9K4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DguqiMzOV2L": {
-   "source": "abpnadu",
-   "createdUtc": 1796822166,
-   "code": "DguqiMzOV2L",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguqVUGiiCd": {
-   "source": "abpnadu",
-   "createdUtc": 1796822082,
-   "code": "DguqVUGiiCd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgusaHTT1nz": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796823148,
-   "code": "DgusaHTT1nz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos, show clips, memes"
-  },
-  "Dgur_Idz6zI": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796822927,
-   "code": "Dgur_Idz6zI",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "angaali-second-look",
-   "scene": "cinema",
-   "head": [
-    "Angaali Second Look Out"
-   ],
-   "sub": "Shruti Haasan starrer releases second look poster.",
-   "photo": "kollywood film poster",
-   "caption": "✨ The makers of 'Angaali' have officially released the second look poster for the film!\n\n🖼️ The upcoming Kollywood project features Shruti Haasan and is directed by Tarun Teja.\n\nAre you looking forward to watching this movie in theatres? 👇",
-   "tags": [
-    "Shruti Haasan",
-    "Angaali second look",
-    "Kollywood news",
-    "Chennai cinema",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dguq6tGTCc-": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796822438,
-   "code": "Dguq6tGTCc-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Does not involve Chennai or Tamil Nadu"
-  },
-  "DguqzM_zCh0": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796822305,
-   "code": "DguqzM_zCh0",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dguw2_igF-j": {
    "source": "timesofindia",
    "createdUtc": 1796825483,
    "code": "Dguw2_igF-j",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgutlfdh68-": {
-   "source": "timesofindia",
-   "createdUtc": 1796823742,
-   "code": "Dgutlfdh68-",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DguqhuuA71r": {
-   "source": "timesofindia",
-   "createdUtc": 1796822307,
-   "code": "DguqhuuA71r",
    "rising": false,
    "status": "unjudged"
   },
@@ -167,13 +21,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgutO2Bp7im": {
-   "source": "ndtv",
-   "createdUtc": 1796823667,
-   "code": "DgutO2Bp7im",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguwiwTnwh5": {
    "source": "hindustantimes",
    "createdUtc": 1796825313,
@@ -186,13 +33,6 @@
    "createdUtc": 1796823901,
    "code": "Dgut4kQnxcO",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DguqXnAn8oN": {
-   "source": "hindustantimes",
-   "createdUtc": 1796822076,
-   "code": "DguqXnAn8oN",
-   "rising": true,
    "status": "unjudged"
   },
   "DguzAu3EaAw": {
@@ -291,22 +131,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "State politics outside Tamil Nadu"
-  },
-  "DguthmZCDL7": {
-   "source": "cnnnews18",
-   "createdUtc": 1796823730,
-   "code": "DguthmZCDL7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DguqXK8BEI8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796822119,
-   "code": "DguqXK8BEI8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgu2vwkGmcB": {
    "source": "polimernews",
@@ -413,13 +237,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgutTK1oRyN": {
-   "source": "sunnews",
-   "createdUtc": 1796823617,
-   "code": "DgutTK1oRyN",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguzDF6CnHg": {
    "source": "the_hindu",
    "createdUtc": 1796826961,
@@ -431,13 +248,6 @@
    "source": "the_hindu",
    "createdUtc": 1796825491,
    "code": "DguwD8dCMho",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgusjaMjZJo": {
-   "source": "the_hindu",
-   "createdUtc": 1796823221,
-   "code": "DgusjaMjZJo",
    "rising": false,
    "status": "unjudged"
   },
@@ -610,38 +420,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796826415,
    "code": "Dguyo82h-Bp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgur6HXB20W": {
-   "source": "newindianexpress",
-   "createdUtc": 1796822886,
-   "code": "Dgur6HXB20W",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: political/religious conflict"
-  },
-  "Dguq9HMkXVT": {
-   "source": "newindianexpress",
-   "createdUtc": 1796822526,
-   "code": "Dguq9HMkXVT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "akhilesh-yadav-ayodhya-visit"
-  },
-  "DguqdLoAtcI": {
-   "source": "newindianexpress",
-   "createdUtc": 1796822162,
-   "code": "DguqdLoAtcI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: deaths and hooch tragedy"
-  },
-  "DguqUHoia-r": {
-   "source": "newindianexpress",
-   "createdUtc": 1796822088,
-   "code": "DguqUHoia-r",
    "rising": false,
    "status": "unjudged"
   },
@@ -20566,6 +20344,213 @@
    "code": "Dg2RAbnBCjt",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg2ahVZy4Yo": {
+   "source": "indiatoday",
+   "createdUtc": 1797082285,
+   "code": "Dg2ahVZy4Yo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2X9tByEig": {
+   "source": "indiatoday",
+   "createdUtc": 1797080947,
+   "code": "Dg2X9tByEig",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2V7dTi6pG": {
+   "source": "indiatoday",
+   "createdUtc": 1797079836,
+   "code": "Dg2V7dTi6pG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2U8IpiyOX": {
+   "source": "indiatoday",
+   "createdUtc": 1797079311,
+   "code": "Dg2U8IpiyOX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2SMU9ScwZ": {
+   "source": "indiatoday",
+   "createdUtc": 1797077839,
+   "code": "Dg2SMU9ScwZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2ROJdEWHO": {
+   "source": "indiatoday",
+   "createdUtc": 1797077327,
+   "code": "Dg2ROJdEWHO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg2Qi09AlI0": {
+   "source": "indiatoday",
+   "createdUtc": 1797076972,
+   "code": "Dg2Qi09AlI0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2PJQ3ApOw": {
+   "source": "indiatoday",
+   "createdUtc": 1797076238,
+   "code": "Dg2PJQ3ApOw",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg2bGo4hhi-": {
+   "source": "abpnadu",
+   "createdUtc": 1797082510,
+   "code": "Dg2bGo4hhi-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2Y51gldDl": {
+   "source": "abpnadu",
+   "createdUtc": 1797081374,
+   "code": "Dg2Y51gldDl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2Y1fhGfUt": {
+   "source": "abpnadu",
+   "createdUtc": 1797081343,
+   "code": "Dg2Y1fhGfUt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madurai-cop-scam"
+  },
+  "Dg2XXnIGddN": {
+   "source": "abpnadu",
+   "createdUtc": 1797080574,
+   "code": "Dg2XXnIGddN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2WhFWM1kP": {
+   "source": "abpnadu",
+   "createdUtc": 1797080104,
+   "code": "Dg2WhFWM1kP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2UsCJuuor": {
+   "source": "abpnadu",
+   "createdUtc": 1797079147,
+   "code": "Dg2UsCJuuor",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "KH x RK Wish Rajinikanth"
+   ],
+   "sub": "Special birthday poster released for Superstar.",
+   "photo": "cinema movie poster celebration",
+   "caption": "🎬 The team behind KH x RK has released a special poster to wish Superstar Rajinikanth on his birthday!\n\n⭐ The celebratory post brought together fans and film enthusiasts to celebrate the iconic actor's special day.\n\n📍 The announcement was made across Tamil Nadu, delighting Kollywood fans.\n\n🤔 What is your favorite Rajinikanth movie of all time? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Chennai cinema",
+    "Kollywood news",
+    "Kamal Haasan",
+    "Tamil Nadu movies"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg2USRSOKXx": {
+   "source": "abpnadu",
+   "createdUtc": 1797078936,
+   "code": "Dg2USRSOKXx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2T4IFhSLp": {
+   "source": "abpnadu",
+   "createdUtc": 1797078720,
+   "code": "Dg2T4IFhSLp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2b37OTEUu": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797082915,
+   "code": "Dg2b37OTEUu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2bFffztm0": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797082502,
+   "code": "Dg2bFffztm0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2bCa4z769": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797082500,
+   "code": "Dg2bCa4z769",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2a7JWTkWG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797082417,
+   "code": "Dg2a7JWTkWG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2awbsTauT": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797082329,
+   "code": "Dg2awbsTauT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2ZbS9Tkao": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797081632,
+   "code": "Dg2ZbS9Tkao",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2Y-cjTpR5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797081396,
+   "code": "Dg2Y-cjTpR5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg2Sx7yTzG-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797081234,
+   "code": "Dg2Sx7yTzG-",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -21499,5 +21484,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
