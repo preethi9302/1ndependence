@@ -19958,7 +19958,7 @@
    "createdUtc": 1797062074,
    "code": "Dg1z6xLBqGM",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "cuddalore-veeranam-protest",
    "scene": "general",
@@ -20407,22 +20407,6 @@
  },
  "published": [
   {
-   "id": "Dgt6_QNh4_a",
-   "mediaId": "18118143113207039",
-   "story": "sikandardharghah-sandanakoodu",
-   "source": "thanthitv",
-   "scene": "general",
-   "at": 1796800579
-  },
-  {
-   "id": "DguI0TczLjv",
-   "mediaId": "18195735697408800",
-   "story": "vandalur-tiger-search",
-   "source": "jayaplusnews",
-   "scene": "general",
-   "at": 1796807784
-  },
-  {
    "id": "DgufOSJjuBo",
    "mediaId": "18102765926409216",
    "story": "chathiram-bsf-fisherwoman-welcome",
@@ -20573,6 +20557,14 @@
    "source": "newstamil24x7digital",
    "scene": "weather",
    "at": 1797059757
+  },
+  {
+   "id": "Dg1z6xLBqGM",
+   "mediaId": "17925154986465044",
+   "story": "cuddalore-veeranam-protest",
+   "source": "polimernews",
+   "scene": "general",
+   "at": 1797066996
   }
  ],
  "log": [
@@ -21301,6 +21293,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797059746/gexlbngm12rns67vhb63.jpg",
    "permalink": "https://www.instagram.com/p/Dg1vsjJjPVM/",
    "synced": true
+  },
+  {
+   "number": 67,
+   "at": 1797066996,
+   "headline": "Farmers Block Road",
+   "caption": "🌾 Crops are drying up in Cuddalore!\n\n🚜 Farmers in Cuddalore have launched a road blockade protest for the second consecutive day demanding the release of water from the Veeranam Lake to save their crops.\n\n📍 The protest is taking place in Cuddalore district as local farmers struggle to protect their wilting agricultural fields.\n\n💧 Authorities have not yet announced a release date from the reservoir, leaving farmers anxious about their livelihood.\n\nHave you seen similar protests in your area? 👇\n\n[Cuddalore news, Tamil Nadu farmers, Veeranam lake, Tamil Nadu news, Cuddalore protest]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dg1z6xLBqGM/",
+   "proofUrl": "",
+   "permalink": "https://www.instagram.com/p/Dg19gZIDSUZ/",
+   "synced": false
   }
  ],
  "cursor": 7
