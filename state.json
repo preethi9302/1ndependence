@@ -1,261 +1,5 @@
 {
  "posts": {
-  "DguhzENC16w": {
-   "source": "the_hindu",
-   "createdUtc": 1796817679,
-   "code": "DguhzENC16w",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgujCy0BUpe": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796818251,
-   "code": "DgujCy0BUpe",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephants Deployed"
-   ],
-   "sub": "Kumki elephants brought to catch the tiger",
-   "photo": "elephant in forest",
-   "caption": "🐅 Kumki elephants have been deployed in the search operation!\n\n🐘 Authorities have brought in trained elephants named Giri and Bomman to aid the ongoing search and capture operation.\n\n📍 The operation is underway in Vandalur, Chennai.\n\n👇 Have you been following this rescue effort? Let us know your thoughts!",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news",
-    "Tiger escaped",
-    "Kumki elephant",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dgui69lFygp": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796818190,
-   "code": "Dgui69lFygp",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Kumki Elephants Enter"
-   ],
-   "sub": "Kumki elephants deployed in Vandalur",
-   "photo": "elephant jungle",
-   "caption": "🐅 Kumki elephants make their entry into Vandalur!\n\n🐘 Trained elephants have arrived to assist forest teams in locating and securing the escaped animal.\n\n📍 The search operation is active in Vandalur, Chennai.\n\n👇 Will this help trace the tiger quickly? Share below!",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news",
-    "Tiger escaped",
-    "Kumki elephant",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dguiu57vNaD": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796818086,
-   "code": "Dguiu57vNaD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Giri and Bomman Arrive"
-   ],
-   "sub": "Kumki elephants Giri and Bomman arrive",
-   "photo": "elephant rescue",
-   "caption": "🐅 Kumki elephants Giri and Bomman have arrived in Vandalur!\n\n🐘 The trained elephants were brought in to help safely track and capture the escaped tiger.\n\n📍 The operation is taking place at the Vandalur zoo area in Chennai.\n\n👇 Have you been keeping up with these updates? Share your thoughts below!",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news",
-    "Tiger escaped",
-    "Kumki elephant",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dguim9rpUFA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796818011,
-   "code": "Dguim9rpUFA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DguimKlJdT_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796818004,
-   "code": "DguimKlJdT_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dguh03xpYNY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796817600,
-   "code": "Dguh03xpYNY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive or international topics not affecting Tamil Nadu daily life"
-  },
-  "DguhqKPIAzQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796817530,
-   "code": "DguhqKPIAzQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine event with low public appeal"
-  },
-  "DguhUA3JGz4": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796817366,
-   "code": "DguhUA3JGz4",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgui-lWRDyC": {
-   "source": "thanthitv",
-   "createdUtc": 1796818203,
-   "code": "Dgui-lWRDyC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vasantham-karthikeyan-court-case",
-   "scene": "politics",
-   "head": [
-    "Madurai HC Warning on Rent"
-   ],
-   "sub": "Madurai bench warns officials over temple rents",
-   "photo": "Madurai High Court building",
-   "caption": "⚖️ Madras High Court Madurai Bench issues a stern warning over temple rents!\n\n🏛️ The court questioned who the officials were that undervalued building rents on temple lands and stated that money could be recovered directly from those officials. It noted that withdrawing the Government Order that fixed lower rents would be better for the government.\n\n📍 The case was heard at the Madras High Court Madurai Bench in Madurai.\n\n👇 What do you think about this court observation? Tell us below!",
-   "tags": [
-    "Madurai High Court",
-    "Tamil Nadu news",
-    "HRCE Tamil Nadu",
-    "TN Govt",
-    "Chennai legal news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dguia3MDWlN": {
-   "source": "thanthitv",
-   "createdUtc": 1796817944,
-   "code": "Dguia3MDWlN",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "Vijay 2027 Pongal Plan"
-   ],
-   "sub": "Reports suggest mega plans for Pongal in Madurai",
-   "photo": "Madurai city street",
-   "caption": "🎉 Are there mega plans for Pongal 2027 in Madurai?\n\n📢 Reports indicate discussions surrounding a grand Pongal event and political moves involving actor-politician Vijay.\n\n📍 The reported events are centered around Madurai, Tamil Nadu.\n\n👇 Do you think this will change the political landscape? Let us know!",
-   "tags": [
-    "CM Vijay",
-    "Madurai news",
-    "Tamil Nadu politics",
-    "Pongal 2027",
-    "Chennai politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "DguiM-4h_of": {
-   "source": "thanthitv",
-   "createdUtc": 1796817798,
-   "code": "DguiM-4h_of",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "big-bash-league-chennai",
-   "scene": "cricket",
-   "head": [
-    "Free BBL Tickets in Chennai"
-   ],
-   "sub": "Win free tickets for Melbourne vs Perth at Chepauk",
-   "photo": "MA Chidambaram Stadium Chennai",
-   "caption": "🏏 Ready to watch a Big Bash League match live at Chepauk?\n\n🎟️ A free ticket contest has been announced for the Melbourne vs Perth BBL match scheduled for December 12th at 2:40 PM.\n\n📍 The screening and event activities are linked to the MA Chidambaram Stadium in Chennai.\n\n👇 Are you planning to watch the match? Tell us in the comments!",
-   "tags": [
-    "Chennai cricket",
-    "MA Chidambaram Stadium",
-    "Big Bash League",
-    "Chennai events",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dguh5sPuiIf": {
-   "source": "thanthitv",
-   "createdUtc": 1796817639,
-   "code": "Dguh5sPuiIf",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Minister Denies Tiger Exit"
-   ],
-   "sub": "Minister Ranjith Kumar says tiger has not left forest",
-   "photo": "forest area trees",
-   "caption": "🐅 Has the tiger stepped outside the forest area?\n\n📢 Minister Ranjith Kumar clarified that while some reports claimed the tiger was spotted outside, it has not left the Vandalur forest area. Additional cages have been placed, multi-layered security has been set up around the location, and its movements are being continuously monitored.\n\n📍 The search and monitoring operations are taking place in Vandalur, Chennai.\n\n👇 Are you following these updates closely? Let us know below!",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news",
-    "Tiger escaped",
-    "Tamil Nadu news",
-    "Vandalur tiger update"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DguhQqXDH1R": {
-   "source": "thanthitv",
-   "createdUtc": 1796817338,
-   "code": "DguhQqXDH1R",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgugcepCIzj": {
-   "source": "thanthitv",
-   "createdUtc": 1796816908,
-   "code": "DgugcepCIzj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Political statements and challenges"
-  },
   "DgumPi2E6qB": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796820016,
@@ -566,34 +310,6 @@
    "flags": [
     "chennai",
     "politics"
-   ]
-  },
-  "DguhhJYCaF8": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796817436,
-   "code": "DguhhJYCaF8",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Minister Denies Tiger"
-   ],
-   "sub": "Says tiger hasn't entered residential areas",
-   "photo": "forest wildlife monitoring",
-   "caption": "🐅 Has the tiger really entered residential areas?\n\n💬 Minister Ranjith Kumar has clarified that the tiger has not left the forest area, amid public claims that a tiger had entered a town.\n\n🔍 He stated that the animal's movement is being continuously monitored and preventive barricades are being set up to stop it from leaving the forest.\n\nHave you heard about this situation in your area? 👇",
-   "tags": [
-    "MinisterRanjithKumar",
-    "TigerEscape",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "Wildlife news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
    ]
   },
   "DgupnmzBglF": {
@@ -1038,13 +754,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DguiPBEOko-": {
-   "source": "ndtv",
-   "createdUtc": 1796817886,
-   "code": "DguiPBEOko-",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DguwiwTnwh5": {
    "source": "hindustantimes",
    "createdUtc": 1796825313,
@@ -1084,13 +793,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796819401,
    "code": "DguecVQn8BT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dguh8d4H4hB": {
-   "source": "hindustantimes",
-   "createdUtc": 1796817602,
-   "code": "Dguh8d4H4hB",
    "rising": false,
    "status": "unjudged"
   },
@@ -20810,6 +20512,286 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2OK88CRl5": {
+   "source": "the_hindu",
+   "createdUtc": 1797075828,
+   "code": "Dg2OK88CRl5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2KjTdisS1": {
+   "source": "the_hindu",
+   "createdUtc": 1797073906,
+   "code": "Dg2KjTdisS1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2H-dCit6j": {
+   "source": "the_hindu",
+   "createdUtc": 1797072565,
+   "code": "Dg2H-dCit6j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2GCXjCLtC": {
+   "source": "the_hindu",
+   "createdUtc": 1797071549,
+   "code": "Dg2GCXjCLtC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "abhishek-banerjee-convoy-attack"
+  },
+  "Dg2CprLknUA": {
+   "source": "the_hindu",
+   "createdUtc": 1797069688,
+   "code": "Dg2CprLknUA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2AT3XDTOo": {
+   "source": "the_hindu",
+   "createdUtc": 1797068460,
+   "code": "Dg2AT3XDTOo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg1-n0lhfsP": {
+   "source": "the_hindu",
+   "createdUtc": 1797067575,
+   "code": "Dg1-n0lhfsP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg2RkxXpny2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797077516,
+   "code": "Dg2RkxXpny2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine judicial observation without enough daily life impact or urgency"
+  },
+  "Dg2RMV9Ivm_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797077469,
+   "code": "Dg2RMV9Ivm_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by Dg2RaWJuWvy"
+  },
+  "Dg2P48zNRH8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076647,
+   "code": "Dg2P48zNRH8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General advisory without local news value"
+  },
+  "Dg2Pct5OtDc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076419,
+   "code": "Dg2Pct5OtDc",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "kanimozhi-rajinikanth-birthday",
+   "scene": "cinema",
+   "head": [
+    "Fan's Well-Wishes for Rajini"
+   ],
+   "sub": "A fan performs well-wisher yoga in well water.",
+   "photo": "man doing yoga well water",
+   "caption": "🧘‍♂️ A dedicated fan of superstar Rajinikanth went to unique lengths to celebrate the actor's birthday.\n\n💧 The fan performed yoga inside well water to pray for Rajinikanth's long life and good health.\n\nHave you seen unique birthday celebrations like this? 👇",
+   "tags": [
+    "Rajinikanth birthday",
+    "Chennai cinema news",
+    "Superstar Rajini",
+    "Tamil Nadu fans",
+    "Rajinikanth yoga"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg2PT-9Jiw8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076329,
+   "code": "Dg2PT-9Jiw8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2O963TOdy": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076160,
+   "code": "Dg2O963TOdy",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kaavalan-thirumavalavan",
+   "scene": "general",
+   "head": [
+    "Actor Karthi Flags Off Bus"
+   ],
+   "sub": "Agaram Foundation arranges a special bus for students.",
+   "photo": "bus flagged off street",
+   "caption": "🚌 Actor Karthi has flagged off a special bus service arranged by the Agaram Foundation for female students staying at a social justice hostel.\n\n🏢 The initiative aims to help students commute easily as they come to Chennai to pursue their education.\n\nHave you seen this transport initiative in your area? 👇",
+   "tags": [
+    "Actor Karthi",
+    "Chennai education",
+    "Agaram Foundation",
+    "Tamil Nadu student bus",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg2O3g-TzJZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076127,
+   "code": "Dg2O3g-TzJZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2OzSdpKtA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797076061,
+   "code": "Dg2OzSdpKtA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg2RxmwgH0c": {
+   "source": "thanthitv",
+   "createdUtc": 1797077620,
+   "code": "Dg2RxmwgH0c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story covered by Dg2RaWJuWvy"
+  },
+  "Dg2RaWJuWvy": {
+   "source": "thanthitv",
+   "createdUtc": 1797077519,
+   "code": "Dg2RaWJuWvy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg2QhbSt68u": {
+   "source": "thanthitv",
+   "createdUtc": 1797076963,
+   "code": "Dg2QhbSt68u",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Duplicate story covered by Dg2RaWJuWvy"
+  },
+  "Dg2P95bPZ5Z": {
+   "source": "thanthitv",
+   "createdUtc": 1797076722,
+   "code": "Dg2P95bPZ5Z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg2P5uBFebK": {
+   "source": "thanthitv",
+   "createdUtc": 1797076672,
+   "code": "Dg2P5uBFebK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, and interviews are skipped"
+  },
+  "Dg2PpTGDXBl": {
+   "source": "thanthitv",
+   "createdUtc": 1797076535,
+   "code": "Dg2PpTGDXBl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kallakurichi-school-crime",
+   "scene": "politics",
+   "head": [
+    "Kallakurichi TVK MLA Bail"
+   ],
+   "sub": "Madras High Court issues important order.",
+   "photo": "Madras High Court building Chennai",
+   "caption": "⚖️ Madras High Court issues order on Kallakurichi TVK MLA bail plea!\n\n📋 The High Court has passed an important order regarding the bail petition filed by the Kallakurichi TVK MLA in Chennai.\n\nHave you been following this case? 👇",
+   "tags": [
+    "Kallakurichi",
+    "Chennai news",
+    "Madras High Court",
+    "TVK MLA",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg2PhQfuXMy": {
+   "source": "thanthitv",
+   "createdUtc": 1797076532,
+   "code": "Dg2PhQfuXMy",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Search On For Vandalur Tiger"
+   ],
+   "sub": "Minister Vanniyarasu gives update on rescue ops.",
+   "photo": "Vandalur zoo forest area entrance",
+   "caption": "🐅 Minister gives update on escaped Vandalur zoo tiger!\n\n🔍 Minister Vanniyarasu stated that forest department officials and the district administration are taking full-fledged steps to safely capture the tiger that escaped from the Vandalur Biological Park.\n\nHave you heard any updates in your area? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Vandalur zoo",
+    "Tamil Nadu wildlife",
+    "Forest Department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg2OqE-BBCP": {
+   "source": "thanthitv",
+   "createdUtc": 1797075986,
+   "code": "Dg2OqE-BBCP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Stalin on Vandalur Tiger"
+   ],
+   "sub": "Chief Minister MK Stalin responds to tiger politics.",
+   "photo": "Bengal tiger forest",
+   "caption": "🐅 Chief Minister MK Stalin has questioned the opposition over the ongoing debate surrounding the Vandalur tiger incident.\n\n🗣️ Addressing criticisms, he remarked, \"If they play politics with a tiger, what are we to do?\"\n\nWhat are your thoughts on this wildlife issue? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "MK Stalin news",
+    "Tamil Nadu politics",
+    "Chennai wildlife",
+    "TN politics update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -21732,5 +21714,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
