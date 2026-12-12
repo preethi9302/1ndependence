@@ -19599,7 +19599,7 @@
    "createdUtc": 1797055789,
    "code": "Dg1oINzjATD",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "north-tamil-nadu-rainfall-december",
    "scene": "weather",
@@ -20131,22 +20131,6 @@
  },
  "published": [
   {
-   "id": "DgtbOl5FKxl",
-   "mediaId": "18027199019940684",
-   "story": "chennai-water-supply",
-   "source": "sunnews",
-   "scene": "chennai",
-   "at": 1796784365
-  },
-  {
-   "id": "DgthDEPpRlI",
-   "mediaId": "18038665421907123",
-   "story": "big-bash-league-chennai",
-   "source": "puthiyathalaimurai",
-   "scene": "cricket",
-   "at": 1796789900
-  },
-  {
    "id": "Dgt6_QNh4_a",
    "mediaId": "18118143113207039",
    "story": "sikandardharghah-sandanakoodu",
@@ -20305,6 +20289,14 @@
    "source": "polimernews",
    "scene": "cinema",
    "at": 1797036350
+  },
+  {
+   "id": "Dg1oINzjATD",
+   "mediaId": "18117330698137392",
+   "story": "north-tamil-nadu-rainfall-december",
+   "source": "newstamil24x7digital",
+   "scene": "weather",
+   "at": 1797059757
   }
  ],
  "log": [
@@ -21022,6 +21014,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797036336/z7cqtqljf66bgaa80gy5.jpg",
    "permalink": "https://www.instagram.com/p/Dg1DC9HDMZd/",
    "synced": true
+  },
+  {
+   "number": 66,
+   "at": 1797059757,
+   "headline": "No Rain in North TN",
+   "caption": "🌧️ North Tamil Nadu is facing a dry spell as the northeast monsoon concludes!\n\n🌧️ The northeast monsoon extends until December 31 in Tamil Nadu, but officials from the India Meteorological Department report that there are no further chances of rain in Chennai and surrounding north Tamil Nadu regions.\n\n📊 Rainfall in north Tamil Nadu remained below average throughout December, with Chennai recording a meager 0.6 mm of rain according to IMD data.\n\nHave you noticed the dry weather in your area? 👇\n\n[Chennai weather, Tamil Nadu rain, IMD report, North Tamil Nadu, December weather]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/Dg1oINzjATD/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797059746/gexlbngm12rns67vhb63.jpg",
+   "permalink": "https://www.instagram.com/p/Dg1vsjJjPVM/",
+   "synced": false
   }
  ],
  "cursor": 15
