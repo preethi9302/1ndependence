@@ -1,132 +1,5 @@
 {
  "posts": {
-  "DgxHd5TpC43": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796904446,
-   "code": "DgxHd5TpC43",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxHPOZJMwm": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796904324,
-   "code": "DgxHPOZJMwm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxHLOnhPrj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796904289,
-   "code": "DgxHLOnhPrj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxG5CePjhA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796904171,
-   "code": "DgxG5CePjhA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-urs-festival"
-  },
-  "DgxFmVtpsH3": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796903514,
-   "code": "DgxFmVtpsH3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgxFoVqJuaQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796903481,
-   "code": "DgxFoVqJuaQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxFj-6Q8Af": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796903474,
-   "code": "DgxFj-6Q8Af",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxFZ1wkrOD": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796903359,
-   "code": "DgxFZ1wkrOD",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxIPSpP_or": {
-   "source": "thanthitv",
-   "createdUtc": 1796904848,
-   "code": "DgxIPSpP_or",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxH_0BB7SE": {
-   "source": "thanthitv",
-   "createdUtc": 1796904760,
-   "code": "DgxH_0BB7SE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxHz5gBWnJ": {
-   "source": "thanthitv",
-   "createdUtc": 1796904624,
-   "code": "DgxHz5gBWnJ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxGfl7mvxR": {
-   "source": "thanthitv",
-   "createdUtc": 1796903931,
-   "code": "DgxGfl7mvxR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxGZHfjBPO": {
-   "source": "thanthitv",
-   "createdUtc": 1796903914,
-   "code": "DgxGZHfjBPO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxFzqWvsT7": {
-   "source": "thanthitv",
-   "createdUtc": 1796903573,
-   "code": "DgxFzqWvsT7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxFkYUlJUq": {
-   "source": "thanthitv",
-   "createdUtc": 1796903475,
-   "code": "DgxFkYUlJUq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxFWsjGm-_": {
-   "source": "thanthitv",
-   "createdUtc": 1796903333,
-   "code": "DgxFWsjGm-_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
-  "DgxFVTihaYJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796903325,
-   "code": "DgxFVTihaYJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)"
-  },
   "DgxLXvpjfdD": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796906496,
@@ -230,22 +103,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgxILayiUka": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796904814,
-   "code": "DgxILayiUka",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Religion or caste conflict related topic",
-   "story": "thiruparankundram-urs-festival"
-  },
-  "DgxH8k2jJOY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796904729,
-   "code": "DgxH8k2jJOY",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgxKfi8NPpE": {
    "source": "thenewsminute",
    "createdUtc": 1796906030,
@@ -253,13 +110,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu region focus"
-  },
-  "DgxHnYjtdMg": {
-   "source": "thenewsminute",
-   "createdUtc": 1796904600,
-   "code": "DgxHnYjtdMg",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxNRsQRtHT": {
    "source": "news7tamil",
@@ -426,14 +276,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgxFPsVyeFO": {
-   "source": "indiatoday",
-   "createdUtc": 1796903279,
-   "code": "DgxFPsVyeFO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
-  },
   "DgxQZC8Ddhk": {
    "source": "abpnadu",
    "createdUtc": 1796909136,
@@ -595,14 +437,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgxF0zgAbDQ": {
-   "source": "timesofindia",
-   "createdUtc": 1796903608,
-   "code": "DgxF0zgAbDQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
   "DgxS9e4tDZy": {
    "source": "ndtv",
    "createdUtc": 1796910516,
@@ -715,14 +549,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion"
-  },
-  "DgxGrmOCNVT": {
-   "source": "hindustantimes",
-   "createdUtc": 1796904001,
-   "code": "DgxGrmOCNVT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related"
   },
   "DgxVIxOCkoV": {
    "source": "indianexpress",
@@ -22375,6 +22201,196 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg42A84goaT": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797163766,
+   "code": "Dg42A84goaT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg42DaJDLWP": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797163766,
+   "code": "Dg42DaJDLWP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tesla-elon-musk-vision",
+   "scene": "business",
+   "head": [
+    "Tesla's New Vision Feature"
+   ],
+   "sub": "Elon Musk praises the new car vision capability.",
+   "photo": "Tesla electric car driving",
+   "caption": "🚗 An advanced new feature has been introduced in Tesla cars!\n\n🤖 Elon Musk stated that Tesla cars now feature vision beyond human capability, capable of precisely detecting road lines and preceding vehicles even in dense fog.\n\n✨ The announcement has caught global attention for its technological advancement.\n\nHave you tested advanced driver assistance features? 👇",
+   "tags": [
+    "Tesla car tech",
+    "Elon Musk news",
+    "Tamil Nadu tech updates",
+    "Chennai gadget news",
+    "global auto news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg40PW4jOG8": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797162799,
+   "code": "Dg40PW4jOG8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)",
+   "story": "gaza-miracle-baby"
+  },
+  "Dg40Imijks5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797162772,
+   "code": "Dg40Imijks5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "uthangarai-building-collapse"
+  },
+  "Dg4ynjtHC86": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797161984,
+   "code": "Dg4ynjtHC86",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "theni-truck-racing",
+   "scene": "general",
+   "head": [
+    "Truck Racing on National Hwy"
+   ],
+   "sub": "CCTV captures shocking truck racing in Theni district.",
+   "photo": "highway truck driving fast",
+   "caption": "🚛 Shocking CCTV footage has emerged showing illegal truck racing on a national highway in Andipatti, Theni district!\n\n🛣️ The dangerous stunts by heavy vehicles have raised serious concerns about road safety and traffic violations on major routes.\n\n✨ Authorities are reviewing the footage to take strict action against the drivers involved.\n\nHave you seen reckless driving on highways recently? 👇",
+   "tags": [
+    "Theni truck racing",
+    "Tamil Nadu highway safety",
+    "Chennai traffic news",
+    "Andipatti updates",
+    "Tamil Nadu road safety"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg4ybdqHRZ5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797161883,
+   "code": "Dg4ybdqHRZ5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Coimbatore event does not affect Chennai or Tamil Nadu daily life significantly and lacks high appeal."
+  },
+  "Dg4yW47jWpx": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797161836,
+   "code": "Dg4yW47jWpx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Fictional or unverified Chief Minister reference in the source caption."
+  },
+  "Dg4yKZvDGnx": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797161725,
+   "code": "Dg4yKZvDGnx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine sports report without sufficient local Chennai impact."
+  },
+  "Dg40BnwiQq3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797162684,
+   "code": "Dg40BnwiQq3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg4zwUCiUVG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797162542,
+   "code": "Dg4zwUCiUVG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg4zd3Sk5aw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797162423,
+   "code": "Dg4zd3Sk5aw",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mettupalayam-elephant-camp",
+   "scene": "general",
+   "head": [
+    "Temple Elephant Camp Starts"
+   ],
+   "sub": "Rejuvenation camp for temple elephants begins tomorrow.",
+   "photo": "elephant in forest camp",
+   "caption": "🐘 The rejuvenation camp for temple elephants is set to begin tomorrow, December 14, in Mettupalayam!\n\n❤️ Devotees emotionally bid farewell to Kalyani, the temple elephant of Perur Pateeswarar Temple in Coimbatore, as she left for the camp.\n\n✨ The annual camp aims to provide rest and specialized care for temple pachyderms from across the state.\n\nHave you ever visited a temple elephant camp? 👇",
+   "tags": [
+    "Mettupalayam elephant camp",
+    "Coimbatore temple elephants",
+    "Tamil Nadu wildlife news",
+    "Chennai animal welfare",
+    "Tamil Nadu tourism"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4y2j2En0D": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797162093,
+   "code": "Dg4y2j2En0D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg4yy6qCvpg": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797162065,
+   "code": "Dg4yy6qCvpg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg4uKjyAgXA": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797159651,
+   "code": "Dg4uKjyAgXA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "uthangarai-building-collapse"
+  },
+  "Dg4skJxCdDd": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797158772,
+   "code": "Dg4skJxCdDd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine sports report without sufficient local Chennai impact."
+  },
+  "Dg4pPY0idTx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797157049,
+   "code": "Dg4pPY0idTx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Accident in Kerala does not affect Chennai or Tamil Nadu daily life."
   }
  },
  "published": [
@@ -23401,5 +23417,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
