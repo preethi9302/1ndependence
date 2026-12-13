@@ -20863,7 +20863,7 @@
    "createdUtc": 1797129398,
    "code": "Dg30a7JBVUd",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chengalpattu-school-food-market",
    "scene": "chennai",
@@ -21637,6 +21637,14 @@
    "source": "sunnews",
    "scene": "cricket",
    "at": 1797095757
+  },
+  {
+   "id": "Dg30a7JBVUd",
+   "mediaId": "18252535510315075",
+   "story": "chengalpattu-school-food-market",
+   "source": "sathiyamnews",
+   "scene": "chennai",
+   "at": 1797131795
   }
  ],
  "log": [
@@ -22420,6 +22428,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797095741/cd8lfumzgtoow7yodkno.jpg",
    "permalink": "https://www.instagram.com/p/Dg20WbmjZBr/",
    "synced": true
+  },
+  {
+   "number": 72,
+   "at": 1797131795,
+   "headline": "Vandalur Schools Open?",
+   "caption": "🏫 Will schools and colleges function tomorrow in Vandalur?\n\n🏫 Authorities have released an important announcement regarding the status of educational institutions in Vandalur, Chengalpattu district, following the tiger rescue operation.\n\n📍 Parents and students have been waiting for clarity on whether normal classes will resume tomorrow.\n\nAre schools open in your area tomorrow? 👇\n\n[Vandalur school holiday, Chengalpattu colleges, Tamil Nadu school update, Chennai education news, Vandalur tiger news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg30a7JBVUd/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797131785/plfntl5vgelii5yne66l.jpg",
+   "permalink": "https://www.instagram.com/p/Dg35GU4EvDI/",
+   "synced": false
   }
  ],
  "cursor": 15
