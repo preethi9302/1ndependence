@@ -1,135 +1,9 @@
 {
  "posts": {
-  "DgxjYm6PvXL": {
-   "source": "thanthitv",
-   "createdUtc": 1796919169,
-   "code": "DgxjYm6PvXL",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxjXOAFeRw": {
-   "source": "thanthitv",
-   "createdUtc": 1796919093,
-   "code": "DgxjXOAFeRw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxjGoSMjL9": {
-   "source": "thanthitv",
-   "createdUtc": 1796919031,
-   "code": "DgxjGoSMjL9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxi5pXh9ye": {
-   "source": "thanthitv",
-   "createdUtc": 1796918876,
-   "code": "Dgxi5pXh9ye",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxiuFWhVwE": {
-   "source": "thanthitv",
-   "createdUtc": 1796918733,
-   "code": "DgxiuFWhVwE",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgxip6gN0Bg": {
-   "source": "thanthitv",
-   "createdUtc": 1796918698,
-   "code": "Dgxip6gN0Bg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxikwBu7Jy": {
-   "source": "thanthitv",
-   "createdUtc": 1796918655,
-   "code": "DgxikwBu7Jy",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxiegCBjbf": {
-   "source": "thanthitv",
-   "createdUtc": 1796918604,
-   "code": "DgxiegCBjbf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxjXSWD7T_": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796919124,
-   "code": "DgxjXSWD7T_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxjQHzDpTe": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796919082,
-   "code": "DgxjQHzDpTe",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxjUIznzlw": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796919046,
-   "code": "DgxjUIznzlw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxiuDfCZjB": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796918797,
-   "code": "DgxiuDfCZjB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxijeQHN2I": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796918681,
-   "code": "DgxijeQHN2I",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgxhl8VDzzX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796918374,
-   "code": "Dgxhl8VDzzX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxhS8NG2cf": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796918001,
-   "code": "DgxhS8NG2cf",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxgdyBiU2p": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796917648,
-   "code": "DgxgdyBiU2p",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgxm2PcBNUH": {
    "source": "news18tamilnadu",
    "createdUtc": 1796920945,
    "code": "Dgxm2PcBNUH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxhcUHiaWd": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796918060,
-   "code": "DgxhcUHiaWd",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxhSQuiczd": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796917978,
-   "code": "DgxhSQuiczd",
    "rising": false,
    "status": "unjudged"
   },
@@ -159,27 +33,6 @@
    "createdUtc": 1796919447,
    "code": "DgxkFkOh5dQ",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgxiUSFBox4": {
-   "source": "news7tamil",
-   "createdUtc": 1796918535,
-   "code": "DgxiUSFBox4",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxhTAHBVcI": {
-   "source": "news7tamil",
-   "createdUtc": 1796917983,
-   "code": "DgxhTAHBVcI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxg3NSBcXf": {
-   "source": "news7tamil",
-   "createdUtc": 1796917756,
-   "code": "Dgxg3NSBcXf",
-   "rising": false,
    "status": "unjudged"
   },
   "DgxqgP0jZwz": {
@@ -222,14 +75,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgxiafNyeT_": {
-   "source": "indiatoday",
-   "createdUtc": 1796918654,
-   "code": "DgxiafNyeT_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgxk74agJFU": {
    "source": "abpnadu",
    "createdUtc": 1796919957,
@@ -245,55 +90,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgxjibvOQLI": {
-   "source": "abpnadu",
-   "createdUtc": 1796919161,
-   "code": "DgxjibvOQLI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxibRquEzF": {
-   "source": "abpnadu",
-   "createdUtc": 1796918578,
-   "code": "DgxibRquEzF",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "makkal-kaavalan-ambedkar-name",
-   "scene": "cinema",
-   "head": [
-    "Makkal Kavalan Release"
-   ],
-   "sub": "Movie releases with changes from Dec 11",
-   "photo": "cinema theatre ticket counter",
-   "caption": "🎬 Makkal Kavalan is hitting theatres tomorrow with changes!\n\n📽️ The Tamil film Makkal Kavalan is set to release in theatres starting tomorrow, December 11, after undergoing a few modifications.\n\n✨ Directed by Manikandan, the movie has drawn attention from Kollywood fans ahead of its arrival on the big screen.\n\nWill you be watching this in theatres? 👇",
-   "tags": [
-    "Makkal Kavalan movie",
-    "Tamil cinema updates",
-    "Kollywood releases",
-    "Chennai cinema news",
-    "Tamil Nadu film updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgxhO3OAKNG": {
-   "source": "abpnadu",
-   "createdUtc": 1796918089,
-   "code": "DgxhO3OAKNG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxhZsGup_8": {
-   "source": "abpnadu",
-   "createdUtc": 1796918040,
-   "code": "DgxhZsGup_8",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxmPjJzNHa": {
    "source": "jayaplusnews",
@@ -365,14 +161,6 @@
    "source": "jayaplusnews",
    "createdUtc": 1796919376,
    "code": "Dgxj8tfT-Q4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxjMNkTUzz": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796919099,
-   "code": "DgxjMNkTUzz",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -588,14 +376,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgxiGK7ptTE": {
-   "source": "indianexpress",
-   "createdUtc": 1796918404,
-   "code": "DgxiGK7ptTE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Pune news, not relevant to Chennai or Tamil Nadu."
   },
   "DgxySRoySgS": {
    "source": "timesnow",
@@ -22347,6 +22127,285 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4-h7rB8HB": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797168273,
+   "code": "Dg4-h7rB8HB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg49X4Ahi6t": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797167685,
+   "code": "Dg49X4Ahi6t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5QZXqGAtP": {
+   "source": "indiatoday",
+   "createdUtc": 1797177557,
+   "code": "Dg5QZXqGAtP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Daily life in Delhi, no relation to Chennai or Tamil Nadu"
+  },
+  "Dg5NYWQylHH": {
+   "source": "indiatoday",
+   "createdUtc": 1797176067,
+   "code": "Dg5NYWQylHH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5MnutGJa1": {
+   "source": "indiatoday",
+   "createdUtc": 1797175578,
+   "code": "Dg5MnutGJa1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5LSkRDeRg": {
+   "source": "indiatoday",
+   "createdUtc": 1797174880,
+   "code": "Dg5LSkRDeRg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-telangana-fir"
+  },
+  "Dg5J-waywpU": {
+   "source": "indiatoday",
+   "createdUtc": 1797174217,
+   "code": "Dg5J-waywpU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ashwini-vaishnaw-kulfi",
+   "scene": "general",
+   "head": [
+    "Rail Minister Serves Kulfi"
+   ],
+   "sub": "Ashwini Vaishnaw shares a wholesome dinner moment.",
+   "photo": "indian railway train",
+   "caption": "🚂 Rail Minister Ashwini Vaishnaw surprised everyone with a heartwarming dinner gesture! \n\n🍽️ Setting protocol aside, he personally served kulfi to a little guest during a wholesome and sweet interaction captured on camera.\n\nHave you ever met a minister while travelling? 👇",
+   "tags": [
+    "Ashwini Vaishnaw",
+    "Indian Railways",
+    "Rail Minister",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg5Co17SpNx": {
+   "source": "indiatoday",
+   "createdUtc": 1797170432,
+   "code": "Dg5Co17SpNx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "shashi-tharoor-ramayana",
+   "scene": "general",
+   "head": [
+    "Tharoor on Ramayana"
+   ],
+   "sub": "Congress MP discusses diverse retellings of Sita.",
+   "photo": "books library shelf",
+   "caption": "📚 Congress MP Shashi Tharoor has shared his thoughts on alternative retellings of the Ramayana! \n\n💬 In an exclusive interview, he discussed how different cultures have interpreted Sita's story. Reflecting on Sita's Agni Pariksha, Tharoor said he always felt it was wrong to put a blameless Sita through the ordeal, while highlighting alternative versions from Southeast Asia.\n\nWhat are your thoughts on these different cultural interpretations? 👇",
+   "tags": [
+    "Shashi Tharoor",
+    "Ramayana retellings",
+    "Sita Agni Pariksha",
+    "Chennai news today",
+    "Tamil Nadu discussions"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg5BnpsmI6D": {
+   "source": "indiatoday",
+   "createdUtc": 1797169810,
+   "code": "Dg5BnpsmI6D",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bcci-team-india-advisory",
+   "scene": "cricket",
+   "head": [
+    "BCCI Issues Media Rules"
+   ],
+   "sub": "Strict 15-point advisory given to Team India.",
+   "photo": "cricket stadium pitch",
+   "caption": "🏏 The BCCI has issued a strict new advisory to Team India! \n\n📝 Following head coach Gautam Gambhir's fiery press conference in Christchurch, BCCI secretary Devajit Saikia sent an email directing players and support staff to restrict media interactions strictly to cricket-related matters.\n\n🚫 The new guidelines instruct team members to avoid personal remarks, make prior approval mandatory for press conferences, and respond with \"No Comments\" to non-cricket questions.\n\nWill these new rules help the team focus? 👇",
+   "tags": [
+    "BCCI advisory",
+    "Team India",
+    "Gautam Gambhir",
+    "Chennai cricket fans",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg5ASGvjfT7": {
+   "source": "indiatoday",
+   "createdUtc": 1797169109,
+   "code": "Dg5ASGvjfT7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udaipur-internet-suspension"
+  },
+  "Dg5RocHj_y6": {
+   "source": "abpnadu",
+   "createdUtc": 1797178242,
+   "code": "Dg5RocHj_y6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5Q8a1ExG6": {
+   "source": "abpnadu",
+   "createdUtc": 1797177869,
+   "code": "Dg5Q8a1ExG6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5Qcm5BtRF": {
+   "source": "abpnadu",
+   "createdUtc": 1797177586,
+   "code": "Dg5Qcm5BtRF",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "udhayanidhi-effigy-chennai",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Condemns"
+   ],
+   "sub": "Kanimozhi condemns Udhayanidhi effigy burning.",
+   "photo": "political protest banner",
+   "caption": "📢 Kanimozhi condemns Udhayanidhi effigy burning!\n\n⚖️ DMK MP Kanimozhi has strongly condemned the desecration and burning of Udhayanidhi Stalin's effigy.\n\nWhat are your thoughts on this political development? 👇",
+   "tags": [
+    "Kanimozhi",
+    "Udhayanidhi Stalin",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "DMK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg5PubUlTUS": {
+   "source": "abpnadu",
+   "createdUtc": 1797177232,
+   "code": "Dg5PubUlTUS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5Oufhh__e": {
+   "source": "abpnadu",
+   "createdUtc": 1797176684,
+   "code": "Dg5Oufhh__e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "West Bengal reservation news, no relation to Chennai or Tamil Nadu"
+  },
+  "Dg5N88ujCIa": {
+   "source": "abpnadu",
+   "createdUtc": 1797176314,
+   "code": "Dg5N88ujCIa",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "alanganallur-dmk-protest",
+   "scene": "politics",
+   "head": [
+    "DMK Protests Statewide"
+   ],
+   "sub": "DMK cadres protest across Tamil Nadu.",
+   "photo": "political protest rally",
+   "caption": "🔥 DMK cadres launch statewide protests!\n\n📍 Protests erupted across Tamil Nadu following the burning of Udhayanidhi Stalin's effigy.\n\nHave you noticed any demonstrations in your area? 👇",
+   "tags": [
+    "DMK protest",
+    "Tamil Nadu news",
+    "Udhayanidhi Stalin",
+    "Chennai seithigal",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg5NTAChJry": {
+   "source": "abpnadu",
+   "createdUtc": 1797175934,
+   "code": "Dg5NTAChJry",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mettupalayam-elephant-camp",
+   "scene": "general",
+   "head": [
+    "Elephant Camp Starts"
+   ],
+   "sub": "Thekkampatti elephant rejuvenation camp begins.",
+   "photo": "elephant in forest camp",
+   "caption": "🐘 Elephant rejuvenation camp begins tomorrow in Thekkampatti!\n\n📍 The 48-day annual health and wellness camp returns after 5 years, with 24 temple and forest elephants participating in Coimbatore district.\n\nHave you ever visited this elephant camp? 👇",
+   "tags": [
+    "Thekkampatti elephant camp",
+    "Coimbatore news",
+    "Tamil Nadu elephants",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg5K039GbeY": {
+   "source": "abpnadu",
+   "createdUtc": 1797174665,
+   "code": "Dg5K039GbeY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "udhayanidhi-effigy-chennai",
+   "scene": "politics",
+   "head": [
+    "Udhayanidhi Effigy Hung"
+   ],
+   "sub": "Effigy near Arivalayam sparks DMK protest.",
+   "photo": "city protest street",
+   "caption": "🔥 Tension in Chennai as an effigy of Udhayanidhi Stalin was found hanging near Arivalayam! \n\n📍 The incident took place near Arivalayam in Chennai, drawing sharp reactions from party members. \n\n😡 The development led to anger among DMK workers, sparking protests in the area.\n\nWhat do you think about this protest? 👇",
+   "tags": [
+    "Udhayanidhi Stalin",
+    "Arivalayam Chennai",
+    "DMK protest",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -23395,5 +23454,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
