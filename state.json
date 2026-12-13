@@ -1,21 +1,5 @@
 {
  "posts": {
-  "DgxqgP0jZwz": {
-   "source": "indiatoday",
-   "createdUtc": 1796922810,
-   "code": "DgxqgP0jZwz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxqIn_yzNS": {
-   "source": "indiatoday",
-   "createdUtc": 1796922667,
-   "code": "DgxqIn_yzNS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgxxr5fOWmK": {
    "source": "timesofindia",
    "createdUtc": 1796926616,
@@ -194,15 +178,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "National/international news without direct impact on daily life in Chennai or Tamil Nadu."
-  },
-  "Dgxqwh3TygI": {
-   "source": "hindustantimes",
-   "createdUtc": 1796922001,
-   "code": "Dgxqwh3TygI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
   },
   "Dgxz17uEh3_": {
    "source": "indianexpress",
@@ -460,14 +435,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "DgxqHnbtBK3": {
-   "source": "polimernews",
-   "createdUtc": 1796922611,
-   "code": "DgxqHnbtBK3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
   },
   "DgxsTDFiyb7": {
    "source": "the_hindu",
@@ -22326,6 +22293,176 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5XXWLn5Br": {
+   "source": "hindustantimes",
+   "createdUtc": 1797181202,
+   "code": "Dg5XXWLn5Br",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5WY5pH2DS": {
+   "source": "hindustantimes",
+   "createdUtc": 1797180699,
+   "code": "Dg5WY5pH2DS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: casualties and mine disaster"
+  },
+  "Dg41EZ_H_j-": {
+   "source": "hindustantimes",
+   "createdUtc": 1797178502,
+   "code": "Dg41EZ_H_j-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope"
+  },
+  "Dg4xmqeTPz-": {
+   "source": "hindustantimes",
+   "createdUtc": 1797175801,
+   "code": "Dg4xmqeTPz-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Ladakh news does not affect Chennai or Tamil Nadu and falls outside our regional focus"
+  },
+  "Dg5LG4LH1d_": {
+   "source": "hindustantimes",
+   "createdUtc": 1797174785,
+   "code": "Dg5LG4LH1d_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Foreign helicopter crash does not affect daily life or interest in Chennai"
+  },
+  "Dg5C0l5n7jg": {
+   "source": "hindustantimes",
+   "createdUtc": 1797173102,
+   "code": "Dg5C0l5n7jg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vinesh-phogat-delhi-high-court",
+   "scene": "general",
+   "head": [
+    "Court Relief For Vinesh"
+   ],
+   "sub": "Delhi HC permits wrestler to join Haryana trials",
+   "photo": "Wrestling mat indoor stadium",
+   "caption": "🤼 Delhi High Court permits wrestler Vinesh Phogat to join selection trials!\n\n⚖️ In a special sitting on Sunday, the court allowed Vinesh Phogat to participate in the weigh-in for the Haryana state selection trials scheduled for Monday, as reported by The Indian Express.\n\n🏟️ The trials will select wrestlers to represent Haryana at the 2026 Senior National Wrestling Championship.\n\n🏆 The championship is scheduled to take place at Banaras Hindu University, Uttar Pradesh, from December 21 to 23.\n\nAre you following these wrestling trials? 👇",
+   "tags": [
+    "Vinesh Phogat",
+    "Delhi High Court",
+    "Wrestling trials",
+    "Chennai sports",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg5Y0YgCRx1": {
+   "source": "indianexpress",
+   "createdUtc": 1797181978,
+   "code": "Dg5Y0YgCRx1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: casualties and mine disaster"
+  },
+  "Dg4_YTzkTlA": {
+   "source": "indianexpress",
+   "createdUtc": 1797179408,
+   "code": "Dg4_YTzkTlA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption without specific event details"
+  },
+  "Dg5NJPDJw99": {
+   "source": "indianexpress",
+   "createdUtc": 1797175806,
+   "code": "Dg5NJPDJw99",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Jammu and Kashmir rescue operations do not directly impact Chennai or Tamil Nadu"
+  },
+  "Dg5JsBZpm4R": {
+   "source": "indianexpress",
+   "createdUtc": 1797174007,
+   "code": "Dg5JsBZpm4R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague joke about PM Modi in Canada without direct local relevance"
+  },
+  "Dg474ymkRBI": {
+   "source": "indianexpress",
+   "createdUtc": 1797172141,
+   "code": "Dg474ymkRBI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Roundup posts and photo galleries are skipped"
+  },
+  "Dg5WS8ETV8U": {
+   "source": "timesnow",
+   "createdUtc": 1797180697,
+   "code": "Dg5WS8ETV8U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope and routine political statement"
+  },
+  "Dg5U0u8SCJf": {
+   "source": "timesnow",
+   "createdUtc": 1797179882,
+   "code": "Dg5U0u8SCJf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope"
+  },
+  "Dg5UnwES_JC": {
+   "source": "timesnow",
+   "createdUtc": 1797179776,
+   "code": "Dg5UnwES_JC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: casualties and mine disaster"
+  },
+  "Dg5T9YiBoy8": {
+   "source": "timesnow",
+   "createdUtc": 1797179425,
+   "code": "Dg5T9YiBoy8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai scope"
+  },
+  "Dg5Nud1I8bD": {
+   "source": "timesnow",
+   "createdUtc": 1797176157,
+   "code": "Dg5Nud1I8bD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Historical retrospective, not current news"
+  },
+  "Dg5LshrS7mo": {
+   "source": "timesnow",
+   "createdUtc": 1797175097,
+   "code": "Dg5LshrS7mo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udaipur-internet-suspension"
+  },
+  "Dg5LTguyMij": {
+   "source": "timesnow",
+   "createdUtc": 1797174891,
+   "code": "Dg5LTguyMij",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5K6JeI21j": {
+   "source": "timesnow",
+   "createdUtc": 1797174680,
+   "code": "Dg5K6JeI21j",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Rajasthan crime and local violence do not affect Tamil Nadu readers"
   }
  },
  "published": [
@@ -23374,5 +23511,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
