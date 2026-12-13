@@ -9,14 +9,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "madras-high-court-mosque-entry"
   },
-  "DgyBBDlDT6q": {
-   "source": "indiatoday",
-   "createdUtc": 1796934601,
-   "code": "DgyBBDlDT6q",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgyLjdLMoIL": {
    "source": "ndtv",
    "createdUtc": 1796940186,
@@ -58,22 +50,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "navi-pillay-nobel-peace-prize"
   },
-  "DgyAukgE7cD": {
-   "source": "ndtv",
-   "createdUtc": 1796934462,
-   "code": "DgyAukgE7cD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgx_9xpNRH6": {
-   "source": "ndtv",
-   "createdUtc": 1796934111,
-   "code": "Dgx_9xpNRH6",
-   "rising": true,
-   "status": "skipped",
-   "reason": "promo"
-  },
   "DgxLFuKifC5": {
    "source": "indianexpress",
    "createdUtc": 1796941802,
@@ -89,14 +65,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Too vague or opinion piece"
-  },
-  "Dgw03LRCGNj": {
-   "source": "indianexpress",
-   "createdUtc": 1796934601,
-   "code": "Dgw03LRCGNj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai news"
   },
   "DgyS7tuhCzV": {
    "source": "polimernews",
@@ -22746,6 +22714,110 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4yDKlCl3z": {
+   "source": "indianexpress",
+   "createdUtc": 1797193801,
+   "code": "Dg4yDKlCl3z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime"
+  },
+  "Dg5ND9pkYh_": {
+   "source": "indianexpress",
+   "createdUtc": 1797190202,
+   "code": "Dg5ND9pkYh_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-canada-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & Canada Sign CEPA"
+   ],
+   "sub": "Historic trade pact aims for $48B by 2030.",
+   "photo": "Ottawa Canada parliament building",
+   "caption": "🤝 India and Canada have successfully concluded negotiations for a landmark Comprehensive Economic Partnership Agreement!\n\n🇨🇦 The historic pact was announced by Prime Minister Narendra Modi and Canadian PM Mark Carney during their talks in Ottawa, where official MoUs were also exchanged.\n\n📈 The agreement aims to reduce tariffs, expand market access, and significantly boost bilateral trade to 70 billion Canadian dollars by 2030.\n\n🌍 This major economic milestone marks a vibrant new chapter in the friendship between the two nations.\n\nHave you been following these international trade updates? 👇",
+   "tags": [
+    "India Canada trade",
+    "Narendra Modi",
+    "Mark Carney",
+    "Chennai news today",
+    "Tamil Nadu business"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg5i89Mne7P": {
+   "source": "timesnow",
+   "createdUtc": 1797187315,
+   "code": "Dg5i89Mne7P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5eSJ0Bwvx": {
+   "source": "timesnow",
+   "createdUtc": 1797184838,
+   "code": "Dg5eSJ0Bwvx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5q7DkmfVk": {
+   "source": "cnnnews18",
+   "createdUtc": 1797191490,
+   "code": "Dg5q7DkmfVk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "Modi Arrives In Miami"
+   ],
+   "sub": "PM Modi attends G20 Leaders Summit in the US.",
+   "photo": "Miami Florida cityscape skyline",
+   "caption": "🌍 PM Modi has arrived in Miami, United States, to attend the 21st G20 Leaders Summit!\n\n🤝 The visit includes key discussions on global economic growth, energy security, and emerging technologies, alongside a bilateral meeting with US President Donald Trump.\n\n💼 The long-pending India-US trade agreement is a major focus during these high-level diplomatic engagements.\n\n🌟 Prime Minister Modi is set to highlight India's priorities, including inclusive growth, technology-led development, and the concerns of the Global South.\n\nWhat are your thoughts on these global trade talks? 👇",
+   "tags": [
+    "Narendra Modi",
+    "G20 Summit",
+    "India US relations",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg5ktOIjFCx": {
+   "source": "cnnnews18",
+   "createdUtc": 1797188206,
+   "code": "Dg5ktOIjFCx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg5fwE5Eogo": {
+   "source": "cnnnews18",
+   "createdUtc": 1797185608,
+   "code": "Dg5fwE5Eogo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5ekZSEspq": {
+   "source": "cnnnews18",
+   "createdUtc": 1797184988,
+   "code": "Dg5ekZSEspq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime"
   }
  },
  "published": [
@@ -23794,5 +23866,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
