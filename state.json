@@ -1,36 +1,5 @@
 {
  "posts": {
-  "DgwingiEsr_": {
-   "source": "timesofindia",
-   "createdUtc": 1796885101,
-   "code": "DgwingiEsr_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwkaTwjJD5": {
-   "source": "hindustantimes",
-   "createdUtc": 1796886099,
-   "code": "DgwkaTwjJD5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "DgwkjjbpU5y": {
-   "source": "indianexpress",
-   "createdUtc": 1796886137,
-   "code": "DgwkjjbpU5y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgwiymPhqx7": {
-   "source": "timesnow",
-   "createdUtc": 1796885211,
-   "code": "DgwiymPhqx7",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgwm5fpMdN1": {
    "source": "cnnnews18",
    "createdUtc": 1796887368,
@@ -77,50 +46,6 @@
    "code": "Dgwms9oDhyD",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgwlYl8CS_a": {
-   "source": "polimernews",
-   "createdUtc": 1796886572,
-   "code": "DgwlYl8CS_a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgwlBqDvSNY": {
-   "source": "polimernews",
-   "createdUtc": 1796886427,
-   "code": "DgwlBqDvSNY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgwj105kiAb": {
-   "source": "polimernews",
-   "createdUtc": 1796885800,
-   "code": "Dgwj105kiAb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "gold-price-fluctuation",
-   "scene": "business",
-   "head": [
-    "Gold Price May Drop"
-   ],
-   "sub": "US central bank rate hike may cause a price fall.",
-   "photo": "gold jewellery shop",
-   "caption": "📉 Gold prices are likely to drop sharply following the US central bank's decision to raise interest rates.\n\n💰 Gold expert sharing insights asks whether this is the right time to buy gold and how much prices might fall.\n\nAre you planning to buy gold now? 👇",
-   "tags": [
-    "Gold price Tamil Nadu",
-    "Chennai gold rate",
-    "Gold investment",
-    "Market news",
-    "Tamil Nadu business"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
   },
   "DgwpOWDo6Ba": {
    "source": "sunnews",
@@ -196,14 +121,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
   },
-  "DgwlYb9CVGB": {
-   "source": "sunnews",
-   "createdUtc": 1796886571,
-   "code": "DgwlYb9CVGB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
   "DgwotpmFasn": {
    "source": "the_hindu",
    "createdUtc": 1796888379,
@@ -226,13 +143,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life in Tamil Nadu"
-  },
-  "Dgwla46Eg_g": {
-   "source": "the_hindu",
-   "createdUtc": 1796886590,
-   "code": "Dgwla46Eg_g",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgwsMkqhmhE": {
    "source": "puthiyathalaimurai",
@@ -376,14 +286,6 @@
    "createdUtc": 1796887274,
    "code": "DgwmtxfBm4C",
    "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgwlCv7BxDk": {
-   "source": "newindianexpress",
-   "createdUtc": 1796886395,
-   "code": "DgwlCv7BxDk",
-   "rising": false,
    "status": "skipped",
    "reason": "Dull or procedural"
   },
@@ -21779,6 +21681,269 @@
    "rising": false,
    "status": "skipped",
    "reason": "Duplicate topic and lacks local relevance to Tamil Nadu."
+  },
+  "Dg3whePBn-z": {
+   "source": "hindustantimes",
+   "createdUtc": 1797145204,
+   "code": "Dg3whePBn-z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece/show clip about James Bond and Cambridge Union"
+  },
+  "Dg4RangvY3l": {
+   "source": "hindustantimes",
+   "createdUtc": 1797144540,
+   "code": "Dg4RangvY3l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/roundup post for real estate stories"
+  },
+  "Dg4PFVTn38H": {
+   "source": "hindustantimes",
+   "createdUtc": 1797143315,
+   "code": "Dg4PFVTn38H",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sri-lankan-president-republic-day",
+   "scene": "politics",
+   "head": [
+    "Sri Lankan President R-Day"
+   ],
+   "sub": "Anura Kumara Dissanayake is likely to be chief guest.",
+   "photo": "Republic Day parade New Delhi",
+   "caption": "🇱🇰 Sri Lankan President Anura Kumara Dissanayake is likely to be the chief guest at India's 78th Republic Day celebrations on January 26, 2027.\n\n🇮🇳 This marks the third time a Sri Lankan leader has been invited, following Sirimavo Bandaranaike in 1974 and J R Jayewardene in 1988.\n\n🤝 It is also the first time since Prime Minister Narendra Modi took office in 2014 that the slot has been given to a direct neighbour.\n\n💬 How significant is this diplomatic invite? 👇",
+   "tags": [
+    "Republic Day chief guest",
+    "Sri Lankan President",
+    "India diplomacy",
+    "Tamil Nadu news",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4L6TiH6NA": {
+   "source": "hindustantimes",
+   "createdUtc": 1797141601,
+   "code": "Dg4L6TiH6NA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "Modi's Ottawa Dinner Joke"
+   ],
+   "sub": "PM Modi joked about bank interest rates in Canada.",
+   "photo": "formal dinner table",
+   "caption": "🎭 Prime Minister Narendra Modi brought humour to a formal dinner hosted in his honour by Canadian Governor General Louise Arbour at Rideau Hall in Ottawa on Saturday evening, making a light-hearted remark about Canadian Prime Minister Mark Carney's background in banking.\n\n🏦 Referring to Carney's experience in the banking sector, Modi joked that he would steer clear of discussing interest rates during the dinner. The remark came after the two leaders held talks and announced the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA), besides agreeing to strengthen cooperation in several areas.\n\n💬 Did you expect this light moment during the visit? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Canada visit",
+    "Mark Carney",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4Ib_mH8FS": {
+   "source": "hindustantimes",
+   "createdUtc": 1797139801,
+   "code": "Dg4Ib_mH8FS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo gallery/celebrity fashion post"
+  },
+  "Dg3vmEhhjwa": {
+   "source": "hindustantimes",
+   "createdUtc": 1797138003,
+   "code": "Dg3vmEhhjwa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece/editorial content"
+  },
+  "Dg4BonUFkvR": {
+   "source": "hindustantimes",
+   "createdUtc": 1797136304,
+   "code": "Dg4BonUFkvR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Tech promo/feature without local news hook"
+  },
+  "Dg38aVaH9mb": {
+   "source": "hindustantimes",
+   "createdUtc": 1797135302,
+   "code": "Dg38aVaH9mb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi traffic accident statistics report"
+  },
+  "Dg4NJ5pCXON": {
+   "source": "indianexpress",
+   "createdUtc": 1797142308,
+   "code": "Dg4NJ5pCXON",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Podcast promotion without breaking news"
+  },
+  "Dg4GVm8i7Xx": {
+   "source": "indianexpress",
+   "createdUtc": 1797138756,
+   "code": "Dg4GVm8i7Xx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Tiger Caught"
+   ],
+   "sub": "The escaped tiger was safely recaptured alive.",
+   "photo": "zoo enclosure green trees",
+   "caption": "🐅 The tiger that escaped from Tamil Nadu’s Arignar Anna Zoological Park, popularly known as Vandalur Zoo, has been safely recaptured alive, according to Tamil Nadu Forest Minister RV Ranjith Kumar.\n\n🌳 The incident occurred at the prominent zoo in Tamil Nadu, sparking widespread concern before forest department teams successfully tracked and secured the animal.\n\n💬 Were you following this rescue operation? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai news",
+    "Tamil Nadu forest department",
+    "Vandalur Zoo",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg4T0coO8pi": {
+   "source": "timesnow",
+   "createdUtc": 1797145799,
+   "code": "Dg4T0coO8pi",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensory topic involving security and infiltration threats outside Tamil Nadu"
+  },
+  "Dg4RklHHyZb": {
+   "source": "timesnow",
+   "createdUtc": 1797144653,
+   "code": "Dg4RklHHyZb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & Canada Conclude CEPA"
+   ],
+   "sub": "Piyush Goyal calls the agreement balanced and robust.",
+   "photo": "trade agreement handshake documents",
+   "caption": "🤝 India and Canada have successfully concluded the Comprehensive Economic Partnership Agreement (CEPA)!\n\n💼 Union Minister Piyush Goyal stated that both countries crossed the hump well in time to deliver a robust, fair, and balanced agreement.\n\n🌐 The minister added that the deal respects the sensitivities of both economies and highlights their economic complementarity.\n\n📈 How do you think this trade agreement will impact businesses? 👇",
+   "tags": [
+    "India Canada trade",
+    "Piyush Goyal",
+    "CEPA agreement",
+    "Tamil Nadu business",
+    "Chennai economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4QIIoBZwa": {
+   "source": "timesnow",
+   "createdUtc": 1797143872,
+   "code": "Dg4QIIoBZwa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "PM Modi Welcomed in Ottawa"
+   ],
+   "sub": "Mark Carney greeted PM Modi with a warm Namaste.",
+   "photo": "Parliament Hill Ottawa building",
+   "caption": "🇮🇳 Prime Minister Narendra Modi was greeted with a warm 'Namaste' and folded hands by Prime Minister Mark Carney on Parliament Hill in Ottawa.\n\n🤝 The two leaders exchanged pleasantries ahead of official engagements during Modi's visit to Canada.\n\n🌍 The gesture set a cordial tone as both nations look to strengthen bilateral relations and cooperation.\n\n💭 What are your thoughts on this diplomatic meeting? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Canada visit",
+    "Mark Carney",
+    "Tamil Nadu politics",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4OXYGw-gm": {
+   "source": "timesnow",
+   "createdUtc": 1797142972,
+   "code": "Dg4OXYGw-gm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "New Chapter in India-Canada"
+   ],
+   "sub": "Piyush Goyal says CEPA brings mojo back.",
+   "photo": "business handshake partners",
+   "caption": "📈 Union Minister Piyush Goyal stated that India and Canada have brought the mojo back into their partnership.\n\n🤝 The countries started a new chapter in their relationship with the conclusion of the CEPA agreement.\n\n💼 The minister believes the milestone pact will strongly benefit both economies.\n\n💭 Are you following these trade developments? 👇",
+   "tags": [
+    "India Canada relations",
+    "Piyush Goyal",
+    "CEPA trade pact",
+    "Tamil Nadu trade",
+    "Chennai market"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4KnEyyaGh": {
+   "source": "timesnow",
+   "createdUtc": 1797142648,
+   "code": "Dg4KnEyyaGh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Interview snippet/career reflection without major news impact"
+  },
+  "Dg4MwKUH1ID": {
+   "source": "timesnow",
+   "createdUtc": 1797142093,
+   "code": "Dg4MwKUH1ID",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Concert banter and commentary from outside Tamil Nadu"
+  },
+  "Dg4L0GyN-dv": {
+   "source": "timesnow",
+   "createdUtc": 1797141602,
+   "code": "Dg4L0GyN-dv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensationalized political dispute from another state without local relevance"
+  },
+  "Dg4IvToN4bO": {
+   "source": "timesnow",
+   "createdUtc": 1797139988,
+   "code": "Dg4IvToN4bO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Anniversary commemoration without local daily impact or breaking development"
   }
  },
  "published": [
@@ -22772,5 +22937,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
