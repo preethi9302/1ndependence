@@ -1,98 +1,9 @@
 {
  "posts": {
-  "DgxQZC8Ddhk": {
-   "source": "abpnadu",
-   "createdUtc": 1796909136,
-   "code": "DgxQZC8Ddhk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "DgxQQy9O4Up": {
-   "source": "abpnadu",
-   "createdUtc": 1796909054,
-   "code": "DgxQQy9O4Up",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxP5TAFXkl": {
-   "source": "abpnadu",
-   "createdUtc": 1796908865,
-   "code": "DgxP5TAFXkl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxPR79IX_R": {
-   "source": "abpnadu",
-   "createdUtc": 1796908555,
-   "code": "DgxPR79IX_R",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "makkal-kaavalan-ambedkar-name",
-   "scene": "cinema",
-   "head": [
-    "Manikandan As SI"
-   ],
-   "sub": "Actor Manikandan expresses joy over the new role.",
-   "photo": "police officer uniform",
-   "caption": "🎬 Actor Manikandan has expressed his emotional thoughts about playing an SI named Ambedkar.\n\n📱 The announcement was shared online, creating a buzz among fans of the actor.\n\n👇 Are you excited to watch this film? Let us know your thoughts!\n\n[Manikandan, Makkal Kaavalan, Tamil cinema, Chennai cinema news, Tamil Nadu movies]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Manikandan",
-    "Makkal Kaavalan",
-    "Tamil cinema",
-    "Chennai cinema news",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgxPR79IX_R.jpg",
-   "photoPage": "https://www.rawpixel.com/image/8726328/photo-image-public-domain-person",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796913969/pypflukjffpz7sbuzobo.jpg",
-   "publishingAt": 1796913913
-  },
-  "DgxQT74TJYk": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796909080,
-   "code": "DgxQT74TJYk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxP4rkz_cW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796908917,
-   "code": "DgxP4rkz_cW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kallakurichi-school-crime"
-  },
-  "DgxP0KzzHTe": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796908821,
-   "code": "DgxP0KzzHTe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chennai-street-vendor-incident"
-  },
   "DgxS9e4tDZy": {
    "source": "ndtv",
    "createdUtc": 1796910516,
    "code": "DgxS9e4tDZy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxPctKBNah": {
-   "source": "ndtv",
-   "createdUtc": 1796908667,
-   "code": "DgxPctKBNah",
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -106,14 +17,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "tiger-escape-chennai"
   },
-  "DgxRAS1CAf4": {
-   "source": "hindustantimes",
-   "createdUtc": 1796909401,
-   "code": "DgxRAS1CAf4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgxVIxOCkoV": {
    "source": "indianexpress",
    "createdUtc": 1796911737,
@@ -121,14 +24,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxlmDwJWnx": {
-   "source": "indianexpress",
-   "createdUtc": 1796909761,
-   "code": "DgxlmDwJWnx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dgxa53qRL5K": {
    "source": "timesnow",
@@ -233,13 +128,6 @@
    "createdUtc": 1796910718,
    "code": "DgxS7Jlhj9k",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgxR6raDGYf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796909919,
-   "code": "DgxR6raDGYf",
-   "rising": true,
    "status": "unjudged"
   },
   "DgxcyEyNEU4": {
@@ -22070,7 +21958,7 @@
    "createdUtc": 1797163477,
    "code": "Dg41igtmPNc",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "virat-kohli-century-anushka",
    "scene": "cricket",
@@ -22079,7 +21967,7 @@
    ],
    "sub": "Anushka Sharma praised Virat Kohli's ODI century.",
    "photo": "cricket bat stadium",
-   "caption": "🏏 Did you see this special social media reaction after the match? \n\n❤️ Bollywood actor Anushka Sharma reacted to Virat Kohli's brilliant century by praising him on her Instagram Story with the message 'Class is permanent'. \n\n🏏 She applauded her husband's impressive batting performance and consistency during the first ODI match against Sri Lanka.\n\nWhat is your favourite Virat Kohli innings? 👇",
+   "caption": "🏏 Did you see this special social media reaction after the match? \n\n❤️ Bollywood actor Anushka Sharma reacted to Virat Kohli's brilliant century by praising him on her Instagram Story with the message 'Class is permanent'. \n\n🏏 She applauded her husband's impressive batting performance and consistency during the first ODI match against Sri Lanka.\n\nWhat is your favourite Virat Kohli innings? 👇\n\n[Virat Kohli century, Anushka Sharma, IND vs SL ODI, Chennai cricket news, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Virat Kohli century",
     "Anushka Sharma",
@@ -22090,7 +21978,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg41igtmPNc.jpg",
+   "photoPage": "https://www.flickr.com/photos/40837632@N05/5756500202",
+   "credit": "Photo: Gareth1953 All Right Now · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797169543/hghg2vky8yzxlnsgfzqj.jpg",
+   "publishingAt": 1797169476
   },
   "Dg4z_Weyr3y": {
    "source": "indiatoday",
@@ -22385,6 +22278,110 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg4_V_ehH_C": {
+   "source": "ndtv",
+   "createdUtc": 1797168604,
+   "code": "Dg4_V_ehH_C",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu daily life, regional entertainment news outside target scope"
+  },
+  "Dg47x5XgD1M": {
+   "source": "ndtv",
+   "createdUtc": 1797166748,
+   "code": "Dg47x5XgD1M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sports match stats, no direct Chennai or Tamil Nadu angle"
+  },
+  "Dg44gb6BWdp": {
+   "source": "ndtv",
+   "createdUtc": 1797165004,
+   "code": "Dg44gb6BWdp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Cultural video report without local Chennai or Tamil Nadu significance"
+  },
+  "Dg41Axjh11e": {
+   "source": "ndtv",
+   "createdUtc": 1797163205,
+   "code": "Dg41Axjh11e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "News from Jammu and Kashmir, not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg4ysT1E7G3": {
+   "source": "ndtv",
+   "createdUtc": 1797161984,
+   "code": "Dg4ysT1E7G3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bihar political leadership change, outside Tamil Nadu scope"
+  },
+  "Dg4xoBuh-3g": {
+   "source": "ndtv",
+   "createdUtc": 1797161405,
+   "code": "Dg4xoBuh-3g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Book discussion / health interview feature"
+  },
+  "Dg4sdmaE-mS": {
+   "source": "ndtv",
+   "createdUtc": 1797159302,
+   "code": "Dg4sdmaE-mS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "manipur-crpf-usra-arrests"
+  },
+  "Dg4sd7En89a": {
+   "source": "hindustantimes",
+   "createdUtc": 1797167702,
+   "code": "Dg4sd7En89a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo gallery / nostalgia promo post"
+  },
+  "Dg44iY4zo-a": {
+   "source": "hindustantimes",
+   "createdUtc": 1797165007,
+   "code": "Dg44iY4zo-a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Viral video clip / social media buzz"
+  },
+  "Dg4qtw-H8Jl": {
+   "source": "hindustantimes",
+   "createdUtc": 1797162302,
+   "code": "Dg4qtw-H8Jl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National memorial event in New Delhi without Chennai or Tamil Nadu local impact"
+  },
+  "Dg4uVrIH9UF": {
+   "source": "hindustantimes",
+   "createdUtc": 1797159701,
+   "code": "Dg4uVrIH9UF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg44dxRJ6fZ": {
+   "source": "indianexpress",
+   "createdUtc": 1797165004,
+   "code": "Dg44dxRJ6fZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Diplomatic photo caption without sufficient local context"
+  },
+  "Dg5GLoFkUj7": {
+   "source": "indianexpress",
+   "createdUtc": 1797161400,
+   "code": "Dg5GLoFkUj7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -23411,5 +23408,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
