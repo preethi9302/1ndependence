@@ -1,21 +1,5 @@
 {
  "posts": {
-  "DgxLFuKifC5": {
-   "source": "indianexpress",
-   "createdUtc": 1796941802,
-   "code": "DgxLFuKifC5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu focus"
-  },
-  "DgyS7tuhCzV": {
-   "source": "polimernews",
-   "createdUtc": 1796944051,
-   "code": "DgyS7tuhCzV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
   "Dgxy592yggl": {
    "source": "indiatoday",
    "createdUtc": 1796949003,
@@ -30,14 +14,6 @@
    "code": "DgyVqgcjb6l",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dgxxzx0SI2n": {
-   "source": "indiatoday",
-   "createdUtc": 1796941804,
-   "code": "Dgxxzx0SI2n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and outside local daily life scope"
   },
   "DgyewNHBu4O": {
    "source": "abpnadu",
@@ -22745,6 +22721,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime"
+  },
+  "Dg59KKlGIab": {
+   "source": "indiatoday",
+   "createdUtc": 1797201002,
+   "code": "Dg59KKlGIab",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg52SR8hA6a": {
+   "source": "indiatoday",
+   "createdUtc": 1797197405,
+   "code": "Dg52SR8hA6a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5oh1NmMII": {
+   "source": "indiatoday",
+   "createdUtc": 1797193801,
+   "code": "Dg5oh1NmMII",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -23793,5 +23793,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
