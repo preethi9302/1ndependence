@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dgx2mdNOP3j": {
-   "source": "polimernews",
-   "createdUtc": 1796929197,
-   "code": "Dgx2mdNOP3j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
   "Dgx6DCfDsrW": {
    "source": "thanthitv",
    "createdUtc": 1796930997,
@@ -27,21 +19,6 @@
    "source": "thanthitv",
    "createdUtc": 1796930092,
    "code": "Dgx4ZCzgb4V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgx2FH5gXHn": {
-   "source": "thanthitv",
-   "createdUtc": 1796928880,
-   "code": "Dgx2FH5gXHn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgx2An0AWQ1": {
-   "source": "thanthitv",
-   "createdUtc": 1796928843,
-   "code": "Dgx2An0AWQ1",
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
@@ -70,21 +47,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Nagpur-based Food Safety Officer Dr Archana Khandare has questioned her suspension by Maharashtra FDA Commissioner Tukaram Mundhe in an emotional video that has gone viral. She said she worked till midnight or 1 am, often leaving her children at home, despite being specially abled. Khandare was among five FDA officials suspended over alleged irregularities and procedural lapses during inspections and seizure operations."
-  },
-  "Dgx1FK-kwek": {
-   "source": "indiatoday",
-   "createdUtc": 1796928355,
-   "code": "Dgx1FK-kwek",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgx06ffyVvW": {
-   "source": "indiatoday",
-   "createdUtc": 1796928344,
-   "code": "Dgx06ffyVvW",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgyLjdLMoIL": {
    "source": "ndtv",
@@ -22534,6 +22496,54 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg5VJd-BuLV": {
+   "source": "news7tamil",
+   "createdUtc": 1797180050,
+   "code": "Dg5VJd-BuLV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg5U7RZB-p-": {
+   "source": "news7tamil",
+   "createdUtc": 1797179934,
+   "code": "Dg5U7RZB-p-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg5UYRvB9lz": {
+   "source": "news7tamil",
+   "createdUtc": 1797179647,
+   "code": "Dg5UYRvB9lz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg5UCBHhD1S": {
+   "source": "news7tamil",
+   "createdUtc": 1797179465,
+   "code": "Dg5UCBHhD1S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg5TsGghvDB": {
+   "source": "news7tamil",
+   "createdUtc": 1797179285,
+   "code": "Dg5TsGghvDB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg5SrHahDnI": {
+   "source": "news7tamil",
+   "createdUtc": 1797178753,
+   "code": "Dg5SrHahDnI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "vague"
   }
  },
  "published": [
@@ -23582,5 +23592,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
