@@ -1,45 +1,5 @@
 {
  "posts": {
-  "Dgw87UYiODl": {
-   "source": "indianexpress",
-   "createdUtc": 1796900402,
-   "code": "Dgw87UYiODl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensistive topic or outside regional relevance"
-  },
-  "Dgw-nTXymoE": {
-   "source": "timesnow",
-   "createdUtc": 1796899802,
-   "code": "Dgw-nTXymoE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside core regional focus for Chennai audience"
-  },
-  "Dgw-ZncBiMe": {
-   "source": "timesnow",
-   "createdUtc": 1796899731,
-   "code": "Dgw-ZncBiMe",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu daily relevance and local impact"
-  },
-  "DgxBRdJCElg": {
-   "source": "cnnnews18",
-   "createdUtc": 1796901193,
-   "code": "DgxBRdJCElg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic or outside core regional focus"
-  },
-  "Dgw_KvnNUWc": {
-   "source": "cnnnews18",
-   "createdUtc": 1796900093,
-   "code": "Dgw_KvnNUWc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story"
-  },
   "DgxEfXvDX-2": {
    "source": "polimernews",
    "createdUtc": 1796902900,
@@ -92,14 +52,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgxBOaMABDD": {
-   "source": "polimernews",
-   "createdUtc": 1796901207,
-   "code": "DgxBOaMABDD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
   "DgxEsDpIe3R": {
    "source": "sunnews",
    "createdUtc": 1796903032,
@@ -143,29 +95,6 @@
    "createdUtc": 1796901376,
    "code": "DgxBieToRja",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgxAgwWowGO": {
-   "source": "sunnews",
-   "createdUtc": 1796900866,
-   "code": "DgxAgwWowGO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled or low appeal"
-  },
-  "Dgw_e8mIWLl": {
-   "source": "sunnews",
-   "createdUtc": 1796900259,
-   "code": "Dgw_e8mIWLl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled or low appeal"
-  },
-  "Dgw-ms2jW2R": {
-   "source": "the_hindu",
-   "createdUtc": 1796899794,
-   "code": "Dgw-ms2jW2R",
-   "rising": true,
    "status": "unjudged"
   },
   "DgxHd5TpC43": {
@@ -22195,6 +22124,197 @@
    "rising": false,
    "status": "skipped",
    "reason": "video clip without substantive news developments"
+  },
+  "Dg4u9-MoGva": {
+   "source": "polimernews",
+   "createdUtc": 1797160033,
+   "code": "Dg4u9-MoGva",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4tGX_jkPT": {
+   "source": "polimernews",
+   "createdUtc": 1797159091,
+   "code": "Dg4tGX_jkPT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4rm_dE0ub": {
+   "source": "polimernews",
+   "createdUtc": 1797158303,
+   "code": "Dg4rm_dE0ub",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4rV1SCd25": {
+   "source": "polimernews",
+   "createdUtc": 1797158164,
+   "code": "Dg4rV1SCd25",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4qXw5GVJv": {
+   "source": "polimernews",
+   "createdUtc": 1797157690,
+   "code": "Dg4qXw5GVJv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4olXnEsVG": {
+   "source": "polimernews",
+   "createdUtc": 1797156710,
+   "code": "Dg4olXnEsVG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Tamil Nadu or Chennai focused"
+  },
+  "Dg4oTimFM6O": {
+   "source": "polimernews",
+   "createdUtc": 1797156573,
+   "code": "Dg4oTimFM6O",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mettupalayam-elephant-camp",
+   "scene": "general",
+   "head": [
+    "Temple Elephants Head Out"
+   ],
+   "sub": "Mettupalayam rejuvenation camp starts tomorrow.",
+   "photo": "elephant walking forest path",
+   "caption": "🐘 Temple elephants from across Tamil Nadu are on the move to Mettupalayam!\n\n🛕 The much-awaited special rejuvenation camp for temple elephants is set to begin tomorrow in Mettupalayam, Coimbatore district.\n\n🌴 Cute elephants from various major temples in the state have started their journey to the camp site.\n\nAre you excited to see updates from the elephant camp? 👇",
+   "tags": [
+    "Mettupalayam elephant camp",
+    "Tamil Nadu temple elephants",
+    "Coimbatore news",
+    "Tamil Nadu tourism",
+    "Elephant rejuvenation camp"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg4n60oIPEw": {
+   "source": "polimernews",
+   "createdUtc": 1797156337,
+   "code": "Dg4n60oIPEw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4vvfhorZd": {
+   "source": "sunnews",
+   "createdUtc": 1797160442,
+   "code": "Dg4vvfhorZd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4uzUmidVK": {
+   "source": "sunnews",
+   "createdUtc": 1797159945,
+   "code": "Dg4uzUmidVK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg4ubtMIN_7": {
+   "source": "sunnews",
+   "createdUtc": 1797159755,
+   "code": "Dg4ubtMIN_7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4uUz9oOk5": {
+   "source": "sunnews",
+   "createdUtc": 1797159698,
+   "code": "Dg4uUz9oOk5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sun-pharma-organon-acquisition",
+   "scene": "business",
+   "head": [
+    "Sun Pharma Acquires Organon"
+   ],
+   "sub": "Sun Pharma has acquired the Organon company.",
+   "photo": "pharmaceutical company building",
+   "caption": "💊 Sun Pharma acquires Organon!\n\n🏢 Sun Pharma has announced the acquisition of Organon in a major business development.\n\n📈 The acquisition marks a significant move by the company in the pharmaceutical sector.\n\nWhat are your thoughts on this business move? 👇",
+   "tags": [
+    "Sun Pharma",
+    "Organon acquisition",
+    "Tamil Nadu business",
+    "Chennai business news",
+    "pharma news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4st1FIS8L": {
+   "source": "sunnews",
+   "createdUtc": 1797158855,
+   "code": "Dg4st1FIS8L",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4sk8ftKs2": {
+   "source": "sunnews",
+   "createdUtc": 1797158794,
+   "code": "Dg4sk8ftKs2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4rHu6IzKA": {
+   "source": "sunnews",
+   "createdUtc": 1797158090,
+   "code": "Dg4rHu6IzKA",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-shortage",
+   "scene": "weather",
+   "head": [
+    "Chennai Water Level at 30%"
+   ],
+   "sub": "Low northeast monsoon leaves city lakes at 30% storage.",
+   "photo": "empty water reservoir lake",
+   "caption": "⚠️ Chennai's water storage drops down to just 30% in major lakes due to a northeast monsoon deficit.\n\n💧 The reservoirs supplying drinking water to Chennai are currently holding only 30 percent of their total water capacity.\n\n🌧️ The shortage comes in the wake of deficient rainfall during the recent northeast monsoon season.\n\nHave you noticed any changes in your water supply recently? 👇",
+   "tags": [
+    "Chennai water shortage",
+    "Chennai news today",
+    "Tamil Nadu weather",
+    "Chennai reservoirs",
+    "Northeast monsoon"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg4qZQaI6zv": {
+   "source": "sunnews",
+   "createdUtc": 1797157638,
+   "code": "Dg4qZQaI6zv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Tamil Nadu or Chennai focused"
+  },
+  "Dg4dc0Ci3Pz": {
+   "source": "the_hindu",
+   "createdUtc": 1797151088,
+   "code": "Dg4dc0Ci3Pz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23202,5 +23322,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
