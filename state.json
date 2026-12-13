@@ -1,13 +1,5 @@
 {
  "posts": {
-  "DgyLjdLMoIL": {
-   "source": "ndtv",
-   "createdUtc": 1796940186,
-   "code": "DgyLjdLMoIL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
   "DgxLFuKifC5": {
    "source": "indianexpress",
    "createdUtc": 1796941802,
@@ -23801,5 +23793,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
