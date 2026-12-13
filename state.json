@@ -1,30 +1,5 @@
 {
  "posts": {
-  "DgxS9e4tDZy": {
-   "source": "ndtv",
-   "createdUtc": 1796910516,
-   "code": "DgxS9e4tDZy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxV4xwhJqa": {
-   "source": "hindustantimes",
-   "createdUtc": 1796912047,
-   "code": "DgxV4xwhJqa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgxVIxOCkoV": {
-   "source": "indianexpress",
-   "createdUtc": 1796911737,
-   "code": "DgxVIxOCkoV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgxa53qRL5K": {
    "source": "timesnow",
    "createdUtc": 1796914673,
@@ -60,27 +35,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgxVOHiFrqk": {
-   "source": "timesnow",
-   "createdUtc": 1796911651,
-   "code": "DgxVOHiFrqk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxUtLElxQ4": {
-   "source": "timesnow",
-   "createdUtc": 1796911420,
-   "code": "DgxUtLElxQ4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxUd0JPTZ-": {
-   "source": "timesnow",
-   "createdUtc": 1796911256,
-   "code": "DgxUd0JPTZ-",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxbdFtCIjH": {
    "source": "cnnnews18",
    "createdUtc": 1796914920,
@@ -107,27 +61,6 @@
    "createdUtc": 1796913264,
    "code": "DgxYS9QCLvW",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgxViB0iHvq": {
-   "source": "cnnnews18",
-   "createdUtc": 1796911814,
-   "code": "DgxViB0iHvq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxVAPFCEQi": {
-   "source": "cnnnews18",
-   "createdUtc": 1796911538,
-   "code": "DgxVAPFCEQi",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxS7Jlhj9k": {
-   "source": "cnnnews18",
-   "createdUtc": 1796910718,
-   "code": "DgxS7Jlhj9k",
-   "rising": false,
    "status": "unjudged"
   },
   "DgxcyEyNEU4": {
@@ -294,28 +227,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "puducherry-child-death"
   },
-  "DgxV0roIbyK": {
-   "source": "sunnews",
-   "createdUtc": 1796912045,
-   "code": "DgxV0roIbyK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or speech without direct local impact"
-  },
-  "DgxUxhEoFkA": {
-   "source": "sunnews",
-   "createdUtc": 1796911421,
-   "code": "DgxUxhEoFkA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxUVR5kzuq": {
-   "source": "sunnews",
-   "createdUtc": 1796911186,
-   "code": "DgxUVR5kzuq",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxaXwni8Ui": {
    "source": "the_hindu",
    "createdUtc": 1796914492,
@@ -348,22 +259,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National political statement without direct daily impact on Tamil Nadu"
-  },
-  "DgxU4uyibAk": {
-   "source": "the_hindu",
-   "createdUtc": 1796911618,
-   "code": "DgxU4uyibAk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu news"
-  },
-  "DgxTTtti-ix": {
-   "source": "the_hindu",
-   "createdUtc": 1796910653,
-   "code": "DgxTTtti-ix",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Generic promo post about reading books"
   },
   "DgxfxOohEbX": {
    "source": "puthiyathalaimurai",
@@ -601,27 +496,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgxVmOXmcG6": {
-   "source": "newindianexpress",
-   "createdUtc": 1796911888,
-   "code": "DgxVmOXmcG6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxT9BLiBQU": {
-   "source": "newindianexpress",
-   "createdUtc": 1796911024,
-   "code": "DgxT9BLiBQU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxSyj9joBt": {
-   "source": "newindianexpress",
-   "createdUtc": 1796910404,
-   "code": "DgxSyj9joBt",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxjXSWD7T_": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796919124,
@@ -752,13 +626,6 @@
    "source": "thenewsminute",
    "createdUtc": 1796912943,
    "code": "DgxXiM8tlNd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxUnvtFxfz": {
-   "source": "thenewsminute",
-   "createdUtc": 1796911390,
-   "code": "DgxUnvtFxfz",
    "rising": false,
    "status": "unjudged"
   },
@@ -22382,6 +22249,176 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg5C1KJI3Za": {
+   "source": "timesnow",
+   "createdUtc": 1797170445,
+   "code": "Dg5C1KJI3Za",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
+  },
+  "Dg4670USf0S": {
+   "source": "timesnow",
+   "createdUtc": 1797166448,
+   "code": "Dg4670USf0S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
+  },
+  "Dg45Go0SDFH": {
+   "source": "timesnow",
+   "createdUtc": 1797165348,
+   "code": "Dg45Go0SDFH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4zVnKSYKN": {
+   "source": "timesnow",
+   "createdUtc": 1797162758,
+   "code": "Dg4zVnKSYKN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "No local Chennai or Tamil Nadu relevance, routine national political party meeting in Bihar."
+  },
+  "Dg4zbOyyD7h": {
+   "source": "timesnow",
+   "createdUtc": 1797162371,
+   "code": "Dg4zbOyyD7h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-telangana-fir"
+  },
+  "Dg4wG21SDqM": {
+   "source": "timesnow",
+   "createdUtc": 1797160631,
+   "code": "Dg4wG21SDqM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Chennai region"
+  },
+  "Dg49XGeIEM9": {
+   "source": "cnnnews18",
+   "createdUtc": 1797167577,
+   "code": "Dg49XGeIEM9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
+  },
+  "Dg45tXfhS_z": {
+   "source": "cnnnews18",
+   "createdUtc": 1797165704,
+   "code": "Dg45tXfhS_z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections"
+  },
+  "Dg45PKqiP2x": {
+   "source": "cnnnews18",
+   "createdUtc": 1797165415,
+   "code": "Dg45PKqiP2x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg42YcQCCTK": {
+   "source": "cnnnews18",
+   "createdUtc": 1797163918,
+   "code": "Dg42YcQCCTK",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg42DMGgNEV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797163747,
+   "code": "Dg42DMGgNEV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4034toLgE": {
+   "source": "cnnnews18",
+   "createdUtc": 1797163127,
+   "code": "Dg4034toLgE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
+  },
+  "Dg4zFitoAyp": {
+   "source": "cnnnews18",
+   "createdUtc": 1797162191,
+   "code": "Dg4zFitoAyp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4x-9TiPvY": {
+   "source": "cnnnews18",
+   "createdUtc": 1797161612,
+   "code": "Dg4x-9TiPvY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Chennai region"
+  },
+  "Dg5C4ksDkIB": {
+   "source": "polimernews",
+   "createdUtc": 1797170612,
+   "code": "Dg5C4ksDkIB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg49HVQuHab": {
+   "source": "polimernews",
+   "createdUtc": 1797167534,
+   "code": "Dg49HVQuHab",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg48q9UFWVf": {
+   "source": "polimernews",
+   "createdUtc": 1797167254,
+   "code": "Dg48q9UFWVf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "erode-lorry-accident-borkur"
+  },
+  "Dg48nAane2B": {
+   "source": "polimernews",
+   "createdUtc": 1797167184,
+   "code": "Dg48nAane2B",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg47unUHaIh": {
+   "source": "polimernews",
+   "createdUtc": 1797166722,
+   "code": "Dg47unUHaIh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg47h9ugWP0": {
+   "source": "polimernews",
+   "createdUtc": 1797166675,
+   "code": "Dg47h9ugWP0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg46tX6gLjc": {
+   "source": "polimernews",
+   "createdUtc": 1797166251,
+   "code": "Dg46tX6gLjc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg46VxWndLe": {
+   "source": "polimernews",
+   "createdUtc": 1797165994,
+   "code": "Dg46VxWndLe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
   }
  },
  "published": [
@@ -23419,5 +23456,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
