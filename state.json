@@ -1,28 +1,5 @@
 {
  "posts": {
-  "Dgx6DCfDsrW": {
-   "source": "thanthitv",
-   "createdUtc": 1796930997,
-   "code": "Dgx6DCfDsrW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgx5V1OgTBb": {
-   "source": "thanthitv",
-   "createdUtc": 1796930589,
-   "code": "Dgx5V1OgTBb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgx4ZCzgb4V": {
-   "source": "thanthitv",
-   "createdUtc": 1796930092,
-   "code": "Dgx4ZCzgb4V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "DgyH5AbDdm0": {
    "source": "indiatoday",
    "createdUtc": 1796938201,
@@ -39,14 +16,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgx6IC5hQe5": {
-   "source": "indiatoday",
-   "createdUtc": 1796931006,
-   "code": "Dgx6IC5hQe5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Nagpur-based Food Safety Officer Dr Archana Khandare has questioned her suspension by Maharashtra FDA Commissioner Tukaram Mundhe in an emotional video that has gone viral. She said she worked till midnight or 1 am, often leaving her children at home, despite being specially abled. Khandare was among five FDA officials suspended over alleged irregularities and procedural lapses during inspections and seizure operations."
   },
   "DgyLjdLMoIL": {
    "source": "ndtv",
@@ -22544,6 +22513,138 @@
    "rising": true,
    "status": "skipped",
    "reason": "vague"
+  },
+  "Dg5olu0hV8M": {
+   "source": "indiatoday",
+   "createdUtc": 1797190206,
+   "code": "Dg5olu0hV8M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations, religion or caste conflict, elections (including results) or unrelated national news outside Chennai/Tamil Nadu scope without local daily life impact"
+  },
+  "Dg5iQ33td8Q": {
+   "source": "indiatoday",
+   "createdUtc": 1797187036,
+   "code": "Dg5iQ33td8Q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5grmtGOxd": {
+   "source": "indiatoday",
+   "createdUtc": 1797186095,
+   "code": "Dg5grmtGOxd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5ghl9SrGR": {
+   "source": "indiatoday",
+   "createdUtc": 1797186041,
+   "code": "Dg5ghl9SrGR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts, or unrelated to Chennai/Tamil Nadu daily life"
+  },
+  "Dg5dm5Ey7r2": {
+   "source": "indiatoday",
+   "createdUtc": 1797184486,
+   "code": "Dg5dm5Ey7r2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts, or unrelated to Chennai/Tamil Nadu daily life"
+  },
+  "Dg5dFf-GJp_": {
+   "source": "indiatoday",
+   "createdUtc": 1797184210,
+   "code": "Dg5dFf-GJp_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5cuDySV8I": {
+   "source": "indiatoday",
+   "createdUtc": 1797184059,
+   "code": "Dg5cuDySV8I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5cRlkyMQZ": {
+   "source": "indiatoday",
+   "createdUtc": 1797183824,
+   "code": "Dg5cRlkyMQZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5XuOSDytK": {
+   "source": "abpnadu",
+   "createdUtc": 1797181435,
+   "code": "Dg5XuOSDytK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5XQBUkx9x": {
+   "source": "abpnadu",
+   "createdUtc": 1797181181,
+   "code": "Dg5XQBUkx9x",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5Wc7-Bcvm": {
+   "source": "abpnadu",
+   "createdUtc": 1797180734,
+   "code": "Dg5Wc7-Bcvm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5WS1flTb1": {
+   "source": "abpnadu",
+   "createdUtc": 1797180685,
+   "code": "Dg5WS1flTb1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5V8GQjsHJ": {
+   "source": "abpnadu",
+   "createdUtc": 1797180499,
+   "code": "Dg5V8GQjsHJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5WHplTk5Q": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797182688,
+   "code": "Dg5WHplTk5Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5V0RqT_l6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797180422,
+   "code": "Dg5V0RqT_l6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg5VkmszNeO": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797180328,
+   "code": "Dg5VkmszNeO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kanimozhi-chennai-speech-dmk"
+  },
+  "Dg5VnOozLhF": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797180296,
+   "code": "Dg5VnOozLhF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "supreme-court-direct-election-plea"
   }
  },
  "published": [
@@ -23592,5 +23693,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
