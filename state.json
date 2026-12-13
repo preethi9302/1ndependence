@@ -8,13 +8,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu and outside local daily life scope"
   },
-  "DgyVqgcjb6l": {
-   "source": "indiatoday",
-   "createdUtc": 1796945401,
-   "code": "DgyVqgcjb6l",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgyewNHBu4O": {
    "source": "abpnadu",
    "createdUtc": 1796950205,
@@ -147,14 +140,6 @@
    "createdUtc": 1796949002,
    "code": "DgxJ8uZiuiO",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgwlA2NiN2g": {
-   "source": "indianexpress",
-   "createdUtc": 1796945400,
-   "code": "DgwlA2NiN2g",
-   "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
@@ -23793,5 +23778,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
