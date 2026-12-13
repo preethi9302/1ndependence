@@ -1,146 +1,5 @@
 {
  "posts": {
-  "DgwE6RVBFKI": {
-   "source": "news7tamil",
-   "createdUtc": 1796869547,
-   "code": "DgwE6RVBFKI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague caption with only hashtags and no explanatory text."
-  },
-  "DgwGlK1hvwE": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796870424,
-   "code": "DgwGlK1hvwE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption without sufficient details about the Israel confidence vote."
-  },
-  "DgwGbGmBWte": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796870386,
-   "code": "DgwGbGmBWte",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Update"
-   ],
-   "sub": "Minister shares latest details on the search.",
-   "photo": "forest search operation",
-   "caption": "🐅 Minister releases new information regarding the missing Vandalur tiger! \n\n📍 The update comes amid an ongoing search operation in Vandalur.\n\n🔍 Authorities continue their efforts to locate the animal safely.\n\nHave you been following this search? 👇",
-   "tags": [
-    "Vandalur tiger search",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur forest",
-    "Tiger escape Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgwEyKohfLs": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796869482,
-   "code": "DgwEyKohfLs",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "6th Day Tiger Search"
-   ],
-   "sub": "Intense search underway for the escaped tiger.",
-   "photo": "dense forest jungle",
-   "caption": "🐅 The intense search for the tiger that escaped from the rehabilitation center enters its 6th day! \n\n📍 The operation continues with high alertness in the area.\n\n🔍 Teams are working round the clock to track down the animal.\n\nWhat are your thoughts on this ongoing search? 👇",
-   "tags": [
-    "Vandalur tiger search",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Tiger missing Chennai",
-    "Vandalur updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgwEV_3BdHN": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796869251,
-   "code": "DgwEV_3BdHN",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "weather",
-   "head": [
-    "Vandalur School Holiday"
-   ],
-   "sub": "Schools and colleges shut today due to tiger panic.",
-   "photo": "empty school building",
-   "caption": "🏫 Schools and colleges in Vandalur have been declared a holiday today! \n\n📍 The sudden closure affects educational institutions in the Vandalur area.\n\n⚠️ The decision comes amid the ongoing search for the missing tiger.\n\nDid this holiday affect your plans today? 👇",
-   "tags": [
-    "Vandalur school holiday",
-    "Chennai news today",
-    "Tamil Nadu school leave",
-    "Vandalur tiger news",
-    "Chennai updates"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgwD4YVBj8s": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796869084,
-   "code": "DgwD4YVBj8s",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Kumki Elephants Deployed"
-   ],
-   "sub": "Live cameras capture start of operation with elephants.",
-   "photo": "elephant in forest",
-   "caption": "🐘 Kumki elephants have officially started their operation! \n\n📍 Live cameras captured shocking footage as the specialized team stepped in.\n\n🔍 The majestic animals are now part of the active search mission.\n\nHave you been keeping up with this operation? 👇",
-   "tags": [
-    "Kumki elephants Chennai",
-    "Vandalur tiger search",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Tiger rescue operation"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgwGkn_o0SS": {
-   "source": "indiatoday",
-   "createdUtc": 1796870417,
-   "code": "DgwGkn_o0SS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime-related news involving animal cruelty and death."
-  },
-  "DgwEjiCS8iG": {
-   "source": "indiatoday",
-   "createdUtc": 1796869401,
-   "code": "DgwEjiCS8iG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Bollywood celebrity spotting event, low local appeal for Chennai."
-  },
   "DgwJaiFpPwt": {
    "source": "abpnadu",
    "createdUtc": 1796871908,
@@ -155,14 +14,6 @@
    "code": "DgwIM52Jn04",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgwFGFiJoVG": {
-   "source": "abpnadu",
-   "createdUtc": 1796869644,
-   "code": "DgwFGFiJoVG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgwJfYZzC1q": {
    "source": "jayaplusnews",
@@ -205,28 +56,6 @@
    "status": "skipped",
    "reason": "Duplicate of Puducherry child death story already handled."
   },
-  "DgwGVIAzqZ0": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796870316,
-   "code": "DgwGVIAzqZ0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwFbacTkbs": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796869821,
-   "code": "DgwFbacTkbs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of Vandalur tiger search story already handled."
-  },
-  "DgwE9U7zoaM": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796869618,
-   "code": "DgwE9U7zoaM",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgwFf4VhPE-": {
    "source": "timesofindia",
    "createdUtc": 1796871601,
@@ -235,14 +64,6 @@
    "status": "skipped",
    "reason": "News from Surat, Gujarat; not relevant to Chennai or Tamil Nadu."
   },
-  "DgwEpJIv2kD": {
-   "source": "timesofindia",
-   "createdUtc": 1796869436,
-   "code": "DgwEpJIv2kD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgwMRZohDvz": {
    "source": "ndtv",
    "createdUtc": 1796873405,
@@ -250,14 +71,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "DgwFa2CB-Ei": {
-   "source": "ndtv",
-   "createdUtc": 1796869806,
-   "code": "DgwFa2CB-Ei",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries"
   },
   "DgwMRaeTQUp": {
    "source": "hindustantimes",
@@ -284,14 +97,6 @@
    "status": "skipped",
    "reason": "Statements, reactions, meetings"
   },
-  "DgwCf0VPA9H": {
-   "source": "hindustantimes",
-   "createdUtc": 1796869803,
-   "code": "DgwCf0VPA9H",
-   "rising": false,
-   "status": "skipped",
-   "reason": "News roundups and summaries"
-  },
   "DgwHhb_CVZQ": {
    "source": "indianexpress",
    "createdUtc": 1796873403,
@@ -307,14 +112,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Notices and promos"
-  },
-  "DgwFfHbkrRo": {
-   "source": "indianexpress",
-   "createdUtc": 1796869801,
-   "code": "DgwFfHbkrRo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not in Chennai"
   },
   "DgwQArEudhU": {
    "source": "timesnow",
@@ -347,22 +144,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International diplomatic visit with no local Tamil Nadu impact."
-  },
-  "DgwGkFXHVD5": {
-   "source": "timesnow",
-   "createdUtc": 1796870436,
-   "code": "DgwGkFXHVD5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
-  },
-  "DgwFWvHIv4H": {
-   "source": "timesnow",
-   "createdUtc": 1796869781,
-   "code": "DgwFWvHIv4H",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
   },
   "DgwPXGkiJWJ": {
    "source": "cnnnews18",
@@ -403,22 +184,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "International wildlife story from South Africa with no local connection."
-  },
-  "DgwFWYds9CZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796869780,
-   "code": "DgwFWYds9CZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/international diplomatic tour with no local Tamil Nadu angle."
-  },
-  "DgwE0CLtZla": {
-   "source": "cnnnews18",
-   "createdUtc": 1796869569,
-   "code": "DgwE0CLtZla",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and fails appeal threshold for local audience."
   },
   "DgwO0VTCIcR": {
    "source": "polimernews",
@@ -592,14 +357,6 @@
    "createdUtc": 1796874723,
    "code": "DgwOySdjVXS",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwGKO6CmoK": {
-   "source": "the_hindu",
-   "createdUtc": 1796870250,
-   "code": "DgwGKO6CmoK",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -21143,6 +20900,383 @@
     "dailyLife",
     "major"
    ]
+  },
+  "Dg3xRbtstQb": {
+   "source": "news7tamil",
+   "createdUtc": 1797127686,
+   "code": "Dg3xRbtstQb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3v-GlsDZF": {
+   "source": "news7tamil",
+   "createdUtc": 1797127003,
+   "code": "Dg3v-GlsDZF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3ufMIsk6Z": {
+   "source": "news7tamil",
+   "createdUtc": 1797126226,
+   "code": "Dg3ufMIsk6Z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3tU1usP3s": {
+   "source": "news7tamil",
+   "createdUtc": 1797125617,
+   "code": "Dg3tU1usP3s",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3sSVWsVeB": {
+   "source": "news7tamil",
+   "createdUtc": 1797125072,
+   "code": "Dg3sSVWsVeB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3rI-vMtDf": {
+   "source": "news7tamil",
+   "createdUtc": 1797124471,
+   "code": "Dg3rI-vMtDf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3qiHPsIpB": {
+   "source": "news7tamil",
+   "createdUtc": 1797124153,
+   "code": "Dg3qiHPsIpB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg31BDlh6KU": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797129835,
+   "code": "Dg31BDlh6KU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Where the captured tiger is being taken",
+   "photo": "zoo enclosure cage forest",
+   "caption": "🐅 Where is the rescued tiger being taken now?\n\n🌳 Forest department officials in Chengalpattu have shared details regarding the transport of the tiger captured near Vandalur after an intensive search operation.\n\n📍 The wildlife rescue team carried out the operation near Vandalur, utilizing tranquilizers to safely secure the animal following its escape.\n\n📋 Further updates on the tiger's health and its new location are awaited from the Tamil Nadu Forest Department.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai zoo news",
+    "Tamil Nadu forest department",
+    "Tiger rescue operation",
+    "Chengalpattu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg30a7JBVUd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797129398,
+   "code": "Dg30a7JBVUd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chengalpattu-school-food-market",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Schools Open?"
+   ],
+   "sub": "Important announcement on school and college status.",
+   "photo": "school building gate",
+   "caption": "🏫 Will schools and colleges function tomorrow in Vandalur?\n\n🏫 Authorities have released an important announcement regarding the status of educational institutions in Vandalur, Chengalpattu district, following the tiger rescue operation.\n\n📍 Parents and students have been waiting for clarity on whether normal classes will resume tomorrow.\n\nAre schools open in your area tomorrow? 👇",
+   "tags": [
+    "Vandalur school holiday",
+    "Chengalpattu colleges",
+    "Tamil Nadu school update",
+    "Chennai education news",
+    "Vandalur tiger news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg3zk7qBUCE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797129220,
+   "code": "Dg3zk7qBUCE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Surrounded"
+   ],
+   "sub": "Forest department sets up tree platform targets.",
+   "photo": "dense forest trees",
+   "caption": "🎯 How did the forest department close in on the tiger?\n\n🎯 Officials set up a platform on a tree and established specific targets to surround and corner the escaped tiger in Vandalur, Chengalpattu district.\n\n🌳 The specialized wildlife rescue teams executed the tactical move as part of the intensive search operation.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger search",
+    "Forest department operation",
+    "Chengalpattu wildlife",
+    "Chennai zoo tiger",
+    "Tamil Nadu forest news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3y-W9hkVz": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797128690,
+   "code": "Dg3y-W9hkVz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Trapped"
+   ],
+   "sub": "Plan A and B fail, Plan C catches the tiger.",
+   "photo": "wildlife rescue net",
+   "caption": "🐅 Plan A and B failed, but Plan C worked!\n\n🐅 After initial attempts did not pan out, the Tamil Nadu Forest Department shifted to Plan C, successfully trapping the escaped tiger in Vandalur, Chengalpattu district.\n\n📍 The multi-tier wildlife rescue operation finally cornered the animal after an intense search.\n\nDid you expect the search to end this way? 👇",
+   "tags": [
+    "Vandalur tiger captured",
+    "Tamil Nadu forest rescue",
+    "Chengalpattu tiger search",
+    "Chennai wildlife news",
+    "Zoo tiger update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3x462B4FG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797128086,
+   "code": "Dg3x462B4FG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger Caught Alive in TN"
+   ],
+   "sub": "Forest Minister releases emergency audio statement.",
+   "photo": "forest department jeep",
+   "caption": "🎙️ The tiger has been caught alive!\n\n🎙️ The Tamil Nadu Forest Minister released a breaking audio statement confirming the successful capture of the tiger during the operations in Vandalur, Chengalpattu district.\n\n🌳 The announcement brought relief to residents and officials after days of intensive search efforts by the forest department.\n\nWere you worried about the tiger's escape? 👇",
+   "tags": [
+    "Tamil Nadu forest minister",
+    "Vandalur tiger alive",
+    "Chengalpattu rescue news",
+    "Chennai local update",
+    "Tiger search operation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3xQWXhRAw": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797127777,
+   "code": "Dg3xQWXhRAw",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Why Tiger Eyes Covered"
+   ],
+   "sub": "Reason behind cloth tied over rescued tiger's eyes.",
+   "photo": "wildlife rescue operation",
+   "caption": "ผ้า Why was a cloth tied over the rescued tiger's eyes?\n\nผ้า Following the successful capture of the escaped tiger in Vandalur, Chengalpattu district, wildlife experts utilized specific protocols during the transport process.\n\n🐅 The measure is a standard procedure used by the Forest Department to keep the animal calm and reduce stress after tranquilization.\n\nDid you know why this is done? 👇",
+   "tags": [
+    "Vandalur tiger rescue",
+    "Tamil Nadu wildlife safety",
+    "Chengalpattu forest team",
+    "Chennai zoo animal care",
+    "Tiger capture details"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg3wSczBI0g": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797127460,
+   "code": "Dg3wSczBI0g",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "chennai",
+   "head": [
+    "Tiger Hunt Reaches Climax"
+   ],
+   "sub": "Forest department wraps up Vandalur search operation.",
+   "photo": "forest patrol team",
+   "caption": "🎬 The climax of the intense tiger search operation!\n\n🎬 The multi-day hunt for the escaped tiger in Vandalur, Chengalpattu district, has officially reached its conclusion as forest department teams executed their final strategy.\n\n🌳 Officials worked round the clock to track down and secure the animal safely without harm.\n\nGlad this operation ended safely? 👇",
+   "tags": [
+    "Vandalur tiger climax",
+    "Chennai wildlife hunt",
+    "Chengalpattu forest operation",
+    "Tamil Nadu zoo news",
+    "Tiger rescue update"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3vjlLBISp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797126993,
+   "code": "Dg3vjlLBISp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Caught"
+   ],
+   "sub": "Intense search ends as runaway tiger is secured.",
+   "photo": "forest rescue operation",
+   "caption": "🐅 How was the elusive tiger finally caught?\n\n🌲 Forest department and veterinary teams completed a tense search operation to secure the runaway tiger in Vandalur and Chengalpattu.\n\n🔍 The dramatic search involved multiple teams working around the clock before successfully tranquillising and capturing the animal.\n\nWere you relieved to hear the rescue news? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chengalpattu news",
+    "Chennai seithigal",
+    "Tamil Nadu forest department",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg30XiECIHN": {
+   "source": "indiatoday",
+   "createdUtc": 1797129308,
+   "code": "Dg30XiECIHN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-Canada Trade Pact"
+   ],
+   "sub": "PM Modi welcomes conclusion of CEPA negotiations.",
+   "photo": "international flags handshake",
+   "caption": "🤝 A major boost for economic ties between India and Canada!\n\n🤝 Prime Minister Narendra Modi welcomed the conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA), aiming to take bilateral trade to 70 billion Canadian dollars by 2030.\n\n📈 The pact is expected to create new opportunities for businesses, MSMEs, and startups, while boosting investments, jobs, and skilled professional mobility.\n\nWill this trade pact impact local businesses? 👇",
+   "tags": [
+    "India Canada trade agreement",
+    "Narendra Modi Canada",
+    "CEPA trade deal",
+    "Tamil Nadu business news",
+    "Chennai trade update"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg3zFBZSjsm": {
+   "source": "indiatoday",
+   "createdUtc": 1797128673,
+   "code": "Dg3zFBZSjsm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "Canada Calls Pact Historic"
+   ],
+   "sub": "PM Mark Carney and Modi announce trade agreement.",
+   "photo": "prime minister meeting",
+   "caption": "🌍 A historic milestone for global trade partnerships!\n\n🤝 Canadian Prime Minister Mark Carney announced the conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA) alongside Prime Minister Narendra Modi.\n\n🇨🇦 Carney called the pact historic, stating it will open markets, create opportunities for future generations, and send a global message about openness and democracy, with both countries aiming to sign in 2027.\n\nWhat are your thoughts on this agreement? 👇",
+   "tags": [
+    "Mark Carney India visit",
+    "India Canada FTA",
+    "CEPA agreement 2027",
+    "Tamil Nadu global trade",
+    "Chennai economics news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg3wwSDyEJZ": {
+   "source": "indiatoday",
+   "createdUtc": 1797127454,
+   "code": "Dg3wwSDyEJZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg3t5kCSYgi": {
+   "source": "indiatoday",
+   "createdUtc": 1797125955,
+   "code": "Dg3t5kCSYgi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg3tFqxI1ZO": {
+   "source": "indiatoday",
+   "createdUtc": 1797125492,
+   "code": "Dg3tFqxI1ZO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg3rO23S5q3": {
+   "source": "indiatoday",
+   "createdUtc": 1797124521,
+   "code": "Dg3rO23S5q3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg3mGfNo_Iz": {
+   "source": "indiatoday",
+   "createdUtc": 1797121802,
+   "code": "Dg3mGfNo_Iz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -22098,5 +22232,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
