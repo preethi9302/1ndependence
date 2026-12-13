@@ -7,34 +7,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgxYhqtS76Y": {
-   "source": "timesnow",
-   "createdUtc": 1796913387,
-   "code": "DgxYhqtS76Y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxYYi1NSRs": {
-   "source": "timesnow",
-   "createdUtc": 1796913310,
-   "code": "DgxYYi1NSRs",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxX5VZMyeE": {
-   "source": "timesnow",
-   "createdUtc": 1796913054,
-   "code": "DgxX5VZMyeE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxWVq-wS_P": {
-   "source": "timesnow",
-   "createdUtc": 1796912264,
-   "code": "DgxWVq-wS_P",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgxbdFtCIjH": {
    "source": "cnnnews18",
    "createdUtc": 1796914920,
@@ -47,20 +19,6 @@
    "createdUtc": 1796914027,
    "code": "DgxZvrwBSls",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgxYmr0B58x": {
-   "source": "cnnnews18",
-   "createdUtc": 1796913428,
-   "code": "DgxYmr0B58x",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxYS9QCLvW": {
-   "source": "cnnnews18",
-   "createdUtc": 1796913264,
-   "code": "DgxYS9QCLvW",
-   "rising": true,
    "status": "unjudged"
   },
   "DgxcyEyNEU4": {
@@ -95,27 +53,6 @@
    "source": "polimernews",
    "createdUtc": 1796914515,
    "code": "DgxanlaFpB0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxZSOFkyx9": {
-   "source": "polimernews",
-   "createdUtc": 1796913811,
-   "code": "DgxZSOFkyx9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxYksxCX83": {
-   "source": "polimernews",
-   "createdUtc": 1796913410,
-   "code": "DgxYksxCX83",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxYUI2gZVi": {
-   "source": "polimernews",
-   "createdUtc": 1796913298,
-   "code": "DgxYUI2gZVi",
    "rising": false,
    "status": "unjudged"
   },
@@ -218,15 +155,6 @@
     "dailyLife"
    ]
   },
-  "DgxYEpHoHJ_": {
-   "source": "sunnews",
-   "createdUtc": 1796913225,
-   "code": "DgxYEpHoHJ_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
   "DgxaXwni8Ui": {
    "source": "the_hindu",
    "createdUtc": 1796914492,
@@ -251,14 +179,6 @@
    ],
    "urgent": false,
    "flags": []
-  },
-  "DgxXW8ei1qA": {
-   "source": "the_hindu",
-   "createdUtc": 1796912820,
-   "code": "DgxXW8ei1qA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National political statement without direct daily impact on Tamil Nadu"
   },
   "DgxfxOohEbX": {
    "source": "puthiyathalaimurai",
@@ -489,13 +409,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgxWf9VB_DP": {
-   "source": "newindianexpress",
-   "createdUtc": 1796912323,
-   "code": "DgxWf9VB_DP",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgxjXSWD7T_": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796919124,
@@ -594,20 +507,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgxY1ZYEbqj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796913579,
-   "code": "DgxY1ZYEbqj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxX6sXGtWS": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796913103,
-   "code": "DgxX6sXGtWS",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgxe6YZhEsu": {
    "source": "thenewsminute",
    "createdUtc": 1796916734,
@@ -619,13 +518,6 @@
    "source": "thenewsminute",
    "createdUtc": 1796915822,
    "code": "DgxdFWNB3DI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxXiM8tlNd": {
-   "source": "thenewsminute",
-   "createdUtc": 1796912943,
-   "code": "DgxXiM8tlNd",
    "rising": false,
    "status": "unjudged"
   },
@@ -22419,6 +22311,199 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dg5HFWBotGA": {
+   "source": "sunnews",
+   "createdUtc": 1797172679,
+   "code": "Dg5HFWBotGA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg5FKnYIRn9": {
+   "source": "sunnews",
+   "createdUtc": 1797171674,
+   "code": "Dg5FKnYIRn9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "Dg5ETR8CX9S": {
+   "source": "sunnews",
+   "createdUtc": 1797171217,
+   "code": "Dg5ETR8CX9S",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5DCvfIyod": {
+   "source": "sunnews",
+   "createdUtc": 1797170614,
+   "code": "Dg5DCvfIyod",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5CiwZI1yw": {
+   "source": "sunnews",
+   "createdUtc": 1797170299,
+   "code": "Dg5CiwZI1yw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5BY8bowt_": {
+   "source": "sunnews",
+   "createdUtc": 1797169766,
+   "code": "Dg5BY8bowt_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mannargudi-crop-failure",
+   "scene": "general",
+   "head": [
+    "Samba Crops Wither"
+   ],
+   "sub": "Mannargudi farmers demand ₹40,000 per acre relief.",
+   "photo": "withered paddy crops field",
+   "caption": "🌾 Crops turn to dust without water in Mannargudi!\n\n📉 In the Baingattur area near Mannargudi, Samba crops have completely withered due to a lack of water, leaving farmers in deep distress.\n\n💧 Heartbreaking visuals showed farmers lying down in their parched fields and weeping over their lost livelihood.\n\n📝 The affected farmers have appealed to the Tamil Nadu government to provide a relief of ₹40,000 per acre for their losses.\n\nHave you heard about similar crop issues in your region? 👇",
+   "tags": [
+    "Mannargudi news",
+    "Tamil Nadu farmers",
+    "Samba crops withered",
+    "crop relief demand",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg5AQjZBz5k": {
+   "source": "sunnews",
+   "createdUtc": 1797169127,
+   "code": "Dg5AQjZBz5k",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vijay-norway-sleep-explanation",
+   "scene": "politics",
+   "head": [
+    "Minister Defends Vijay"
+   ],
+   "sub": "Fatigue led to sleep at Nobel event, says Raj Mohan.",
+   "photo": "official event stage lights",
+   "caption": "😴 Was it just travel fatigue?\n\n📍 Minister Raj Mohan has stepped forward to offer an explanation regarding Chief Minister Vijay appearing to doze off at the Nobel Prize event.\n\n🗣️ According to the minister, exhaustion from continuous travel caused him to briefly fall asleep during the ceremony.\n\nHave you ever struggled with extreme travel fatigue? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Norway event",
+    "Vijay news",
+    "Chennai politics",
+    "TN government"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg4_q1cIlUy": {
+   "source": "sunnews",
+   "createdUtc": 1797168873,
+   "code": "Dg4_q1cIlUy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chrompet-christmas-rally"
+  },
+  "Dg41ahCiGk9": {
+   "source": "the_hindu",
+   "createdUtc": 1797163500,
+   "code": "Dg41ahCiGk9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "This post contains political criticism and allegations, which do not meet the criteria for urgent alerts or high-impact daily life effects under current guidelines."
+  },
+  "Dg5GJhcp4fX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797172188,
+   "code": "Dg5GJhcp4fX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story"
+  },
+  "Dg5FXGkAWP2": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171786,
+   "code": "Dg5FXGkAWP2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5FN_jwsEW": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171714,
+   "code": "Dg5FN_jwsEW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips, wishes, promos"
+  },
+  "Dg5FMJVs7CH": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171697,
+   "code": "Dg5FMJVs7CH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mimisal-heroin-seizure"
+  },
+  "Dg5E83dQBnM": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171572,
+   "code": "Dg5E83dQBnM",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5E4Q7yJfC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171534,
+   "code": "Dg5E4Q7yJfC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5Ev7zAViz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797171474,
+   "code": "Dg5Ev7zAViz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic"
+  },
+  "Dg5A2p1QnI5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797169425,
+   "code": "Dg5A2p1QnI5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "udhayanidhi-norway-trip-query",
+   "scene": "politics",
+   "head": [
+    "Udhayanidhi Questions Trip"
+   ],
+   "sub": "Stall over Norway tour details questioned.",
+   "photo": "political meeting podium microphones",
+   "caption": "❓ Why hide Norway trip details?\n\n📍 Udhayanidhi has raised sharp questions regarding the government's transparency over the Chief Minister's recent trip to Norway.\n\n🗣️ Speaking out, he questioned why the details surrounding the visit are being kept under wraps by the administration.\n\nWhat are your thoughts on this political debate? 👇",
+   "tags": [
+    "Udhayanidhi Stalini",
+    "Tamil Nadu politics",
+    "Norway tour",
+    "Chennai news",
+    "TN political updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -23456,5 +23541,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
