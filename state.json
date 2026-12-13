@@ -1,22 +1,5 @@
 {
  "posts": {
-  "DgwraqIA00O": {
-   "source": "timesofindia",
-   "createdUtc": 1796898605,
-   "code": "DgwraqIA00O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: religion or caste conflict",
-   "story": "thiruparankundram-urs-festival"
-  },
-  "Dgw4-fikmq0": {
-   "source": "hindustantimes",
-   "createdUtc": 1796898602,
-   "code": "Dgw4-fikmq0",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, religion or caste conflict, elections (including results)"
-  },
   "Dgw87UYiODl": {
    "source": "indianexpress",
    "createdUtc": 1796900402,
@@ -24,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensistive topic or outside regional relevance"
-  },
-  "Dgw8sACiAJw": {
-   "source": "indianexpress",
-   "createdUtc": 1796898794,
-   "code": "Dgw8sACiAJw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption without enough details of the outcome"
   },
   "Dgw-nTXymoE": {
    "source": "timesnow",
@@ -48,23 +23,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Outside Tamil Nadu daily relevance and local impact"
-  },
-  "Dgw8tuXyzYK": {
-   "source": "timesnow",
-   "createdUtc": 1796898805,
-   "code": "Dgw8tuXyzYK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside core regional focus for Chennai audience"
-  },
-  "Dgw6wfSOHqx": {
-   "source": "timesnow",
-   "createdUtc": 1796897804,
-   "code": "Dgw6wfSOHqx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "janhvi-kapoor-intruder"
   },
   "DgxBRdJCElg": {
    "source": "cnnnews18",
@@ -210,22 +168,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dgw8WuciydX": {
-   "source": "the_hindu",
-   "createdUtc": 1796898804,
-   "code": "Dgw8WuciydX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled or low appeal"
-  },
-  "Dgw6i4DmaOk": {
-   "source": "the_hindu",
-   "createdUtc": 1796897706,
-   "code": "Dgw6i4DmaOk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled or low appeal"
-  },
   "DgxHd5TpC43": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796904446,
@@ -352,31 +294,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "sensitive topic (keyword check)"
-  },
-  "Dgw90qCh7gl": {
-   "source": "newindianexpress",
-   "createdUtc": 1796899387,
-   "code": "Dgw90qCh7gl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgw7Mtihc4J": {
-   "source": "newindianexpress",
-   "createdUtc": 1796898050,
-   "code": "Dgw7Mtihc4J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
-  "Dgw6m1Thzco": {
-   "source": "newindianexpress",
-   "createdUtc": 1796897822,
-   "code": "Dgw6m1Thzco",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "khan-sir-patna-car-accident"
   },
   "DgxLXvpjfdD": {
    "source": "newstamil24x7digital",
@@ -22075,6 +21992,209 @@
    "status": "skipped",
    "reason": "Same story from several channels is posted once",
    "story": "vandalur-tiger-search"
+  },
+  "Dg4qxvqJ6RA": {
+   "source": "indianexpress",
+   "createdUtc": 1797157805,
+   "code": "Dg4qxvqJ6RA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dg4WJtyi0Qm": {
+   "source": "indianexpress",
+   "createdUtc": 1797154203,
+   "code": "Dg4WJtyi0Qm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine political argument and defamation threat"
+  },
+  "Dg4fqV6iXfG": {
+   "source": "indianexpress",
+   "createdUtc": 1797152011,
+   "code": "Dg4fqV6iXfG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "duplicate story already covered from earlier post"
+  },
+  "Dg4VYstirl3": {
+   "source": "indianexpress",
+   "createdUtc": 1797150603,
+   "code": "Dg4VYstirl3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: corporate crime and irregularity accusations",
+   "story": "adani-green-tarali-inquiry"
+  },
+  "Dg4rmZFNRIR": {
+   "source": "timesnow",
+   "createdUtc": 1797158286,
+   "code": "Dg4rmZFNRIR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "BJP Lauds Modi on CEPA Deal"
+   ],
+   "sub": "BJP praises PM Modi after CEPA trade breakthrough.",
+   "photo": "Indian flag currency trade",
+   "caption": "📈 BJP has lauded Prime Minister Narendra Modi's leadership following a major CEPA trade breakthrough for India.\n\n🏛️ Party leaders stated that India has successfully concluded free trade agreements with 39 countries while safeguarding domestic sectors.\n\n🌍 The developments are being hailed globally as proof of India's growing economic strength and strategic trade acumen.\n\nWhat are your thoughts on this trade milestone? 👇",
+   "tags": [
+    "India trade deal",
+    "PM Modi news",
+    "Tamil Nadu business",
+    "Chennai economy",
+    "BJP news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4qxksnKMB": {
+   "source": "timesnow",
+   "createdUtc": 1797157855,
+   "code": "Dg4qxksnKMB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions and political opinions without local impact do not meet the appeal threshold."
+  },
+  "Dg4pAYAynA8": {
+   "source": "timesnow",
+   "createdUtc": 1797156908,
+   "code": "Dg4pAYAynA8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "manipur-crpf-usra-arrests"
+  },
+  "Dg4kvxMhFNm": {
+   "source": "timesnow",
+   "createdUtc": 1797154674,
+   "code": "Dg4kvxMhFNm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Safe"
+   ],
+   "sub": "Recaptured tiger stays in Vandalur rescue centre.",
+   "photo": "Bengal tiger wildlife rescue center",
+   "caption": "🐅 The recaptured 12-year-old male tiger that sparked an eight-day search near Chennai will live out its life at the Arignar Anna Zoological Park's rescue centre.\n\n🌳 Forest officials confirmed that Central Zoo Authority guidelines prevent conflict animals from being shown to the public.\n\n🏥 The animal remains stable and healthy under continuous veterinary care following its escape on December 5.\n\n🔍 Authorities have launched a full inquiry into the security lapse and plan a comprehensive infrastructure upgrade.\n\nHave you been following this wildlife operation? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur zoo tiger",
+    "Tamil Nadu wildlife",
+    "Chennai tiger search",
+    "Arignar Anna Zoological Park"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg4if4BuBNs": {
+   "source": "timesnow",
+   "createdUtc": 1797153493,
+   "code": "Dg4if4BuBNs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine pre-match practice session"
+  },
+  "Dg4goQbJYsz": {
+   "source": "timesnow",
+   "createdUtc": 1797152528,
+   "code": "Dg4goQbJYsz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine informal political interaction"
+  },
+  "Dg4fzizuzT4": {
+   "source": "timesnow",
+   "createdUtc": 1797152083,
+   "code": "Dg4fzizuzT4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4fCeAhXiL": {
+   "source": "timesnow",
+   "createdUtc": 1797151681,
+   "code": "Dg4fCeAhXiL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: crime accusations and riot trial",
+   "story": "delhi-riots-bail-hearing"
+  },
+  "Dg4qP7poL-R": {
+   "source": "cnnnews18",
+   "createdUtc": 1797157557,
+   "code": "Dg4qP7poL-R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "prakash-raj-telangana-fir"
+  },
+  "Dg4pJFzCLAE": {
+   "source": "cnnnews18",
+   "createdUtc": 1797156977,
+   "code": "Dg4pJFzCLAE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Concert events outside Chennai do not directly affect daily life or meet the local relevance threshold."
+  },
+  "Dg4naV5CLuE": {
+   "source": "cnnnews18",
+   "createdUtc": 1797156070,
+   "code": "Dg4naV5CLuE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Cultural events outside Chennai do not meet the local news or appeal threshold."
+  },
+  "Dg4nX6gIEFb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797156050,
+   "code": "Dg4nX6gIEFb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dg4mORJldV3": {
+   "source": "cnnnews18",
+   "createdUtc": 1797155446,
+   "code": "Dg4mORJldV3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Celebrity concert reactions lack local impact and do not meet the appeal threshold."
+  },
+  "Dg4lOosOm0T": {
+   "source": "cnnnews18",
+   "createdUtc": 1797155003,
+   "code": "Dg4lOosOm0T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political statements and legislative debates outside Tamil Nadu do not affect local daily life."
+  },
+  "Dg4kSz0FYz1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797154435,
+   "code": "Dg4kSz0FYz1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "social media clip and personal reaction"
+  },
+  "Dg4j6GrFfwQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797154233,
+   "code": "Dg4j6GrFfwQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "video clip without substantive news developments"
   }
  },
  "published": [
@@ -23082,5 +23202,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
