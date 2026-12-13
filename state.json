@@ -1,129 +1,5 @@
 {
  "posts": {
-  "DgwzibplC1T": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796894015,
-   "code": "DgwzibplC1T",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "cm-vijay-norway-visit",
-   "scene": "cinema",
-   "head": [
-    "CM Vijay Seen in Norway"
-   ],
-   "sub": "Actor and leader Vijay spotted in Norway with a baby",
-   "photo": "Norway snowy landscape street",
-   "caption": "👶 Look who was spotted abroad!\n\n✈️ Tamil Nadu political leader and actor Vijay was recently seen in Norway.\n\n🤗 He was captured holding and cuddling a baby during his visit, creating a buzz among fans.\n\nHave you seen these viral travel photos yet? 👇\n\n[CM Vijay Norway, Tamil Nadu news, Vijay viral news, Norway trip, Chennai cinema]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "CM Vijay Norway",
-    "Tamil Nadu news",
-    "Vijay viral news",
-    "Norway trip",
-    "Chennai cinema"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgwzibplC1T.jpg",
-   "photoPage": "https://www.flickr.com/photos/29160242@N08/6829346599",
-   "credit": "Photo: Trondheim byarkiv · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796895967/gobjbeg3pox6s1sfr1uk.jpg",
-   "publishingAt": 1796895910
-  },
-  "DgwzAzqj2q4": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796893741,
-   "code": "DgwzAzqj2q4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "wayanad-bus-staff-rescue",
-   "scene": "general",
-   "head": [
-    "Bus Staff Save Passenger"
-   ],
-   "sub": "Alert Wayanad bus crew saves a fainting woman passenger",
-   "photo": "moving bus road Kerala",
-   "caption": "🚌 Quick thinking saves a life!\n\n📍 A female passenger suddenly fainted inside a moving private bus in Kerala's Wayanad district.\n\n👏 The alert bus staff acted swiftly to rescue her in time.\n\n🌟 Appreciations are pouring in from all corners for the crew's humanity and prompt response.\n\nWould you know what to do in an emergency like this? 👇",
-   "tags": [
-    "Wayanad bus news",
-    "Kerala news today",
-    "Tamil Nadu updates",
-    "Bus staff rescue",
-    "Chennai trending"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dgwx8IfD7x6": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796893190,
-   "code": "Dgwx8IfD7x6",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "ponmudi-red-soil-case",
-   "scene": "politics",
-   "head": [
-    "Ponmudi Withdraws Plea"
-   ],
-   "sub": "DMK leader Ponmudi drops plea to unfreeze properties",
-   "photo": "court building law symbol",
-   "caption": "⚖️ A sudden legal twist in the red soil case!\n\n🏛️ DMK leader Ponmudi has withdrawn his petition seeking to unfreeze properties attached in connection with the red soil irregularities case.\n\n📁 The Enforcement Directorate had previously attached the assets during the investigation.\n\nWhat are your thoughts on this legal development? 👇\n\n[Ponmudi case ED, DMK news Tamil Nadu, Red soil scam, Chennai politics, Tamil Nadu court]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Ponmudi case ED",
-    "DMK news Tamil Nadu",
-    "Red soil scam",
-    "Chennai politics",
-    "Tamil Nadu court"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgwx8IfD7x6.jpg",
-   "photoPage": "https://www.flickr.com/photos/61533954@N00/9483954667",
-   "credit": "Photo: Dimitry B · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796903166/enjvfdroejxw6rvjazb5.jpg",
-   "publishingAt": 1796903101
-  },
-  "Dgww2Vwj5Bo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796892608,
-   "code": "Dgww2Vwj5Bo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwxoS7AFCY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796893029,
-   "code": "DgwxoS7AFCY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Statements, reactions and meetings regarding court verdicts do not meet the appeal threshold."
-  },
-  "DgwxkelG2KP": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796892986,
-   "code": "DgwxkelG2KP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International auction records lack sufficient local relevance for Chennai."
-  },
-  "DgwwaCeCdgF": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796892351,
-   "code": "DgwwaCeCdgF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and reactions without direct policy changes are skipped."
-  },
   "Dgw2tIbnJdF": {
    "source": "news7tamil",
    "createdUtc": 1796895673,
@@ -238,14 +114,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgwzYw6BRLP": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796894033,
-   "code": "DgwzYw6BRLP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgw5teryvQp": {
    "source": "indiatoday",
    "createdUtc": 1796897278,
@@ -268,20 +136,6 @@
    "createdUtc": 1796894906,
    "code": "Dgw1SCOh6vL",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgwyx0cSeCr": {
-   "source": "indiatoday",
-   "createdUtc": 1796893672,
-   "code": "Dgwyx0cSeCr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwyCrrhevZ": {
-   "source": "indiatoday",
-   "createdUtc": 1796893207,
-   "code": "DgwyCrrhevZ",
-   "rising": true,
    "status": "unjudged"
   },
   "Dgw31fiCSDH": {
@@ -307,20 +161,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgwx5L1JcLZ": {
-   "source": "abpnadu",
-   "createdUtc": 1796893131,
-   "code": "Dgwx5L1JcLZ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgwxnl8DBUP": {
-   "source": "abpnadu",
-   "createdUtc": 1796893013,
-   "code": "Dgwxnl8DBUP",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgw6WF0zCVJ": {
    "source": "jayaplusnews",
@@ -431,14 +271,6 @@
    "status": "skipped",
    "reason": "promos"
   },
-  "DgwyHKAkroz": {
-   "source": "timesofindia",
-   "createdUtc": 1796893202,
-   "code": "DgwyHKAkroz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
   "Dgw3TfPhR1a": {
    "source": "ndtv",
    "createdUtc": 1796896802,
@@ -472,22 +304,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "janhvi-kapoor-intruder"
   },
-  "DgwwsKpu5-t": {
-   "source": "ndtv",
-   "createdUtc": 1796892568,
-   "code": "DgwwsKpu5-t",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwwUosPnIU": {
-   "source": "ndtv",
-   "createdUtc": 1796892378,
-   "code": "DgwwUosPnIU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
   "Dgw4-fikmq0": {
    "source": "hindustantimes",
    "createdUtc": 1796898602,
@@ -511,15 +327,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgwvsIxBqhP": {
-   "source": "hindustantimes",
-   "createdUtc": 1796893203,
-   "code": "DgwvsIxBqhP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "khan-sir-patna-car-accident"
   },
   "Dgw87UYiODl": {
    "source": "indianexpress",
@@ -651,30 +458,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Same story as DgwxuKjiATK"
-  },
-  "DgwzlZYCD0x": {
-   "source": "cnnnews18",
-   "createdUtc": 1796894016,
-   "code": "DgwzlZYCD0x",
-   "rising": true,
-   "status": "skipped",
-   "reason": "dull or procedural"
-  },
-  "DgwyxqPB1tU": {
-   "source": "cnnnews18",
-   "createdUtc": 1796893595,
-   "code": "DgwyxqPB1tU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-urs-festival"
-  },
-  "DgwxuKjiATK": {
-   "source": "cnnnews18",
-   "createdUtc": 1796893039,
-   "code": "DgwxuKjiATK",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxEfXvDX-2": {
    "source": "polimernews",
@@ -816,14 +599,6 @@
    "source": "the_hindu",
    "createdUtc": 1796897706,
    "code": "Dgw6i4DmaOk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled or low appeal"
-  },
-  "DgwzDXwDa37": {
-   "source": "the_hindu",
-   "createdUtc": 1796893737,
-   "code": "DgwzDXwDa37",
    "rising": false,
    "status": "skipped",
    "reason": "Already handled or low appeal"
@@ -22136,6 +21911,168 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg4dn6KN-ox": {
+   "source": "thenewsminute",
+   "createdUtc": 1797151169,
+   "code": "Dg4dn6KN-ox",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4UGFeh4K6": {
+   "source": "thenewsminute",
+   "createdUtc": 1797145944,
+   "code": "Dg4UGFeh4K6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "low appeal film festival feature"
+  },
+  "Dg4SGDmtuWb": {
+   "source": "thenewsminute",
+   "createdUtc": 1797144981,
+   "code": "Dg4SGDmtuWb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo for show episode"
+  },
+  "Dg4QD5Qt-hH": {
+   "source": "thenewsminute",
+   "createdUtc": 1797143830,
+   "code": "Dg4QD5Qt-hH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo for website opinion piece"
+  },
+  "Dg4hqF3BYE4": {
+   "source": "news7tamil",
+   "createdUtc": 1797153054,
+   "code": "Dg4hqF3BYE4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4hBrRBT7H": {
+   "source": "news7tamil",
+   "createdUtc": 1797152724,
+   "code": "Dg4hBrRBT7H",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4gN-4htaa": {
+   "source": "news7tamil",
+   "createdUtc": 1797152300,
+   "code": "Dg4gN-4htaa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4eqIUAiz1": {
+   "source": "news7tamil",
+   "createdUtc": 1797151540,
+   "code": "Dg4eqIUAiz1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4eWPtO1P-": {
+   "source": "news7tamil",
+   "createdUtc": 1797151389,
+   "code": "Dg4eWPtO1P-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4deVGBto2": {
+   "source": "news7tamil",
+   "createdUtc": 1797150860,
+   "code": "Dg4deVGBto2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4dEucsjNi": {
+   "source": "news7tamil",
+   "createdUtc": 1797150666,
+   "code": "Dg4dEucsjNi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine alumni meet"
+  },
+  "Dg4chh4TLfa": {
+   "source": "news7tamil",
+   "createdUtc": 1797150414,
+   "code": "Dg4chh4TLfa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague to tell where it happened"
+  },
+  "Dg4gZM6Bfv8": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797152475,
+   "code": "Dg4gZM6Bfv8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4ernvBQjV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797151544,
+   "code": "Dg4ernvBQjV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4eAJjhWbO": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797151199,
+   "code": "Dg4eAJjhWbO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4Z4rOhk9O": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797149254,
+   "code": "Dg4Z4rOhk9O",
+   "rising": true,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dg4Z9EyBbUe": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797149070,
+   "code": "Dg4Z9EyBbUe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine political statement"
+  },
+  "Dg4X2U-B0FV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797148190,
+   "code": "Dg4X2U-B0FV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: religion or caste conflict",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "Dg4WE3vhjPd": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797147057,
+   "code": "Dg4WE3vhjPd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "birthday thank you statement"
+  },
+  "Dg4VhzcBdJq": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797146743,
+   "code": "Dg4VhzcBdJq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: elections",
+   "story": "rural-evm-tamil-nadu"
   }
  },
  "published": [
@@ -23132,5 +23069,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
