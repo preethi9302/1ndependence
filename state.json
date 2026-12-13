@@ -1,149 +1,5 @@
 {
  "posts": {
-  "Dgwm5fpMdN1": {
-   "source": "cnnnews18",
-   "createdUtc": 1796887368,
-   "code": "Dgwm5fpMdN1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "khan-sir-patna-car-accident"
-  },
-  "Dgwo3U-iSbT": {
-   "source": "polimernews",
-   "createdUtc": 1796888396,
-   "code": "Dgwo3U-iSbT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgwopcPj754": {
-   "source": "polimernews",
-   "createdUtc": 1796888320,
-   "code": "DgwopcPj754",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgwnHK4CXIM": {
-   "source": "polimernews",
-   "createdUtc": 1796887478,
-   "code": "DgwnHK4CXIM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "Dgwm1SwFSZq": {
-   "source": "polimernews",
-   "createdUtc": 1796887364,
-   "code": "Dgwm1SwFSZq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgwms9oDhyD": {
-   "source": "polimernews",
-   "createdUtc": 1796887318,
-   "code": "Dgwms9oDhyD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwpOWDo6Ba": {
-   "source": "sunnews",
-   "createdUtc": 1796888634,
-   "code": "DgwpOWDo6Ba",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "Dgwnk73okNV": {
-   "source": "sunnews",
-   "createdUtc": 1796887725,
-   "code": "Dgwnk73okNV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgwnfwijDm7": {
-   "source": "sunnews",
-   "createdUtc": 1796887679,
-   "code": "DgwnfwijDm7",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwnSEjIKJX": {
-   "source": "sunnews",
-   "createdUtc": 1796887571,
-   "code": "DgwnSEjIKJX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgwmUzQoqgx": {
-   "source": "sunnews",
-   "createdUtc": 1796887154,
-   "code": "DgwmUzQoqgx",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Tree Work"
-   ],
-   "sub": "Trees and lights being fixed near zoo compound wall.",
-   "photo": "zoo compound wall trees",
-   "caption": "🐅 Trees near the Vandalur Animal Rehabilitation Centre compound wall are being rapidly removed.\n\n🌳 Work to install electric lights in areas adjoining the compound wall is also underway.\n\nHave you noticed these changes near the zoo area? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Animal rescue",
-    "Vandalur seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgwmWv4oygz": {
-   "source": "sunnews",
-   "createdUtc": 1796887085,
-   "code": "DgwmWv4oygz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgwmGyDDDUS": {
-   "source": "sunnews",
-   "createdUtc": 1796886950,
-   "code": "DgwmGyDDDUS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgwotpmFasn": {
-   "source": "the_hindu",
-   "createdUtc": 1796888379,
-   "code": "DgwotpmFasn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwoiimCKNd": {
-   "source": "the_hindu",
-   "createdUtc": 1796888318,
-   "code": "DgwoiimCKNd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life in Tamil Nadu"
-  },
-  "DgwmYKYjeJq": {
-   "source": "the_hindu",
-   "createdUtc": 1796887092,
-   "code": "DgwmYKYjeJq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, and does not affect daily life in Tamil Nadu"
-  },
   "DgwsMkqhmhE": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796890180,
@@ -187,20 +43,6 @@
    "source": "puthiyathalaimurai",
    "createdUtc": 1796889091,
    "code": "DgwqLrIJo8B",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwpLqWpr9J": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796888623,
-   "code": "DgwpLqWpr9J",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgwo-dKBETE": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796888475,
-   "code": "Dgwo-dKBETE",
    "rising": false,
    "status": "unjudged"
   },
@@ -272,22 +114,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths"
-  },
-  "DgwosKgBL75": {
-   "source": "newindianexpress",
-   "createdUtc": 1796888351,
-   "code": "DgwosKgBL75",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths"
-  },
-  "DgwmtxfBm4C": {
-   "source": "newindianexpress",
-   "createdUtc": 1796887274,
-   "code": "DgwmtxfBm4C",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
   },
   "DgwzibplC1T": {
    "source": "newstamil24x7digital",
@@ -671,13 +497,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statement"
-  },
-  "DgwoVhpSrpT": {
-   "source": "indiatoday",
-   "createdUtc": 1796888122,
-   "code": "DgwoVhpSrpT",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgw31fiCSDH": {
    "source": "abpnadu",
@@ -21944,6 +21763,262 @@
    "rising": false,
    "status": "skipped",
    "reason": "Anniversary commemoration without local daily impact or breaking development"
+  },
+  "Dg4XP2sCPbD": {
+   "source": "cnnnews18",
+   "createdUtc": 1797147595,
+   "code": "Dg4XP2sCPbD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu."
+  },
+  "Dg4WbUPjUFD": {
+   "source": "cnnnews18",
+   "createdUtc": 1797147165,
+   "code": "Dg4WbUPjUFD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu."
+  },
+  "Dg4VRatCM_s": {
+   "source": "cnnnews18",
+   "createdUtc": 1797146559,
+   "code": "Dg4VRatCM_s",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4S-U1hLXs": {
+   "source": "cnnnews18",
+   "createdUtc": 1797145433,
+   "code": "Dg4S-U1hLXs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4SZ6xuyzT": {
+   "source": "cnnnews18",
+   "createdUtc": 1797145060,
+   "code": "Dg4SZ6xuyzT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "bengaluru-airport-ganja-bust"
+  },
+  "Dg4Qo_VjJ5E": {
+   "source": "cnnnews18",
+   "createdUtc": 1797144131,
+   "code": "Dg4Qo_VjJ5E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Out of state news not affecting daily life in Tamil Nadu"
+  },
+  "Dg4JPIkRxCG": {
+   "source": "cnnnews18",
+   "createdUtc": 1797140292,
+   "code": "Dg4JPIkRxCG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4IdNaBUiI": {
+   "source": "cnnnews18",
+   "createdUtc": 1797139986,
+   "code": "Dg4IdNaBUiI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Out of state news not affecting daily life in Tamil Nadu"
+  },
+  "Dg4XoyCBRV5": {
+   "source": "polimernews",
+   "createdUtc": 1797147845,
+   "code": "Dg4XoyCBRV5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ooty-food-festival",
+   "scene": "general",
+   "head": [
+    "Ooty Food Festival"
+   ],
+   "sub": "2-day food festival begins in the Nilgiris district.",
+   "photo": "Ooty food festival stalls",
+   "caption": "🍽️ A two-day food festival has officially begun in Ooty, Nilgiris district.\n\n📍 The event witnessed the participation of Union Minister of State Durgadas Uikey, Tamil Nadu Minister Vanniyarasu, and other dignitaries.\n\n🎉 Various traditional and special dishes are being showcased at the festival.\n\nHave you planned to visit Ooty this weekend? 👇",
+   "tags": [
+    "Ooty food festival",
+    "Nilgiris district",
+    "Tamil Nadu news",
+    "Chennai food events",
+    "Minister Durgadas Uikey"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg4Xc-YGfmn": {
+   "source": "polimernews",
+   "createdUtc": 1797147737,
+   "code": "Dg4Xc-YGfmn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and political debates are skipped."
+  },
+  "Dg4XEolEcKt": {
+   "source": "polimernews",
+   "createdUtc": 1797147541,
+   "code": "Dg4XEolEcKt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4WWauiCaJ": {
+   "source": "polimernews",
+   "createdUtc": 1797147151,
+   "code": "Dg4WWauiCaJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political figure temple visit."
+  },
+  "Dg4WWOJjG2U": {
+   "source": "polimernews",
+   "createdUtc": 1797147123,
+   "code": "Dg4WWOJjG2U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu."
+  },
+  "Dg4WPdYDEm0": {
+   "source": "polimernews",
+   "createdUtc": 1797147068,
+   "code": "Dg4WPdYDEm0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statements and remarks."
+  },
+  "Dg4VwAFxED2": {
+   "source": "polimernews",
+   "createdUtc": 1797146918,
+   "code": "Dg4VwAFxED2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-auto-protest",
+   "scene": "traffic",
+   "head": [
+    "Auto Drivers Protest"
+   ],
+   "sub": "Chennai auto drivers demand a ban on Ola and Uber.",
+   "photo": "auto rickshaw queue Chennai",
+   "caption": "🛺 Auto drivers in Chennai staged a protest demanding a ban on Ola and Uber for violating meter fares.\n\n📍 The demonstrators strongly urged the government to immediately launch and implement an official auto fare mobile application.\n\n📢 The protest highlights ongoing disputes over fair pricing and aggregator regulations in the city.\n\nDo you use app-based autos or regular meters? 👇",
+   "tags": [
+    "Chennai auto protest",
+    "Ola and Uber Chennai",
+    "Chennai transport news",
+    "Tamil Nadu auto drivers",
+    "Chennai traffic updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dg4UnR0kTYh": {
+   "source": "polimernews",
+   "createdUtc": 1797146251,
+   "code": "Dg4UnR0kTYh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4XV-boTq7": {
+   "source": "sunnews",
+   "createdUtc": 1797147731,
+   "code": "Dg4XV-boTq7",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "chennai-water-shortage",
+   "scene": "weather",
+   "head": [
+    "Chennai Water Crisis"
+   ],
+   "sub": "Chennai faces severe threat of drinking water shortage.",
+   "photo": "dry lake bed cracked earth",
+   "caption": "⚠️ Chennai is facing the alarming threat of a severe drinking water shortage as reservoirs dry up.\n\n💧 The city's key water sources are currently gripped by drought-like conditions due to depleted storage levels.\n\n📉 Authorities are monitoring the situation closely as water reserves drop significantly.\n\nHow is the water supply in your area currently? 👇\n\n[Chennai water crisis, Chennai news today, Tamil Nadu drought, Chennai water scarcity, NEMonsoon]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "tags": [
+    "Chennai water crisis",
+    "Chennai news today",
+    "Tamil Nadu drought",
+    "Chennai water scarcity",
+    "NEMonsoon"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4XV-boTq7.jpg",
+   "photoPage": "https://www.flickr.com/photos/66741228@N05/34059075586",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797147935/cuweho4pc4ll5ta99fwb.jpg",
+   "publishingAt": 1797147893
+  },
+  "Dg4VpeXordS": {
+   "source": "sunnews",
+   "createdUtc": 1797146760,
+   "code": "Dg4VpeXordS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4VkY_BfwF": {
+   "source": "sunnews",
+   "createdUtc": 1797146735,
+   "code": "Dg4VkY_BfwF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4TaOeIg4t": {
+   "source": "sunnews",
+   "createdUtc": 1797145659,
+   "code": "Dg4TaOeIg4t",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4TTpMCcrf": {
+   "source": "sunnews",
+   "createdUtc": 1797145531,
+   "code": "Dg4TTpMCcrf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dg4Sop4oaJe": {
+   "source": "sunnews",
+   "createdUtc": 1797145182,
+   "code": "Dg4Sop4oaJe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4SXsYo2BV": {
+   "source": "sunnews",
+   "createdUtc": 1797145042,
+   "code": "Dg4SXsYo2BV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4RhdvIW82": {
+   "source": "sunnews",
+   "createdUtc": 1797144675,
+   "code": "Dg4RhdvIW82",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topics-or-politics-skip"
   }
  },
  "published": [
@@ -22937,5 +23012,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
