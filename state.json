@@ -21933,7 +21933,7 @@
    "createdUtc": 1797169766,
    "code": "Dg5BY8bowt_",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "mannargudi-crop-failure",
    "scene": "general",
@@ -22351,14 +22351,6 @@
  },
  "published": [
   {
-   "id": "DgxPR79IX_R",
-   "mediaId": "17878655256691561",
-   "story": "makkal-kaavalan-ambedkar-name",
-   "source": "abpnadu",
-   "scene": "cinema",
-   "at": 1796913982
-  },
-  {
    "id": "Dgxd5zdo-N_",
    "mediaId": "18106061903448700",
    "story": "sim-binding-dropped",
@@ -22533,6 +22525,14 @@
    "source": "indiatoday",
    "scene": "cricket",
    "at": 1797169555
+  },
+  {
+   "id": "Dg5BY8bowt_",
+   "mediaId": "17978142669193939",
+   "story": "mannargudi-crop-failure",
+   "source": "sunnews",
+   "scene": "general",
+   "at": 1797176763
   }
  ],
  "log": [
@@ -23382,6 +23382,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797169543/hghg2vky8yzxlnsgfzqj.jpg",
    "permalink": "https://www.instagram.com/p/Dg5BHddjaYG/",
    "synced": true
+  },
+  {
+   "number": 78,
+   "at": 1797176763,
+   "headline": "Samba Crops Wither",
+   "caption": "🌾 Crops turn to dust without water in Mannargudi!\n\n📉 In the Baingattur area near Mannargudi, Samba crops have completely withered due to a lack of water, leaving farmers in deep distress.\n\n💧 Heartbreaking visuals showed farmers lying down in their parched fields and weeping over their lost livelihood.\n\n📝 The affected farmers have appealed to the Tamil Nadu government to provide a relief of ₹40,000 per acre for their losses.\n\nHave you heard about similar crop issues in your region? 👇\n\n[Mannargudi news, Tamil Nadu farmers, Samba crops withered, crop relief demand, Chennai news today]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/Dg5BY8bowt_/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797176751/jhtseh1nhn6lndpedhut.jpg",
+   "permalink": "https://www.instagram.com/p/Dg5O3R_DM-H/",
+   "synced": false
   }
  ],
  "cursor": 10
