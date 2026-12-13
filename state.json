@@ -21112,7 +21112,7 @@
    "createdUtc": 1797146918,
    "code": "Dg4VwAFxED2",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-auto-protest",
    "scene": "traffic",
@@ -22039,14 +22039,6 @@
  },
  "published": [
   {
-   "id": "DgwzibplC1T",
-   "mediaId": "18205574509381494",
-   "story": "cm-vijay-norway-visit",
-   "source": "newstamil24x7digital",
-   "scene": "cinema",
-   "at": 1796895983
-  },
-  {
    "id": "Dgwx8IfD7x6",
    "mediaId": "18129394385023636",
    "story": "ponmudi-red-soil-case",
@@ -22213,6 +22205,14 @@
    "source": "sunnews",
    "scene": "weather",
    "at": 1797147948
+  },
+  {
+   "id": "Dg4VwAFxED2",
+   "mediaId": "17983862966917000",
+   "story": "chennai-auto-protest",
+   "source": "polimernews",
+   "scene": "traffic",
+   "at": 1797155232
   }
  ],
  "log": [
@@ -23029,6 +23029,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797147935/cuweho4pc4ll5ta99fwb.jpg",
    "permalink": "https://www.instagram.com/p/Dg4X5v_jHsE/",
    "synced": true
+  },
+  {
+   "number": 75,
+   "at": 1797155232,
+   "headline": "Auto Drivers Protest",
+   "caption": "🛺 Auto drivers in Chennai staged a protest demanding a ban on Ola and Uber for violating meter fares.\n\n📍 The demonstrators strongly urged the government to immediately launch and implement an official auto fare mobile application.\n\n📢 The protest highlights ongoing disputes over fair pricing and aggregator regulations in the city.\n\nDo you use app-based autos or regular meters? 👇\n\n[Chennai auto protest, Ola and Uber Chennai, Chennai transport news, Tamil Nadu auto drivers, Chennai traffic updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dg4VwAFxED2/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797155218/mw9jbxeivva27auagwf5.jpg",
+   "permalink": "https://www.instagram.com/p/Dg4ly1QCXVb/",
+   "synced": false
   }
  ],
  "cursor": 14
