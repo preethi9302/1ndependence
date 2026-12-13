@@ -1,176 +1,5 @@
 {
  "posts": {
-  "DgxgBPkIKXl": {
-   "source": "sunnews",
-   "createdUtc": 1796917320,
-   "code": "DgxgBPkIKXl",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "weather",
-   "head": [
-    "Vandalur Holiday"
-   ],
-   "sub": "Holiday declared for schools and colleges tomorrow",
-   "photo": "empty school building",
-   "caption": "⚠️ Schools and colleges in Vandalur taluk have been declared a holiday for tomorrow by the district collector.\n\n🏫 The announcement applies to all educational institutions within the Vandalur taluk limits as precautionary measures are put in place.\n\n📋 Further updates regarding the situation are expected to be released by local authorities as monitoring continues in the area.\n\nHave you heard about this holiday in your area? 👇",
-   "tags": [
-    "Vandalur holiday",
-    "Chennai news today",
-    "Tamil Nadu schools",
-    "Vandalur schools",
-    "Chennai district collector"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgxd5zdo-N_": {
-   "source": "sunnews",
-   "createdUtc": 1796916208,
-   "code": "Dgxd5zdo-N_",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "sim-binding-dropped",
-   "scene": "business",
-   "head": [
-    "SIM Binding Dropped"
-   ],
-   "sub": "Central government drops proposal for apps",
-   "photo": "smartphone on table",
-   "caption": "📱 The central government has officially dropped the proposed SIM binding recommendation for applications like WhatsApp and Telegram.\n\n🏛️ The decision marks a significant shift from earlier regulatory discussions regarding messaging platform security measures.\n\n📝 Further details on the withdrawal of this directive are awaited from union authorities.\n\nDid you expect this decision regarding your messaging apps? 👇\n\n[SIM Binding, WhatsApp India, Tamil Nadu tech news, Chennai business update, Central government news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "SIM Binding",
-    "WhatsApp India",
-    "Tamil Nadu tech news",
-    "Chennai business update",
-    "Central government news"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "breaking",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgxd5zdo-N_.jpg",
-   "photoPage": "https://stocksnap.io/photo/office-work-X4AAF4SU9Q",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796921221/dtrigkpnwswsmppstxyk.jpg",
-   "publishingAt": 1796921164
-  },
-  "DgxfxOohEbX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796917200,
-   "code": "DgxfxOohEbX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgxe37OIWFs": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796916757,
-   "code": "Dgxe37OIWFs",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kaavalan-ambedkar-name",
-   "scene": "cinema",
-   "head": [
-    "SI Ambedkar Restored"
-   ],
-   "sub": "Name restored after controversy and resolution",
-   "photo": "film reel and clapperboard",
-   "caption": "🎬 The name 'SI Ambedkar' has been officially restored following controversies and discussions surrounding the film.\n\n⚖️ The resolution came after successful efforts by the team behind the movie, recognized as Makkal Kaavalan.\n\n📽️ Censor board processes and initial hurdles were successfully navigated to ensure the original title and references remained intact.\n\nWhat are your thoughts on this movie title? 👇",
-   "tags": [
-    "Makkal Kaavalan",
-    "SI Ambedkar movie",
-    "Tamil cinema news",
-    "Chennai entertainment",
-    "Tamil Nadu film updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dgxd9GgB01v": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796916232,
-   "code": "Dgxd9GgB01v",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgxdsBfPp85": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796916122,
-   "code": "DgxdsBfPp85",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruvannamalai-drug-raid"
-  },
-  "DgxdrmzNmVN": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796916114,
-   "code": "DgxdrmzNmVN",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "viluppuram-pongal-update",
-   "scene": "general",
-   "head": [
-    "Pongal Gift Update"
-   ],
-   "sub": "Minister Venkatramanan shares details",
-   "photo": "traditional pongal pot",
-   "caption": "🌾 Minister Venkatramanan has shared key updates regarding the upcoming Pongal gift hamper distribution.\n\n📦 Details concerning the timing of the distribution and the specific items included in the package were discussed during the announcement.\n\n📍 The briefing took place in Viluppuram, outlining preparations for families across the region.\n\nAre you looking forward to the Pongal festival items this year? 👇",
-   "tags": [
-    "Pongal gift hamper",
-    "Viluppuram news",
-    "Tamil Nadu government",
-    "Chennai current affairs",
-    "Minister Venkatramanan"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
-  "DgxdKdiN8xO": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796915869,
-   "code": "DgxdKdiN8xO",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "thiruparankundram-urs-festival",
-   "scene": "politics",
-   "head": [
-    "Madurai Court Verdict"
-   ],
-   "sub": "Court denies permission for flag hoisting",
-   "photo": "historic temple entrance",
-   "caption": "⚖️ A major twist has emerged in the Thiruparankundram legal case as the court denies permission for the flag hoisting ceremony.\n\n🏛️ The ruling comes amid ongoing discussions regarding religious events and local regulations in Madurai.\n\n📋 Further legal steps and administrative decisions are anticipated following the court order.\n\nWhat are your thoughts on this court decision? 👇",
-   "tags": [
-    "Thiruparankundram case",
-    "Madurai high court",
-    "Tamil Nadu news today",
-    "Chennai legal updates",
-    "Supreme Court India"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "DgxjYm6PvXL": {
    "source": "thanthitv",
    "createdUtc": 1796919169,
@@ -224,27 +53,6 @@
    "source": "thanthitv",
    "createdUtc": 1796918604,
    "code": "DgxiegCBjbf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxfui8imiM": {
-   "source": "newindianexpress",
-   "createdUtc": 1796917191,
-   "code": "Dgxfui8imiM",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxfJHXnE1C": {
-   "source": "newindianexpress",
-   "createdUtc": 1796916894,
-   "code": "DgxfJHXnE1C",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxdCqSFKEZ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796915790,
-   "code": "DgxdCqSFKEZ",
    "rising": false,
    "status": "unjudged"
   },
@@ -325,27 +133,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgxf2MJzGyV": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796917344,
-   "code": "Dgxf2MJzGyV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxe6YZhEsu": {
-   "source": "thenewsminute",
-   "createdUtc": 1796916734,
-   "code": "Dgxe6YZhEsu",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxdFWNB3DI": {
-   "source": "thenewsminute",
-   "createdUtc": 1796915822,
-   "code": "DgxdFWNB3DI",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxmF6ghRMz": {
    "source": "news7tamil",
    "createdUtc": 1796920499,
@@ -392,13 +179,6 @@
    "source": "news7tamil",
    "createdUtc": 1796917756,
    "code": "Dgxg3NSBcXf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxfOPjhWKy": {
-   "source": "news7tamil",
-   "createdUtc": 1796916896,
-   "code": "DgxfOPjhWKy",
    "rising": false,
    "status": "unjudged"
   },
@@ -449,20 +229,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgxfwLlDd9i": {
-   "source": "indiatoday",
-   "createdUtc": 1796917173,
-   "code": "DgxfwLlDd9i",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxdckJjewr": {
-   "source": "indiatoday",
-   "createdUtc": 1796915964,
-   "code": "DgxdckJjewr",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgxk74agJFU": {
    "source": "abpnadu",
@@ -527,20 +293,6 @@
    "createdUtc": 1796918040,
    "code": "DgxhZsGup_8",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgxgMUmuNi0": {
-   "source": "abpnadu",
-   "createdUtc": 1796917407,
-   "code": "DgxgMUmuNi0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxfkVIlDUF": {
-   "source": "abpnadu",
-   "createdUtc": 1796917094,
-   "code": "DgxfkVIlDUF",
-   "rising": true,
    "status": "unjudged"
   },
   "DgxmPjJzNHa": {
@@ -22181,7 +21933,7 @@
    "createdUtc": 1797169766,
    "code": "Dg5BY8bowt_",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "mannargudi-crop-failure",
    "scene": "general",
@@ -22190,7 +21942,7 @@
    ],
    "sub": "Mannargudi farmers demand ₹40,000 per acre relief.",
    "photo": "withered paddy crops field",
-   "caption": "🌾 Crops turn to dust without water in Mannargudi!\n\n📉 In the Baingattur area near Mannargudi, Samba crops have completely withered due to a lack of water, leaving farmers in deep distress.\n\n💧 Heartbreaking visuals showed farmers lying down in their parched fields and weeping over their lost livelihood.\n\n📝 The affected farmers have appealed to the Tamil Nadu government to provide a relief of ₹40,000 per acre for their losses.\n\nHave you heard about similar crop issues in your region? 👇",
+   "caption": "🌾 Crops turn to dust without water in Mannargudi!\n\n📉 In the Baingattur area near Mannargudi, Samba crops have completely withered due to a lack of water, leaving farmers in deep distress.\n\n💧 Heartbreaking visuals showed farmers lying down in their parched fields and weeping over their lost livelihood.\n\n📝 The affected farmers have appealed to the Tamil Nadu government to provide a relief of ₹40,000 per acre for their losses.\n\nHave you heard about similar crop issues in your region? 👇\n\n[Mannargudi news, Tamil Nadu farmers, Samba crops withered, crop relief demand, Chennai news today]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Mannargudi news",
     "Tamil Nadu farmers",
@@ -22202,7 +21954,12 @@
    "flags": [
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg5BY8bowt_.jpg",
+   "photoPage": "https://www.flickr.com/photos/148158860@N03/36329973690",
+   "credit": "Photo: JIRCAS · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797176751/jhtseh1nhn6lndpedhut.jpg",
+   "publishingAt": 1797176700
   },
   "Dg5AQjZBz5k": {
    "source": "sunnews",
@@ -22480,6 +22237,116 @@
    "code": "Dg5Fyj1iOFo",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg5JPCYDm5U": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797173841,
+   "code": "Dg5JPCYDm5U",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5ESsbzLEs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797171286,
+   "code": "Dg5ESsbzLEs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5DK0SHyJ8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797170623,
+   "code": "Dg5DK0SHyJ8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5BRH1km5T": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797169664,
+   "code": "Dg5BRH1km5T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg473LoiSj2": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797166793,
+   "code": "Dg473LoiSj2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg47FQ3iV35": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797166383,
+   "code": "Dg47FQ3iV35",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5OpAeTff0": {
+   "source": "news7tamil",
+   "createdUtc": 1797176670,
+   "code": "Dg5OpAeTff0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5OogIBXj5": {
+   "source": "news7tamil",
+   "createdUtc": 1797176634,
+   "code": "Dg5OogIBXj5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5ObWNh1K9": {
+   "source": "news7tamil",
+   "createdUtc": 1797176526,
+   "code": "Dg5ObWNh1K9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5LUHJhm2T": {
+   "source": "news7tamil",
+   "createdUtc": 1797174894,
+   "code": "Dg5LUHJhm2T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5LCfYh2wL": {
+   "source": "news7tamil",
+   "createdUtc": 1797174750,
+   "code": "Dg5LCfYh2wL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5KwXMB5AB": {
+   "source": "news7tamil",
+   "createdUtc": 1797174602,
+   "code": "Dg5KwXMB5AB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5Ka0ihcDx": {
+   "source": "news7tamil",
+   "createdUtc": 1797174425,
+   "code": "Dg5Ka0ihcDx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5JQIOBhqv": {
+   "source": "news7tamil",
+   "createdUtc": 1797173813,
+   "code": "Dg5JQIOBhqv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23517,5 +23384,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
