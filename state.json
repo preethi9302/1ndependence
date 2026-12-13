@@ -21934,7 +21934,7 @@
    "createdUtc": 1797147731,
    "code": "Dg4XV-boTq7",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-water-shortage",
    "scene": "weather",
@@ -22022,22 +22022,6 @@
   }
  },
  "published": [
-  {
-   "id": "DgwTkUKDh28",
-   "mediaId": "18078686579753626",
-   "story": "gold-price-fluctuation",
-   "source": "newstamil24x7digital",
-   "scene": "business",
-   "at": 1796879832
-  },
-  {
-   "id": "DgwWj1kDLwE",
-   "mediaId": "18093778133256970",
-   "story": "vande-bharat-food-update",
-   "source": "thanthitv",
-   "scene": "general",
-   "at": 1796886963
-  },
   {
    "id": "DgwzibplC1T",
    "mediaId": "18205574509381494",
@@ -22205,6 +22189,14 @@
    "source": "cnnnews18",
    "scene": "business",
    "at": 1797139018
+  },
+  {
+   "id": "Dg4XV-boTq7",
+   "mediaId": "18112364759254373",
+   "story": "chennai-water-shortage",
+   "source": "sunnews",
+   "scene": "weather",
+   "at": 1797147948
   }
  ],
  "log": [
@@ -23010,6 +23002,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797139003/yrudhwhqclt9ocgwpri0.jpg",
    "permalink": "https://www.instagram.com/p/Dg4G3h4jDbX/",
    "synced": true
+  },
+  {
+   "number": 74,
+   "at": 1797147948,
+   "headline": "Chennai Water Crisis",
+   "caption": "⚠️ Chennai is facing the alarming threat of a severe drinking water shortage as reservoirs dry up.\n\n💧 The city's key water sources are currently gripped by drought-like conditions due to depleted storage levels.\n\n📉 Authorities are monitoring the situation closely as water reserves drop significantly.\n\nHow is the water supply in your area currently? 👇\n\n[Chennai water crisis, Chennai news today, Tamil Nadu drought, Chennai water scarcity, NEMonsoon]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Sun News",
+   "sourceUrl": "https://www.instagram.com/p/Dg4XV-boTq7/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797147935/cuweho4pc4ll5ta99fwb.jpg",
+   "permalink": "https://www.instagram.com/p/Dg4X5v_jHsE/",
+   "synced": false
   }
  ],
  "cursor": 2
