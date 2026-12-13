@@ -1,40 +1,5 @@
 {
  "posts": {
-  "Dgxm2PcBNUH": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796920945,
-   "code": "Dgxm2PcBNUH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxmF6ghRMz": {
-   "source": "news7tamil",
-   "createdUtc": 1796920499,
-   "code": "DgxmF6ghRMz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxljdZhXMA": {
-   "source": "news7tamil",
-   "createdUtc": 1796920216,
-   "code": "DgxljdZhXMA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxkbbFhG_r": {
-   "source": "news7tamil",
-   "createdUtc": 1796919626,
-   "code": "DgxkbbFhG_r",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxkFkOh5dQ": {
-   "source": "news7tamil",
-   "createdUtc": 1796919447,
-   "code": "DgxkFkOh5dQ",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgxqgP0jZwz": {
    "source": "indiatoday",
    "createdUtc": 1796922810,
@@ -47,120 +12,6 @@
    "source": "indiatoday",
    "createdUtc": 1796922667,
    "code": "DgxqIn_yzNS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxmwGrtTzh": {
-   "source": "indiatoday",
-   "createdUtc": 1796920876,
-   "code": "DgxmwGrtTzh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxlR6njRli": {
-   "source": "indiatoday",
-   "createdUtc": 1796920071,
-   "code": "DgxlR6njRli",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxjy6fSqcY": {
-   "source": "indiatoday",
-   "createdUtc": 1796919422,
-   "code": "Dgxjy6fSqcY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxk74agJFU": {
-   "source": "abpnadu",
-   "createdUtc": 1796919957,
-   "code": "Dgxk74agJFU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxks4bjuic": {
-   "source": "abpnadu",
-   "createdUtc": 1796919802,
-   "code": "Dgxks4bjuic",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxmPjJzNHa": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796920579,
-   "code": "DgxmPjJzNHa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxlqJ2T3bd": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796920273,
-   "code": "DgxlqJ2T3bd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxliRyzjUK": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796920208,
-   "code": "DgxliRyzjUK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxlVW-zlxS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796920177,
-   "code": "DgxlVW-zlxS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-urs-festival"
-  },
-  "DgxlJvCTQLp": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796920060,
-   "code": "DgxlJvCTQLp",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-urs-festival",
-   "scene": "general",
-   "head": [
-    "Bulls for Urs Festival"
-   ],
-   "sub": "Pandian brings bulls for 15 years for harmony.",
-   "photo": "decorated bulls festival",
-   "caption": "A remarkable display of religious harmony in Madurai! 🕊️\n\n🌾 Pandian brought his two bulls in a wooden cart to pull the flag mast for the Urs festival flag-hoisting ceremony at the Sikandar Dargah in Thiruparankundram, Madurai.\n\n🤝 He stated that he has been bringing his bulls to the Sandhanakoodu festival for the past 15 years to promote unity and harmony.\n\nHave you witnessed such acts of harmony in your town? 👇",
-   "tags": [
-    "Thiruparankundram news",
-    "Madurai news",
-    "Tamil Nadu news",
-    "Sikandar Dargah",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgxkHV2TPpf": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796919589,
-   "code": "DgxkHV2TPpf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgxj8tfT-Q4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796919376,
-   "code": "Dgxj8tfT-Q4",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -352,22 +203,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "Dgxmg_tnw0i": {
-   "source": "hindustantimes",
-   "createdUtc": 1796920719,
-   "code": "Dgxmg_tnw0i",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news with no relation to Chennai or Tamil Nadu."
-  },
-  "DgxliWGkmKn": {
-   "source": "hindustantimes",
-   "createdUtc": 1796919302,
-   "code": "DgxliWGkmKn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic news unrelated to Chennai or Tamil Nadu."
   },
   "Dgxz17uEh3_": {
    "source": "indianexpress",
@@ -633,65 +468,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: crime accusations"
-  },
-  "DgxmOFSo6bO": {
-   "source": "sunnews",
-   "createdUtc": 1796920568,
-   "code": "DgxmOFSo6bO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxl5MXE9Ej": {
-   "source": "sunnews",
-   "createdUtc": 1796920393,
-   "code": "Dgxl5MXE9Ej",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxkjqJoPiX": {
-   "source": "sunnews",
-   "createdUtc": 1796919696,
-   "code": "DgxkjqJoPiX",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kaavalan-ambedkar-name",
-   "scene": "cinema",
-   "head": [
-    "Makkal Kavalan Re-release"
-   ],
-   "sub": "Revised version of the film releases tomorrow.",
-   "photo": "cinema film reel",
-   "caption": "🎬 The revised version of the film 'Makkal Kavalan' is scheduled to release tomorrow!\n\n🎥 Fans and moviegoers across Tamil Nadu can catch the updated cut in theatres.\n\nAre you planning to watch this movie? 👇",
-   "tags": [
-    "Tamil Nadu cinema",
-    "Chennai movie updates",
-    "Makkal Kavalan",
-    "Ambedkar movie",
-    "Tamil cinema news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgxkdG2EyQk": {
-   "source": "sunnews",
-   "createdUtc": 1796919638,
-   "code": "DgxkdG2EyQk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxkEt2IDMN": {
-   "source": "sunnews",
-   "createdUtc": 1796919517,
-   "code": "DgxkEt2IDMN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic / general human interest story without major daily life impact or urgent appeal"
   },
   "DgxsTDFiyb7": {
    "source": "the_hindu",
@@ -22406,6 +22182,150 @@
     "chennai",
     "politics"
    ]
+  },
+  "Dg5VIenzlDN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797180093,
+   "code": "Dg5VIenzlDN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political criticism"
+  },
+  "Dg5VH3VTVey": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797180039,
+   "code": "Dg5VH3VTVey",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political criticism"
+  },
+  "Dg5U4bJTLRt": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797179965,
+   "code": "Dg5U4bJTLRt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "Dg5Ux16Tx5A": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797179858,
+   "code": "Dg5Ux16Tx5A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political criticism"
+  },
+  "Dg5UbF7Trju": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797179672,
+   "code": "Dg5UbF7Trju",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5OKSVTQ0F": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797176389,
+   "code": "Dg5OKSVTQ0F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "Dg5N2Nlzp1Q": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797176224,
+   "code": "Dg5N2Nlzp1Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5MS-mTkr5": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797175411,
+   "code": "Dg5MS-mTkr5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political announcement without direct impact on Chennai or daily life."
+  },
+  "Dg5QoGuEtwH": {
+   "source": "timesofindia",
+   "createdUtc": 1797179402,
+   "code": "Dg5QoGuEtwH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old or routine anniversary post"
+  },
+  "Dg5P9ZTkk8Q": {
+   "source": "timesofindia",
+   "createdUtc": 1797177328,
+   "code": "Dg5P9ZTkk8Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5PVnuAGBK": {
+   "source": "timesofindia",
+   "createdUtc": 1797177005,
+   "code": "Dg5PVnuAGBK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udaipur-internet-suspension"
+  },
+  "Dg5LcBHkqEr": {
+   "source": "timesofindia",
+   "createdUtc": 1797174902,
+   "code": "Dg5LcBHkqEr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5GSYzhB-h": {
+   "source": "timesofindia",
+   "createdUtc": 1797172204,
+   "code": "Dg5GSYzhB-h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News from Uttar Pradesh with no direct connection to Chennai or Tamil Nadu daily life."
+  },
+  "Dg5BGivheSv": {
+   "source": "timesofindia",
+   "createdUtc": 1797169504,
+   "code": "Dg5BGivheSv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mallepally-lift-accident"
+  },
+  "Dg5OMWdhTiu": {
+   "source": "ndtv",
+   "createdUtc": 1797176405,
+   "code": "Dg5OMWdhTiu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Anniversary tribute without current local impact"
+  },
+  "Dg4xno_Ba44": {
+   "source": "ndtv",
+   "createdUtc": 1797174601,
+   "code": "Dg4xno_Ba44",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5GPpKB89Y": {
+   "source": "ndtv",
+   "createdUtc": 1797172802,
+   "code": "Dg5GPpKB89Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5EAahE8cr": {
+   "source": "ndtv",
+   "createdUtc": 1797171062,
+   "code": "Dg5EAahE8cr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -23454,5 +23374,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
