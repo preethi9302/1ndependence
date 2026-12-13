@@ -1,69 +1,5 @@
 {
  "posts": {
-  "DgwJaiFpPwt": {
-   "source": "abpnadu",
-   "createdUtc": 1796871908,
-   "code": "DgwJaiFpPwt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu focused, and lacks daily impact locally."
-  },
-  "DgwIM52Jn04": {
-   "source": "abpnadu",
-   "createdUtc": 1796871273,
-   "code": "DgwIM52Jn04",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwJfYZzC1q": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796871979,
-   "code": "DgwJfYZzC1q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwJQH6TNRB": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796871865,
-   "code": "DgwJQH6TNRB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
-  "DgwI_WCzHMc": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796871688,
-   "code": "DgwI_WCzHMc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International sports record with no direct local impact."
-  },
-  "DgwIDpJTugN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796871199,
-   "code": "DgwIDpJTugN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "jailer-2-google-trends"
-  },
-  "DgwHdUeT7-p": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796870884,
-   "code": "DgwHdUeT7-p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate of Puducherry child death story already handled."
-  },
-  "DgwFf4VhPE-": {
-   "source": "timesofindia",
-   "createdUtc": 1796871601,
-   "code": "DgwFf4VhPE-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "News from Surat, Gujarat; not relevant to Chennai or Tamil Nadu."
-  },
   "DgwMRZohDvz": {
    "source": "ndtv",
    "createdUtc": 1796873405,
@@ -89,14 +25,6 @@
    "status": "skipped",
    "reason": "Opinion pieces"
   },
-  "DgwI4ycNzB5": {
-   "source": "hindustantimes",
-   "createdUtc": 1796871633,
-   "code": "DgwI4ycNzB5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings"
-  },
   "DgwHhb_CVZQ": {
    "source": "indianexpress",
    "createdUtc": 1796873403,
@@ -104,14 +32,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Statements, reactions, meetings"
-  },
-  "DgwFuKpin2I": {
-   "source": "indianexpress",
-   "createdUtc": 1796871602,
-   "code": "DgwFuKpin2I",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices and promos"
   },
   "DgwQArEudhU": {
    "source": "timesnow",
@@ -137,14 +57,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and lacks local impact."
   },
-  "DgwIbInIJxT": {
-   "source": "timesnow",
-   "createdUtc": 1796871390,
-   "code": "DgwIbInIJxT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic visit with no local Tamil Nadu impact."
-  },
   "DgwPXGkiJWJ": {
    "source": "cnnnews18",
    "createdUtc": 1796875025,
@@ -160,30 +72,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwJ_LGiJPR": {
-   "source": "cnnnews18",
-   "createdUtc": 1796872207,
-   "code": "DgwJ_LGiJPR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International animal rescue with no connection to Chennai or Tamil Nadu."
-  },
-  "DgwJLXOkklh": {
-   "source": "cnnnews18",
-   "createdUtc": 1796871783,
-   "code": "DgwJLXOkklh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Bollywood celebrity sighting in Mumbai with no local relevance."
-  },
-  "DgwHxjIki5D": {
-   "source": "cnnnews18",
-   "createdUtc": 1796871047,
-   "code": "DgwHxjIki5D",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International wildlife story from South Africa with no local connection."
   },
   "DgwO0VTCIcR": {
    "source": "polimernews",
@@ -895,22 +783,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwJZx2hUNw": {
-   "source": "news7tamil",
-   "createdUtc": 1796871902,
-   "code": "DgwJZx2hUNw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwHeJzBZZH": {
-   "source": "news7tamil",
-   "createdUtc": 1796870888,
-   "code": "DgwHeJzBZZH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "DgweWFKBR8d": {
    "source": "sathiyamnews",
@@ -20991,7 +20863,7 @@
    "createdUtc": 1797129398,
    "code": "Dg30a7JBVUd",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "chengalpattu-school-food-market",
    "scene": "chennai",
@@ -21000,7 +20872,7 @@
    ],
    "sub": "Important announcement on school and college status.",
    "photo": "school building gate",
-   "caption": "🏫 Will schools and colleges function tomorrow in Vandalur?\n\n🏫 Authorities have released an important announcement regarding the status of educational institutions in Vandalur, Chengalpattu district, following the tiger rescue operation.\n\n📍 Parents and students have been waiting for clarity on whether normal classes will resume tomorrow.\n\nAre schools open in your area tomorrow? 👇",
+   "caption": "🏫 Will schools and colleges function tomorrow in Vandalur?\n\n🏫 Authorities have released an important announcement regarding the status of educational institutions in Vandalur, Chengalpattu district, following the tiger rescue operation.\n\n📍 Parents and students have been waiting for clarity on whether normal classes will resume tomorrow.\n\nAre schools open in your area tomorrow? 👇\n\n[Vandalur school holiday, Chengalpattu colleges, Tamil Nadu school update, Chennai education news, Vandalur tiger news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Vandalur school holiday",
     "Chengalpattu colleges",
@@ -21012,7 +20884,12 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg30a7JBVUd.jpg",
+   "photoPage": "https://stocksnap.io/photo/trinitycollege-dublin-1755E9DB9C",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797131785/plfntl5vgelii5yne66l.jpg",
+   "publishingAt": 1797131722
   },
   "Dg3zk7qBUCE": {
    "source": "sathiyamnews",
@@ -21277,6 +21154,319 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg34Ml9AMEC": {
+   "source": "abpnadu",
+   "createdUtc": 1797131411,
+   "code": "Dg34Ml9AMEC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg31uukpQy2": {
+   "source": "abpnadu",
+   "createdUtc": 1797130024,
+   "code": "Dg31uukpQy2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "villupuram-mla-election-case",
+   "scene": "politics",
+   "head": [
+    "Villupuram Missing Case"
+   ],
+   "sub": "CBCID inquiry continues on day 63",
+   "photo": "police investigation station",
+   "caption": "🔍 The investigation into the Gingee missing child case reaches its 63rd day.\n\n📋 CBCID officials are continuing their inquiry into the disappearance of Hemalatha in Villupuram district.\n\nDo you think there will be a breakthrough soon? 👇",
+   "tags": [
+    "Villupuram news",
+    "Tamil Nadu news",
+    "Chennai news",
+    "CBCID",
+    "Gingee missing"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg3yvsjDG3O": {
+   "source": "abpnadu",
+   "createdUtc": 1797128497,
+   "code": "Dg3yvsjDG3O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dg3xrkcJViX": {
+   "source": "abpnadu",
+   "createdUtc": 1797127900,
+   "code": "Dg3xrkcJViX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "speculative and caption too vague"
+  },
+  "Dg3wljoFbFf": {
+   "source": "abpnadu",
+   "createdUtc": 1797127364,
+   "code": "Dg3wljoFbFf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dg3vQC5JYGv": {
+   "source": "abpnadu",
+   "createdUtc": 1797126626,
+   "code": "Dg3vQC5JYGv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Caught"
+   ],
+   "sub": "T37 tiger safely rescued after 9 days.",
+   "photo": "dense forest greenery",
+   "caption": "🐅 The escaped T37 tiger has finally been rescued after 9 days!\n\n🌳 The big cat, which had escaped from Vandalur, was safely caught by the forest department officials following extensive search operations.\n\n👇 Have you been following this rescue operation in your area?",
+   "tags": [
+    "Chennai news today",
+    "Vandalur tiger",
+    "Tamil Nadu forest department",
+    "TN news updates",
+    "Chennai wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3uRXpkV1H": {
+   "source": "abpnadu",
+   "createdUtc": 1797126150,
+   "code": "Dg3uRXpkV1H",
+   "rising": true,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dg3tfKfJ9Hs": {
+   "source": "abpnadu",
+   "createdUtc": 1797125702,
+   "code": "Dg3tfKfJ9Hs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "duplicate story already covered"
+  },
+  "Dg34Xg-TSHv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797131643,
+   "code": "Dg34Xg-TSHv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Safe"
+   ],
+   "sub": "Minister Ranjith Kumar confirms tiger is safe",
+   "photo": "Vandalur zoo Tamil Nadu",
+   "caption": "🐅 Vandalur tiger is safe and healthy, confirms Minister Ranjith Kumar.\n\n🌳 The update comes as forest department officials successfully manage the situation at the Arignar Anna Zoological Park.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg34ej4T3Qk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797131466,
+   "code": "Dg34ej4T3Qk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Captured"
+   ],
+   "sub": "Captured tiger moves around cage after sedation",
+   "photo": "zoo cage wildlife",
+   "caption": "🐅 Captured Vandalur tiger seen pacing around its cage after waking up from sedation.\n\n📹 A video of the animal inside the enclosure has gone viral following the intense rescue operation.\n\nDid you see the viral video? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Tiger capture"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg33KVuzhmd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797130874,
+   "code": "Dg33KVuzhmd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Caught"
+   ],
+   "sub": "Escaped tiger caught after 8 days of search",
+   "photo": "forest department rescue",
+   "caption": "🐅 The tiger that escaped from the Vandalur zoo has been caught after 8 days.\n\n🌲 Forest department officials used a tranquilizer dart for the second time to capture the animal from the wildlife rescue and rehabilitation center.\n\n🐾 The tiger has now been safely brought back to the same rehabilitation center.\n\nAre you relieved the search has ended? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Forest department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg32a39zMpd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797130433,
+   "code": "Dg32a39zMpd",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Capture"
+   ],
+   "sub": "Video released of tranquilized tiger rescue",
+   "photo": "wildlife rescue operation",
+   "caption": "📹 Official video of the tranquilized tiger rescue has been released by authorities.\n\n🐅 The animal had previously escaped from the wildlife rescue and rehabilitation center at the Arignar Anna Zoological Park.\n\n🌲 Forest department teams successfully carried out the capture operation.\n\nHave you watched the rescue footage? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg32ce7zZlo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797130400,
+   "code": "Dg32ce7zZlo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thoothukudi-student-deaths"
+  },
+  "Dg31EC3z9sc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797129702,
+   "code": "Dg31EC3z9sc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "benjamin-netanyahu-inquiry"
+  },
+  "Dg304F5TVTk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797129619,
+   "code": "Dg304F5TVTk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gujarat-lion-sighting",
+   "scene": "general",
+   "head": [
+    "Lions Enter Gujarat Town"
+   ],
+   "sub": "Six lions wander into Amreli market area",
+   "photo": "wild lions street",
+   "caption": "🦁 A pride of six lions entered the market area of Kaktadi village near Bagasara in Amreli district during the night.\n\n🐂 The big cats reportedly attempted to hunt a bull present in the locality.\n\n📹 CCTV footage of the incident has emerged, leaving local residents in a state of fear.\n\nHave you ever witnessed wild animals near residential areas? 👇",
+   "tags": [
+    "Gujarat lions",
+    "Amreli news",
+    "Tamil Nadu news",
+    "Chennai news",
+    "wildlife news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg306eRzpPP": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797129597,
+   "code": "Dg306eRzpPP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: death",
+   "story": "world-oldest-person-passes-away"
+  },
+  "Dg33Vz6Ei37": {
+   "source": "timesofindia",
+   "createdUtc": 1797130861,
+   "code": "Dg33Vz6Ei37",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "Modi in Canada Visit"
+   ],
+   "sub": "PM Modi welcomed at Parliament Hill in Ottawa",
+   "photo": "Parliament Hill Ottawa",
+   "caption": "🇮🇳 Prime Minister Narendra Modi received a grand ceremonial welcome at Parliament Hill in Ottawa.\n\n🤝 He also attended a reception hosted by members of the Indian diaspora during his ongoing Canada visit.\n\n💬 Modi stated that important discussions on India-Canada friendship are on the agenda.\n\nWhat are your thoughts on this visit? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Canada visit",
+    "Tamil Nadu news",
+    "Chennai news",
+    "India Canada"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg30G2Th9lW": {
+   "source": "timesofindia",
+   "createdUtc": 1797129124,
+   "code": "Dg30G2Th9lW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine temple ritual with low appeal"
+  },
+  "Dg3wXIqkhs9": {
+   "source": "timesofindia",
+   "createdUtc": 1797127202,
+   "code": "Dg3wXIqkhs9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo gallery of routine celebrity visit"
   }
  },
  "published": [
@@ -22232,5 +22422,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
