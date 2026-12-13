@@ -20930,7 +20930,7 @@
    "createdUtc": 1797134573,
    "code": "Dg3-Zyxs8pG",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "india-us-trade-deal",
    "scene": "business",
@@ -21839,6 +21839,14 @@
    "source": "sathiyamnews",
    "scene": "chennai",
    "at": 1797131795
+  },
+  {
+   "id": "Dg3-Zyxs8pG",
+   "mediaId": "18243088159317548",
+   "story": "india-us-trade-deal",
+   "source": "cnnnews18",
+   "scene": "business",
+   "at": 1797139018
   }
  ],
  "log": [
@@ -22633,6 +22641,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797131785/plfntl5vgelii5yne66l.jpg",
    "permalink": "https://www.instagram.com/p/Dg35GU4EvDI/",
    "synced": true
+  },
+  {
+   "number": 73,
+   "at": 1797139018,
+   "headline": "Trump Confirms Modi",
+   "caption": "🇺🇸 US President Donald Trump has confirmed a bilateral meeting with Prime Minister Narendra Modi at the upcoming G20 Leaders’ Summit in Miami!\n\n💬 Speaking to ANI, Trump stated that the India-US trade deal was going fine and expressed confidence in the ongoing talks.\n\nWill this trade deal benefit local industries? 👇\n\n[India US trade deal, Donald Trump PM Modi, G20 Summit Miami, Chennai business, Tamil Nadu economy]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "CNN-News18",
+   "sourceUrl": "https://www.instagram.com/p/Dg3-Zyxs8pG/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797139003/yrudhwhqclt9ocgwpri0.jpg",
+   "permalink": "https://www.instagram.com/p/Dg4G3h4jDbX/",
+   "synced": false
   }
  ],
  "cursor": 7
