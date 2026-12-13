@@ -1,38 +1,5 @@
 {
  "posts": {
-  "DgwMRZohDvz": {
-   "source": "ndtv",
-   "createdUtc": 1796873405,
-   "code": "DgwMRZohDvz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgwMRaeTQUp": {
-   "source": "hindustantimes",
-   "createdUtc": 1796873406,
-   "code": "DgwMRaeTQUp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tiger-escape-chennai"
-  },
-  "DgwKohkCCaC": {
-   "source": "hindustantimes",
-   "createdUtc": 1796872501,
-   "code": "DgwKohkCCaC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion pieces"
-  },
-  "DgwHhb_CVZQ": {
-   "source": "indianexpress",
-   "createdUtc": 1796873403,
-   "code": "DgwHhb_CVZQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings"
-  },
   "DgwQArEudhU": {
    "source": "timesnow",
    "createdUtc": 1796875367,
@@ -48,14 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine statement or promo"
-  },
-  "DgwMjciuti4": {
-   "source": "timesnow",
-   "createdUtc": 1796873554,
-   "code": "DgwMjciuti4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and lacks local impact."
   },
   "DgwPXGkiJWJ": {
    "source": "cnnnews18",
@@ -89,55 +48,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: children, religion or caste conflict, elections, crime accusations, or rituals/prayers linked to sensitive issues."
-  },
-  "DgwNxDelD0J": {
-   "source": "polimernews",
-   "createdUtc": 1796874208,
-   "code": "DgwNxDelD0J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "erode-child-kidnap-attempt"
-  },
-  "DgwNVW2Dyig": {
-   "source": "polimernews",
-   "createdUtc": 1796873984,
-   "code": "DgwNVW2Dyig",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwNTXbDNjc": {
-   "source": "polimernews",
-   "createdUtc": 1796873969,
-   "code": "DgwNTXbDNjc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwMrubCldF": {
-   "source": "polimernews",
-   "createdUtc": 1796873661,
-   "code": "DgwMrubCldF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine statement or promo"
-  },
-  "DgwMRYkkqt6": {
-   "source": "polimernews",
-   "createdUtc": 1796873443,
-   "code": "DgwMRYkkqt6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "DgwLSALD6KF": {
-   "source": "polimernews",
-   "createdUtc": 1796872925,
-   "code": "DgwLSALD6KF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption about a protest without clear factual details on what happened."
   },
   "DgwUfCTv1ru": {
    "source": "sunnews",
@@ -943,14 +853,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu (Moradabad) and lacks local relevance to Chennai daily life."
-  },
-  "DgwK0AYSQkf": {
-   "source": "indiatoday",
-   "createdUtc": 1796872681,
-   "code": "DgwK0AYSQkf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity sighting and airport interaction routine without high news appeal for Chennai."
   },
   "DgweS9cGWWA": {
    "source": "abpnadu",
@@ -21467,6 +21369,213 @@
    "rising": false,
    "status": "skipped",
    "reason": "photo gallery of routine celebrity visit"
+  },
+  "Dg36szIha2j": {
+   "source": "ndtv",
+   "createdUtc": 1797132604,
+   "code": "Dg36szIha2j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, and interviews are not posted"
+  },
+  "Dg3zzuKhBxR": {
+   "source": "ndtv",
+   "createdUtc": 1797129005,
+   "code": "Dg3zzuKhBxR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, and discussions are not posted"
+  },
+  "Dg3ziaKk2dn": {
+   "source": "ndtv",
+   "createdUtc": 1797128873,
+   "code": "Dg3ziaKk2dn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3r7Vak8jm": {
+   "source": "ndtv",
+   "createdUtc": 1797124883,
+   "code": "Dg3r7Vak8jm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg34egHn7Ge": {
+   "source": "hindustantimes",
+   "createdUtc": 1797131462,
+   "code": "Dg34egHn7Ge",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & Canada Trade Pact"
+   ],
+   "sub": "New agreements cover trade, energy, and defence",
+   "photo": "Toronto skyline buildings",
+   "caption": "🤝 India and Canada have announced sweeping agreements covering trade, energy, defence, security, and technology.\n\n🌐 Speaking to the Indian diaspora in Toronto on Saturday, PM Narendra Modi highlighted that both nations aim to reach 70 billion Canadian dollars in bilateral trade by 2030.\n\n💼 The newly finalised Comprehensive Economic Partnership Agreement will open new markets in critical minerals, artificial intelligence, and clean energy.\n\nWould you like to see more trade deals like this? 👇",
+   "tags": [
+    "India Canada relations",
+    "Tamil Nadu business",
+    "Chennai news today",
+    "Narendra Modi",
+    "CEPA"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg3zy8kT-tk": {
+   "source": "hindustantimes",
+   "createdUtc": 1797129006,
+   "code": "Dg3zy8kT-tk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3wWW9nz75": {
+   "source": "hindustantimes",
+   "createdUtc": 1797127202,
+   "code": "Dg3wWW9nz75",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "Trump Confirms Modi Meet"
+   ],
+   "sub": "US President says trade deal with India is going well",
+   "photo": "White House Washington DC",
+   "caption": "🇺🇸 US President Donald Trump has confirmed that he will meet Prime Minister Narendra Modi during the G20 Leaders' Summit in Miami.\n\n💬 Speaking at the White House on Saturday, Trump stated that the bilateral trade deal with India is progressing well.\n\n📅 The G20 Leaders' Summit is scheduled to take place on December 14-15.\n\nAre you following the G20 summit updates? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Donald Trump",
+    "Narendra Modi"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg3s2DunzXB": {
+   "source": "hindustantimes",
+   "createdUtc": 1797125364,
+   "code": "Dg3s2DunzXB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-Canada Trade Target"
+   ],
+   "sub": "CEPA aims to remove tariffs on 95% of trade",
+   "photo": "handshake business agreement",
+   "caption": "📦 India and Canada have successfully concluded negotiations on the Comprehensive Economic Partnership Agreement.\n\n🎯 The trade pact aims to reduce or remove tariffs on more than 95% of bilateral trade, setting a target of 70 billion Canadian dollars by 2030.\n\n📈 The agreement marks a major step forward in strengthening economic and commercial ties between the two nations.\n\nWhat sectors do you think will grow the most from this? 👇",
+   "tags": [
+    "CEPA agreement",
+    "Tamil Nadu trade",
+    "Chennai commerce",
+    "India Canada relations",
+    "trade agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg3r_PXH9Vp": {
+   "source": "hindustantimes",
+   "createdUtc": 1797124915,
+   "code": "Dg3r_PXH9Vp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg3q7RRH9_S": {
+   "source": "hindustantimes",
+   "createdUtc": 1797124358,
+   "code": "Dg3q7RRH9_S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg3pev1z5Yv": {
+   "source": "hindustantimes",
+   "createdUtc": 1797123610,
+   "code": "Dg3pev1z5Yv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg33MS0C5MF": {
+   "source": "indianexpress",
+   "createdUtc": 1797132602,
+   "code": "Dg33MS0C5MF",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & Canada Sign CEPA"
+   ],
+   "sub": "PM Modi and Mark Carney announce trade pact target",
+   "photo": "cargo ship ocean container",
+   "caption": "🤝 India and Canada have concluded negotiations for a landmark Comprehensive Economic Partnership Agreement.\n\n💼 Prime Minister Narendra Modi described the pact as a historic milestone aimed at reducing tariffs, expanding market access, and deepening economic relations between the two countries.\n\n📈 The agreement targets boosting bilateral trade to 70 billion Canadian dollars by 2030, opening new markets across energy, critical minerals, AI, and agriculture.\n\nWhat are your thoughts on this trade partnership? 👇",
+   "tags": [
+    "India Canada trade",
+    "Tamil Nadu business",
+    "Chennai business news",
+    "Narendra Modi",
+    "CEPA agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg3z08Rpqwp": {
+   "source": "indianexpress",
+   "createdUtc": 1797129005,
+   "code": "Dg3z08Rpqwp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "Delimitation Debate in India"
+   ],
+   "sub": "Expert outlines five reasons the process can succeed",
+   "photo": "Indian Parliament building Delhi",
+   "caption": "🗳️ India's upcoming delimitation exercise remains a major subject of ongoing national debate.\n\n📊 Dr. Shruti Rajagopalan from the Mercatus Center has outlined five reasons the redistricting process can be carried out successfully, citing past exercises, improved data, and multi-party checks.\n\n🔍 The discussion highlights technological readiness and smaller constituency structures as key factors for the process.\n\nHow do you think delimitation will impact southern states? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai political news",
+    "Delimitation India",
+    "Lok Sabha",
+    "Indian politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg22DBqpaEt": {
+   "source": "indianexpress",
+   "createdUtc": 1797125402,
+   "code": "Dg22DBqpaEt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations and sensitive criminal incidents are skipped"
   }
  },
  "published": [
@@ -22441,5 +22550,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
