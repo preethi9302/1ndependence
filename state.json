@@ -82,13 +82,6 @@
    "status": "skipped",
    "reason": "sensitive-topic"
   },
-  "DgyDpTXEyN_": {
-   "source": "polimernews",
-   "createdUtc": 1796936029,
-   "code": "DgyDpTXEyN_",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgxy592yggl": {
    "source": "indiatoday",
    "createdUtc": 1796949003,
@@ -23866,5 +23859,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
