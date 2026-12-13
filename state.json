@@ -21958,7 +21958,7 @@
    "createdUtc": 1797163477,
    "code": "Dg41igtmPNc",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "virat-kohli-century-anushka",
    "scene": "cricket",
@@ -22386,14 +22386,6 @@
  },
  "published": [
   {
-   "id": "Dgwx8IfD7x6",
-   "mediaId": "18129394385023636",
-   "story": "ponmudi-red-soil-case",
-   "source": "newstamil24x7digital",
-   "scene": "politics",
-   "at": 1796903181
-  },
-  {
    "id": "DgxPR79IX_R",
    "mediaId": "17878655256691561",
    "story": "makkal-kaavalan-ambedkar-name",
@@ -22568,6 +22560,14 @@
    "source": "polimernews",
    "scene": "general",
    "at": 1797162356
+  },
+  {
+   "id": "Dg41igtmPNc",
+   "mediaId": "18145274536624317",
+   "story": "virat-kohli-century-anushka",
+   "source": "indiatoday",
+   "scene": "cricket",
+   "at": 1797169555
   }
  ],
  "log": [
@@ -23406,6 +23406,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797162346/xbmd6dfxoplb3iunzgnu.jpg",
    "permalink": "https://www.instagram.com/p/Dg4zY3riUd7/",
    "synced": true
+  },
+  {
+   "number": 77,
+   "at": 1797169555,
+   "headline": "Kohli's Century Praised",
+   "caption": "🏏 Did you see this special social media reaction after the match? \n\n❤️ Bollywood actor Anushka Sharma reacted to Virat Kohli's brilliant century by praising him on her Instagram Story with the message 'Class is permanent'. \n\n🏏 She applauded her husband's impressive batting performance and consistency during the first ODI match against Sri Lanka.\n\nWhat is your favourite Virat Kohli innings? 👇\n\n[Virat Kohli century, Anushka Sharma, IND vs SL ODI, Chennai cricket news, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "India Today",
+   "sourceUrl": "https://www.instagram.com/p/Dg41igtmPNc/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797169543/hghg2vky8yzxlnsgfzqj.jpg",
+   "permalink": "https://www.instagram.com/p/Dg5BHddjaYG/",
+   "synced": false
   }
  ],
  "cursor": 18
