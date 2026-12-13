@@ -1,54 +1,5 @@
 {
  "posts": {
-  "DgwQArEudhU": {
-   "source": "timesnow",
-   "createdUtc": 1796875367,
-   "code": "DgwQArEudhU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu focus"
-  },
-  "DgwO90eSS15": {
-   "source": "timesnow",
-   "createdUtc": 1796874867,
-   "code": "DgwO90eSS15",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine statement or promo"
-  },
-  "DgwPXGkiJWJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796875025,
-   "code": "DgwPXGkiJWJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu focus"
-  },
-  "DgwOO3DiIl4": {
-   "source": "cnnnews18",
-   "createdUtc": 1796874433,
-   "code": "DgwOO3DiIl4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwO0VTCIcR": {
-   "source": "polimernews",
-   "createdUtc": 1796874766,
-   "code": "DgwO0VTCIcR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "cuddalore-cracker-accident"
-  },
-  "DgwOkFSGSDx": {
-   "source": "polimernews",
-   "createdUtc": 1796874631,
-   "code": "DgwOkFSGSDx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, religion or caste conflict, elections, crime accusations, or rituals/prayers linked to sensitive issues."
-  },
   "DgwUfCTv1ru": {
    "source": "sunnews",
    "createdUtc": 1796877756,
@@ -109,31 +60,6 @@
    "status": "skipped",
    "reason": "Show clips and film updates without major news value."
   },
-  "DgwRGWqo_Qu": {
-   "source": "sunnews",
-   "createdUtc": 1796875941,
-   "code": "DgwRGWqo_Qu",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwQFq5idtm": {
-   "source": "sunnews",
-   "createdUtc": 1796875407,
-   "code": "DgwQFq5idtm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kallakurichi-school-crime"
-  },
-  "DgwPgDCo5PY": {
-   "source": "sunnews",
-   "createdUtc": 1796875102,
-   "code": "DgwPgDCo5PY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgwUlDlCcZB": {
    "source": "the_hindu",
    "createdUtc": 1796877813,
@@ -149,14 +75,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National political statement without local impact."
-  },
-  "DgwOySdjVXS": {
-   "source": "the_hindu",
-   "createdUtc": 1796874723,
-   "code": "DgwOySdjVXS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgwT7luBeKo": {
    "source": "puthiyathalaimurai",
@@ -232,14 +150,6 @@
    "createdUtc": 1796876160,
    "code": "DgwRdB3yUAG",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwQ4xlpVML": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796875828,
-   "code": "DgwQ4xlpVML",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -421,14 +331,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict, elections (including results) / political realignment speculations not directly affecting daily life"
-  },
-  "DgwQ6lRhixh": {
-   "source": "newindianexpress",
-   "createdUtc": 1796875843,
-   "code": "DgwQ6lRhixh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statements and political tour announcements"
   },
   "DgwXphhkriM": {
    "source": "newstamil24x7digital",
@@ -837,22 +739,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "laljit-singh-bhullar-death"
-  },
-  "DgwQGfpo-gN": {
-   "source": "indiatoday",
-   "createdUtc": 1796875413,
-   "code": "DgwQGfpo-gN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political gathering and wedding reception without direct impact on Tamil Nadu or Chennai daily life."
-  },
-  "DgwOwXiSXQT": {
-   "source": "indiatoday",
-   "createdUtc": 1796874734,
-   "code": "DgwOwXiSXQT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu (Moradabad) and lacks local relevance to Chennai daily life."
   },
   "DgweS9cGWWA": {
    "source": "abpnadu",
@@ -21576,6 +21462,432 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations and sensitive criminal incidents are skipped"
+  },
+  "Dg3-enCuFvN": {
+   "source": "timesnow",
+   "createdUtc": 1797134625,
+   "code": "Dg3-enCuFvN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "Modi & Carney Toast"
+   ],
+   "sub": "Leaders meet following CEPA trade negotiations.",
+   "photo": "diplomatic meeting glasses toast",
+   "caption": "🥂 Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney raised glasses together during their meeting in Canada!\n\n🤝 The interaction follows the conclusion of negotiations for the Comprehensive Economic Partnership Agreement, aimed at strengthening commercial ties.\n\nHave you been following this trade pact? 👇",
+   "tags": [
+    "PM Modi Canada visit",
+    "Mark Carney",
+    "India Canada CEPA",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg39ZHAt4n9": {
+   "source": "timesnow",
+   "createdUtc": 1797134066,
+   "code": "Dg39ZHAt4n9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-Canada CEPA Deal"
+   ],
+   "sub": "Zero duty access agreed for key exports",
+   "photo": "export cargo containers port",
+   "caption": "What does the new trade pact mean for Indian exporters? 🚢\n\n🇮🇳 India and Canada have successfully concluded the Comprehensive Economic Partnership Agreement (CEPA), bringing zero-duty access for Indian gems, jewelry, engineering goods, garments, and rice.\n\n💼 RS MP Vikramjit Singh Sahney stated that the agreement will serve as a gamechanger for domestic industries and boost bilateral trade between the two nations.\n\nHow will this agreement impact businesses in your sector? 👇",
+   "tags": [
+    "India Canada trade",
+    "CEPA agreement",
+    "Tamil Nadu business",
+    "Chennai export news",
+    "Vikramjit Singh Sahney"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg377a3MfqO": {
+   "source": "timesnow",
+   "createdUtc": 1797133272,
+   "code": "Dg377a3MfqO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg36xvPM2hZ": {
+   "source": "timesnow",
+   "createdUtc": 1797132682,
+   "code": "Dg36xvPM2hZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Escaped Tiger Captured"
+   ],
+   "sub": "Vandalur zoo tiger caught after 9 days",
+   "photo": "zoo entrance park trees",
+   "caption": "Can you believe the massive Vandalur tiger search has finally ended? 🐅\n\n🌳 The tiger that escaped from the Wildlife Rescue and Rehabilitation Centre at Vandalur, near Chennai, has been successfully captured alive after an intensive nine-day search operation.\n\n📍 The safe capture brings immense relief to local authorities and residents living near the fringes of the rescue centre following days of tracking.\n\nHave you been following this rescue operation near Chennai? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai wildlife rescue",
+    "Tamil Nadu news",
+    "Vandalur zoo",
+    "Chennai local updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg34RqXT5lf": {
+   "source": "timesnow",
+   "createdUtc": 1797131382,
+   "code": "Dg34RqXT5lf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg31PUoBFak": {
+   "source": "timesnow",
+   "createdUtc": 1797129766,
+   "code": "Dg31PUoBFak",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and involves national politics outside the state."
+  },
+  "Dg3xjYoStyR": {
+   "source": "timesnow",
+   "createdUtc": 1797127848,
+   "code": "Dg3xjYoStyR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related; covers Delhi air quality."
+  },
+  "Dg3v_F7O-oJ": {
+   "source": "timesnow",
+   "createdUtc": 1797127011,
+   "code": "Dg3v_F7O-oJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related; covers international diplomacy in Canada."
+  },
+  "Dg3-c5ZAF9I": {
+   "source": "cnnnews18",
+   "createdUtc": 1797134706,
+   "code": "Dg3-c5ZAF9I",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "politics",
+   "head": [
+    "Modi & Carney Laugh"
+   ],
+   "sub": "Canadian PM Mark Carney quotes PM Modi's slogan.",
+   "photo": "Canadian parliament building",
+   "caption": "🇨🇦 Canadian Prime Minister Mark Carney brought laughter to an interaction with Prime Minister Narendra Modi!\n\n💬 Carney repeated Modi's slogan \"We dream, we deliver,\" saying it inspired him and adding that they deliver with determination, prompting Modi to laugh.\n\nWhat do you think of this diplomatic moment? 👇",
+   "tags": [
+    "PM Modi Canada visit",
+    "Mark Carney",
+    "India Canada relations",
+    "Chennai politics",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg3-Zyxs8pG": {
+   "source": "cnnnews18",
+   "createdUtc": 1797134573,
+   "code": "Dg3-Zyxs8pG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "Trump Confirms Modi"
+   ],
+   "sub": "US President confirms bilateral meeting at G20.",
+   "photo": "G20 summit flag",
+   "caption": "🇺🇸 US President Donald Trump has confirmed a bilateral meeting with Prime Minister Narendra Modi at the upcoming G20 Leaders’ Summit in Miami!\n\n💬 Speaking to ANI, Trump stated that the India-US trade deal was going fine and expressed confidence in the ongoing talks.\n\nWill this trade deal benefit local industries? 👇",
+   "tags": [
+    "India US trade deal",
+    "Donald Trump PM Modi",
+    "G20 Summit Miami",
+    "Chennai business",
+    "Tamil Nadu economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg37jq1CD9n": {
+   "source": "cnnnews18",
+   "createdUtc": 1797133077,
+   "code": "Dg37jq1CD9n",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "niagara-falls-modi-canada",
+   "scene": "politics",
+   "head": [
+    "Modi & Carney Talk Trade"
+   ],
+   "sub": "New partnership in energy and defence",
+   "photo": "Canadian flag and parliament",
+   "caption": "How are India and Canada strengthening their strategic ties? 🤝\n\n🇨🇦 Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held discussions focused on building strategic capabilities and expanding cooperation across multiple sectors.\n\n⚡ The leaders agreed to deepen energy partnerships in oil, gas, clean energy, and nuclear power, alongside joint initiatives in space, technology, and defence.\n\n🌐 PM Modi emphasized that a free and open Indo-Pacific remains a shared interest for both nations, with India supporting Canada's regional engagement.\n\nWhat are your thoughts on these diplomatic developments? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Mark Carney",
+    "India Canada relations",
+    "Tamil Nadu politics",
+    "Chennai global news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg356O4iJFd": {
+   "source": "cnnnews18",
+   "createdUtc": 1797132214,
+   "code": "Dg356O4iJFd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-Canada Trade Pact"
+   ],
+   "sub": "CEPA targets CAD 70 billion trade by 2030",
+   "photo": "handshake business meeting",
+   "caption": "What will the new CEPA trade deal unlock for industries? 📈\n\n🤝 Prime Minister Narendra Modi announced that the finalisation of the India-Canada Comprehensive Economic Partnership Agreement (CEPA) will drive bilateral trade toward the CAD 70 billion target by 2030.\n\n🚀 The agreement aims to create new opportunities for MSMEs and startups, boost high-skilled talent mobility, and encourage Canadian firms to manufacture under 'Make in India'.\n\nWill this trade milestone create new jobs in your field? 👇",
+   "tags": [
+    "India Canada CEPA",
+    "Narendra Modi",
+    "Tamil Nadu business",
+    "Chennai economy",
+    "Make in India"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg341a4Ej0c": {
+   "source": "cnnnews18",
+   "createdUtc": 1797131650,
+   "code": "Dg341a4Ej0c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg34JQ8s0GU": {
+   "source": "cnnnews18",
+   "createdUtc": 1797131362,
+   "code": "Dg34JQ8s0GU",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Safe"
+   ],
+   "sub": "Zoo to reopen after 9-day tiger search",
+   "photo": "veterinary medical clinic",
+   "caption": "Is the Vandalur zoo finally reopening to visitors? 🐅\n\n🏥 Following its successful capture after a nine-day search, Wildlife Veterinary Surgeon Dr Sridhar Kanniappan confirmed that the tiger is healthy, conscious, and receiving IV fluids.\n\n📋 Chengalpattu DM M Veerappan stated that the animal will remain under observation for a day before Arignar Anna Zoological Park reopens to the public tomorrow.\n\nWill you be visiting the zoo once it reopens? 👇",
+   "tags": [
+    "Vandalur tiger rescue",
+    "Chennai zoo reopening",
+    "Chengalpattu news",
+    "Tamil Nadu wildlife",
+    "Chennai local news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg334YVCEZ3": {
+   "source": "cnnnews18",
+   "createdUtc": 1797131150,
+   "code": "Dg334YVCEZ3",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-Canada Trade Deal"
+   ],
+   "sub": "Tariffs slashed on textiles and auto parts",
+   "photo": "global trade shipping ports",
+   "caption": "What tariff cuts does the new India-Canada trade pact bring? 📦\n\n📉 India and Canada have concluded negotiations on the Comprehensive Economic Partnership Agreement, with Canada agreeing to eliminate tariffs on 97.77% of its tariff lines, granting duty-free access to Indian textiles, gems, leather, and auto parts.\n\n🌾 In return, India offers preferential access on roughly 84% of its tariff lines, keeping sensitive sectors like dairy and poultry protected.\n\n👥 The pact also introduces an annual quota for Indian chefs, musicians, and yoga instructors alongside annual bilateral summits.\n\nAre you looking forward to these new international agreements? 👇",
+   "tags": [
+    "India Canada trade deal",
+    "CEPA agreement",
+    "Tamil Nadu exporters",
+    "Chennai business news",
+    "Indian economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg3wBBBlUd1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797127026,
+   "code": "Dg3wBBBlUd1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-tiruttani-speech"
+  },
+  "Dg3_K-ylWcq": {
+   "source": "polimernews",
+   "createdUtc": 1797135011,
+   "code": "Dg3_K-ylWcq",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Road Open"
+   ],
+   "sub": "Traffic resumes on Vandalur-Kelambakkam road.",
+   "photo": "forest road traffic",
+   "caption": "🐅 Vehicles are once again allowed on the Vandalur-Kelambakkam road after the tiger was caught!\n\n🚗 Drone footage shows traffic moving on both sides of the road following days of restrictions due to the search operation in Chengalpattu.\n\nHave you traveled on this road recently? 👇",
+   "tags": [
+    "Vandalur Kelambakkam road",
+    "Chengalpattu news",
+    "Chennai tiger search",
+    "Tiger caught Tamil Nadu",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg3-_8aklKc": {
+   "source": "polimernews",
+   "createdUtc": 1797134906,
+   "code": "Dg3-_8aklKc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine local theft incident involving a temple priest in Krishnagiri."
+  },
+  "Dg3-imbjZp3": {
+   "source": "polimernews",
+   "createdUtc": 1797134671,
+   "code": "Dg3-imbjZp3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political disagreement and war of words between DMK and Congress leaders."
+  },
+  "Dg3-OcRDPZO": {
+   "source": "polimernews",
+   "createdUtc": 1797134502,
+   "code": "Dg3-OcRDPZO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "EV Velu Questions"
+   ],
+   "sub": "DMK minister questions silence on delimitation.",
+   "photo": "political press conference microphone",
+   "caption": "🗣️ DMK leader E.V. Velu has questioned the silence of the Chief Minister regarding the delimitation bill!\n\n❓ Speaking out, Velu asked when the Chief Minister is going to speak up on the issue while criticizing the central government.\n\nWhat are your thoughts on this political debate? 👇",
+   "tags": [
+    "EV Velu DMK",
+    "Delimitation bill India",
+    "Chennai politics",
+    "Tamil Nadu news",
+    "DMK BJP updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg3-Fm4AGD0": {
+   "source": "polimernews",
+   "createdUtc": 1797134427,
+   "code": "Dg3-Fm4AGD0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "thiruparankundram-urs-festival"
+  },
+  "Dg396jChw76": {
+   "source": "polimernews",
+   "createdUtc": 1797134414,
+   "code": "Dg396jChw76",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Procedural notice on Panchayat election rule amendments without specific details."
+  },
+  "Dg391D4EaNw": {
+   "source": "polimernews",
+   "createdUtc": 1797134295,
+   "code": "Dg391D4EaNw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "makkal-kaavalan-thirumavalavan",
+   "scene": "cinema",
+   "head": [
+    "Ambedkar Name Muted"
+   ],
+   "sub": "Actor Manikandan explains Makkal Kavalan release.",
+   "photo": "cinema film reel movie",
+   "caption": "🎬 Actor Manikandan has explained why Ambedkar's name was muted when the film 'Makkal Kavalan' was released!\n\n🎙️ Speaking in Madurai, the lead actor addressed the controversy surrounding the dialogue edit during the screening.\n\nDid you watch this movie in theatres? 👇",
+   "tags": [
+    "Makkal Kavalan movie",
+    "Actor Manikandan Madurai",
+    "Chennai cinema news",
+    "Tamil Nadu film updates",
+    "Kollywood news today"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg39YhJDT-W": {
+   "source": "polimernews",
+   "createdUtc": 1797134062,
+   "code": "Dg39YhJDT-W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -22550,5 +22862,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
