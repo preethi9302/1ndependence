@@ -1,219 +1,5 @@
 {
  "posts": {
-  "Dgv_rdtp5uN": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796866807,
-   "code": "Dgv_rdtp5uN",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "6th Day of Tiger Search"
-   ],
-   "sub": "Operations continue to catch the escaped tiger",
-   "photo": "forest search operation",
-   "caption": "🐅 The intense operation to capture the tiger that escaped from Vandalur has entered its 6th consecutive day.\n\n📍 Search teams are rigorously combing the areas surrounding Vandalur to locate and secure the animal safely.\n\n🚶‍♂️ Forest department personnel and specialized teams remain stationed on the ground to track its movements.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur",
-    "Chennai news today",
-    "Tamil Nadu forest department",
-    "Vandalur tiger escaped",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgv_ET0Jk_7": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796866486,
-   "code": "Dgv_ET0Jk_7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bhagirathpura-girl-crime"
-  },
-  "Dgv-frgI_TA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796866270,
-   "code": "Dgv-frgI_TA",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "weather",
-   "head": [
-    "Vandalur Holiday 3rd Day"
-   ],
-   "sub": "Schools and colleges remain closed today in Vandalur",
-   "photo": "empty school building gate",
-   "caption": "🏫 Are schools closed in your area today?\n\nEducational institutions in Vandalur have been announced to remain closed for the third consecutive day today.\n\n📍 Vandalur, Tamil Nadu\n\n🕒 Today\n\nWhat is your plan for the unexpected holiday? 👇",
-   "tags": [
-    "Vandalur news",
-    "Chennai school holiday",
-    "Tamil Nadu education",
-    "Vandalur update",
-    "Chennai seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgv-YBJEkCj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796866119,
-   "code": "Dgv-YBJEkCj",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "CM Vijay in Norway"
-   ],
-   "sub": "Chief Minister Vijay visits the Norway Parliament",
-   "photo": "parliament building exterior Europe",
-   "caption": "🏛️ Did you expect this international visit?\n\nChief Minister Vijay visited the parliament in Norway.\n\n📍 Norway\n\n🕒 Recently\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "CM Vijay Norway",
-    "Tamil Nadu politics",
-    "Vijay foreign visit",
-    "Chennai political news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "major"
-   ]
-  },
-  "Dgv9uOuJstb": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796865780,
-   "code": "Dgv9uOuJstb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv9bDQpTxo": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796865713,
-   "code": "Dgv9bDQpTxo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
-  "DgwABconIne": {
-   "source": "thanthitv",
-   "createdUtc": 1796867007,
-   "code": "DgwABconIne",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Tiger Spotted in Vandalur"
-   ],
-   "sub": "Morning surprise as tiger entry creates panic",
-   "photo": "zoo enclosure tiger",
-   "caption": "🐅 A tiger's sudden early morning entry has caused immediate shock and excitement in Vandalur.\n\n📍 The incident took place in Vandalur, where the wild animal made a surprise appearance at dawn, startling residents and authorities.\n\n🔍 Officials and teams are actively monitoring the situation to ensure public safety and manage the unexpected wildlife movement.\n\nHave you heard about wildlife sightings near your locality? 👇",
-   "tags": [
-    "Vandalur",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur tiger",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgv_2e5CXFd": {
-   "source": "thanthitv",
-   "createdUtc": 1796866894,
-   "code": "Dgv_2e5CXFd",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Tiger Returns to Centre?"
-   ],
-   "sub": "Fresh updates emerge on the Vandalur tiger",
-   "photo": "dense forest path",
-   "caption": "🐅 Is the tiger back inside the enclosure again?\n\n📍 The latest developments point towards the ongoing situation regarding the tiger movement in Vandalur, drawing massive attention across local digital platforms.\n\n🔎 Authorities continue to track and verify the animal's exact location to ensure safety.\n\nWhat do you think is happening on the ground? 👇",
-   "tags": [
-    "Vandalur Tiger",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dgv_we9CRV0": {
-   "source": "thanthitv",
-   "createdUtc": 1796866875,
-   "code": "Dgv_we9CRV0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv_uXjFMzA": {
-   "source": "thanthitv",
-   "createdUtc": 1796866857,
-   "code": "Dgv_uXjFMzA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv_r3poEPO": {
-   "source": "thanthitv",
-   "createdUtc": 1796866838,
-   "code": "Dgv_r3poEPO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv_taEifts": {
-   "source": "thanthitv",
-   "createdUtc": 1796866819,
-   "code": "Dgv_taEifts",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "telangana-nipah-outbreak"
-  },
-  "Dgv_pkkjMmB": {
-   "source": "thanthitv",
-   "createdUtc": 1796866816,
-   "code": "Dgv_pkkjMmB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv_rNsFTCf": {
-   "source": "thanthitv",
-   "createdUtc": 1796866801,
-   "code": "Dgv_rNsFTCf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgwCJYZlyE1": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796868105,
@@ -356,43 +142,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgv_daOCSfo": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796866689,
-   "code": "Dgv_daOCSfo",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger: Holiday"
-   ],
-   "sub": "3rd day of holidays for schools and colleges.",
-   "photo": "closed school gate",
-   "caption": "⚠️ Schools and colleges in Vandalur taluk are shut for the 3rd day today!\n\n🐅 The district collector announced the holiday as a tiger remains escaped from a rescue centre in the Vandalur area of Chennai district.\n\n🌲 Forest department officials and search teams are working to locate the animal as the search enters its third day.\n\nHave you been affected by these school closures? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tiger escaped Chennai",
-    "Tamil Nadu school holiday",
-    "Chennai seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dgv-3zxEf4q": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796866416,
-   "code": "Dgv-3zxEf4q",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgwE6RVBFKI": {
    "source": "news7tamil",
    "createdUtc": 1796869547,
@@ -416,22 +165,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "wishes"
-  },
-  "Dgv_5gkBTtk": {
-   "source": "news7tamil",
-   "createdUtc": 1796866919,
-   "code": "Dgv_5gkBTtk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dgv_q2MBfhc": {
-   "source": "news7tamil",
-   "createdUtc": 1796866799,
-   "code": "Dgv_q2MBfhc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "headlines roundup"
   },
   "DgwGlK1hvwE": {
    "source": "sathiyamnews",
@@ -567,14 +300,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "puducherry-child-death"
   },
-  "Dgv_1k3hIuH": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796866888,
-   "code": "Dgv_1k3hIuH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption"
-  },
   "DgwGkn_o0SS": {
    "source": "indiatoday",
    "createdUtc": 1796870417,
@@ -598,22 +323,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "international news"
-  },
-  "Dgv_TgFSZlO": {
-   "source": "indiatoday",
-   "createdUtc": 1796866650,
-   "code": "Dgv_TgFSZlO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "out of state"
-  },
-  "Dgv9LHOEjq_": {
-   "source": "indiatoday",
-   "createdUtc": 1796865518,
-   "code": "Dgv9LHOEjq_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
   },
   "DgwJaiFpPwt": {
    "source": "abpnadu",
@@ -819,14 +528,6 @@
    "status": "skipped",
    "reason": "Photo galleries"
   },
-  "Dgv-ijghTE0": {
-   "source": "ndtv",
-   "createdUtc": 1796866204,
-   "code": "Dgv-ijghTE0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague lifestyle/opinion post about dating apps and chatbots, lacking local news or high appeal value for Chennai."
-  },
   "DgwMRaeTQUp": {
    "source": "hindustantimes",
    "createdUtc": 1796873406,
@@ -891,14 +592,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not in Chennai"
-  },
-  "Dgv-nnjpyqs": {
-   "source": "indianexpress",
-   "createdUtc": 1796866206,
-   "code": "Dgv-nnjpyqs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusation involving a celebrity residence theft in Mumbai/Bandra, lacking direct connection to Chennai or Tamil Nadu daily life."
   },
   "DgwQArEudhU": {
    "source": "timesnow",
@@ -21270,6 +20963,153 @@
    "rising": true,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
+  },
+  "Dg3t6X0qxmd": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797125998,
+   "code": "Dg3t6X0qxmd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3trwZp9sl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797125807,
+   "code": "Dg3trwZp9sl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3sx20hcGD": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797125369,
+   "code": "Dg3sx20hcGD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Tiger Caught"
+   ],
+   "sub": "The escaped tiger has been successfully captured.",
+   "photo": "Bengal tiger forest",
+   "caption": "🐅 The tiger that escaped in Vandalur has finally been caught!\n\n🐅 An update has been reported regarding the tiger that went missing from the Vandalur Zoo area, with officials confirming its capture.\n\n🐅 Further details on how the animal was secured are awaited from the authorities.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tamil Nadu news",
+    "Tiger escape Chennai",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg3sDHWAbKl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797124980,
+   "code": "Dg3sDHWAbKl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Captured"
+   ],
+   "sub": "The tiger that escaped in Vandalur is now caught.",
+   "photo": "zoo enclosure cage",
+   "caption": "🐅 The escaped tiger from Vandalur has been safely secured!\n\n🐅 The animal, which caused concern after escaping its enclosure, was caught by authorities following search efforts.\n\n🐅 More information about the rescue operation will be released soon.\n\nDid you expect it to be found this quickly? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tamil Nadu wildlife",
+    "Tiger escape Chennai",
+    "Chennai breaking news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg3r9J8CYSv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797124921,
+   "code": "Dg3r9J8CYSv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Escaped Tiger Caught"
+   ],
+   "sub": "The tiger that escaped in Vandalur has been caught.",
+   "photo": "wildlife rescue operation",
+   "caption": "🐅 Relief in Vandalur as the escaped tiger is finally caught!\n\n🐅 The big cat, which had gone missing, was tracked down and secured by the rescue teams.\n\n🐅 Official statements regarding the health of the animal and safety measures are expected shortly.\n\nWere you worried about the tiger roaming around? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tamil Nadu updates",
+    "Tiger rescue Chennai",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg3rOzJJ_pr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797124561,
+   "code": "Dg3rOzJJ_pr",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Rescue"
+   ],
+   "sub": "Visuals of the rescued tiger from Vandalur released.",
+   "photo": "wild tiger in forest",
+   "caption": "🐅 Visuals of the rescued tiger from Vandalur Zoo have been released!\n\n🐅 The animal, which had previously escaped from the facility, was successfully caught by the authorities.\n\n🐅 Rescue footage shows the operation that led to the safe capture of the big cat.\n\nHave you seen the rescue visuals yet? 👇",
+   "tags": [
+    "Chennai news today",
+    "Vandalur Zoo",
+    "Tamil Nadu news",
+    "Tiger escape Chennai",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg3qjnGJA80": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797124167,
+   "code": "Dg3qjnGJA80",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg3qLzNJSkm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797123971,
+   "code": "Dg3qLzNJSkm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -22225,5 +22065,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
