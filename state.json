@@ -1,102 +1,5 @@
 {
  "posts": {
-  "DgxEfXvDX-2": {
-   "source": "polimernews",
-   "createdUtc": 1796902900,
-   "code": "DgxEfXvDX-2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxEZullMSy": {
-   "source": "polimernews",
-   "createdUtc": 1796902867,
-   "code": "DgxEZullMSy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxDPRaim4N": {
-   "source": "polimernews",
-   "createdUtc": 1796902255,
-   "code": "DgxDPRaim4N",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxCyMnI2h0": {
-   "source": "polimernews",
-   "createdUtc": 1796902007,
-   "code": "DgxCyMnI2h0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxCseqDrXR": {
-   "source": "polimernews",
-   "createdUtc": 1796901976,
-   "code": "DgxCseqDrXR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxCtcYvOlF": {
-   "source": "polimernews",
-   "createdUtc": 1796901950,
-   "code": "DgxCtcYvOlF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxB_tvAqyd": {
-   "source": "polimernews",
-   "createdUtc": 1796901609,
-   "code": "DgxB_tvAqyd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxEsDpIe3R": {
-   "source": "sunnews",
-   "createdUtc": 1796903032,
-   "code": "DgxEsDpIe3R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxEh9_gOBZ": {
-   "source": "sunnews",
-   "createdUtc": 1796902901,
-   "code": "DgxEh9_gOBZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgxDnFPooA7": {
-   "source": "sunnews",
-   "createdUtc": 1796902423,
-   "code": "DgxDnFPooA7",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxCoqMoLhV": {
-   "source": "sunnews",
-   "createdUtc": 1796901933,
-   "code": "DgxCoqMoLhV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxCWh-o5dL": {
-   "source": "sunnews",
-   "createdUtc": 1796901809,
-   "code": "DgxCWh-o5dL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxBieToRja": {
-   "source": "sunnews",
-   "createdUtc": 1796901376,
-   "code": "DgxBieToRja",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxHd5TpC43": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796904446,
@@ -530,20 +433,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: crime accusations"
-  },
-  "DgxEIDjGApN": {
-   "source": "indiatoday",
-   "createdUtc": 1796902689,
-   "code": "DgxEIDjGApN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxCFhCyB_7": {
-   "source": "indiatoday",
-   "createdUtc": 1796901761,
-   "code": "DgxCFhCyB_7",
-   "rising": true,
-   "status": "unjudged"
   },
   "DgxQZC8Ddhk": {
    "source": "abpnadu",
@@ -22177,7 +22066,7 @@
    "createdUtc": 1797156573,
    "code": "Dg4oTimFM6O",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "mettupalayam-elephant-camp",
    "scene": "general",
@@ -22186,7 +22075,7 @@
    ],
    "sub": "Mettupalayam rejuvenation camp starts tomorrow.",
    "photo": "elephant walking forest path",
-   "caption": "🐘 Temple elephants from across Tamil Nadu are on the move to Mettupalayam!\n\n🛕 The much-awaited special rejuvenation camp for temple elephants is set to begin tomorrow in Mettupalayam, Coimbatore district.\n\n🌴 Cute elephants from various major temples in the state have started their journey to the camp site.\n\nAre you excited to see updates from the elephant camp? 👇",
+   "caption": "🐘 Temple elephants from across Tamil Nadu are on the move to Mettupalayam!\n\n🛕 The much-awaited special rejuvenation camp for temple elephants is set to begin tomorrow in Mettupalayam, Coimbatore district.\n\n🌴 Cute elephants from various major temples in the state have started their journey to the camp site.\n\nAre you excited to see updates from the elephant camp? 👇\n\n[Mettupalayam elephant camp, Tamil Nadu temple elephants, Coimbatore news, Tamil Nadu tourism, Elephant rejuvenation camp]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Mettupalayam elephant camp",
     "Tamil Nadu temple elephants",
@@ -22195,7 +22084,12 @@
     "Elephant rejuvenation camp"
    ],
    "urgent": false,
-   "flags": []
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4oTimFM6O.jpg",
+   "photoPage": "https://www.flickr.com/photos/77742560@N06/49695780048",
+   "credit": "Photo: shankar s. · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797162346/xbmd6dfxoplb3iunzgnu.jpg",
+   "publishingAt": 1797162280
   },
   "Dg4n60oIPEw": {
    "source": "polimernews",
@@ -22312,6 +22206,172 @@
    "source": "the_hindu",
    "createdUtc": 1797151088,
    "code": "Dg4dc0Ci3Pz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4zIySB0DH": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797162236,
+   "code": "Dg4zIySB0DH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg4yvC-RD3c": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797162029,
+   "code": "Dg4yvC-RD3c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4yniBpJjt": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161971,
+   "code": "Dg4yniBpJjt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4yfEjnq-F": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161891,
+   "code": "Dg4yfEjnq-F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Appeal rating too low"
+  },
+  "Dg4ydg-pBWl": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161866,
+   "code": "Dg4ydg-pBWl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4yAkswU5h": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161637,
+   "code": "Dg4yAkswU5h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Appeal rating too low"
+  },
+  "Dg4x65Qv_NE": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161599,
+   "code": "Dg4x65Qv_NE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4xShhvNlo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797161275,
+   "code": "Dg4xShhvNlo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General historical fact post without direct Chennai or Tamil Nadu news connection"
+  },
+  "Dg4zORdGmto": {
+   "source": "thanthitv",
+   "createdUtc": 1797162263,
+   "code": "Dg4zORdGmto",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "udhayanidhi-effigy-chennai"
+  },
+  "Dg4ydkdmq2n": {
+   "source": "thanthitv",
+   "createdUtc": 1797161864,
+   "code": "Dg4ydkdmq2n",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4xxj9DfWT": {
+   "source": "thanthitv",
+   "createdUtc": 1797161612,
+   "code": "Dg4xxj9DfWT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4xs36iLhu": {
+   "source": "thanthitv",
+   "createdUtc": 1797161505,
+   "code": "Dg4xs36iLhu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/video link post without sufficient descriptive details"
+  },
+  "Dg4ximumtZR": {
+   "source": "thanthitv",
+   "createdUtc": 1797161419,
+   "code": "Dg4ximumtZR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/video link post with vague caption"
+  },
+  "Dg4wM_EGqkJ": {
+   "source": "thanthitv",
+   "createdUtc": 1797160679,
+   "code": "Dg4wM_EGqkJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Simple sports mention without detailed local news context or sufficient caption body"
+  },
+  "Dg4wFdsmrka": {
+   "source": "thanthitv",
+   "createdUtc": 1797160618,
+   "code": "Dg4wFdsmrka",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine cinema update without major local impact"
+  },
+  "Dg4vp3FiKNF": {
+   "source": "thanthitv",
+   "createdUtc": 1797160423,
+   "code": "Dg4vp3FiKNF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political reaction statement"
+  },
+  "Dg4x4rZBECH": {
+   "source": "newindianexpress",
+   "createdUtc": 1797161571,
+   "code": "Dg4x4rZBECH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks high appeal for local readers"
+  },
+  "Dg4ozSJzUqF": {
+   "source": "newindianexpress",
+   "createdUtc": 1797156824,
+   "code": "Dg4ozSJzUqF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "National/international news without direct Chennai or Tamil Nadu daily life impact"
+  },
+  "Dg4nfZwTsP9": {
+   "source": "newindianexpress",
+   "createdUtc": 1797156170,
+   "code": "Dg4nfZwTsP9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "Dg4lCHjT1j2": {
+   "source": "newindianexpress",
+   "createdUtc": 1797154826,
+   "code": "Dg4lCHjT1j2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion column piece rather than a news report"
+  },
+  "Dg4fbuHTWOW": {
+   "source": "newindianexpress",
+   "createdUtc": 1797151889,
+   "code": "Dg4fbuHTWOW",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -23322,5 +23382,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
