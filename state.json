@@ -1,53 +1,5 @@
 {
  "posts": {
-  "Dgxxr5fOWmK": {
-   "source": "timesofindia",
-   "createdUtc": 1796926616,
-   "code": "Dgxxr5fOWmK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxeqNskorV": {
-   "source": "hindustantimes",
-   "createdUtc": 1796927462,
-   "code": "DgxeqNskorV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgxz17uEh3_": {
-   "source": "indianexpress",
-   "createdUtc": 1796927700,
-   "code": "Dgxz17uEh3_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgxySRoySgS": {
-   "source": "timesnow",
-   "createdUtc": 1796926892,
-   "code": "DgxySRoySgS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "DgxzbO9iAO8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796927560,
-   "code": "DgxzbO9iAO8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxyOI4EkK5": {
-   "source": "cnnnews18",
-   "createdUtc": 1796926856,
-   "code": "DgxyOI4EkK5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgx2mdNOP3j": {
    "source": "polimernews",
    "createdUtc": 1796929197,
@@ -55,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgxydCdDQbT": {
-   "source": "polimernews",
-   "createdUtc": 1796927012,
-   "code": "DgxydCdDQbT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
   },
   "Dgx6DCfDsrW": {
    "source": "thanthitv",
@@ -101,30 +45,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
-  },
-  "DgxzK1jAY1m": {
-   "source": "thanthitv",
-   "createdUtc": 1796927354,
-   "code": "DgxzK1jAY1m",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxzFa2Ac8P": {
-   "source": "thanthitv",
-   "createdUtc": 1796927309,
-   "code": "DgxzFa2Ac8P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxzACJATk7": {
-   "source": "thanthitv",
-   "createdUtc": 1796927265,
-   "code": "DgxzACJATk7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgyH5AbDdm0": {
    "source": "indiatoday",
@@ -22367,6 +22287,253 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "mary-wilson-dmk-allegation"
+  },
+  "Dg5T0kwk7n4": {
+   "source": "newindianexpress",
+   "createdUtc": 1797179353,
+   "code": "Dg5T0kwk7n4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Escaped Tiger Captured"
+   ],
+   "sub": "Gudalur conflict tiger caught after massive hunt.",
+   "photo": "forest wildlife tracking",
+   "caption": "🐅 The tense wildlife hunt finally comes to an end!\n\n🌲 The escaped Gudalur conflict tiger (GFD-22/T37) was successfully captured early in the morning.\n\n🐘 The operation marked the culmination of one of Tamil Nadu's most massive search operations lasting over a week, deploying forest officials, elephants, and modern tracking gear since its escape on December 5.\n\nDid you follow this intense wildlife operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Tamil Nadu forest department",
+    "Gudalur tiger rescue",
+    "Chennai wildlife",
+    "TN news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg5RnV7h0nQ": {
+   "source": "newindianexpress",
+   "createdUtc": 1797178296,
+   "code": "Dg5RnV7h0nQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5QMQOhMUT": {
+   "source": "newindianexpress",
+   "createdUtc": 1797177493,
+   "code": "Dg5QMQOhMUT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5VMTAFeUy": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797180097,
+   "code": "Dg5VMTAFeUy",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "stalin-vanagaram-wedding-benjamin",
+   "scene": "politics",
+   "head": [
+    "Stalin Attends Wedding"
+   ],
+   "sub": "TN CM attends DMK function in Vanagaram, Chennai.",
+   "photo": "wedding reception hall stage",
+   "caption": "🤝 Chief Minister MK Stalin graced a wedding ceremony in Chennai!\n\n🏛️ DMK President and Chief Minister MK Stalin attended a party functionary's family wedding in Vanagaram, Chennai.\n\n🎁 Former Minister Benjamin presented a silver sceptre to the Chief Minister during the event.\n\nDid you spot any heavy traffic near Vanagaram today? 👇",
+   "tags": [
+    "Chennai news",
+    "MK Stalin",
+    "DMK Vanagaram",
+    "Tamil Nadu politics",
+    "Chennai local"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg5UkpGjENo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797179752,
+   "code": "Dg5UkpGjENo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Generic international sports result without direct local impact on Chennai"
+  },
+  "Dg5UTQMDFVO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797179611,
+   "code": "Dg5UTQMDFVO",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Update"
+   ],
+   "sub": "Updates follow ongoing rescue operations in Chennai.",
+   "photo": "dense forest wildlife",
+   "caption": "🐅 Wildlife operations grip the city outskirts!\n\n🌲 Ongoing updates emerge surrounding the tiger search and rescue efforts linked to the Vandalur Zoo area in Chennai.\n\n🐾 Authorities continue monitoring safety protocols following recent wildlife incidents.\n\nHave you been following this massive rescue operation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai tiger search",
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg5UFZ-kTow": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797179519,
+   "code": "Dg5UFZ-kTow",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5Tq1TnJyH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797179326,
+   "code": "Dg5Tq1TnJyH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Leaders Thank Officials"
+   ],
+   "sub": "Anbumani Ramadoss thanks teams after tiger capture.",
+   "photo": "wildlife sanctuary forest",
+   "caption": "🙏 Appreciation pours in following a successful wildlife rescue!\n\n🐅 Leader Anbumani Ramadoss expressed gratitude to the forest department and all officials involved in safely capturing the tiger, confirming that no animals were harmed during the operation.\n\n📍 The operation drew wide attention across Tamil Nadu.\n\nWere you relieved to hear the animal was safely rescued? 👇",
+   "tags": [
+    "Anbumani Ramadoss",
+    "Vandalur Zoo",
+    "Tamil Nadu news",
+    "Wildlife rescue TN",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg5S_sIk3Ej": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797178945,
+   "code": "Dg5S_sIk3Ej",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5SvY2DdmJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797178824,
+   "code": "Dg5SvY2DdmJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "punch-monkey-passes-away"
+  },
+  "Dg5RlO1DPlf": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797178184,
+   "code": "Dg5RlO1DPlf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bcci-team-india-advisory",
+   "scene": "cricket",
+   "head": [
+    "BCCI Imposes Strict Rule"
+   ],
+   "sub": "Players need nod before meeting the press.",
+   "photo": "cricket stadium pitch",
+   "caption": "🏏 BCCI has announced strict new controls for Indian cricket team players and management!\n\n📋 Team members and officials are now barred from meeting journalists without explicit approval from the cricket board secretary, according to a recent sports update.\n\nWhat do you think of this media restriction? 👇",
+   "tags": [
+    "BCCI",
+    "Team India",
+    "Cricket news",
+    "Chennai sports",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg5XuTUCL2W": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797181439,
+   "code": "Dg5XuTUCL2W",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensationalized human interest feature with low everyday impact"
+  },
+  "Dg5VaXDza-T": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797180234,
+   "code": "Dg5VaXDza-T",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "sivakarthikeyan-xb-mall-velachery",
+   "scene": "cinema",
+   "head": [
+    "SK Opens New Velachery Mall"
+   ],
+   "sub": "Actor Sivakarthikeyan inaugurated XB Mall in Chennai.",
+   "photo": "modern shopping mall exterior",
+   "caption": "🛍️ Velachery has a brand new shopping destination!\n\n🏢 Actor Sivakarthikeyan officially inaugurated the newly constructed XB Mall located in Velachery, Chennai.\n\n✨ Fans gathered in numbers to catch a glimpse of the actor at the opening event.\n\nHave you visited this new mall yet? 👇",
+   "tags": [
+    "Chennai news",
+    "Sivakarthikeyan",
+    "Velachery mall",
+    "Chennai shopping",
+    "Tamil cinema news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg5VOPoEbat": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797180146,
+   "code": "Dg5VOPoEbat",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kanimozhi-chennai-speech-dmk"
+  },
+  "Dg5VEnOiR_Z": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797180037,
+   "code": "Dg5VEnOiR_Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg5Sdllk4gr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797178669,
+   "code": "Dg5Sdllk4gr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -23415,5 +23582,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
