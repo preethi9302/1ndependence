@@ -1,86 +1,5 @@
 {
  "posts": {
-  "Dgv6vEtE5w4": {
-   "source": "polimernews",
-   "createdUtc": 1796864211,
-   "code": "Dgv6vEtE5w4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Visits Norway"
-   ],
-   "sub": "Chief Minister Vijay visited the Norway Parliament.",
-   "photo": "parliament building exterior",
-   "caption": "🏛️ Chief Minister Vijay visits the Norway Parliament!\n\n🇳🇴 Chief Minister Vijay visited the Norway Parliament and met with its President, Masud Gharahkhani, to discuss parliamentary operations and procedures.\n\n💼 The meeting focused on understanding the legislative functions and administrative practices of the parliament.\n\nWhat do you think of this international visit? 👇",
-   "tags": [
-    "CM Vijay Norway visit",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "Vijay foreign tour",
-    "Norway Parliament"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dgv6LFvomtU": {
-   "source": "sunnews",
-   "createdUtc": 1796864369,
-   "code": "Dgv6LFvomtU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv68jliUxw": {
-   "source": "sunnews",
-   "createdUtc": 1796864322,
-   "code": "Dgv68jliUxw",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Kumki Elephants Join Hunt"
-   ],
-   "sub": "Two elephants brought from Mudumalai join the search.",
-   "photo": "elephant in forest",
-   "caption": "🐅 Two trained elephants join the search operation today!\n\n🐘 Two kumki elephants brought from Mudumalai have been deployed to search for the tiger in Vandalur.\n\n🌲 Forest department officials are actively involved in the search operations to locate the animal.\n\nHave you been following this search operation? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news today",
-    "Tamil Nadu forest department",
-    "Kumki elephants",
-    "Tiger search Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dgv594DIA-h": {
-   "source": "sunnews",
-   "createdUtc": 1796863812,
-   "code": "Dgv594DIA-h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv5oXqIFbw": {
-   "source": "sunnews",
-   "createdUtc": 1796863689,
-   "code": "Dgv5oXqIFbw",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgv_rdtp5uN": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796866807,
@@ -191,14 +110,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "puducherry-child-death"
-  },
-  "Dgv6BlvpKWc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796863841,
-   "code": "Dgv6BlvpKWc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgwABconIne": {
    "source": "thanthitv",
@@ -482,34 +393,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "Dgv8q_9CM29": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796865251,
-   "code": "Dgv8q_9CM29",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Video Out"
-   ],
-   "sub": "Forest officials say public need not panic.",
-   "photo": "forest trees path",
-   "caption": "📹 A new video showing the escaped tiger roaming inside the Vandalur rescue centre has been released.\n\n🐅 Forest department officials have assured the public that there is no need to panic as search operations continue in the area.\n\n🌲 The tiger had earlier escaped from its enclosure, prompting extensive search efforts and safety measures in Chennai district.\n\nHave you seen the new video yet? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tiger escaped Chennai",
-    "Tamil Nadu news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking"
-   ]
-  },
   "DgwE6RVBFKI": {
    "source": "news7tamil",
    "createdUtc": 1796869547,
@@ -549,21 +432,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "headlines roundup"
-  },
-  "Dgv8nzOBBff": {
-   "source": "news7tamil",
-   "createdUtc": 1796865200,
-   "code": "Dgv8nzOBBff",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgv6u_nBL6E": {
-   "source": "news7tamil",
-   "createdUtc": 1796864212,
-   "code": "Dgv6u_nBL6E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "quotes"
   },
   "DgwGlK1hvwE": {
    "source": "sathiyamnews",
@@ -999,14 +867,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries"
-  },
-  "Dgv7ItzH6Mc": {
-   "source": "hindustantimes",
-   "createdUtc": 1796864402,
-   "code": "Dgv7ItzH6Mc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Medical incident in Gorakhpur, Uttar Pradesh, with no local connection to Chennai or Tamil Nadu."
   },
   "DgwHhb_CVZQ": {
    "source": "indianexpress",
@@ -21298,6 +21158,118 @@
    "code": "Dg3bUpWDqX7",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg3pYGpCsnn": {
+   "source": "polimernews",
+   "createdUtc": 1797123548,
+   "code": "Dg3pYGpCsnn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3pPZ7Df4a": {
+   "source": "polimernews",
+   "createdUtc": 1797123498,
+   "code": "Dg3pPZ7Df4a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3pHV0Iwm3": {
+   "source": "polimernews",
+   "createdUtc": 1797123432,
+   "code": "Dg3pHV0Iwm3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg3ot02kVK-": {
+   "source": "polimernews",
+   "createdUtc": 1797123231,
+   "code": "Dg3ot02kVK-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3oZmkP7YS": {
+   "source": "polimernews",
+   "createdUtc": 1797123141,
+   "code": "Dg3oZmkP7YS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg3luheu8yF": {
+   "source": "polimernews",
+   "createdUtc": 1797122028,
+   "code": "Dg3luheu8yF",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg3q2aXoLl4": {
+   "source": "sunnews",
+   "createdUtc": 1797124400,
+   "code": "Dg3q2aXoLl4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3q2JnIDFq": {
+   "source": "sunnews",
+   "createdUtc": 1797124360,
+   "code": "Dg3q2JnIDFq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3q3SYoUfR": {
+   "source": "sunnews",
+   "createdUtc": 1797124330,
+   "code": "Dg3q3SYoUfR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3pLzEoU58": {
+   "source": "sunnews",
+   "createdUtc": 1797123701,
+   "code": "Dg3pLzEoU58",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3pHklIDCd": {
+   "source": "sunnews",
+   "createdUtc": 1797123415,
+   "code": "Dg3pHklIDCd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg3omNMICHn": {
+   "source": "sunnews",
+   "createdUtc": 1797123271,
+   "code": "Dg3omNMICHn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3n9D4IB51": {
+   "source": "sunnews",
+   "createdUtc": 1797122844,
+   "code": "Dg3n9D4IB51",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg3nv2BogTp": {
+   "source": "sunnews",
+   "createdUtc": 1797122696,
+   "code": "Dg3nv2BogTp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
   }
  },
  "published": [
@@ -22253,5 +22225,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
