@@ -8,86 +8,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgxwGc0zWyu": {
-   "source": "timesofindia",
-   "createdUtc": 1796925804,
-   "code": "DgxwGc0zWyu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxwH6YAhLm": {
-   "source": "timesofindia",
-   "createdUtc": 1796925798,
-   "code": "DgxwH6YAhLm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgxv1b7hTjV": {
-   "source": "timesofindia",
-   "createdUtc": 1796925605,
-   "code": "Dgxv1b7hTjV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxutKKhten": {
-   "source": "timesofindia",
-   "createdUtc": 1796925055,
-   "code": "DgxutKKhten",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxugyPym_y": {
-   "source": "timesofindia",
-   "createdUtc": 1796924938,
-   "code": "DgxugyPym_y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxuTAqT9pt": {
-   "source": "timesofindia",
-   "createdUtc": 1796924937,
-   "code": "DgxuTAqT9pt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxuLcASHzz": {
-   "source": "timesofindia",
-   "createdUtc": 1796924808,
-   "code": "DgxuLcASHzz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxxCYJE91z": {
-   "source": "ndtv",
-   "createdUtc": 1796926235,
-   "code": "DgxxCYJE91z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxvbaVvvt9": {
-   "source": "ndtv",
-   "createdUtc": 1796925395,
-   "code": "DgxvbaVvvt9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxusokEyAQ": {
-   "source": "ndtv",
-   "createdUtc": 1796925008,
-   "code": "DgxusokEyAQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "No connection to Chennai or Tamil Nadu and outside local interest."
-  },
   "DgxeqNskorV": {
    "source": "hindustantimes",
    "createdUtc": 1796927462,
@@ -95,14 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dgxv3s2EkHN": {
-   "source": "hindustantimes",
-   "createdUtc": 1796924702,
-   "code": "Dgxv3s2EkHN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "Dgxz17uEh3_": {
    "source": "indianexpress",
@@ -120,53 +32,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   },
-  "DgxxUZXzRkz": {
-   "source": "timesnow",
-   "createdUtc": 1796926404,
-   "code": "DgxxUZXzRkz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgxwNHThqLZ": {
-   "source": "timesnow",
-   "createdUtc": 1796925821,
-   "code": "DgxwNHThqLZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dgxv4L3SXXO": {
-   "source": "timesnow",
-   "createdUtc": 1796925653,
-   "code": "Dgxv4L3SXXO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgxvVE0lFH0": {
-   "source": "timesnow",
-   "createdUtc": 1796925340,
-   "code": "DgxvVE0lFH0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxugl6B7Jw": {
-   "source": "timesnow",
-   "createdUtc": 1796924937,
-   "code": "Dgxugl6B7Jw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgxuYOatEZj": {
-   "source": "timesnow",
-   "createdUtc": 1796924841,
-   "code": "DgxuYOatEZj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "DgxzbO9iAO8": {
    "source": "cnnnews18",
    "createdUtc": 1796927560,
@@ -180,38 +45,6 @@
    "createdUtc": 1796926856,
    "code": "DgxyOI4EkK5",
    "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxxNxrCId5": {
-   "source": "cnnnews18",
-   "createdUtc": 1796926329,
-   "code": "DgxxNxrCId5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxv7bNibjL": {
-   "source": "cnnnews18",
-   "createdUtc": 1796925757,
-   "code": "Dgxv7bNibjL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxvbsMjnye": {
-   "source": "cnnnews18",
-   "createdUtc": 1796925466,
-   "code": "DgxvbsMjnye",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgxvDIrCIoy": {
-   "source": "cnnnews18",
-   "createdUtc": 1796925193,
-   "code": "DgxvDIrCIoy",
-   "rising": false,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -230,15 +63,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "religion or caste conflict"
-  },
-  "DgxwcyhPyPn": {
-   "source": "polimernews",
-   "createdUtc": 1796925969,
-   "code": "DgxwcyhPyPn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ambattur-bike-theft"
   },
   "Dgx6DCfDsrW": {
    "source": "thanthitv",
@@ -22381,6 +22205,168 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5d3ZaCbQN": {
+   "source": "the_hindu",
+   "createdUtc": 1797184666,
+   "code": "Dg5d3ZaCbQN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "serbia factory explosion is outside Tamil Nadu"
+  },
+  "Dg5coNIiwnZ": {
+   "source": "the_hindu",
+   "createdUtc": 1797184055,
+   "code": "Dg5coNIiwnZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5XjrEiljJ": {
+   "source": "the_hindu",
+   "createdUtc": 1797181557,
+   "code": "Dg5XjrEiljJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5ONYzit-j": {
+   "source": "the_hindu",
+   "createdUtc": 1797176457,
+   "code": "Dg5ONYzit-j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5Li8pibRv": {
+   "source": "the_hindu",
+   "createdUtc": 1797175062,
+   "code": "Dg5Li8pibRv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive or national politics topic outside Chennai and Tamil Nadu daily life impact, does not meet the appeal threshold for local engagement"
+  },
+  "Dg5YauxICRY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181795,
+   "code": "Dg5YauxICRY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5YNfGR0xO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181679,
+   "code": "Dg5YNfGR0xO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5YG1MR2dI": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181639,
+   "code": "Dg5YG1MR2dI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5X83ghG3e": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181555,
+   "code": "Dg5X83ghG3e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5XzH8BmWg": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181475,
+   "code": "Dg5XzH8BmWg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5XoPWFMOF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797181441,
+   "code": "Dg5XoPWFMOF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5WIkuBsf-": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797180586,
+   "code": "Dg5WIkuBsf-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5VyW4JdjR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797180387,
+   "code": "Dg5VyW4JdjR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5UfKigThh": {
+   "source": "thanthitv",
+   "createdUtc": 1797179703,
+   "code": "Dg5UfKigThh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5UT9kAfqc": {
+   "source": "thanthitv",
+   "createdUtc": 1797179611,
+   "code": "Dg5UT9kAfqc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5UIOZjZin": {
+   "source": "thanthitv",
+   "createdUtc": 1797179553,
+   "code": "Dg5UIOZjZin",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5T-VDAcvY": {
+   "source": "thanthitv",
+   "createdUtc": 1797179434,
+   "code": "Dg5T-VDAcvY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5Turxkoo6": {
+   "source": "thanthitv",
+   "createdUtc": 1797179378,
+   "code": "Dg5Turxkoo6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5SxIIgX8M": {
+   "source": "thanthitv",
+   "createdUtc": 1797178801,
+   "code": "Dg5SxIIgX8M",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5SQhvgcdi": {
+   "source": "thanthitv",
+   "createdUtc": 1797178534,
+   "code": "Dg5SQhvgcdi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5QszkgJ-K": {
+   "source": "thanthitv",
+   "createdUtc": 1797177755,
+   "code": "Dg5QszkgJ-K",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mary-wilson-dmk-allegation"
   }
  },
  "published": [
@@ -23429,5 +23415,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
