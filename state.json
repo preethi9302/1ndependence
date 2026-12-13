@@ -1,116 +1,5 @@
 {
  "posts": {
-  "DgxLXvpjfdD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906496,
-   "code": "DgxLXvpjfdD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxLM01jNeH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906407,
-   "code": "DgxLM01jNeH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxK_BaHGdu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906324,
-   "code": "DgxK_BaHGdu",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "DgxKvtAvWyE": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906224,
-   "code": "DgxKvtAvWyE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxKnfEjEYX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906101,
-   "code": "DgxKnfEjEYX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxKh6Jj9x2": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796906055,
-   "code": "DgxKh6Jj9x2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxJxM1y5KJ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796905726,
-   "code": "DgxJxM1y5KJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxJOGYgvo_": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796905400,
-   "code": "DgxJOGYgvo_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Religion or caste conflict related topic"
-  },
-  "DgxLuOIiU4J": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796906671,
-   "code": "DgxLuOIiU4J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxLVh5klLm": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796906510,
-   "code": "DgxLVh5klLm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgxK7V_HApE": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796906430,
-   "code": "DgxK7V_HApE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxKcXDiXMy": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796906001,
-   "code": "DgxKcXDiXMy",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxKCFCElxB": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796905806,
-   "code": "DgxKCFCElxB",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxIq69memk": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796905128,
-   "code": "DgxIq69memk",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxKfi8NPpE": {
-   "source": "thenewsminute",
-   "createdUtc": 1796906030,
-   "code": "DgxKfi8NPpE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu region focus"
-  },
   "DgxNRsQRtHT": {
    "source": "news7tamil",
    "createdUtc": 1796907532,
@@ -135,45 +24,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgxLSslPtrF": {
-   "source": "news7tamil",
-   "createdUtc": 1796906465,
-   "code": "DgxLSslPtrF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxJ7eThxMe": {
-   "source": "news7tamil",
-   "createdUtc": 1796905733,
-   "code": "DgxJ7eThxMe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxJmsNBMZz": {
-   "source": "news7tamil",
-   "createdUtc": 1796905562,
-   "code": "DgxJmsNBMZz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxJCC7Bmx1": {
-   "source": "news7tamil",
-   "createdUtc": 1796905263,
-   "code": "DgxJCC7Bmx1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxIoCNBKFL": {
-   "source": "news7tamil",
-   "createdUtc": 1796905048,
-   "code": "DgxIoCNBKFL",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxOqBnhKPJ": {
    "source": "sathiyamnews",
    "createdUtc": 1796908213,
@@ -189,53 +39,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgxLpTWhlMF": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796906659,
-   "code": "DgxLpTWhlMF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxLnRvB79_": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796906617,
-   "code": "DgxLnRvB79_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxLH0ZhtvT": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796906560,
-   "code": "DgxLH0ZhtvT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxKgfLhp1m": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796906213,
-   "code": "DgxKgfLhp1m",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxKs8WBHBk": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796906139,
-   "code": "DgxKs8WBHBk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxJO9hBxNm": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796905413,
-   "code": "DgxJO9hBxNm",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxOb4zDSvO": {
    "source": "indiatoday",
@@ -261,20 +64,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxKmWVjZOk": {
-   "source": "indiatoday",
-   "createdUtc": 1796906083,
-   "code": "DgxKmWVjZOk",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxJHjCyUBS": {
-   "source": "indiatoday",
-   "createdUtc": 1796905400,
-   "code": "DgxJHjCyUBS",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxQZC8Ddhk": {
    "source": "abpnadu",
@@ -429,14 +218,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
   },
-  "DgxLHZbAxy3": {
-   "source": "timesofindia",
-   "createdUtc": 1796906379,
-   "code": "DgxLHZbAxy3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgxS9e4tDZy": {
    "source": "ndtv",
    "createdUtc": 1796910516,
@@ -485,22 +266,6 @@
    "status": "skipped",
    "reason": "Promo"
   },
-  "DgxLNjWhBq6": {
-   "source": "ndtv",
-   "createdUtc": 1796906406,
-   "code": "DgxLNjWhBq6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo"
-  },
-  "DgxKPNVhmSR": {
-   "source": "ndtv",
-   "createdUtc": 1796905972,
-   "code": "DgxKPNVhmSR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Meme"
-  },
   "DgxV4xwhJqa": {
    "source": "hindustantimes",
    "createdUtc": 1796912047,
@@ -542,14 +307,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "DgwASWjpq50": {
-   "source": "hindustantimes",
-   "createdUtc": 1796905800,
-   "code": "DgwASWjpq50",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion"
-  },
   "DgxVIxOCkoV": {
    "source": "indianexpress",
    "createdUtc": 1796911737,
@@ -573,14 +330,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgxKBtAiYFJ": {
-   "source": "indianexpress",
-   "createdUtc": 1796905787,
-   "code": "DgxKBtAiYFJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic / sports disciplinary action not meeting the high daily-life impact or Chennai local relevance threshold for a strong appeal score."
   },
   "Dgxa53qRL5K": {
    "source": "timesnow",
@@ -22391,6 +22140,291 @@
    "rising": false,
    "status": "skipped",
    "reason": "Accident in Kerala does not affect Chennai or Tamil Nadu daily life."
+  },
+  "Dg45k4wBogK": {
+   "source": "news7tamil",
+   "createdUtc": 1797165594,
+   "code": "Dg45k4wBogK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg45gheobmb": {
+   "source": "news7tamil",
+   "createdUtc": 1797165594,
+   "code": "Dg45gheobmb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg45EmUhdZ3": {
+   "source": "news7tamil",
+   "createdUtc": 1797165330,
+   "code": "Dg45EmUhdZ3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg44rV4Bo6h": {
+   "source": "news7tamil",
+   "createdUtc": 1797165123,
+   "code": "Dg44rV4Bo6h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg44j7QMKaR": {
+   "source": "news7tamil",
+   "createdUtc": 1797165081,
+   "code": "Dg44j7QMKaR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg43Zd2Qnr-": {
+   "source": "news7tamil",
+   "createdUtc": 1797164572,
+   "code": "Dg43Zd2Qnr-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg43e7Eh3qa": {
+   "source": "news7tamil",
+   "createdUtc": 1797164497,
+   "code": "Dg43e7Eh3qa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg43Bh9BpDy": {
+   "source": "news7tamil",
+   "createdUtc": 1797164256,
+   "code": "Dg43Bh9BpDy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg45qqcBXx9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797165831,
+   "code": "Dg45qqcBXx9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg43Dtbh38p": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797164354,
+   "code": "Dg43Dtbh38p",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg42H8UBu1U": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797163868,
+   "code": "Dg42H8UBu1U",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg41Y1yBZmF": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797163489,
+   "code": "Dg41Y1yBZmF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4tQGDBAzJ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797159466,
+   "code": "Dg4tQGDBAzJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4swvghYw9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797158945,
+   "code": "Dg4swvghYw9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4rehYBU7b": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797158297,
+   "code": "Dg4rehYBU7b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4q5HEMQI6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797157896,
+   "code": "Dg4q5HEMQI6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg43N52DXHG": {
+   "source": "indiatoday",
+   "createdUtc": 1797164356,
+   "code": "Dg43N52DXHG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg41igtmPNc": {
+   "source": "indiatoday",
+   "createdUtc": 1797163477,
+   "code": "Dg41igtmPNc",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "virat-kohli-century-anushka",
+   "scene": "cricket",
+   "head": [
+    "Kohli's Century Praised"
+   ],
+   "sub": "Anushka Sharma praised Virat Kohli's ODI century.",
+   "photo": "cricket bat stadium",
+   "caption": "🏏 Did you see this special social media reaction after the match? \n\n❤️ Bollywood actor Anushka Sharma reacted to Virat Kohli's brilliant century by praising him on her Instagram Story with the message 'Class is permanent'. \n\n🏏 She applauded her husband's impressive batting performance and consistency during the first ODI match against Sri Lanka.\n\nWhat is your favourite Virat Kohli innings? 👇",
+   "tags": [
+    "Virat Kohli century",
+    "Anushka Sharma",
+    "IND vs SL ODI",
+    "Chennai cricket news",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4z_Weyr3y": {
+   "source": "indiatoday",
+   "createdUtc": 1797162711,
+   "code": "Dg4z_Weyr3y",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "virat-kohli-century-anushka",
+   "scene": "cricket",
+   "head": [
+    "Kohli Hits 56th Century"
+   ],
+   "sub": "Virat Kohli smashed his 56th ODI century in 83 balls.",
+   "photo": "cricket bat stadium",
+   "caption": "🏏 Did you witness this record-breaking knock on the field? \n\n💪 Virat Kohli smashed his 56th ODI century in just 83 balls during the first ODI against Sri Lanka.\n\n🤝 His brilliant partnership with Rohit Sharma strengthened India's innings as Kohli continued his impressive run in international cricket.\n\nDid you watch this innings live? 👇",
+   "tags": [
+    "Virat Kohli century",
+    "IND vs SL ODI",
+    "Team India cricket",
+    "Chennai cricket fans",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4zl6gSkuS": {
+   "source": "indiatoday",
+   "createdUtc": 1797162493,
+   "code": "Dg4zl6gSkuS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-canada-visit",
+   "scene": "national",
+   "head": [
+    "Modi's Drink Choice"
+   ],
+   "sub": "PM Modi raised a toast with yellow juice in Ottawa.",
+   "photo": "banquet dinner glass",
+   "caption": "🌍 Did this international state dinner moment catch your eye? \n\n🥤 Prime Minister Narendra Modi's decision to raise a toast with 'yellow juice' instead of alcohol at a state dinner in Ottawa has caught internet attention.\n\n🇨🇦 The viral clip shows Modi clinking glasses with Canadian Prime Minister Mark Carney and other dignitaries during the December 12 banquet, with social media users praising his choice.\n\nWhat do you think of this viral moment? 👇",
+   "tags": [
+    "Narendra Modi Canada",
+    "PM Modi visit",
+    "India Canada news",
+    "Chennai national news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4xastjSBM": {
+   "source": "indiatoday",
+   "createdUtc": 1797161315,
+   "code": "Dg4xastjSBM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "virat-kohli-century-anushka",
+   "scene": "cricket",
+   "head": [
+    "Rohit Sharma's Century"
+   ],
+   "sub": "Rohit Sharma slammed his 36th ODI century in 98 balls.",
+   "photo": "cricket stadium match",
+   "caption": "🏏 Did you catch this explosive batting display on the field? \n\n🔥 Rohit Sharma slammed his 36th ODI century against Sri Lanka, reaching the milestone in 98 balls.\n\n⚡ After playing second fiddle to Virat Kohli during their big partnership, Rohit shifted gears following Kohli's dismissal with a flurry of boundaries and aggressive strokeplay.\n\nWho was your star player of the match? 👇",
+   "tags": [
+    "Rohit Sharma century",
+    "IND vs SL ODI",
+    "Team India",
+    "Chennai sports news",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4wXtNDUDC": {
+   "source": "indiatoday",
+   "createdUtc": 1797160767,
+   "code": "Dg4wXtNDUDC",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "virat-kohli-century-anushka",
+   "scene": "cricket",
+   "head": [
+    "Kohli's 136 Run Knock"
+   ],
+   "sub": "Virat Kohli scored 136 runs and broke a major record.",
+   "photo": "cricket bat stadium",
+   "caption": "🏏 Did you witness this record-breaking masterclass on the pitch? \n\n🔥 Virat Kohli smashed a brilliant 136 off 96 balls, including 14 fours and six sixes, in the first ODI against Sri Lanka.\n\n📈 He completed his 56th ODI century in just 80 balls after India lost captain Shubman Gill early, breaking a major record held by Sachin Tendulkar.\n\nAre you following this series? 👇",
+   "tags": [
+    "Virat Kohli records",
+    "IND vs SL ODI",
+    "Sachin Tendulkar record",
+    "Chennai sports",
+    "Tamil Nadu cricket fans"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4rEhejU5K": {
+   "source": "indiatoday",
+   "createdUtc": 1797157988,
+   "code": "Dg4rEhejU5K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4qBfHyYtf": {
+   "source": "indiatoday",
+   "createdUtc": 1797157442,
+   "code": "Dg4qBfHyYtf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai regional focus"
   }
  },
  "published": [
@@ -23417,5 +23451,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
