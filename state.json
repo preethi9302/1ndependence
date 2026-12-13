@@ -1,45 +1,5 @@
 {
  "posts": {
-  "DgwacTHiRtx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796880835,
-   "code": "DgwacTHiRtx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwaWmKCW1i": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796880788,
-   "code": "DgwaWmKCW1i",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwZiYKCbZh": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796880361,
-   "code": "DgwZiYKCbZh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwZV4UCSAE": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796880258,
-   "code": "DgwZV4UCSAE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwYue-hWZg": {
-   "source": "news7tamil",
-   "createdUtc": 1796879936,
-   "code": "DgwYue-hWZg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgweWFKBR8d": {
    "source": "sathiyamnews",
    "createdUtc": 1796882931,
@@ -81,50 +41,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgwbZHGBv0c": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796881435,
-   "code": "DgwbZHGBv0c",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "rajinikanth-president-rumours",
-   "scene": "cinema",
-   "head": [
-    "Rajini on President Race"
-   ],
-   "sub": "Actor clarifies rumors about contesting for President.",
-   "photo": "microphone press conference",
-   "caption": "🎬 Did Rajinikanth address the rumors about contesting for the President of India post?\n\n🗣️ Superstar Rajinikanth has responded to ongoing speculations regarding the President of India position, offering a direct clarification on the rumours.\n\n🎥 The actor addressed the claims directly, putting an end to the widespread speculation circulating in political circles.\n\nWhat are your thoughts on this rumour? 👇",
-   "tags": [
-    "Rajinikanth",
-    "Tamil Nadu news",
-    "Chennai news today",
-    "Tamil Cinema",
-    "Indian Politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "DgwayBhhf4P": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796881015,
-   "code": "DgwayBhhf4P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwaePFhZ5t": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796880922,
-   "code": "DgwaePFhZ5t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgweLx3yFKm": {
    "source": "indiatoday",
    "createdUtc": 1796882800,
@@ -147,33 +63,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwYz5ojWUx": {
-   "source": "indiatoday",
-   "createdUtc": 1796879979,
-   "code": "DgwYz5ojWUx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "makkal-kaavalan-ambedkar-name",
-   "scene": "cinema",
-   "head": [
-    "Ambedkar Name Restored"
-   ],
-   "sub": "Makkal Kaavalan uncut version screens from Saturday.",
-   "photo": "cinema theatre screen",
-   "caption": "🎬 Will the uncut version of Makkal Kaavalan be screened in theatres?\n\n🍿 The makers of the Tamil film Makkal Kaavalan announced a major breakthrough regarding the erasure of Ambedkar's name, confirming that previously muted references to protagonist SI Ambethkar will be restored.\n\n🎟️ Actor Manikandan and actor Divya Sripada made the announcement during a theatre visit, where they were greeted by audiences chanting 'Jai Bhim'.\n\n📽️ The uncut version of the film is set to screen in theatres from Saturday.\n\nHave you been following this controversy? 👇",
-   "tags": [
-    "Tamil Cinema",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Makkal Kaavalan",
-    "Ambedkar"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "DgweS9cGWWA": {
    "source": "abpnadu",
@@ -203,42 +92,6 @@
    "source": "abpnadu",
    "createdUtc": 1796881509,
    "code": "DgwbubeJIxL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwYRroJExk": {
-   "source": "abpnadu",
-   "createdUtc": 1796879700,
-   "code": "DgwYRroJExk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "chennai",
-   "head": [
-    "Chennai Alternate Water"
-   ],
-   "sub": "Alternate day drinking water supply in Chennai.",
-   "photo": "water tap public street",
-   "caption": "🚰 How will alternate-day drinking water supply affect your daily routine in Chennai?\n\n💧 Authorities have implemented an alternate-day water distribution scheme across Chennai as part of efforts to manage water resources.\n\n🏙️ Residents across various areas in Chennai are encouraged to conserve water during this period.\n\nHow do you plan to save water at home? 👇",
-   "tags": [
-    "Chennai water supply",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Chennai local news",
-    "Water scarcity"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgwYFjRDi3L": {
-   "source": "abpnadu",
-   "createdUtc": 1796879676,
-   "code": "DgwYFjRDi3L",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -339,15 +192,6 @@
    "status": "skipped",
    "reason": "promo"
   },
-  "DgwILrIhzLF": {
-   "source": "ndtv",
-   "createdUtc": 1796880602,
-   "code": "DgwILrIhzLF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delhi-boy-murder"
-  },
   "DgwkaTwjJD5": {
    "source": "hindustantimes",
    "createdUtc": 1796886099,
@@ -380,22 +224,6 @@
    "status": "skipped",
    "reason": "sensitive-topic"
   },
-  "Dgv_4czhF2X": {
-   "source": "hindustantimes",
-   "createdUtc": 1796880603,
-   "code": "Dgv_4czhF2X",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
-  "DgwYlPvgIJO": {
-   "source": "hindustantimes",
-   "createdUtc": 1796879859,
-   "code": "DgwYlPvgIJO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
   "DgwkjjbpU5y": {
    "source": "indianexpress",
    "createdUtc": 1796886137,
@@ -411,14 +239,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "DgwbBkpCX0f": {
-   "source": "indianexpress",
-   "createdUtc": 1796881145,
-   "code": "DgwbBkpCX0f",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
   },
   "DgwiymPhqx7": {
    "source": "timesnow",
@@ -531,15 +351,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National business news without direct Chennai or Tamil Nadu local impact."
-  },
-  "DgwY09EMFmR": {
-   "source": "cnnnews18",
-   "createdUtc": 1796879992,
-   "code": "DgwY09EMFmR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "laljit-singh-bhullar-death"
   },
   "Dgwo3U-iSbT": {
    "source": "polimernews",
@@ -21661,6 +21472,160 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political discussion and debate"
+  },
+  "Dg4Fla-DE0R": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797138335,
+   "code": "Dg4Fla-DE0R",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4FDoADMjF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797138058,
+   "code": "Dg4FDoADMjF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4DkzWkUCt": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797137306,
+   "code": "Dg4DkzWkUCt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4DhtvgKkN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797137281,
+   "code": "Dg4DhtvgKkN",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4BommEeHw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797136302,
+   "code": "Dg4BommEeHw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4Bg47FEIY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797136226,
+   "code": "Dg4Bg47FEIY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg38qpwCQvx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797133682,
+   "code": "Dg38qpwCQvx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg38hZCFB_Y": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797133610,
+   "code": "Dg38hZCFB_Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3-h7-BEkb": {
+   "source": "thenewsminute",
+   "createdUtc": 1797134637,
+   "code": "Dg3-h7-BEkb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Caught"
+   ],
+   "sub": "T-37 captured alive near Vandalur zoo after search",
+   "photo": "zoo enclosure cage forest",
+   "caption": "🐅 The escaped tiger has finally been caught!\n\n🐯 T-37 (GFD-22), the tiger that escaped from the Vandalur Wildlife Rehabilitation Centre in Chengalpattu district on December 5, was caught alive on Sunday, December 13.\n\n🎯 Forest Minister Ranjith Kumar stated that the tiger was darted with a tranquiliser at 4:31 am and safely captured within 15 minutes.\n\n🏥 By 5:18 am, the animal was moved back to its cell in the rehabilitation centre, where it received first aid and glucose to help wear off the tranquiliser.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu Forest Department",
+    "Chengalpattu",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg4H88fMDfg": {
+   "source": "news7tamil",
+   "createdUtc": 1797139578,
+   "code": "Dg4H88fMDfg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4HJDgsy1Z": {
+   "source": "news7tamil",
+   "createdUtc": 1797139152,
+   "code": "Dg4HJDgsy1Z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4GqNLs7co": {
+   "source": "news7tamil",
+   "createdUtc": 1797138899,
+   "code": "Dg4GqNLs7co",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4EQB_MUab": {
+   "source": "news7tamil",
+   "createdUtc": 1797137636,
+   "code": "Dg4EQB_MUab",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3_95chV4k": {
+   "source": "news7tamil",
+   "createdUtc": 1797135441,
+   "code": "Dg3_95chV4k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg39jpyM4TP": {
+   "source": "news7tamil",
+   "createdUtc": 1797134128,
+   "code": "Dg39jpyM4TP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg38jZzMI1G": {
+   "source": "news7tamil",
+   "createdUtc": 1797133600,
+   "code": "Dg38jZzMI1G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg376UAMheC": {
+   "source": "news7tamil",
+   "createdUtc": 1797133264,
+   "code": "Dg376UAMheC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -22654,5 +22619,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
