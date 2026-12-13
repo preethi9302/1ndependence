@@ -1,83 +1,10 @@
 {
  "posts": {
-  "DgwiDoxzYKF": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796884868,
-   "code": "DgwiDoxzYKF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwhaTITT7p": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796884533,
-   "code": "DgwhaTITT7p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwhVZkzY7R": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796884451,
-   "code": "DgwhVZkzY7R",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tvk-functionary-arrest-coimbatore"
-  },
-  "Dgwg6Uoz-aP": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796884253,
-   "code": "Dgwg6Uoz-aP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
-  },
-  "DgwgieATkhj": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796884035,
-   "code": "DgwgieATkhj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
-  },
-  "Dgwf9MyTsjV": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796883810,
-   "code": "Dgwf9MyTsjV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
-  },
-  "Dgwf3UbTNBz": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796883681,
-   "code": "Dgwf3UbTNBz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
-  },
-  "DgwfiN4zNXP": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796883508,
-   "code": "DgwfiN4zNXP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgwingiEsr_": {
    "source": "timesofindia",
    "createdUtc": 1796885101,
    "code": "DgwingiEsr_",
    "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgwg6Cwhvqs": {
-   "source": "ndtv",
-   "createdUtc": 1796884205,
-   "code": "Dgwg6Cwhvqs",
-   "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
@@ -89,34 +16,10 @@
    "status": "skipped",
    "reason": "show clips"
   },
-  "DgwckH3tccc": {
-   "source": "hindustantimes",
-   "createdUtc": 1796884201,
-   "code": "DgwckH3tccc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
-  },
-  "Dgwfgl5NMgM": {
-   "source": "hindustantimes",
-   "createdUtc": 1796883627,
-   "code": "Dgwfgl5NMgM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
   "DgwkjjbpU5y": {
    "source": "indianexpress",
    "createdUtc": 1796886137,
    "code": "DgwkjjbpU5y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgwgSzfi0f-": {
-   "source": "indianexpress",
-   "createdUtc": 1796884024,
-   "code": "DgwgSzfi0f-",
    "rising": false,
    "status": "skipped",
    "reason": "promo"
@@ -128,30 +31,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgwhwE5yCiH": {
-   "source": "timesnow",
-   "createdUtc": 1796884693,
-   "code": "DgwhwE5yCiH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "captions too vague to tell what happened"
-  },
-  "Dgwhq49gbCs": {
-   "source": "timesnow",
-   "createdUtc": 1796884660,
-   "code": "Dgwhq49gbCs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
-  "DgwhnwVBH56": {
-   "source": "timesnow",
-   "createdUtc": 1796884598,
-   "code": "DgwhnwVBH56",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topics"
-  },
   "Dgwm5fpMdN1": {
    "source": "cnnnews18",
    "createdUtc": 1796887368,
@@ -160,37 +39,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "khan-sir-patna-car-accident"
-  },
-  "Dgwh5jeuqbV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796884861,
-   "code": "Dgwh5jeuqbV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwhMssiOwf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796884377,
-   "code": "DgwhMssiOwf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwgakfoymU": {
-   "source": "cnnnews18",
-   "createdUtc": 1796884029,
-   "code": "DgwgakfoymU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwfbQgiIeW": {
-   "source": "cnnnews18",
-   "createdUtc": 1796883447,
-   "code": "DgwfbQgiIeW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and lacks direct local impact."
   },
   "Dgwo3U-iSbT": {
    "source": "polimernews",
@@ -386,14 +234,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgwgAotEinw": {
-   "source": "the_hindu",
-   "createdUtc": 1796883754,
-   "code": "DgwgAotEinw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local or high-impact appeal for Chennai daily life, procedural central government appointment."
-  },
   "DgwsMkqhmhE": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796890180,
@@ -546,14 +386,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Dull or procedural"
-  },
-  "DgwgG77BSj6": {
-   "source": "newindianexpress",
-   "createdUtc": 1796883809,
-   "code": "DgwgG77BSj6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece on higher education policy reforms, lacks concrete news event"
   },
   "DgwzibplC1T": {
    "source": "newstamil24x7digital",
@@ -21762,6 +21594,191 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4PhDMToMB": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797144248,
+   "code": "Dg4PhDMToMB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Tiger Captured"
+   ],
+   "sub": "Tranquilised and caged after 8 days",
+   "photo": "Bengal tiger cage",
+   "caption": "🐅 The elusive tiger that escaped from the Vandalur zoo has finally been caught after 8 days!\n\n🌳 The big cat was tracked down at the wildlife rescue and rehabilitation centre in Vandalur, Chennai, district Chengalpattu.\n\n💉 Forest department officials successfully used a tranquiliser dart for the second time to immobilise the animal safely.\n\n📦 After being captured, the tiger was immediately moved back into the same rehabilitation centre and safely secured inside a cage.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo",
+    "Tiger rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg4Qc37Tc93": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797144035,
+   "code": "Dg4Qc37Tc93",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg4P0fMT_Du": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797143787,
+   "code": "Dg4P0fMT_Du",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ooty-snowfall",
+   "scene": "weather",
+   "head": [
+    "Ooty Freezing Like Kashmir"
+   ],
+   "sub": "Severe cold and heavy frost hit the hills",
+   "photo": "frost covered grass",
+   "caption": "❄️ Is this Kashmir or Ooty? Heavy frost is turning the Nilgiris into a winter wonderland!\n\n🏔️ The unusual weather hit Ooty and surrounding areas in the Nilgiris district, Tamil Nadu, over the past few days.\n\n☀️ Daytime temperatures have seen an increase in heat, but the evenings bring severe cold.\n\n🧊 The heavy formation of morning frost has left the hill station looking remarkably like Kashmir.\n\nHave you experienced this chill in the hills yet? 👇",
+   "tags": [
+    "Ooty weather",
+    "Nilgiris frost",
+    "Tamil Nadu news",
+    "Ooty tourist place",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg4P1wMTkPa": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797143714,
+   "code": "Dg4P1wMTkPa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4O0YuT_85": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797143179,
+   "code": "Dg4O0YuT_85",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes"
+  },
+  "Dg4NJ5zTxYg": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797142383,
+   "code": "Dg4NJ5zTxYg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4M3URzQng": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797142323,
+   "code": "Dg4M3URzQng",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4K3gSTks6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797141107,
+   "code": "Dg4K3gSTks6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4NW7dS7UH": {
+   "source": "timesofindia",
+   "createdUtc": 1797142458,
+   "code": "Dg4NW7dS7UH",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "indian-army-snow-rescue",
+   "scene": "general",
+   "head": [
+    "Army Rescues Pregnant Woman"
+   ],
+   "sub": "Braving deep snow in J&K",
+   "photo": "snow covered mountain village",
+   "caption": "🏔️ Indian Army troops carried a pregnant woman on foot through deep snow to save her life!\n\n❄️ The dramatic rescue took place in the remote village of Gagarhill in Baramulla, Jammu and Kashmir, amidst harsh weather.\n\n🚶 Soldiers carried her through heavy snow to the roadhead for an emergency evacuation.\n\n🏥 She was safely rushed to PHC Boniyar for urgent medical care, and her family expressed deep gratitude to the troops.\n\nWhat do you think of this brave rescue? 👇",
+   "tags": [
+    "Indian Army",
+    "Baramulla snow rescue",
+    "Jammu and Kashmir news",
+    "Tamil Nadu updates",
+    "Chennai headlines"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4JUb6EvOV": {
+   "source": "timesofindia",
+   "createdUtc": 1797140293,
+   "code": "Dg4JUb6EvOV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
+  },
+  "Dg4En64ypBM": {
+   "source": "timesofindia",
+   "createdUtc": 1797137877,
+   "code": "Dg4En64ypBM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National/International news without direct impact on daily life in Tamil Nadu."
+  },
+  "Dg33TFqElXm": {
+   "source": "timesofindia",
+   "createdUtc": 1797136202,
+   "code": "Dg33TFqElXm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Happened in Odisha; no direct connection to Tamil Nadu."
+  },
+  "Dg317LMgfrp": {
+   "source": "timesofindia",
+   "createdUtc": 1797133503,
+   "code": "Dg317LMgfrp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiger-escape-chennai"
+  },
+  "Dg4PTTRhtjF": {
+   "source": "ndtv",
+   "createdUtc": 1797143404,
+   "code": "Dg4PTTRhtjF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4HqOfjgDw": {
+   "source": "ndtv",
+   "createdUtc": 1797139423,
+   "code": "Dg4HqOfjgDw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu."
+  },
+  "Dg4ATCRP90c": {
+   "source": "ndtv",
+   "createdUtc": 1797135602,
+   "code": "Dg4ATCRP90c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate topic and lacks local relevance to Tamil Nadu."
   }
  },
  "published": [
@@ -22755,5 +22772,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
