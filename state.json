@@ -1,13 +1,5 @@
 {
  "posts": {
-  "DgvVV2CJEyL": {
-   "source": "indianexpress",
-   "createdUtc": 1796862602,
-   "code": "DgvVV2CJEyL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgv6vEtE5w4": {
    "source": "polimernews",
    "createdUtc": 1796864211,
@@ -88,14 +80,6 @@
    "code": "Dgv5oXqIFbw",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dgv4zTYoSho": {
-   "source": "sunnews",
-   "createdUtc": 1796863202,
-   "code": "Dgv4zTYoSho",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgv_rdtp5uN": {
    "source": "puthiyathalaimurai",
@@ -215,14 +199,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgv40NmpYGW": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796863207,
-   "code": "Dgv40NmpYGW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgwABconIne": {
    "source": "thanthitv",
@@ -589,14 +565,6 @@
    "status": "skipped",
    "reason": "quotes"
   },
-  "Dgv5Rs-hf4-": {
-   "source": "news7tamil",
-   "createdUtc": 1796863448,
-   "code": "Dgv5Rs-hf4-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgwGlK1hvwE": {
    "source": "sathiyamnews",
    "createdUtc": 1796870424,
@@ -778,14 +746,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dgv3xaclDLc": {
-   "source": "indiatoday",
-   "createdUtc": 1796862690,
-   "code": "Dgv3xaclDLc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Out of state news with no Chennai or Tamil Nadu relevance"
   },
   "DgwJaiFpPwt": {
    "source": "abpnadu",
@@ -21266,6 +21226,78 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
+  },
+  "Dg2Uneii5iy": {
+   "source": "indianexpress",
+   "createdUtc": 1797121802,
+   "code": "Dg2Uneii5iy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Consumer commission medical negligence case in Delhi, unrelated to Chennai or Tamil Nadu."
+  },
+  "Dg2TO_ZiCzi": {
+   "source": "indianexpress",
+   "createdUtc": 1797118203,
+   "code": "Dg2TO_ZiCzi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Drug seizure at Bengaluru International Airport, unrelated to Chennai or Tamil Nadu."
+  },
+  "Dg3neUfhPNz": {
+   "source": "timesnow",
+   "createdUtc": 1797122566,
+   "code": "Dg3neUfhPNz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3lcCYlgVc": {
+   "source": "timesnow",
+   "createdUtc": 1797121497,
+   "code": "Dg3lcCYlgVc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3jxhIQgr6": {
+   "source": "timesnow",
+   "createdUtc": 1797120608,
+   "code": "Dg3jxhIQgr6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3h_8ro2TY": {
+   "source": "timesnow",
+   "createdUtc": 1797119678,
+   "code": "Dg3h_8ro2TY",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg3a3HGBVJ0": {
+   "source": "timesnow",
+   "createdUtc": 1797115959,
+   "code": "Dg3a3HGBVJ0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3ieMIEoUz": {
+   "source": "cnnnews18",
+   "createdUtc": 1797119956,
+   "code": "Dg3ieMIEoUz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg3f51gibK1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797118579,
+   "code": "Dg3f51gibK1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg3bUpWDqX7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797116199,
+   "code": "Dg3bUpWDqX7",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -22221,5 +22253,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
