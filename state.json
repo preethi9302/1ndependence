@@ -1,119 +1,5 @@
 {
  "posts": {
-  "Dgw2tIbnJdF": {
-   "source": "news7tamil",
-   "createdUtc": 1796895673,
-   "code": "Dgw2tIbnJdF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgw1FIXhjdp": {
-   "source": "news7tamil",
-   "createdUtc": 1796894857,
-   "code": "Dgw1FIXhjdp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgw0w-kva5k": {
-   "source": "news7tamil",
-   "createdUtc": 1796894660,
-   "code": "Dgw0w-kva5k",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgw0nv5BfVe": {
-   "source": "news7tamil",
-   "createdUtc": 1796894579,
-   "code": "Dgw0nv5BfVe",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgw0hB6qotq": {
-   "source": "news7tamil",
-   "createdUtc": 1796894535,
-   "code": "Dgw0hB6qotq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw0Io_hG5r": {
-   "source": "news7tamil",
-   "createdUtc": 1796894327,
-   "code": "Dgw0Io_hG5r",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgwzwENqfj6": {
-   "source": "news7tamil",
-   "createdUtc": 1796894132,
-   "code": "DgwzwENqfj6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwznDrOaAl": {
-   "source": "news7tamil",
-   "createdUtc": 1796894069,
-   "code": "DgwznDrOaAl",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw21E5B_Zc": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796895796,
-   "code": "Dgw21E5B_Zc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw2ygsBDBj": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796895699,
-   "code": "Dgw2ygsBDBj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgw1iCUhN9o": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796895085,
-   "code": "Dgw1iCUhN9o",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgw1LkKhI1o": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796894857,
-   "code": "Dgw1LkKhI1o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgw0tdch83g": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796894719,
-   "code": "Dgw0tdch83g",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgw0sURBCtK": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796894602,
-   "code": "Dgw0sURBCtK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw0H_BBoPD": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796894389,
-   "code": "Dgw0H_BBoPD",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgw5teryvQp": {
    "source": "indiatoday",
    "createdUtc": 1796897278,
@@ -123,21 +9,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "khan-sir-patna-car-accident"
   },
-  "Dgw2BN2hEEV": {
-   "source": "indiatoday",
-   "createdUtc": 1796895293,
-   "code": "Dgw2BN2hEEV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgw1SCOh6vL": {
-   "source": "indiatoday",
-   "createdUtc": 1796894906,
-   "code": "Dgw1SCOh6vL",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgw31fiCSDH": {
    "source": "abpnadu",
    "createdUtc": 1796896282,
@@ -145,22 +16,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgw2pYcOWvF": {
-   "source": "abpnadu",
-   "createdUtc": 1796895625,
-   "code": "Dgw2pYcOWvF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw1odODi0w": {
-   "source": "abpnadu",
-   "createdUtc": 1796895150,
-   "code": "Dgw1odODi0w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgw6WF0zCVJ": {
    "source": "jayaplusnews",
@@ -193,34 +48,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "puducherry-child-death"
-  },
-  "Dgw1DJZTrg5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796894787,
-   "code": "Dgw1DJZTrg5",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgw0805zdCA": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796894784,
-   "code": "Dgw0805zdCA",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgw0BwQzu6X": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796894252,
-   "code": "Dgw0BwQzu6X",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwzutdTNNh": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796894096,
-   "code": "DgwzutdTNNh",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgwraqIA00O": {
    "source": "timesofindia",
@@ -255,22 +82,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgwzMbBByYS": {
-   "source": "timesofindia",
-   "createdUtc": 1796894401,
-   "code": "DgwzMbBByYS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgw0BwaIc-E": {
-   "source": "timesofindia",
-   "createdUtc": 1796894258,
-   "code": "Dgw0BwaIc-E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
   "Dgw3TfPhR1a": {
    "source": "ndtv",
    "createdUtc": 1796896802,
@@ -278,31 +89,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgw1auZulzn": {
-   "source": "ndtv",
-   "createdUtc": 1796895025,
-   "code": "Dgw1auZulzn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, and low appeal for local audience"
-  },
-  "Dgw0DxnB27g": {
-   "source": "ndtv",
-   "createdUtc": 1796894246,
-   "code": "Dgw0DxnB27g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
-  "Dgwzy8OnCeT": {
-   "source": "ndtv",
-   "createdUtc": 1796894127,
-   "code": "Dgwzy8OnCeT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "janhvi-kapoor-intruder"
   },
   "Dgw4-fikmq0": {
    "source": "hindustantimes",
@@ -316,14 +102,6 @@
    "source": "hindustantimes",
    "createdUtc": 1796896802,
    "code": "Dgw1iNGknuq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwzxQjiAkW": {
-   "source": "hindustantimes",
-   "createdUtc": 1796895001,
-   "code": "DgwzxQjiAkW",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -343,14 +121,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague caption without enough details of the outcome"
-  },
-  "DgwcDzmCFo2": {
-   "source": "indianexpress",
-   "createdUtc": 1796894880,
-   "code": "DgwcDzmCFo2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "captions too vague to tell what happened"
   },
   "Dgw-nTXymoE": {
    "source": "timesnow",
@@ -434,30 +204,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Duplicate story"
-  },
-  "Dgw2UlGBfR2": {
-   "source": "cnnnews18",
-   "createdUtc": 1796895504,
-   "code": "Dgw2UlGBfR2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgw14NLBL4S": {
-   "source": "cnnnews18",
-   "createdUtc": 1796895245,
-   "code": "Dgw14NLBL4S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "Dgw1Zn9iAEV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796894968,
-   "code": "Dgw1Zn9iAEV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story as DgwxuKjiATK"
   },
   "DgxEfXvDX-2": {
    "source": "polimernews",
@@ -754,21 +500,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "khan-sir-patna-car-accident"
-  },
-  "Dgw2HtlBe7h": {
-   "source": "newindianexpress",
-   "createdUtc": 1796895464,
-   "code": "Dgw2HtlBe7h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dgw0Fqzhxta": {
-   "source": "newindianexpress",
-   "createdUtc": 1796894325,
-   "code": "Dgw0Fqzhxta",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgxLXvpjfdD": {
    "source": "newstamil24x7digital",
@@ -21381,7 +21112,7 @@
    "createdUtc": 1797146918,
    "code": "Dg4VwAFxED2",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "chennai-auto-protest",
    "scene": "traffic",
@@ -21390,7 +21121,7 @@
    ],
    "sub": "Chennai auto drivers demand a ban on Ola and Uber.",
    "photo": "auto rickshaw queue Chennai",
-   "caption": "🛺 Auto drivers in Chennai staged a protest demanding a ban on Ola and Uber for violating meter fares.\n\n📍 The demonstrators strongly urged the government to immediately launch and implement an official auto fare mobile application.\n\n📢 The protest highlights ongoing disputes over fair pricing and aggregator regulations in the city.\n\nDo you use app-based autos or regular meters? 👇",
+   "caption": "🛺 Auto drivers in Chennai staged a protest demanding a ban on Ola and Uber for violating meter fares.\n\n📍 The demonstrators strongly urged the government to immediately launch and implement an official auto fare mobile application.\n\n📢 The protest highlights ongoing disputes over fair pricing and aggregator regulations in the city.\n\nDo you use app-based autos or regular meters? 👇\n\n[Chennai auto protest, Ola and Uber Chennai, Chennai transport news, Tamil Nadu auto drivers, Chennai traffic updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai auto protest",
     "Ola and Uber Chennai",
@@ -21403,7 +21134,12 @@
     "chennai",
     "dailyLife",
     "breaking"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4VwAFxED2.jpg",
+   "photoPage": "https://www.rawpixel.com/image/3294220/free-photo-image-accessory-apparel-automobile",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797155218/mw9jbxeivva27auagwf5.jpg",
+   "publishingAt": 1797155171
   },
   "Dg4UnR0kTYh": {
    "source": "polimernews",
@@ -22073,6 +21809,232 @@
    "status": "skipped",
    "reason": "sensitive topic: elections",
    "story": "rural-evm-tamil-nadu"
+  },
+  "Dg4kS8oyJUD": {
+   "source": "indiatoday",
+   "createdUtc": 1797154439,
+   "code": "Dg4kS8oyJUD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4j9BTSzP0": {
+   "source": "indiatoday",
+   "createdUtc": 1797154297,
+   "code": "Dg4j9BTSzP0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4hXlmjaEG": {
+   "source": "indiatoday",
+   "createdUtc": 1797152901,
+   "code": "Dg4hXlmjaEG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4ehvxjYHx": {
+   "source": "indiatoday",
+   "createdUtc": 1797151412,
+   "code": "Dg4ehvxjYHx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vinesh-phogat-delhi-high-court",
+   "scene": "general",
+   "head": [
+    "Vinesh Phogat Court Relief"
+   ],
+   "sub": "Delhi HC allows wrestler to join Haryana trials.",
+   "photo": "wrestling mat arena",
+   "caption": "🤼‍♀️ Delhi High Court has permitted wrestler Vinesh Phogat to participate in the weigh-in process for the Haryana state wrestling trials! \n\n🏛️ The decision comes despite her six-month suspension by the Wrestling Federation of India (WFI), as announced in recent legal proceedings.\n\n📍 These trials serve as qualifiers for the Senior National Wrestling Championships, which are scheduled to be held in Varanasi from December 21 to 23.\n\n📅 The court order was issued ahead of the upcoming trials, allowing the athlete to take part in the preliminary procedures.\n\nWhat are your thoughts on this court ruling? 👇",
+   "tags": [
+    "Vinesh Phogat",
+    "Delhi High Court",
+    "Haryana wrestling trials",
+    "Tamil Nadu news",
+    "Chennai sports"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg4cuAlyBpg": {
+   "source": "indiatoday",
+   "createdUtc": 1797150766,
+   "code": "Dg4cuAlyBpg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4bMCKDWz7": {
+   "source": "indiatoday",
+   "createdUtc": 1797149661,
+   "code": "Dg4bMCKDWz7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tiger-escape-chennai",
+   "scene": "general",
+   "head": [
+    "Recaptured Tiger T-37"
+   ],
+   "sub": "T-37 to stay in Vandalur Zoo rehab, not display.",
+   "photo": "tiger in forest enclosure",
+   "caption": "🐅 Recaptured tiger T-37 will not be put on public display at Chennai's Arignar Anna Zoological Park and will spend the rest of its life at the zoo's Rescue and Rehabilitation Centre! \n\n🌳 A senior Forest Department official confirmed the decision following the animal's safe capture after an intense search operation.\n\n📍 The 12-year-old male tiger was brought in after being captured alive on Sunday following an eight-day search operation in the region.\n\n📜 Officials stated that Central Zoo Authority guidelines strictly prohibit conflict animals from being exhibited in public zoos.\n\nHave you been following this wildlife rescue operation? 👇",
+   "tags": [
+    "Tiger T-37",
+    "Chennai zoo",
+    "Vandalur Zoo",
+    "Tamil Nadu wildlife",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg4YV3kSKcI": {
+   "source": "indiatoday",
+   "createdUtc": 1797148172,
+   "code": "Dg4YV3kSKcI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: communal riots and crime accusations",
+   "story": "delhi-riots-bail-hearing"
+  },
+  "Dg4XWjoyql7": {
+   "source": "indiatoday",
+   "createdUtc": 1797147690,
+   "code": "Dg4XWjoyql7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine celebrity reaction below appeal threshold"
+  },
+  "Dg4kUIfJvRH": {
+   "source": "abpnadu",
+   "createdUtc": 1797154446,
+   "code": "Dg4kUIfJvRH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4iYDXMpqz": {
+   "source": "abpnadu",
+   "createdUtc": 1797153431,
+   "code": "Dg4iYDXMpqz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement or reaction"
+  },
+  "Dg4hH4ziQmG": {
+   "source": "abpnadu",
+   "createdUtc": 1797152797,
+   "code": "Dg4hH4ziQmG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4g-AWGiLw": {
+   "source": "abpnadu",
+   "createdUtc": 1797152713,
+   "code": "Dg4g-AWGiLw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4g3a5J9nf": {
+   "source": "abpnadu",
+   "createdUtc": 1797152639,
+   "code": "Dg4g3a5J9nf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4gz85sLZ5": {
+   "source": "abpnadu",
+   "createdUtc": 1797152611,
+   "code": "Dg4gz85sLZ5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4fJZnjHcX": {
+   "source": "abpnadu",
+   "createdUtc": 1797151775,
+   "code": "Dg4fJZnjHcX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4fLLkJrPG": {
+   "source": "abpnadu",
+   "createdUtc": 1797151753,
+   "code": "Dg4fLLkJrPG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4kkn7THuY": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797154613,
+   "code": "Dg4kkn7THuY",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4kH-yTN_j": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797154350,
+   "code": "Dg4kH-yTN_j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement or reaction"
+  },
+  "Dg4ikaQTcL8": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797153534,
+   "code": "Dg4ikaQTcL8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime or violence"
+  },
+  "Dg4hJrbzzL4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797152927,
+   "code": "Dg4hJrbzzL4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4fBFczr7j": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797151723,
+   "code": "Dg4fBFczr7j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4bTwSz6hD": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797149789,
+   "code": "Dg4bTwSz6hD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4aqr-zZWH": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797149440,
+   "code": "Dg4aqr-zZWH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine film appreciation statement below appeal threshold"
+  },
+  "Dg4aQ7zz7CI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797149268,
+   "code": "Dg4aQ7zz7CI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine birthday thank-you message"
   }
  },
  "published": [
@@ -23069,5 +23031,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
