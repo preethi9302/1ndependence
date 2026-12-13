@@ -1,101 +1,5 @@
 {
  "posts": {
-  "DgweWFKBR8d": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796882931,
-   "code": "DgweWFKBR8d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwdydhBPRk": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796882647,
-   "code": "DgwdydhBPRk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwdF5UhjCp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796882271,
-   "code": "DgwdF5UhjCp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sj-suryah-car-accident-kasimedu"
-  },
-  "DgwdA7dh_0_": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796882185,
-   "code": "DgwdA7dh_0_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwcB0WBUIf": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796881815,
-   "code": "DgwcB0WBUIf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgweLx3yFKm": {
-   "source": "indiatoday",
-   "createdUtc": 1796882800,
-   "code": "DgweLx3yFKm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related and low appeal for local audience"
-  },
-  "Dgwd0WwyhNT": {
-   "source": "indiatoday",
-   "createdUtc": 1796882607,
-   "code": "Dgwd0WwyhNT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgwcii3thFM": {
-   "source": "indiatoday",
-   "createdUtc": 1796881934,
-   "code": "Dgwcii3thFM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgweS9cGWWA": {
-   "source": "abpnadu",
-   "createdUtc": 1796882887,
-   "code": "DgweS9cGWWA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwdHYOGaJd": {
-   "source": "abpnadu",
-   "createdUtc": 1796882275,
-   "code": "DgwdHYOGaJd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwcXCvJlYw": {
-   "source": "abpnadu",
-   "createdUtc": 1796881841,
-   "code": "DgwcXCvJlYw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwbubeJIxL": {
-   "source": "abpnadu",
-   "createdUtc": 1796881509,
-   "code": "DgwbubeJIxL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgwiDoxzYKF": {
    "source": "jayaplusnews",
    "createdUtc": 1796884868,
@@ -169,13 +73,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgwdeELh3Hv": {
-   "source": "timesofindia",
-   "createdUtc": 1796882404,
-   "code": "DgwdeELh3Hv",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgwg6Cwhvqs": {
    "source": "ndtv",
    "createdUtc": 1796884205,
@@ -183,14 +80,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgwcscIhyhC": {
-   "source": "ndtv",
-   "createdUtc": 1796882113,
-   "code": "DgwcscIhyhC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
   },
   "DgwkaTwjJD5": {
    "source": "hindustantimes",
@@ -215,14 +104,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "DgwdHADh5k-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796882237,
-   "code": "DgwdHADh5k-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
   },
   "DgwkjjbpU5y": {
    "source": "indianexpress",
@@ -271,39 +152,6 @@
    "status": "skipped",
    "reason": "sensitive topics"
   },
-  "DgwevlDoDmJ": {
-   "source": "timesnow",
-   "createdUtc": 1796883092,
-   "code": "DgwevlDoDmJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "old, pinned or already handled posts"
-  },
-  "DgweliXpneC": {
-   "source": "timesnow",
-   "createdUtc": 1796883033,
-   "code": "DgweliXpneC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
-  "DgwdwOqOREB": {
-   "source": "timesnow",
-   "createdUtc": 1796882572,
-   "code": "DgwdwOqOREB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delhimps-security-delimitation"
-  },
-  "DgwcnweC4Ep": {
-   "source": "timesnow",
-   "createdUtc": 1796882037,
-   "code": "DgwcnweC4Ep",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
   "Dgwm5fpMdN1": {
    "source": "cnnnews18",
    "createdUtc": 1796887368,
@@ -343,14 +191,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and lacks direct local impact."
-  },
-  "DgwdpsTCJYO": {
-   "source": "cnnnews18",
-   "createdUtc": 1796882517,
-   "code": "DgwdpsTCJYO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National business news without direct Chennai or Tamil Nadu local impact."
   },
   "Dgwo3U-iSbT": {
    "source": "polimernews",
@@ -553,14 +393,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not enough local or high-impact appeal for Chennai daily life, procedural central government appointment."
-  },
-  "DgwcWqJDdtd": {
-   "source": "the_hindu",
-   "createdUtc": 1796881837,
-   "code": "DgwcWqJDdtd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic involving religious sites and disputes, which is restricted under the skip rules."
   },
   "DgwsMkqhmhE": {
    "source": "puthiyathalaimurai",
@@ -21626,6 +21458,310 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4NK6CB6Ej": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797142391,
+   "code": "Dg4NK6CB6Ej",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "jasmine-price-hike-thoothukudi",
+   "scene": "business",
+   "head": [
+    "Malligai Poo Price Hike"
+   ],
+   "sub": "Jasmine flower price shoots up to Rs 6,000",
+   "photo": "jasmine flowers market",
+   "caption": "🌸 Have you noticed the sudden spike in flower prices at the market?\n\n📈 Jasmine flower prices have shot up significantly, reaching Rs 6,000 in Thoothukudi.\n\n🌿 The steep price hike has caught local buyers and flower vendors off guard, impacting daily market trends in the region.\n\nHave you had to pay more for flowers recently? 👇",
+   "tags": [
+    "Thoothukudi news",
+    "Tamil Nadu market",
+    "Malligai Poo",
+    "flower price hike",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg4M5GRhD_Y": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797142246,
+   "code": "Dg4M5GRhD_Y",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vanniyarasu-nainar-nagendran-defamation",
+   "scene": "politics",
+   "head": [
+    "Vanniyarasu Defamation Case"
+   ],
+   "sub": "Minister Vanniyarasu seeks Rs 1 crore damages",
+   "photo": "court legal notice document",
+   "caption": "⚖️ Are political defamation battles heating up in Tamil Nadu?\n\n📝 Minister Vanniyarasu has served a legal notice demanding Rs 1 crore as defamation damages from Nainar Nagendran, alongside a public apology.\n\n🏛️ The development has drawn intense attention across political circles in the state.\n\nWhat do you think about this legal move? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "VCK news",
+    "Nainar Nagendran",
+    "Minister Vanniyarasu",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg4Lz8Ch55F": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797141671,
+   "code": "Dg4Lz8Ch55F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4KsMIBkzH": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797141200,
+   "code": "Dg4KsMIBkzH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4JQG1hGNg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797140260,
+   "code": "Dg4JQG1hGNg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4H5qbhet_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797139603,
+   "code": "Dg4H5qbhet_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4EPT4hGB6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797137672,
+   "code": "Dg4EPT4hGB6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4DhCPh7yW": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797137291,
+   "code": "Dg4DhCPh7yW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4L9ZOSqcj": {
+   "source": "indiatoday",
+   "createdUtc": 1797141679,
+   "code": "Dg4L9ZOSqcj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sri-lankan-president-republic-day",
+   "scene": "national",
+   "head": [
+    "Sri Lankan President Visit"
+   ],
+   "sub": "Anura Kumara Dissanayake is Republic Day guest",
+   "photo": "Rashtrapati Bhavan New Delhi",
+   "caption": "🇮🇳 Who will be the esteemed chief guest at India's upcoming Republic Day celebrations?\n\n🇱🇰 Sri Lankan President Anura Kumara Dissanayake will attend India's 78th Republic Day celebrations on January 26, 2027, as the chief guest.\n\n🤝 Reports indicate he has accepted the invitation, making him the third Sri Lankan leader to receive the honour following Sirimavo Bandaranaike in 1974 and JR Jayewardene in 1988.\n\nWhat are your thoughts on this diplomatic visit? 👇",
+   "tags": [
+    "Republic Day 2027",
+    "Sri Lanka news",
+    "India Sri Lanka relations",
+    "Tamil Nadu news",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4LE_YyzIO": {
+   "source": "indiatoday",
+   "createdUtc": 1797141218,
+   "code": "Dg4LE_YyzIO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4KsWFtxFd": {
+   "source": "indiatoday",
+   "createdUtc": 1797141046,
+   "code": "Dg4KsWFtxFd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-canada-visit",
+   "scene": "national",
+   "head": [
+    "PM Modi Canada Visit"
+   ],
+   "sub": "Canadian PM welcomes Modi with Namaste",
+   "photo": "Parliament Hill Ottawa Canada",
+   "caption": "🇨🇦 How was Prime Minister Narendra Modi received during his international visit?\n\n🤝 Canadian Prime Minister Mark Carney welcomed PM Narendra Modi to Parliament Hill with a warm 'Namaste' and folded hands.\n\n🏛️ The two leaders exchanged greetings ahead of their scheduled official engagements in Ottawa.\n\nWhat are your thoughts on international diplomatic meetings? 👇",
+   "tags": [
+    "PM Modi Canada visit",
+    "Mark Carney",
+    "India Canada relations",
+    "Tamil Nadu news",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4H2rsoTxn": {
+   "source": "indiatoday",
+   "createdUtc": 1797139559,
+   "code": "Dg4H2rsoTxn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4GgitIss3": {
+   "source": "indiatoday",
+   "createdUtc": 1797138863,
+   "code": "Dg4GgitIss3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4FIwOCLth": {
+   "source": "indiatoday",
+   "createdUtc": 1797138100,
+   "code": "Dg4FIwOCLth",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg4CpynGAAB": {
+   "source": "indiatoday",
+   "createdUtc": 1797136798,
+   "code": "Dg4CpynGAAB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg3_kfxykGB": {
+   "source": "indiatoday",
+   "createdUtc": 1797135185,
+   "code": "Dg3_kfxykGB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4MufiirPH": {
+   "source": "abpnadu",
+   "createdUtc": 1797142118,
+   "code": "Dg4MufiirPH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delimitation-2029-debate"
+  },
+  "Dg4LOFzJeuv": {
+   "source": "abpnadu",
+   "createdUtc": 1797141291,
+   "code": "Dg4LOFzJeuv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-zoo-reopen",
+   "scene": "chennai",
+   "head": [
+    "Vandalur Zoo Reopening"
+   ],
+   "sub": "Arignar Anna Zoological Park reopens tomorrow",
+   "photo": "zoo entrance gate park",
+   "caption": "🐅 Are you planning a weekend trip to the zoo?\n\n park Vandalur Zoo is officially reopening tomorrow for visitors following recent safety operations.\n\n🌳 Families and wildlife enthusiasts can once again visit the popular park located near Chennai.\n\nWill you be visiting the zoo this week? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Vandalur park reopen",
+    "Chennai local"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg4J5clpRkD": {
+   "source": "abpnadu",
+   "createdUtc": 1797140598,
+   "code": "Dg4J5clpRkD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-powerlifting-medals",
+   "scene": "cricket",
+   "head": [
+    "TN Powerlifter Shines"
+   ],
+   "sub": "Thilagavathy Sivaprakasham bags multiple medals",
+   "photo": "gold medal sports trophy",
+   "caption": "💪 Have you heard of this incredible sporting achievement from Tamil Nadu?\n\n🔥 Tamil Nadu athlete Thilagavathy Sivaprakasham has delivered a stellar performance at the Asian PowerLifting Championship, winning a total of 8 medals including gold and silver.\n\n🏆 Her remarkable feat has brought immense pride to the state and the entire country.\n\nAre you inspired by her dedication? 👇",
+   "tags": [
+    "Tamil Nadu sports",
+    "Asian PowerLifting Championship",
+    "Thilagavathy Sivaprakasham",
+    "Chennai news",
+    "Tamil Nadu achievers"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg4JpB9ARpF": {
+   "source": "abpnadu",
+   "createdUtc": 1797140492,
+   "code": "Dg4JpB9ARpF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4IlcNpb83": {
+   "source": "abpnadu",
+   "createdUtc": 1797139909,
+   "code": "Dg4IlcNpb83",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4IdSViMV3": {
+   "source": "abpnadu",
+   "createdUtc": 1797139879,
+   "code": "Dg4IdSViMV3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4HoH1JZ7_": {
+   "source": "abpnadu",
+   "createdUtc": 1797139407,
+   "code": "Dg4HoH1JZ7_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4FyC-IZjr": {
+   "source": "abpnadu",
+   "createdUtc": 1797138461,
+   "code": "Dg4FyC-IZjr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -22619,5 +22755,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
