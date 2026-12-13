@@ -1,61 +1,5 @@
 {
  "posts": {
-  "Dgxa53qRL5K": {
-   "source": "timesnow",
-   "createdUtc": 1796914673,
-   "code": "Dgxa53qRL5K",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxbdFtCIjH": {
-   "source": "cnnnews18",
-   "createdUtc": 1796914920,
-   "code": "DgxbdFtCIjH",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxZvrwBSls": {
-   "source": "cnnnews18",
-   "createdUtc": 1796914027,
-   "code": "DgxZvrwBSls",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxcyEyNEU4": {
-   "source": "polimernews",
-   "createdUtc": 1796915619,
-   "code": "DgxcyEyNEU4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxcrd1lNHd": {
-   "source": "polimernews",
-   "createdUtc": 1796915591,
-   "code": "Dgxcrd1lNHd",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxcaB7iGiZ": {
-   "source": "polimernews",
-   "createdUtc": 1796915450,
-   "code": "DgxcaB7iGiZ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxbVtPCXx5": {
-   "source": "polimernews",
-   "createdUtc": 1796914860,
-   "code": "DgxbVtPCXx5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxanlaFpB0": {
-   "source": "polimernews",
-   "createdUtc": 1796914515,
-   "code": "DgxanlaFpB0",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgxgBPkIKXl": {
    "source": "sunnews",
    "createdUtc": 1796917320,
@@ -118,67 +62,6 @@
    "credit": "",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796921221/dtrigkpnwswsmppstxyk.jpg",
    "publishingAt": 1796921164
-  },
-  "DgxbXufow1K": {
-   "source": "sunnews",
-   "createdUtc": 1796914880,
-   "code": "DgxbXufow1K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Karnataka news without daily local impact"
-  },
-  "DgxZ5jYod2f": {
-   "source": "sunnews",
-   "createdUtc": 1796914109,
-   "code": "DgxZ5jYod2f",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "weather",
-   "head": [
-    "Vandalur Zoo Closed Again"
-   ],
-   "sub": "Zoo remains shut tomorrow amid tiger search.",
-   "photo": "zoo entrance gate board",
-   "caption": "🐅 Vandalur Park is set to remain shut for yet another day as security measures continue.\n\n📍 Authorities announced that the zoo will stay closed tomorrow following ongoing operations related to the T37 tiger escape incident.\n\n🔍 Search and safety protocols are being actively managed around the area to ensure complete public safety.\n\nHave you been planning a visit to the zoo recently? 👇",
-   "tags": [
-    "Vandalur zoo closed",
-    "Chennai tiger escape",
-    "T37 tiger search",
-    "Chennai zoo updates",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgxaXwni8Ui": {
-   "source": "the_hindu",
-   "createdUtc": 1796914492,
-   "code": "DgxaXwni8Ui",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-urs-festival",
-   "scene": "general",
-   "head": [
-    "Thirupparankundram Protest"
-   ],
-   "sub": "Dargah plans sit-in over flag permission issue.",
-   "photo": "historic dargah mosque minaret",
-   "caption": "🚩 A centuries-old site at Thirupparankundram is facing a standoff as authorities await flag hoisting permission.\n\n📍 Sikandar Badushah Dargah announced they will hold a sit-in protest with a flag until they receive permission to hoist it at the historic location.\n\n👥 Members of the Dargah have made their stance clear regarding the customary proceedings at the site.\n\nWhat are your thoughts on this situation? 👇",
-   "tags": [
-    "Thirupparankundram news",
-    "Tamil Nadu protest",
-    "Sikandar Badushah Dargah",
-    "Madurai updates",
-    "Tamil Nadu religious events"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "DgxfxOohEbX": {
    "source": "puthiyathalaimurai",
@@ -288,43 +171,6 @@
     "major"
    ]
   },
-  "DgxclwgpPaJ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796915518,
-   "code": "DgxclwgpPaJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "eps-comments-vijay",
-   "scene": "politics",
-   "head": [
-    "EPS Comments on Vijay"
-   ],
-   "sub": "AIADMK chief reacts to political developments",
-   "photo": "politician speaking at mic",
-   "caption": "🗣️ AIADMK General Secretary Edappadi Palaniswami remarked that political character remains completely unchanged amidst recent events.\n\n📍 The statement was made in response to various political movements, touching upon leaders like CM Vijay and ongoing foreign visits.\n\n🗳️ The opposition leader's comments highlight shifting political alignments across Tamil Nadu.\n\nDo you follow these political statements closely? 👇",
-   "tags": [
-    "Edappadi Palaniswami",
-    "AIADMK news",
-    "Tamil Nadu politics",
-    "Chennai political updates",
-    "CM Vijay Norway"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking"
-   ]
-  },
-  "DgxcWLnpc-0": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796915391,
-   "code": "DgxcWLnpc-0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "thiruparankundram-urs-festival"
-  },
   "DgxjYm6PvXL": {
    "source": "thanthitv",
    "createdUtc": 1796919169,
@@ -399,13 +245,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796915790,
    "code": "DgxdCqSFKEZ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxbcKyjrw_": {
-   "source": "newindianexpress",
-   "createdUtc": 1796914948,
-   "code": "DgxbcKyjrw_",
    "rising": false,
    "status": "unjudged"
   },
@@ -490,20 +329,6 @@
    "source": "news18tamilnadu",
    "createdUtc": 1796917344,
    "code": "Dgxf2MJzGyV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxcxijGnqw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796915612,
-   "code": "DgxcxijGnqw",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgxaqRQCZOC": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796914504,
-   "code": "DgxaqRQCZOC",
    "rising": false,
    "status": "unjudged"
   },
@@ -22504,6 +22329,157 @@
    "flags": [
     "politics"
    ]
+  },
+  "Dg5LE-rmgSV": {
+   "source": "thanthitv",
+   "createdUtc": 1797174770,
+   "code": "Dg5LE-rmgSV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5KMEUmmCq": {
+   "source": "thanthitv",
+   "createdUtc": 1797174303,
+   "code": "Dg5KMEUmmCq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5JqCBE5sD": {
+   "source": "thanthitv",
+   "createdUtc": 1797174054,
+   "code": "Dg5JqCBE5sD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos or memes"
+  },
+  "Dg5HczKFLBB": {
+   "source": "thanthitv",
+   "createdUtc": 1797172921,
+   "code": "Dg5HczKFLBB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos or memes"
+  },
+  "Dg5GSkkGakH": {
+   "source": "thanthitv",
+   "createdUtc": 1797172299,
+   "code": "Dg5GSkkGakH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or interviews without a concrete news event"
+  },
+  "Dg5FnOcmg0X": {
+   "source": "thanthitv",
+   "createdUtc": 1797171904,
+   "code": "Dg5FnOcmg0X",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5FKdmjXIj": {
+   "source": "thanthitv",
+   "createdUtc": 1797171698,
+   "code": "Dg5FKdmjXIj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or interviews without a concrete news event"
+  },
+  "Dg5D731FGTC": {
+   "source": "thanthitv",
+   "createdUtc": 1797171062,
+   "code": "Dg5D731FGTC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5HS90B8i3": {
+   "source": "newindianexpress",
+   "createdUtc": 1797172789,
+   "code": "Dg5HS90B8i3",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5GXaxh3EA": {
+   "source": "newindianexpress",
+   "createdUtc": 1797172322,
+   "code": "Dg5GXaxh3EA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg43gMiB3Tn": {
+   "source": "newindianexpress",
+   "createdUtc": 1797164521,
+   "code": "Dg43gMiB3Tn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg43PV5hcLo": {
+   "source": "newindianexpress",
+   "createdUtc": 1797164384,
+   "code": "Dg43PV5hcLo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg5KF7xjFmo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797174295,
+   "code": "Dg5KF7xjFmo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5I-_vlGki": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797173694,
+   "code": "Dg5I-_vlGki",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague caption"
+  },
+  "Dg5HmCWjBqD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172947,
+   "code": "Dg5HmCWjBqD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5HiTQjHlJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172918,
+   "code": "Dg5HiTQjHlJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg5G9geIX1T": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172650,
+   "code": "Dg5G9geIX1T",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5GUxtgaWW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172316,
+   "code": "Dg5GUxtgaWW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5GEVODHAK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172163,
+   "code": "Dg5GEVODHAK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5Fyj1iOFo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797172021,
+   "code": "Dg5Fyj1iOFo",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23541,5 +23517,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
