@@ -1,14 +1,5 @@
 {
  "posts": {
-  "DgyH5AbDdm0": {
-   "source": "indiatoday",
-   "createdUtc": 1796938201,
-   "code": "DgyH5AbDdm0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "madras-high-court-mosque-entry"
-  },
   "DgyLjdLMoIL": {
    "source": "ndtv",
    "createdUtc": 1796940186,
@@ -16,39 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "promo"
-  },
-  "DgyJAaLhlfn": {
-   "source": "ndtv",
-   "createdUtc": 1796938921,
-   "code": "DgyJAaLhlfn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgyIKzqE08b": {
-   "source": "ndtv",
-   "createdUtc": 1796938363,
-   "code": "DgyIKzqE08b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo gallery"
-  },
-  "DgyHYbChWbi": {
-   "source": "ndtv",
-   "createdUtc": 1796938026,
-   "code": "DgyHYbChWbi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgyGM3nhuyz": {
-   "source": "ndtv",
-   "createdUtc": 1796937314,
-   "code": "DgyGM3nhuyz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "navi-pillay-nobel-peace-prize"
   },
   "DgxLFuKifC5": {
    "source": "indianexpress",
@@ -58,27 +16,11 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu focus"
   },
-  "DgyH4wdp7I6": {
-   "source": "indianexpress",
-   "createdUtc": 1796938206,
-   "code": "DgyH4wdp7I6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague or opinion piece"
-  },
   "DgyS7tuhCzV": {
    "source": "polimernews",
    "createdUtc": 1796944051,
    "code": "DgyS7tuhCzV",
    "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
-  "DgyGHA1jxcz": {
-   "source": "polimernews",
-   "createdUtc": 1796937307,
-   "code": "DgyGHA1jxcz",
-   "rising": true,
    "status": "skipped",
    "reason": "sensitive-topic"
   },
@@ -23859,5 +23801,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
