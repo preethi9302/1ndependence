@@ -22066,7 +22066,7 @@
    "createdUtc": 1797156573,
    "code": "Dg4oTimFM6O",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "mettupalayam-elephant-camp",
    "scene": "general",
@@ -22553,6 +22553,14 @@
    "source": "polimernews",
    "scene": "traffic",
    "at": 1797155232
+  },
+  {
+   "id": "Dg4oTimFM6O",
+   "mediaId": "18040242215906322",
+   "story": "mettupalayam-elephant-camp",
+   "source": "polimernews",
+   "scene": "general",
+   "at": 1797162356
   }
  ],
  "log": [
@@ -23380,6 +23388,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797155218/mw9jbxeivva27auagwf5.jpg",
    "permalink": "https://www.instagram.com/p/Dg4ly1QCXVb/",
    "synced": true
+  },
+  {
+   "number": 76,
+   "at": 1797162356,
+   "headline": "Temple Elephants Head Out",
+   "caption": "🐘 Temple elephants from across Tamil Nadu are on the move to Mettupalayam!\n\n🛕 The much-awaited special rejuvenation camp for temple elephants is set to begin tomorrow in Mettupalayam, Coimbatore district.\n\n🌴 Cute elephants from various major temples in the state have started their journey to the camp site.\n\nAre you excited to see updates from the elephant camp? 👇\n\n[Mettupalayam elephant camp, Tamil Nadu temple elephants, Coimbatore news, Tamil Nadu tourism, Elephant rejuvenation camp]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/Dg4oTimFM6O/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797162346/xbmd6dfxoplb3iunzgnu.jpg",
+   "permalink": "https://www.instagram.com/p/Dg4zY3riUd7/",
+   "synced": false
   }
  ],
  "cursor": 6
