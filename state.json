@@ -100,38 +100,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgwvrqOAB10": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796892078,
-   "code": "DgwvrqOAB10",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Individual interviews and reactions about court orders are routine and low appeal."
-  },
-  "DgwvqeVG3vN": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796892000,
-   "code": "DgwvqeVG3vN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political reactions and statements about court orders do not meet the appeal threshold."
-  },
-  "DgwvjFbD0sI": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796891909,
-   "code": "DgwvjFbD0sI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "DgwvbThEQ--": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796891875,
-   "code": "DgwvbThEQ--",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
   "DgwxoS7AFCY": {
    "source": "news18tamilnadu",
    "createdUtc": 1796893029,
@@ -155,41 +123,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statements and reactions without direct policy changes are skipped."
-  },
-  "Dgwv4keEeel": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796892109,
-   "code": "Dgwv4keEeel",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "indonesia-factory-fire"
-  },
-  "Dgwuy8fDc27": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796891506,
-   "code": "Dgwuy8fDc27",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "coimbatore-sulur-child-murder"
-  },
-  "DgwufA4FYOR": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796891364,
-   "code": "DgwufA4FYOR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "DgwtoZXDWmW": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796890895,
-   "code": "DgwtoZXDWmW",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "coimbatore-sulur-child-murder"
   },
   "Dgw2tIbnJdF": {
    "source": "news7tamil",
@@ -351,14 +284,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgwvN6GDaWa": {
-   "source": "indiatoday",
-   "createdUtc": 1796891727,
-   "code": "DgwvN6GDaWa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai region"
-  },
   "Dgw31fiCSDH": {
    "source": "abpnadu",
    "createdUtc": 1796896282,
@@ -394,27 +319,6 @@
    "source": "abpnadu",
    "createdUtc": 1796893013,
    "code": "Dgwxnl8DBUP",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwvztoFtQH": {
-   "source": "abpnadu",
-   "createdUtc": 1796892061,
-   "code": "DgwvztoFtQH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwvqJvJR4Y": {
-   "source": "abpnadu",
-   "createdUtc": 1796891960,
-   "code": "DgwvqJvJR4Y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwvdGOp_yb": {
-   "source": "abpnadu",
-   "createdUtc": 1796891852,
-   "code": "DgwvdGOp_yb",
    "rising": false,
    "status": "unjudged"
   },
@@ -535,14 +439,6 @@
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
   },
-  "Dgws6WtkjiE": {
-   "source": "timesofindia",
-   "createdUtc": 1796890501,
-   "code": "Dgws6WtkjiE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National political event in Delhi with no direct connection to Chennai or Tamil Nadu."
-  },
   "Dgw3TfPhR1a": {
    "source": "ndtv",
    "createdUtc": 1796896802,
@@ -592,22 +488,6 @@
    "status": "skipped",
    "reason": "promos"
   },
-  "Dgwv0LJhlF3": {
-   "source": "ndtv",
-   "createdUtc": 1796892065,
-   "code": "Dgwv0LJhlF3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "Dgwt9TfBbSa": {
-   "source": "ndtv",
-   "createdUtc": 1796891132,
-   "code": "Dgwt9TfBbSa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu and lacks local impact."
-  },
   "Dgw4-fikmq0": {
    "source": "hindustantimes",
    "createdUtc": 1796898602,
@@ -641,22 +521,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "khan-sir-patna-car-accident"
   },
-  "DgweMpes5Kj": {
-   "source": "hindustantimes",
-   "createdUtc": 1796891402,
-   "code": "DgweMpes5Kj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwugdiDtCw": {
-   "source": "hindustantimes",
-   "createdUtc": 1796891354,
-   "code": "DgwugdiDtCw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not directly affecting Chennai or Tamil Nadu daily life, general international weather news"
-  },
   "Dgw87UYiODl": {
    "source": "indianexpress",
    "createdUtc": 1796900402,
@@ -680,15 +544,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "captions too vague to tell what happened"
-  },
-  "DgwuUxBiKib": {
-   "source": "indianexpress",
-   "createdUtc": 1796891264,
-   "code": "DgwuUxBiKib",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "khan-sir-patna-car-accident"
   },
   "Dgw-nTXymoE": {
    "source": "timesnow",
@@ -22040,6 +21895,247 @@
    "rising": true,
    "status": "skipped",
    "reason": "sensitive-topic"
+  },
+  "Dg4c0qtzqn7": {
+   "source": "newindianexpress",
+   "createdUtc": 1797150521,
+   "code": "Dg4c0qtzqn7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4WrFWz5mN": {
+   "source": "newindianexpress",
+   "createdUtc": 1797147337,
+   "code": "Dg4WrFWz5mN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg4VSvaT45R": {
+   "source": "newindianexpress",
+   "createdUtc": 1797146573,
+   "code": "Dg4VSvaT45R",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "delimitation-2029-debate",
+   "scene": "politics",
+   "head": [
+    "Rahul Gandhi Strategy Debate"
+   ],
+   "sub": "Columnist analyzes Congress opposition approach",
+   "photo": "newspaper opinion column",
+   "caption": "📰 Following the INDIA bloc's failure to stop delimitation bills in Parliament, political commentators analyze the party's strategy moving forward.\n\n✍️ Observers note that defeats requiring introspection often lead to shifts in strategy, as discussions continue around national political moves.\n\n💬 How do you view these political developments? 👇",
+   "tags": [
+    "Rahul Gandhi",
+    "Tamil Nadu politics",
+    "Delimitation debate",
+    "Indian politics",
+    "Chennai news updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg4TLa2Tygg": {
+   "source": "newindianexpress",
+   "createdUtc": 1797145509,
+   "code": "Dg4TLa2Tygg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Rescued"
+   ],
+   "sub": "Minister shares first video after capture",
+   "photo": "tiger in enclosure zoo",
+   "caption": "🐅 Tamil Nadu Minister R.V. Ranjithkumar shares the first video of the rescued Vandalur tiger following its successful capture.\n\n📹 The footage provides a first look at the animal after the intense search and rescue operation conducted by forest department officials near Vandalur.\n\n🐾 Were you following this major rescue operation? 👇",
+   "tags": [
+    "Vandalur zoo tiger",
+    "Chennai wildlife rescue",
+    "Tamil Nadu Minister",
+    "Tiger rescue Chennai",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg4MrNuTsHD": {
+   "source": "newindianexpress",
+   "createdUtc": 1797142054,
+   "code": "Dg4MrNuTsHD",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-canada-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & Canada Sign Deal"
+   ],
+   "sub": "PM Modi and Mark Carney seal landmark trade pact.",
+   "photo": "handshake trade agreement flags",
+   "caption": "🤝 India and Canada have signed a landmark trade pact!\n\n🌍 On Saturday, Prime Minister Narendra Modi and Canadian counterpart Mark Carney sealed the agreement to expand market access and lower tariffs on key products.\n\n🛡️ The leaders also unveiled a series of initiatives to strengthen strategic autonomy and deepen long-term cooperation in defence, security, energy, and critical technologies.\n\nWhat do you think this trade pact means for the economy? 👇",
+   "tags": [
+    "India Canada trade",
+    "Tamil Nadu business",
+    "Chennai news today",
+    "global trade pact",
+    "Narendra Modi news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg4cv1oz0li": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150693,
+   "code": "Dg4cv1oz0li",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4c66lgu4l": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150646,
+   "code": "Dg4c66lgu4l",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madurai-cop-scam"
+  },
+  "Dg4cn9qjOUe": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150434,
+   "code": "Dg4cn9qjOUe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rig-workers-hostel-tiruchengode"
+  },
+  "Dg4cXWgPW0A": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150336,
+   "code": "Dg4cXWgPW0A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4cZJZDBzI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150313,
+   "code": "Dg4cZJZDBzI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4b3_QDIMj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797150041,
+   "code": "Dg4b3_QDIMj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4bjejBYxD": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797149915,
+   "code": "Dg4bjejBYxD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4bpBxDC3k": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797149909,
+   "code": "Dg4bpBxDC3k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rural-evm-tamil-nadu"
+  },
+  "Dg4ek-bCUHh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797151439,
+   "code": "Dg4ek-bCUHh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4doAuzDAV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797151078,
+   "code": "Dg4doAuzDAV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4cdpYTTOh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797150435,
+   "code": "Dg4cdpYTTOh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4cafvCboH": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797150305,
+   "code": "Dg4cafvCboH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4a0LxiF3G": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797149505,
+   "code": "Dg4a0LxiF3G",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg4ZchjnV7o": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797148781,
+   "code": "Dg4ZchjnV7o",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mettupalayam-elephant-camp",
+   "scene": "general",
+   "head": [
+    "Mettupalayam Elephant Camp"
+   ],
+   "sub": "Rejuvenation camp for temple elephants begins",
+   "photo": "elephant in forest green",
+   "caption": "🐘 The rejuvenation camp for temple elephants begins tomorrow in Mettupalayam!\n\n🚛 Elephants from various parts of the state are being transported to the camp venue via lorries to participate in the special wellness program.\n\n🌿 Have you ever visited this annual elephant camp? 👇",
+   "tags": [
+    "Mettupalayam temple elephants",
+    "Tamil Nadu wildlife",
+    "Elephant rejuvenation camp",
+    "Tamil Nadu news",
+    "Chennai animal welfare"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg4ZaT8jOGu": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797148730,
+   "code": "Dg4ZaT8jOGu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4ZUYRjfx_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797148702,
+   "code": "Dg4ZUYRjfx_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
   }
  },
  "published": [
@@ -23036,5 +23132,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
