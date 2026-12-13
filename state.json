@@ -1,158 +1,5 @@
 {
  "posts": {
-  "DgwUfCTv1ru": {
-   "source": "sunnews",
-   "createdUtc": 1796877756,
-   "code": "DgwUfCTv1ru",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery of Kodaikanal nature."
-  },
-  "DgwUeQsoCfx": {
-   "source": "sunnews",
-   "createdUtc": 1796877709,
-   "code": "DgwUeQsoCfx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections news is excluded."
-  },
-  "DgwTBQlCe1c": {
-   "source": "sunnews",
-   "createdUtc": 1796876944,
-   "code": "DgwTBQlCe1c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine legal notice/proceeding without immediate high appeal."
-  },
-  "DgwSQD9oNZR": {
-   "source": "sunnews",
-   "createdUtc": 1796876702,
-   "code": "DgwSQD9oNZR",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Search"
-   ],
-   "sub": "Residents confined to homes for 6 days.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 Residents in areas around Vandalur remain confined to their homes for six days following reports of an escaped tiger.\n\n📍 Vandalur and surrounding areas, Tamil Nadu.\n\n🕒 Past six days.\n\n👥 Local residents.\n\n❓ What do you think about the safety measures here? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "T37 Tiger",
-    "Tiger Escaped"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgwSgOawbIB": {
-   "source": "sunnews",
-   "createdUtc": 1796876689,
-   "code": "DgwSgOawbIB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Show clips and film updates without major news value."
-  },
-  "DgwUlDlCcZB": {
-   "source": "the_hindu",
-   "createdUtc": 1796877813,
-   "code": "DgwUlDlCcZB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensible national politics news without direct daily impact on Tamil Nadu or high appeal."
-  },
-  "DgwTM68iuay": {
-   "source": "the_hindu",
-   "createdUtc": 1796877127,
-   "code": "DgwTM68iuay",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National political statement without local impact."
-  },
-  "DgwT7luBeKo": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796877442,
-   "code": "DgwT7luBeKo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine local accident report without high general appeal."
-  },
-  "DgwTndOix0M": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796877276,
-   "code": "DgwTndOix0M",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Caption is incomplete and cuts off mid-word."
-  },
-  "DgwSdWTpur7": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796876652,
-   "code": "DgwSdWTpur7",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "general",
-   "head": [
-    "Chennai Water Supply"
-   ],
-   "sub": "Alternate day water supply begins today.",
-   "photo": "water tap Chennai",
-   "caption": "🚰 Alternate day water supply has been implemented in Chennai starting today, according to the Metro Water Board.\n\n📍 Chennai, Tamil Nadu.\n\n🕒 Starting today.\n\n👥 Chennai Metro Water Board and residents.\n\n❓ How is the water supply in your area? 👇",
-   "tags": [
-    "Chennai water supply",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "CMWSSB",
-    "metrowater"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgwSSdEpxd-": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796876615,
-   "code": "DgwSSdEpxd-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwSGd1JxWj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796876539,
-   "code": "DgwSGd1JxWj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwR5AkJMDd": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796876354,
-   "code": "DgwR5AkJMDd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgwRdB3yUAG": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796876160,
-   "code": "DgwRdB3yUAG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgwX9YImqYW": {
    "source": "thanthitv",
    "createdUtc": 1796879533,
@@ -316,14 +163,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgwUtW4mloZ": {
-   "source": "thanthitv",
-   "createdUtc": 1796877829,
-   "code": "DgwUtW4mloZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statements and political reactions"
-  },
   "DgwWgUCh5s1": {
    "source": "newindianexpress",
    "createdUtc": 1796878773,
@@ -435,56 +274,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgwUk-hCE2R": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796877800,
-   "code": "DgwUk-hCE2R",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgwUQTWj8AV": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796877616,
-   "code": "DgwUQTWj8AV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened, procedural tour announcement"
-  },
-  "DgwTkUKDh28": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796877253,
-   "code": "DgwTkUKDh28",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "gold-price-fluctuation",
-   "scene": "business",
-   "head": [
-    "Gold Price Jumps"
-   ],
-   "sub": "Yellow metal sees a sudden increase in rates.",
-   "photo": "gold jewellery coins",
-   "caption": "📈 Did gold prices just take a sudden jump today?\n\n💰 Gold rates have witnessed a major turnaround with a sudden increase reported across markets.\n\n💍 Shoppers and investors are closely tracking the latest market fluctuations as rates climb.\n\n💬 Are you planning to buy gold at this rate? 👇\n\n[Gold rate today, Chennai gold price, Tamil Nadu business, Gold jewellery news, Gold price update]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Gold rate today",
-    "Chennai gold price",
-    "Tamil Nadu business",
-    "Gold jewellery news",
-    "Gold price update"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgwTkUKDh28.jpg",
-   "photoPage": "https://www.flickr.com/photos/35409814@N00/3487810383",
-   "credit": "Photo: Lawrence OP · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796879819/gg7zisq7t8efbc57satr.jpg",
-   "publishingAt": 1796879711
-  },
   "DgwacTHiRtx": {
    "source": "news18tamilnadu",
    "createdUtc": 1796880835,
@@ -540,14 +329,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgwUCRwAUbQ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796877495,
-   "code": "DgwUCRwAUbQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgwYue-hWZg": {
    "source": "news7tamil",
    "createdUtc": 1796879936,
@@ -571,30 +352,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgwUGu8huTS": {
-   "source": "news7tamil",
-   "createdUtc": 1796877514,
-   "code": "DgwUGu8huTS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwTkWtBx5s": {
-   "source": "news7tamil",
-   "createdUtc": 1796877232,
-   "code": "DgwTkWtBx5s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgwS0QRh0SU": {
-   "source": "news7tamil",
-   "createdUtc": 1796876838,
-   "code": "DgwS0QRh0SU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgweWFKBR8d": {
    "source": "sathiyamnews",
@@ -951,14 +708,6 @@
    "status": "skipped",
    "reason": "religious or caste conflict"
   },
-  "DgwTIsfkgiI": {
-   "source": "timesofindia",
-   "createdUtc": 1796877002,
-   "code": "DgwTIsfkgiI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgwg6Cwhvqs": {
    "source": "ndtv",
    "createdUtc": 1796884205,
@@ -983,34 +732,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "delhi-boy-murder"
-  },
-  "DgwTMkTHOFs": {
-   "source": "ndtv",
-   "createdUtc": 1796877002,
-   "code": "DgwTMkTHOFs",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "cm-vijay-norway-visit",
-   "scene": "politics",
-   "head": [
-    "CM Vijay Meets Norway Chief"
-   ],
-   "sub": "Tamil Nadu CM visits Norwegian Parliament.",
-   "photo": "parliament building europe",
-   "caption": "🏛️ Tamil Nadu Chief Minister C Joseph Vijay met the President of the Norwegian Parliament, Masud Gharahkhani, during his official visit to Norway.\n\n🇳🇴 The meeting took place on December 9 at the Storting legislature. The Chief Minister was briefed on the functioning of the legislature, constitutional framework, and parliamentary procedures.\n\n🤝 According to the CMO Tamil Nadu, Gharahkhani welcomed the Chief Minister during the visit to discuss administrative structures and parliamentary systems.\n\nWhat do you think of this international visit? 👇",
-   "tags": [
-    "CMVijay",
-    "NorwayVisit",
-    "Chennai",
-    "TamilNadu",
-    "TNPolitics"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
   },
   "DgwkaTwjJD5": {
    "source": "hindustantimes",
@@ -1067,15 +788,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive-topic"
-  },
-  "DgwTe37ktB0": {
-   "source": "hindustantimes",
-   "createdUtc": 1796877186,
-   "code": "DgwTe37ktB0",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "laljit-singh-bhullar-death"
   },
   "DgwkjjbpU5y": {
    "source": "indianexpress",
@@ -21888,6 +21600,240 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4BtAZIpSZ": {
+   "source": "sunnews",
+   "createdUtc": 1797136304,
+   "code": "Dg4BtAZIpSZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: injury to a forest ranger caused by an animal, involving injury details."
+  },
+  "Dg4BZgpIVMC": {
+   "source": "sunnews",
+   "createdUtc": 1797136275,
+   "code": "Dg4BZgpIVMC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "traffic",
+   "head": [
+    "Vandalur Road Open"
+   ],
+   "sub": "Vandalur-Kelambakkam road reopens after tiger captured.",
+   "photo": "empty highway road Chennai",
+   "caption": "🛣️ The Vandalur-Kelambakkam main road has been reopened for public transport after remaining closed for six days following the tiger escape.\n\n📍 Traffic movement has now resumed normally in the area after the captured tiger T37 operation concluded.\n\nDid this road closure affect your daily commute? 👇",
+   "tags": [
+    "Vandalur Kelambakkam road",
+    "Chennai traffic",
+    "Vandalur tiger",
+    "Chennai news today",
+    "Tamil Nadu transport"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg4AKaZoS7b": {
+   "source": "sunnews",
+   "createdUtc": 1797135537,
+   "code": "Dg4AKaZoS7b",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg3-Advo0Cz": {
+   "source": "sunnews",
+   "createdUtc": 1797134406,
+   "code": "Dg3-Advo0Cz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tiger Inside Cage"
+   ],
+   "sub": "Forestry Minister inspects tiger enclosed in cage.",
+   "photo": "zoo cage animal",
+   "caption": "🐅 Forestry Minister Ranjithkumar inspected the T37 tiger safely enclosed inside a cage.\n\n📍 The inspection was conducted at Vandalur following the capture operation.\n\nHave you visited Vandalur zoo recently? 👇",
+   "tags": [
+    "Vandalur zoo",
+    "Tiger T37",
+    "Chennai news",
+    "Tamil Nadu wildlife",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg39xjWo_Ba": {
+   "source": "sunnews",
+   "createdUtc": 1797134322,
+   "code": "Dg39xjWo_Ba",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg38rlAoMXF": {
+   "source": "sunnews",
+   "createdUtc": 1797133711,
+   "code": "Dg38rlAoMXF",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger Capture"
+   ],
+   "sub": "Veterinarian explains how Tiger T37 was tranquilized.",
+   "photo": "veterinarian wildlife rescue",
+   "caption": "🐅 How was the escaped tiger tranquilized?\n\n🩺 Veterinary doctor Sridhar has explained the procedure used to administer a tranquilizer to Tiger T37 during the rescue operations at the Vandalur Zoo.\n\n🌳 The operation concluded after forest officials successfully located and secured the animal following a multi-day search in the area.\n\nHave you been following this wildlife rescue operation? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Tiger T37",
+    "Chennai wildlife",
+    "Tamil Nadu news",
+    "animal rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg38n_zIjt_": {
+   "source": "sunnews",
+   "createdUtc": 1797133680,
+   "code": "Dg38n_zIjt_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg365PjIitX": {
+   "source": "sunnews",
+   "createdUtc": 1797132814,
+   "code": "Dg365PjIitX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rural-evm-tamil-nadu"
+  },
+  "Dg38COXil1K": {
+   "source": "the_hindu",
+   "createdUtc": 1797133527,
+   "code": "Dg38COXil1K",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Escaped Vandalur Tiger"
+   ],
+   "sub": "Safe recapture ends an eight-day search in Chennai.",
+   "photo": "zoo enclosure forest",
+   "caption": "🐅 Eight-day tiger search ends safely in Chennai!\n\n🌲 The tiger that escaped from the rescue and rehabilitation centre at Arignar Anna Zoological Park in Vandalur on December 5 has been safely recaptured.\n\n📢 Forests Minister R.V. Ranjithkumar announced the successful end of the search operation on Sunday, December 13, 2026.\n\nDid you expect the search to take this long? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai tiger escape",
+    "Tamil Nadu forests",
+    "Chennai news today",
+    "wildlife rescue"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg4CXJYJ3ap": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797136686,
+   "code": "Dg4CXJYJ3ap",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4BhaHJNpQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797136247,
+   "code": "Dg4BhaHJNpQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg4BWdgpbxg": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797136118,
+   "code": "Dg4BWdgpbxg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg3_BJcJmFP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797134895,
+   "code": "Dg3_BJcJmFP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Minister Views Tiger"
+   ],
+   "sub": "Minister Ranjithkumar inspects the captured tiger.",
+   "photo": "zoo enclosure cage wild animal",
+   "caption": "👀 Minister Ranjithkumar visited to inspect the tiger following its successful capture.\n\n📍 The inspection took place at Vandalur where the animal was secured.\n\nWhat do you think about the handling of this operation? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Minister Ranjithkumar",
+    "Chennai zoo",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking"
+   ]
+  },
+  "Dg39eEAM7Ea": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797134105,
+   "code": "Dg39eEAM7Ea",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg39LWZho52": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797133951,
+   "code": "Dg39LWZho52",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg384oLJOvY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797133777,
+   "code": "Dg384oLJOvY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg38kxtJnbQ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797133615,
+   "code": "Dg38kxtJnbQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -22862,5 +22808,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
