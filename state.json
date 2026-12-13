@@ -88,65 +88,6 @@
    "status": "skipped",
    "reason": "No connection to Chennai or Tamil Nadu and outside local interest."
   },
-  "DgxsIlGs7Pc": {
-   "source": "ndtv",
-   "createdUtc": 1796923899,
-   "code": "DgxsIlGs7Pc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgxr83tN_O3": {
-   "source": "ndtv",
-   "createdUtc": 1796923710,
-   "code": "Dgxr83tN_O3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgxrflDPwIa": {
-   "source": "ndtv",
-   "createdUtc": 1796923441,
-   "code": "DgxrflDPwIa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgxrAzJBmxP": {
-   "source": "ndtv",
-   "createdUtc": 1796923135,
-   "code": "DgxrAzJBmxP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgxqgodhdbM": {
-   "source": "ndtv",
-   "createdUtc": 1796922935,
-   "code": "DgxqgodhdbM",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Debate On Escaped Tiger"
-   ],
-   "sub": "Conservationist suggests shooting escaped zoo tiger.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 Should the escaped zoo tiger be shot? \n\nConservationist Dr. Ullas Karanth has sparked a fierce debate by suggesting that authorities should shoot the tiger that escaped from a Chennai zoo six days ago. \n\n📍 The discussion weighs public emotion and animal naming against long-term coexistence and species protection. \n\nWhat is your take on this decision? 👇",
-   "tags": [
-    "Chennai zoo tiger",
-    "Tamil Nadu news",
-    "Chennai wildlife",
-    "Ullas Karanth",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "DgxeqNskorV": {
    "source": "hindustantimes",
    "createdUtc": 1796927462,
@@ -162,22 +103,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgxtGq6H-CJ": {
-   "source": "hindustantimes",
-   "createdUtc": 1796924173,
-   "code": "DgxtGq6H-CJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and not an urgent alert or major local impact."
-  },
-  "Dgxr6lHn2B-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796923550,
-   "code": "Dgxr6lHn2B-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National/international news without direct impact on daily life in Chennai or Tamil Nadu."
   },
   "Dgxz17uEh3_": {
    "source": "indianexpress",
@@ -242,14 +167,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
-  "Dgxsg0NOCez": {
-   "source": "timesnow",
-   "createdUtc": 1796923863,
-   "code": "Dgxsg0NOCez",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo gallery and animal interest piece without local Chennai connection or urgent news value."
-  },
   "DgxzbO9iAO8": {
    "source": "cnnnews18",
    "createdUtc": 1796927560,
@@ -298,42 +215,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dgxs98kiKiQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796924102,
-   "code": "Dgxs98kiKiQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dgxr0evlNlT": {
-   "source": "cnnnews18",
-   "createdUtc": 1796923559,
-   "code": "Dgxr0evlNlT",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Hunt Intensifies For Tiger"
-   ],
-   "sub": "12-year-old T-37 escaped near Vandalur Zoo.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 A 12-year-old tiger known as T-37 has escaped near Chennai’s Vandalur Zoo, triggering an intensive search operation.\n\n🌲 Forest officials are racing against time to locate and safely capture the big cat in Tamil Nadu, with authorities placed on high alert as residents await updates.\n\nHave you heard any updates about this in your area? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur Zoo tiger",
-    "Tiger escape Chennai",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "Dgx2mdNOP3j": {
    "source": "polimernews",
    "createdUtc": 1796929197,
@@ -358,143 +239,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "ambattur-bike-theft"
-  },
-  "DgxrrPWh2Iy": {
-   "source": "polimernews",
-   "createdUtc": 1796923680,
-   "code": "DgxrrPWh2Iy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgxrn9xAYrJ": {
-   "source": "polimernews",
-   "createdUtc": 1796923397,
-   "code": "Dgxrn9xAYrJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgxq_s5vHh4": {
-   "source": "polimernews",
-   "createdUtc": 1796923071,
-   "code": "Dgxq_s5vHh4",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "vandalur-school-holiday",
-   "scene": "weather",
-   "head": [
-    "Vandalur Schools Holiday"
-   ],
-   "sub": "All schools and colleges closed on Dec 11.",
-   "photo": "empty school building",
-   "caption": "🏫 All schools and colleges in the Vandalur taluk have been declared holiday on December 11!\n\n📍 The announcement was made for educational institutions within the Vandalur jurisdiction in Tamil Nadu.\n\nDid your school get a holiday today? 👇\n\n[Chennai school holiday, Tamil Nadu education, Vandalur news, Chennai local news, Tamil Nadu seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Chennai school holiday",
-    "Tamil Nadu education",
-    "Vandalur news",
-    "Chennai local news",
-    "Tamil Nadu seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgxq_s5vHh4.jpg",
-   "photoPage": "https://www.flickr.com/photos/46835425@N00/5487323932",
-   "credit": "Photo: Inha Leex Hale · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796930182/ujmhqqgewqusk0z9c7xx.jpg",
-   "publishingAt": 1796930098
-  },
-  "Dgxq5txEb94": {
-   "source": "polimernews",
-   "createdUtc": 1796923059,
-   "code": "Dgxq5txEb94",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-supply",
-   "scene": "general",
-   "head": [
-    "Chennai Alternate Water"
-   ],
-   "sub": "Alternate day water supply starts today in corporation.",
-   "photo": "water tap street",
-   "caption": "🚰 Water supply in the Chennai Corporation will shift to alternate days starting today!\n\n📍 The measure affects residents across Chennai in Tamil Nadu, with specific timings and schedules varying by area.\n\nIs your area affected by this water cut? 👇",
-   "tags": [
-    "Chennai water supply",
-    "Chennai Corporation",
-    "Tamil Nadu daily news",
-    "Chennai metro water",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgxsTDFiyb7": {
-   "source": "the_hindu",
-   "createdUtc": 1796923860,
-   "code": "DgxsTDFiyb7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine sports reminiscing with low local impact and no direct Chennai connection."
-  },
-  "Dgxtpw8PS9Y": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796924474,
-   "code": "Dgxtpw8PS9Y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxsiQ-hf4e": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796924008,
-   "code": "DgxsiQ-hf4e",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgxrwe-FA6S": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796923498,
-   "code": "Dgxrwe-FA6S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Historical overview of West Bengal's name change with no local connection to Tamil Nadu."
-  },
-  "DgxruFlh_iA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796923449,
-   "code": "DgxruFlh_iA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Business stock trading ban with insufficient local impact for Chennai daily life."
-  },
-  "DgxroiMJDs0": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796923406,
-   "code": "DgxroiMJDs0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgxrGqchlvL": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796923127,
-   "code": "DgxrGqchlvL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General infographic about water and sanitation without specific local news."
-  },
-  "Dgxq6iFiSbc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796923045,
-   "code": "Dgxq6iFiSbc",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgx6DCfDsrW": {
    "source": "thanthitv",
@@ -22463,6 +22207,180 @@
    "rising": true,
    "status": "skipped",
    "reason": "Rajasthan crime and local violence do not affect Tamil Nadu readers"
+  },
+  "Dg5ZisdDbtH": {
+   "source": "cnnnews18",
+   "createdUtc": 1797182352,
+   "code": "Dg5ZisdDbtH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Karnataka news does not affect daily life in Tamil Nadu"
+  },
+  "Dg5VY3Jkfoq": {
+   "source": "cnnnews18",
+   "createdUtc": 1797180175,
+   "code": "Dg5VY3Jkfoq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5TSAUBoKr": {
+   "source": "cnnnews18",
+   "createdUtc": 1797179228,
+   "code": "Dg5TSAUBoKr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg5RLyvsivj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797177998,
+   "code": "Dg5RLyvsivj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic"
+  },
+  "Dg5OgpTCHEs": {
+   "source": "cnnnews18",
+   "createdUtc": 1797176568,
+   "code": "Dg5OgpTCHEs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5JlYnjehJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797173987,
+   "code": "Dg5JlYnjehJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5JCeiCPT5": {
+   "source": "cnnnews18",
+   "createdUtc": 1797173700,
+   "code": "Dg5JCeiCPT5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg5YBcPAfvl": {
+   "source": "polimernews",
+   "createdUtc": 1797181557,
+   "code": "Dg5YBcPAfvl",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5X0Y5AO4f": {
+   "source": "polimernews",
+   "createdUtc": 1797181548,
+   "code": "Dg5X0Y5AO4f",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5WSMsDn0F": {
+   "source": "polimernews",
+   "createdUtc": 1797180674,
+   "code": "Dg5WSMsDn0F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5WNvNkQY-": {
+   "source": "polimernews",
+   "createdUtc": 1797180668,
+   "code": "Dg5WNvNkQY-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5V5bMiJbh": {
+   "source": "polimernews",
+   "createdUtc": 1797180501,
+   "code": "Dg5V5bMiJbh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5VA7gPj53": {
+   "source": "polimernews",
+   "createdUtc": 1797180128,
+   "code": "Dg5VA7gPj53",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5UngPs426": {
+   "source": "polimernews",
+   "createdUtc": 1797179865,
+   "code": "Dg5UngPs426",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5UiCWjQKU": {
+   "source": "polimernews",
+   "createdUtc": 1797179764,
+   "code": "Dg5UiCWjQKU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dg5cRJyP8G8": {
+   "source": "sunnews",
+   "createdUtc": 1797183805,
+   "code": "Dg5cRJyP8G8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5ULduIWpf": {
+   "source": "sunnews",
+   "createdUtc": 1797179544,
+   "code": "Dg5ULduIWpf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg5T6G2IiZd": {
+   "source": "sunnews",
+   "createdUtc": 1797179403,
+   "code": "Dg5T6G2IiZd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg5SyxgoI1c": {
+   "source": "sunnews",
+   "createdUtc": 1797178864,
+   "code": "Dg5SyxgoI1c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5RkrRoXmV": {
+   "source": "sunnews",
+   "createdUtc": 1797178178,
+   "code": "Dg5RkrRoXmV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dg5RLSPIjSF": {
+   "source": "sunnews",
+   "createdUtc": 1797178048,
+   "code": "Dg5RLSPIjSF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5P_fQIzCq": {
+   "source": "sunnews",
+   "createdUtc": 1797177350,
+   "code": "Dg5P_fQIzCq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg5OdW0Ij1j": {
+   "source": "sunnews",
+   "createdUtc": 1797176546,
+   "code": "Dg5OdW0Ij1j",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23511,5 +23429,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
