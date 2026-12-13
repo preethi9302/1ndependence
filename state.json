@@ -1,54 +1,5 @@
 {
  "posts": {
-  "Dgw5teryvQp": {
-   "source": "indiatoday",
-   "createdUtc": 1796897278,
-   "code": "Dgw5teryvQp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "khan-sir-patna-car-accident"
-  },
-  "Dgw31fiCSDH": {
-   "source": "abpnadu",
-   "createdUtc": 1796896282,
-   "code": "Dgw31fiCSDH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgw6WF0zCVJ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796897564,
-   "code": "Dgw6WF0zCVJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgw5aoZzIao": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796897077,
-   "code": "Dgw5aoZzIao",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgw47mZzZCs": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796896861,
-   "code": "Dgw47mZzZCs",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgw4yG0zLFo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796896797,
-   "code": "Dgw4yG0zLFo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
   "DgwraqIA00O": {
    "source": "timesofindia",
    "createdUtc": 1796898605,
@@ -58,38 +9,6 @@
    "reason": "Sensitive topic: religion or caste conflict",
    "story": "thiruparankundram-urs-festival"
   },
-  "Dgw5v5BlzUV": {
-   "source": "timesofindia",
-   "createdUtc": 1796897268,
-   "code": "Dgw5v5BlzUV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgw49ckhdqV": {
-   "source": "timesofindia",
-   "createdUtc": 1796896806,
-   "code": "Dgw49ckhdqV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgw1gB1kp5b": {
-   "source": "timesofindia",
-   "createdUtc": 1796895901,
-   "code": "Dgw1gB1kp5b",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgw3TfPhR1a": {
-   "source": "ndtv",
-   "createdUtc": 1796896802,
-   "code": "Dgw3TfPhR1a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dgw4-fikmq0": {
    "source": "hindustantimes",
    "createdUtc": 1796898602,
@@ -97,14 +16,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: children, religion or caste conflict, elections (including results)"
-  },
-  "Dgw1iNGknuq": {
-   "source": "hindustantimes",
-   "createdUtc": 1796896802,
-   "code": "Dgw1iNGknuq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dgw87UYiODl": {
    "source": "indianexpress",
@@ -154,40 +65,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "janhvi-kapoor-intruder"
-  },
-  "Dgw5-iXFI94": {
-   "source": "timesnow",
-   "createdUtc": 1796897387,
-   "code": "Dgw5-iXFI94",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rajinikanth-president-rumours"
-  },
-  "Dgw57QvOzbh": {
-   "source": "timesnow",
-   "createdUtc": 1796897341,
-   "code": "Dgw57QvOzbh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "urvashi-rautela-iphone-recovery"
-  },
-  "Dgw5Er2BSpH": {
-   "source": "timesnow",
-   "createdUtc": 1796896949,
-   "code": "Dgw5Er2BSpH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dgw497ZIw8d": {
-   "source": "timesnow",
-   "createdUtc": 1796896822,
-   "code": "Dgw497ZIw8d",
-   "rising": true,
-   "status": "skipped",
-   "reason": "show clips"
   },
   "DgxBRdJCElg": {
    "source": "cnnnews18",
@@ -22035,6 +21912,169 @@
    "rising": false,
    "status": "skipped",
    "reason": "routine birthday thank-you message"
+  },
+  "Dg4k9KHg1Bk": {
+   "source": "timesofindia",
+   "createdUtc": 1797156603,
+   "code": "Dg4k9KHg1Bk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg4lBP6ElHd": {
+   "source": "timesofindia",
+   "createdUtc": 1797154801,
+   "code": "Dg4lBP6ElHd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4WYsxAOyL": {
+   "source": "timesofindia",
+   "createdUtc": 1797152401,
+   "code": "Dg4WYsxAOyL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg4eHT6Er5g": {
+   "source": "timesofindia",
+   "createdUtc": 1797151195,
+   "code": "Dg4eHT6Er5g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4arCOAiyo": {
+   "source": "timesofindia",
+   "createdUtc": 1797149463,
+   "code": "Dg4arCOAiyo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4WIqWBx87": {
+   "source": "timesofindia",
+   "createdUtc": 1797147004,
+   "code": "Dg4WIqWBx87",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Tiger's New Home"
+   ],
+   "sub": "Escaped tiger will stay away from public view.",
+   "photo": "tiger in forest wildlife",
+   "caption": "🐅 The 12-year-old tiger that escaped from the Arignar Anna Zoological Park in Vandalur near Chennai will spend the rest of its life away from public view.\n\n🌳 Recaptured alive after an eight-day search involving over 300 personnel, the animal will remain at the zoo's Rescue and Rehabilitation Centre and cannot be shifted to an exhibition enclosure, according to a senior Forest Department official.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu wildlife",
+    "Vandalur zoo",
+    "tiger escape Chennai",
+    "Forest Department"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg4j8FyBgti": {
+   "source": "ndtv",
+   "createdUtc": 1797154204,
+   "code": "Dg4j8FyBgti",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections (including results)"
+  },
+  "Dg4fWuYhhgm": {
+   "source": "ndtv",
+   "createdUtc": 1797151792,
+   "code": "Dg4fWuYhhgm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg4bjdLtMpf": {
+   "source": "ndtv",
+   "createdUtc": 1797149893,
+   "code": "Dg4bjdLtMpf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg4Vsz5TBNY": {
+   "source": "ndtv",
+   "createdUtc": 1797146836,
+   "code": "Dg4Vsz5TBNY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4j6qzz_qr": {
+   "source": "hindustantimes",
+   "createdUtc": 1797154206,
+   "code": "Dg4j6qzz_qr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg4NiYqHzMA": {
+   "source": "hindustantimes",
+   "createdUtc": 1797152402,
+   "code": "Dg4NiYqHzMA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4X4wen-FK": {
+   "source": "hindustantimes",
+   "createdUtc": 1797150600,
+   "code": "Dg4X4wen-FK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4Zpfknyev": {
+   "source": "hindustantimes",
+   "createdUtc": 1797148801,
+   "code": "Dg4Zpfknyev",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg4Ymcdv922": {
+   "source": "hindustantimes",
+   "createdUtc": 1797148308,
+   "code": "Dg4Ymcdv922",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened",
+   "story": "chennai-water-shortage"
+  },
+  "Dg4WMV8T7cp": {
+   "source": "hindustantimes",
+   "createdUtc": 1797147007,
+   "code": "Dg4WMV8T7cp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4U1M-ALwD": {
+   "source": "hindustantimes",
+   "createdUtc": 1797146438,
+   "code": "Dg4U1M-ALwD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg4UlWAvCO0": {
+   "source": "hindustantimes",
+   "createdUtc": 1797146238,
+   "code": "Dg4UlWAvCO0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "vandalur-tiger-search"
   }
  },
  "published": [
@@ -23042,5 +23082,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
