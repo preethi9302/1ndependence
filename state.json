@@ -1,75 +1,5 @@
 {
  "posts": {
-  "DgzvjKVNLjP": {
-   "source": "sunnews",
-   "createdUtc": 1796992619,
-   "code": "DgzvjKVNLjP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips and interviews do not meet the appeal threshold."
-  },
-  "Dgzuej2o1Md": {
-   "source": "sunnews",
-   "createdUtc": 1796992080,
-   "code": "Dgzuej2o1Md",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzuBBHiQIV": {
-   "source": "the_hindu",
-   "createdUtc": 1796991874,
-   "code": "DgzuBBHiQIV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interviews and general discussions do not meet the appeal threshold."
-  },
-  "DgzvLWTJ25y": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796992373,
-   "code": "DgzvLWTJ25y",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzu3svh_QU": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796992230,
-   "code": "Dgzu3svh_QU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption is too vague to determine what happened."
-  },
-  "Dgzu3How1_d": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796992204,
-   "code": "Dgzu3How1_d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General knowledge quiz posts are not news."
-  },
-  "Dgzt9wqpiMT": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796991774,
-   "code": "Dgzt9wqpiMT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
-   "story": "anbil-mahesh-bail"
-  },
-  "DgztczGBzst": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796991477,
-   "code": "DgztczGBzst",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened."
-  },
-  "DgztdSWpG7N": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796991471,
-   "code": "DgztdSWpG7N",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgzx5yemi79": {
    "source": "thanthitv",
    "createdUtc": 1796993798,
@@ -78,49 +8,6 @@
    "status": "skipped",
    "reason": "sensitive: sexual assault and death of a child",
    "story": "puducherry-child-death"
-  },
-  "DgzweAyhWer": {
-   "source": "thanthitv",
-   "createdUtc": 1796993049,
-   "code": "DgzweAyhWer",
-   "rising": false,
-   "status": "skipped",
-   "reason": "caption too vague to tell what happened"
-  },
-  "Dgzv0hMmo08": {
-   "source": "thanthitv",
-   "createdUtc": 1796992707,
-   "code": "Dgzv0hMmo08",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzvvW_hWbP": {
-   "source": "thanthitv",
-   "createdUtc": 1796992667,
-   "code": "DgzvvW_hWbP",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzvjlTh9tu": {
-   "source": "thanthitv",
-   "createdUtc": 1796992571,
-   "code": "DgzvjlTh9tu",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzuFxOGjwW": {
-   "source": "thanthitv",
-   "createdUtc": 1796991800,
-   "code": "DgzuFxOGjwW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgztkIjJJFC": {
-   "source": "thanthitv",
-   "createdUtc": 1796991526,
-   "code": "DgztkIjJJFC",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgzz2HHhvWQ": {
    "source": "newindianexpress",
@@ -193,20 +80,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgzwSKZhvyq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796993039,
-   "code": "DgzwSKZhvyq",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzwRJoleS1": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796992980,
-   "code": "DgzwRJoleS1",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgz3y3CzqRj": {
    "source": "news18tamilnadu",
    "createdUtc": 1796996890,
@@ -265,14 +138,6 @@
    "code": "Dgzzd58iYld",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgzwFOLh0OU": {
-   "source": "thenewsminute",
-   "createdUtc": 1796992844,
-   "code": "DgzwFOLh0OU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgz3oDVBMoa": {
    "source": "news7tamil",
@@ -379,23 +244,6 @@
    "code": "DgzylYdBklp",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgzvsrfBNhY": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796992742,
-   "code": "DgzvsrfBNhY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzunNyBa-W": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796992121,
-   "code": "DgzunNyBa-W",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
   },
   "Dgz6G1syBIw": {
    "source": "indiatoday",
@@ -617,33 +465,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
   },
-  "DgzoDu3BmUH": {
-   "source": "timesofindia",
-   "createdUtc": 1796992666,
-   "code": "DgzoDu3BmUH",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mig-21-heritage-flight",
-   "scene": "general",
-   "head": [
-    "MiG-21 Returns To Skies"
-   ],
-   "sub": "Legendary fighter jet to fly on December 12.",
-   "photo": "fighter jet in the sky",
-   "caption": "✈️ Ready to witness the legendary MiG-21 fly once again?\n\n🇮🇳 The iconic fighter jet will take to the skies on December 12 as part of the inaugural flypast of Heritage Flight 'B'.\n\n📍 This special event takes place during the Combined Graduation Parade (CGP) at the Air Force Academy.\n\n📅 Mark your calendars for December 12, 2026, for this historic aviation moment.\n\nHave you ever seen a MiG-21 fly in person? 👇",
-   "tags": [
-    "MiG-21",
-    "Indian Air Force",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Aviation"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dgz9aORBfGj": {
    "source": "ndtv",
    "createdUtc": 1796999926,
@@ -788,14 +609,6 @@
    "source": "indianexpress",
    "createdUtc": 1796994001,
    "code": "DgzyUjXETP4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzvxykJU4n": {
-   "source": "indianexpress",
-   "createdUtc": 1796992684,
-   "code": "DgzvxykJU4n",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -23283,6 +23096,148 @@
    "flags": [
     "politics"
    ]
+  },
+  "Dg7dYNSDeq2": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797251473,
+   "code": "Dg7dYNSDeq2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7cIknjYQy": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797250821,
+   "code": "Dg7cIknjYQy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7aeVnCuOp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797250005,
+   "code": "Dg7aeVnCuOp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7Zk0RkYHa": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797249517,
+   "code": "Dg7Zk0RkYHa",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7ZUKZjXcm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797249343,
+   "code": "Dg7ZUKZjXcm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madras-hc-police-inquiry"
+  },
+  "Dg7Y3cujBcw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797249144,
+   "code": "Dg7Y3cujBcw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7YPblDvXo": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797248809,
+   "code": "Dg7YPblDvXo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7YDxtEn50": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797248722,
+   "code": "Dg7YDxtEn50",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7dYnEhZxw": {
+   "source": "thenewsminute",
+   "createdUtc": 1797251477,
+   "code": "Dg7dYnEhZxw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7ZQI_tuX1": {
+   "source": "thenewsminute",
+   "createdUtc": 1797249385,
+   "code": "Dg7ZQI_tuX1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7ep51BOi2": {
+   "source": "news7tamil",
+   "createdUtc": 1797252143,
+   "code": "Dg7ep51BOi2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7eG6QhBaV": {
+   "source": "news7tamil",
+   "createdUtc": 1797251856,
+   "code": "Dg7eG6QhBaV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7dpTIB2i5": {
+   "source": "news7tamil",
+   "createdUtc": 1797251614,
+   "code": "Dg7dpTIB2i5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7dU6HhPFT": {
+   "source": "news7tamil",
+   "createdUtc": 1797251447,
+   "code": "Dg7dU6HhPFT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7c_HthBZV": {
+   "source": "news7tamil",
+   "createdUtc": 1797251268,
+   "code": "Dg7c_HthBZV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7chJ3hrDS": {
+   "source": "news7tamil",
+   "createdUtc": 1797251023,
+   "code": "Dg7chJ3hrDS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7cHf_BIUL": {
+   "source": "news7tamil",
+   "createdUtc": 1797250812,
+   "code": "Dg7cHf_BIUL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7b9jhhFUL": {
+   "source": "news7tamil",
+   "createdUtc": 1797250731,
+   "code": "Dg7b9jhhFUL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24386,5 +24341,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
