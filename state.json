@@ -22730,6 +22730,38 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6D-wkBePO": {
+   "source": "ndtv",
+   "createdUtc": 1797204604,
+   "code": "Dg6D-wkBePO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4w4zwCzKs": {
+   "source": "indianexpress",
+   "createdUtc": 1797204603,
+   "code": "Dg4w4zwCzKs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg4xBwLie2d": {
+   "source": "indianexpress",
+   "createdUtc": 1797201001,
+   "code": "Dg4xBwLie2d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg52RoHJP34": {
+   "source": "indianexpress",
+   "createdUtc": 1797197405,
+   "code": "Dg52RoHJP34",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -23778,5 +23810,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
