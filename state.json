@@ -1,51 +1,5 @@
 {
  "posts": {
-  "Dg0L05wuJL7": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797007463,
-   "code": "Dg0L05wuJL7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dg0KhvhyA3q": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797006795,
-   "code": "Dg0KhvhyA3q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0JJ9aBT3a": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797006111,
-   "code": "Dg0JJ9aBT3a",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0I5h4AV8C": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797005925,
-   "code": "Dg0I5h4AV8C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dg0IthkHJJH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797005893,
-   "code": "Dg0IthkHJJH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dg0Ibzpu4j-": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797005778,
-   "code": "Dg0Ibzpu4j-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
   "Dg0L-GqmUQX": {
    "source": "news18tamilnadu",
    "createdUtc": 1797007495,
@@ -53,83 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "vague caption"
-  },
-  "Dg0LviqjahM": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797007384,
-   "code": "Dg0LviqjahM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0KwXehiVZ": {
-   "source": "news7tamil",
-   "createdUtc": 1797006829,
-   "code": "Dg0KwXehiVZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0KgJiB7bC": {
-   "source": "news7tamil",
-   "createdUtc": 1797006696,
-   "code": "Dg0KgJiB7bC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "manickam-tagore-dmk-bjp",
-   "scene": "politics",
-   "head": [
-    "Manickam Tagore on DMK"
-   ],
-   "sub": "Congress MP comments on DMK and BJP relations.",
-   "photo": "politicians talking in press meet",
-   "caption": "🤔 Is DMK surrendering to BJP?\n\n💬 Congress leader Manickam Tagore has made remarks regarding the relationship between the DMK and the BJP.\n\n📍 The statements were reported by News 7 Tamil.\n\n👇 What are your thoughts on this political statement?",
-   "tags": [
-    "Manickam Tagore",
-    "Tamil Nadu politics",
-    "DMK BJP news",
-    "Congress Tamil Nadu",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg0KPfzBbrg": {
-   "source": "news7tamil",
-   "createdUtc": 1797006560,
-   "code": "Dg0KPfzBbrg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-protest",
-   "scene": "politics",
-   "head": [
-    "Karti Chidambaram Remark"
-   ],
-   "sub": "Comments made regarding Thiruparankundram worship site.",
-   "photo": "ancient temple entrance Madurai",
-   "caption": "🏛️ A new debate over Thiruparankundram?\n\n💬 Congress leader Karti Chidambaram has spoken about the place of worship for Jains regarding Thiruparankundram.\n\n📍 The remarks have drawn attention in Tamil Nadu politics.\n\n👇 Have you been following this issue? Let us know below! 👇",
-   "tags": [
-    "Thiruparankundram",
-    "Karti Chidambaram",
-    "Tamil Nadu news today",
-    "Madurai news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg0JSGVha3Z": {
-   "source": "news7tamil",
-   "createdUtc": 1797006056,
-   "code": "Dg0JSGVha3Z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg0PERbhfcd": {
    "source": "indiatoday",
@@ -139,38 +16,6 @@
    "status": "skipped",
    "reason": "sensitive topic: children, crime accusations",
    "story": "kallakurichi-school-crime"
-  },
-  "Dg0LuLQSsHI": {
-   "source": "indiatoday",
-   "createdUtc": 1797007338,
-   "code": "Dg0LuLQSsHI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0LQlLgvTx": {
-   "source": "indiatoday",
-   "createdUtc": 1797007092,
-   "code": "Dg0LQlLgvTx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topics: crime accusations"
-  },
-  "Dg0Ju6MEe3o": {
-   "source": "indiatoday",
-   "createdUtc": 1797006292,
-   "code": "Dg0Ju6MEe3o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0JDiWy1WA": {
-   "source": "indiatoday",
-   "createdUtc": 1797005939,
-   "code": "Dg0JDiWy1WA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0MK_3lhuP": {
    "source": "abpnadu",
@@ -187,38 +32,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0L95dFK0A": {
-   "source": "abpnadu",
-   "createdUtc": 1797007464,
-   "code": "Dg0L95dFK0A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0LIBFTQwM": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797007025,
-   "code": "Dg0LIBFTQwM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topics: children, crime",
-   "story": "ayodhya-child-crime-ayodhya"
-  },
-  "Dg0K21YTZ_g": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797006993,
-   "code": "Dg0K21YTZ_g",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg0JSc2zT5z": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797006151,
-   "code": "Dg0JSc2zT5z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "Dg0WZtKhTOF": {
    "source": "timesofindia",
@@ -330,14 +143,6 @@
    "status": "skipped",
    "reason": "Personal interview about childhood experience in Canada, not relevant to Chennai."
   },
-  "Dg0L4CERo-R": {
-   "source": "ndtv",
-   "createdUtc": 1797007488,
-   "code": "Dg0L4CERo-R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General aviation training simulator feature, no direct local news value."
-  },
   "Dg0Wa1tn7zo": {
    "source": "hindustantimes",
    "createdUtc": 1797012902,
@@ -369,14 +174,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: crime accusations"
-  },
-  "Dg0KYoqkXmu": {
-   "source": "indianexpress",
-   "createdUtc": 1797006602,
-   "code": "Dg0KYoqkXmu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dg0W1-uh-J5": {
    "source": "timesnow",
@@ -443,23 +240,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punjab-bjp-sad-alliance"
-  },
-  "Dg0L-9uha3V": {
-   "source": "timesnow",
-   "createdUtc": 1797007472,
-   "code": "Dg0L-9uha3V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "suman-kumar-mandal-death"
-  },
-  "Dg0Loj_zgrz": {
-   "source": "timesnow",
-   "createdUtc": 1797007298,
-   "code": "Dg0Loj_zgrz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0W3KVBp01": {
    "source": "cnnnews18",
@@ -609,22 +389,6 @@
    "status": "skipped",
    "reason": "dull or procedural"
   },
-  "Dg0KSHqiBBs": {
-   "source": "polimernews",
-   "createdUtc": 1797006622,
-   "code": "Dg0KSHqiBBs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
-  },
-  "Dg0I2sIDig7": {
-   "source": "polimernews",
-   "createdUtc": 1797005860,
-   "code": "Dg0I2sIDig7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg0YD6RHEJb": {
    "source": "sunnews",
    "createdUtc": 1797013805,
@@ -641,39 +405,6 @@
    "status": "skipped",
    "reason": "crime accusations"
   },
-  "Dg0KTNCo1XO": {
-   "source": "sunnews",
-   "createdUtc": 1797006634,
-   "code": "Dg0KTNCo1XO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "Dg0JzTlIkAG": {
-   "source": "sunnews",
-   "createdUtc": 1797006451,
-   "code": "Dg0JzTlIkAG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
-  "Dg0JPWpIBiE": {
-   "source": "sunnews",
-   "createdUtc": 1797006108,
-   "code": "Dg0JPWpIBiE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0IlgKosYi": {
-   "source": "sunnews",
-   "createdUtc": 1797005738,
-   "code": "Dg0IlgKosYi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg0NRxDi8sS": {
    "source": "the_hindu",
    "createdUtc": 1797008278,
@@ -681,14 +412,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "politics (routine statements and alliance friction)"
-  },
-  "Dg0KSryCCHq": {
-   "source": "the_hindu",
-   "createdUtc": 1797006797,
-   "code": "Dg0KSryCCHq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics (statements and reactions)"
   },
   "Dg0PgR3poAk": {
    "source": "puthiyathalaimurai",
@@ -22963,6 +22686,392 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "tamil-nadu-road-accidents-2025"
+  },
+  "Dg75epJyOZz": {
+   "source": "indiatoday",
+   "createdUtc": 1797266231,
+   "code": "Dg75epJyOZz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "national",
+   "head": [
+    "Modi With Trump And Xi"
+   ],
+   "sub": "G20 family photo in Doral, Florida",
+   "photo": "world leaders group summit stage",
+   "caption": "🌍 பிரதமர் நரேந்திர மோடி, அமெரிக்க அதிபர் டொனால்ட் டிரம்ப் மற்றும் சீனா அதிபர் ஷி ஜின்பிங் ஆகியோர் G20 மாநாட்டில் ஒன்றாகக் கலந்து கொண்டனர்.\n\n📍 அமெரிக்காவின் புளோரிடா மாகாணம் டோரல் நகரில் நடைபெற்ற G20 மாநாட்டின் பாரம்பரிய குடும்ப புகைப்படத்தின் போது இவர்கள் அருகருகே நடந்து வந்தனர்.\n\n🤝 உலக தலைவர்கள் கலந்துகொண்ட இந்த மாநாடு சர்வதேச அளவில் பெரும் கவனத்தை பெற்றுள்ளது.\n\nDid you see this photo? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Donald Trump",
+    "G20 Summit",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg73MKRSsIf": {
+   "source": "indiatoday",
+   "createdUtc": 1797265008,
+   "code": "Dg73MKRSsIf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "national",
+   "head": [
+    "PM Modi Arrives In Miami"
+   ],
+   "sub": "Attends G20 Leaders Summit in USA",
+   "photo": "airport tarmac red carpet welcome",
+   "caption": "✈️ பிரதமர் நரேந்திர மோடி அமெரிக்காவின் புளோரிடா மாகாணம் மியாமி நகரில் உள்ள G20 உச்சி மாநாட்டு அரங்கிற்கு வருகை தந்தார்.\n\n📱 இதுகுறித்து அவர் தனது எக்ஸ் சமூக வலைதளப் பக்கத்தில் பதிவிட்டுள்ளார். பல முக்கிய தலைவர்களுடன் சந்திப்புகளும் ஆலோசனைகளும் இந்த மாநாட்டில் நடைபெறுகின்றன.\n\n🇺🇸 இந்தியா மற்றும் அமெரிக்கா இடையேயான உறவை வலுப்படுத்தும் வகையில் இந்த பயணம் அமைந்துள்ளது.\n\nWhat do you think of this visit? 👇",
+   "tags": [
+    "Narendra Modi",
+    "G20 Summit Miami",
+    "PM Modi USA",
+    "Chennai news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7z-kly8rk": {
+   "source": "indiatoday",
+   "createdUtc": 1797263476,
+   "code": "Dg7z-kly8rk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Religious history and sensitive historical topics are excluded from news pickup."
+  },
+  "Dg7zOB0yRPm": {
+   "source": "indiatoday",
+   "createdUtc": 1797262961,
+   "code": "Dg7zOB0yRPm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7xLIQS5fi": {
+   "source": "indiatoday",
+   "createdUtc": 1797261930,
+   "code": "Dg7xLIQS5fi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations and deaths"
+  },
+  "Dg7rwHUmLzt": {
+   "source": "indiatoday",
+   "createdUtc": 1797258962,
+   "code": "Dg7rwHUmLzt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai without local impact"
+  },
+  "Dg7oCvCNvdQ": {
+   "source": "indiatoday",
+   "createdUtc": 1797257102,
+   "code": "Dg7oCvCNvdQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai without local impact"
+  },
+  "Dg7520SMS0B": {
+   "source": "abpnadu",
+   "createdUtc": 1797266404,
+   "code": "Dg7520SMS0B",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, promos, and celebrity statements about learning languages do not affect daily life or meet the appeal threshold."
+  },
+  "Dg75qcMmXMW": {
+   "source": "abpnadu",
+   "createdUtc": 1797266365,
+   "code": "Dg75qcMmXMW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan On Rahul"
+   ],
+   "sub": "Thirumavalavan defends Rahul Gandhi",
+   "photo": "Indian politician speaking at press conference",
+   "caption": "🗣️ \"சங்கிகளிடமிருந்து நாட்டை காப்பாற்ற போராடுகிறார் ராகுல்\" என்று விடுதலை சிறுத்தைகள் கட்சி தலைவர் தொல். திருமாவளவன் ஆவேசமாகப் பேசியுள்ளார்.\n\n📍 சென்னையில் நடைபெற்ற நிகழ்வு ஒன்றில் அவர் இந்தக் கருத்துக்களைத் தெரிவித்தார்.\n\n🗳️ ஆர்எஸ்எஸ் மற்றும் பாஜக அமைப்புகளிடமிருந்து நாட்டைப் பாதுகாக்க ராகுல் காந்தி தீவிரமாகப் போராடி வருவதாக அவர் குறிப்பிட்டுள்ளார்.\n\nHave you heard this speech? 👇",
+   "tags": [
+    "Thirumavalavan",
+    "Rahul Gandhi",
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "VCK party"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg74L2yhrcI": {
+   "source": "abpnadu",
+   "createdUtc": 1797265528,
+   "code": "Dg74L2yhrcI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anand-tvk-minister-speech"
+  },
+  "Dg73AnQnD48": {
+   "source": "abpnadu",
+   "createdUtc": 1797264939,
+   "code": "Dg73AnQnD48",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "meta-global-outage",
+   "scene": "general",
+   "head": [
+    "Meta Apps Outage Fixed"
+   ],
+   "sub": "FB, WhatsApp, and Instagram restored",
+   "photo": "smartphone screen showing app error",
+   "caption": "🌐 பேஸ்புக், வாட்ஸ்அப் மற்றும் இன்ஸ்டாகிராம் உள்ளிட்ட முக்கிய மெட்டா செயலிகள் திடீரென முடங்கின.\n\n👥 இதனால் உலகம் முழுவதும் உள்ள கோடிக்கணக்கான பயனர்கள் சமூக வலைதளங்களைப் பயன்படுத்த முடியாமல் அவதிக்குள்ளாகினர்.\n\n🛠️ தொழில்நுட்பக் கோளாாரை சரிசெய்த மெட்டா நிறுவனம் தற்போது அனைத்துச் செயலிகளையும் மீண்டும் இயங்கச் செய்துள்ளது.\n\nDid your apps stop working? 👇",
+   "tags": [
+    "Meta down",
+    "WhatsApp outage",
+    "Chennai tech news",
+    "Tamil Nadu internet",
+    "Instagram down"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg70jCQAH7X": {
+   "source": "abpnadu",
+   "createdUtc": 1797263658,
+   "code": "Dg70jCQAH7X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7y5XuhdAv": {
+   "source": "abpnadu",
+   "createdUtc": 1797262754,
+   "code": "Dg7y5XuhdAv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7yu_bjbvs": {
+   "source": "abpnadu",
+   "createdUtc": 1797262708,
+   "code": "Dg7yu_bjbvs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7xm1_BrvI": {
+   "source": "abpnadu",
+   "createdUtc": 1797262079,
+   "code": "Dg7xm1_BrvI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg75j0WzaYd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797266329,
+   "code": "Dg75j0WzaYd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, ads, and free demo classes are skipped under the rules."
+  },
+  "Dg75lmlT_LT": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797266266,
+   "code": "Dg75lmlT_LT",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "fssai-dmart-premia-flour",
+   "scene": "general",
+   "head": [
+    "DMart Rice Flour Recall"
+   ],
+   "sub": "FSSAI flags pesticide in Premia flour",
+   "photo": "packet of rice flour in supermarket",
+   "caption": "⚠️ DMart-ல் விற்பனை செய்யப்பட்ட PREMIA அரிசி மாவு பாதுகாப்பற்றது என்று உணவு பாதுகாப்பு மற்றும் தர நிர்ணய ஆணையம் (FSSAI) அறிவித்துள்ளது.\n\n🧪 இந்த அரிசி மாவில் அனுமதிக்கப்பட்ட அளவை விட அதிக அளவில் பூச்சிக்கொல்லி (Chlorpyrifos) இருந்தது பரிசோதனையில் கண்டறியப்பட்டுள்ளது.\n\n🛒 இதனால் நுகர்வோர் பொதுமக்கள் மத்தியில் உணவு பாதுகாப்பு குறித்த அதிர்ச்சி ஏற்பட்டுள்ளது.\n\nHave you bought this flour? 👇",
+   "tags": [
+    "DMart",
+    "FSSAI food safety",
+    "Chennai news today",
+    "Tamil Nadu food safety",
+    "Premia rice flour"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg75NK7TnEa": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797266066,
+   "code": "Dg75NK7TnEa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-gate-basmati-recall",
+   "scene": "general",
+   "head": [
+    "India Gate Basmati Recall"
+   ],
+   "sub": "FSSAI orders recall over fungicide levels",
+   "photo": "packet of basmati rice",
+   "caption": "🌾 'இந்தியா கேட்' பாஸ்மதி அரிசியில் அனுமதிக்கப்பட்ட அளவை மீறிய பூஞ்சைக் கொல்லி மருந்து கலந்திருப்பதாக FSSAI தெரிவித்துள்ளது.\n\n🛒 இதனைத் தொடர்ந்து சந்தையில் விற்பனையில் உள்ள குறிப்பிட்ட பாஸ்மதி அரிசி வகைகளை உடனடியாகத் திரும்பப் பெற உணவுப் பாதுகாப்புத் துறை உத்தரவிட்டுள்ளது.\n\n🧪 உணவில் அதிகப்படியான Isoprothiolane பூஞ்சைக் கொல்லி கண்டறியப்பட்டதால் இந்த நடவடிக்கை எடுக்கப்பட்டுள்ளது.\n\nHave you checked your kitchen? 👇",
+   "tags": [
+    "India Gate Basmati",
+    "FSSAI recall",
+    "Chennai news today",
+    "Tamil Nadu consumer news",
+    "Food safety India"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg74z3SzT53": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797265806,
+   "code": "Dg74z3SzT53",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Expert opinions, financial forecasts, and analysis videos do not meet the appeal threshold."
+  },
+  "Dg74pkmzj08": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797265774,
+   "code": "Dg74pkmzj08",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-inflation-rank",
+   "scene": "business",
+   "head": [
+    "TN Inflation Rate 7.41%"
+   ],
+   "sub": "Tamil Nadu ranks 2nd in price hike",
+   "photo": "shopping cart with grocery price tags",
+   "caption": "📈 விலைவாசி உயர்வில் தமிழ்நாடு நாட்டின் இரண்டாவது இடத்தைப் பிடித்துள்ளது.\n\n📊 கடந்த நவம்பர் மாத நிலவரப்படி தமிழகத்தில் 7.41% அளவுக்கு பணவீக்கம் உயர்ந்துள்ளதாகப் புள்ளிவிவரங்கள் தெரிவிக்கின்றன.\n\n🛒 இதனால் காய்கறி மற்றும் அத்தியாவசியப் பொருட்களின் விலை உயர்ந்து பொதுமக்களின் தினசரி செலவுகள் பெரிதும் பாதிக்கப்பட்டுள்ளன.\n\nHave you felt this price rise? 👇",
+   "tags": [
+    "Tamil Nadu inflation",
+    "Chennai price hike",
+    "TN economy",
+    "Tamil Nadu news",
+    "Cost of living"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg74IK8k92F": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797265497,
+   "code": "Dg74IK8k92F",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-vizag",
+   "scene": "cricket",
+   "head": [
+    "Team India In Bengaluru"
+   ],
+   "sub": "Squad arrives for 2nd ODI vs Sri Lanka",
+   "photo": "cricket stadium floodlights",
+   "caption": "🏏 இலங்கைக்கு எதிரான இரண்டாவது ஒருநாள் கிரிக்கெட் போட்டியில் பங்கேற்க இந்திய அணி வீரர்கள் பெங்களூரு நகரை அடைந்துள்ளனர்.\n\n📍 பெங்களூரு விமான நிலையம் வந்தடைந்த வீரர்களுக்கு உற்சாக வரவேற்பு அளிக்கப்பட்டது.\n\n🏆 இரு அணிகளுக்கும் இடையிலான அடுத்த போட்டி குறித்த எதிர்பார்ப்பு கிரிக்கெட் ரசிகர்கள் மத்தியில் அதிகரித்துள்ளது.\n\nAre you watching this series? 👇",
+   "tags": [
+    "India vs Sri Lanka",
+    "Team India",
+    "Chennai cricket fans",
+    "Tamil Nadu sports",
+    "ODI Cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg72kOZTljr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797264790,
+   "code": "Dg72kOZTljr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "subbarayan-bjp-congress",
+   "scene": "politics",
+   "head": [
+    "DMK Congress Debate Clash"
+   ],
+   "sub": "Abdul Rahman and TV Somu argue on alliance",
+   "photo": "television news debate studio discussion",
+   "caption": "📺 தொலைக்காட்சி விவாத நிகழ்ச்சியில் திமுக மற்றும் காங்கிரஸ் கூட்டணி குறித்து கடுமையான வாக்குவாதம் நடைபெற்றது.\n\n🗣️ ராகுல் காந்தி தமிழரா என்றும், திமுகவைத் துரோகி என்று சொல்வதற்கு காங்கிரசுக்கு என்ன அருகதை இருக்கிறது என்றும் எழுப்பப்பட்ட கேள்விகள் விவாதத்தை சூடாக்கின.\n\n⚡ டி.வி. சோமுவின் பேச்சுக்கு அப்துல் ரஹமான் கடுமையாக எதிர்வினையாற்றினார்.\n\nDid you watch this debate? 👇",
+   "tags": [
+    "DMK Congress alliance",
+    "Tamil Nadu politics",
+    "Chennai political news",
+    "Rahul Gandhi",
+    "TV Somu Abdul Rahman"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg72GYbTl8t": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797264641,
+   "code": "Dg72GYbTl8t",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "anand-tvk-minister-speech",
+   "scene": "politics",
+   "head": [
+    "DMK TVK War Of Words"
+   ],
+   "sub": "Heated debate between Abdul and TV Somu",
+   "photo": "news channel debate microphone setup",
+   "caption": "🔥 \"இதற்கு மேல் திமுக சட்டையைக் கிழித்து என்னத்தைக் காட்ட வேண்டும்? இனி மறைப்பதற்கு என்ன இருக்கிறது?\" என்று அரசியல் விவாதத்தில் காரசார விவாதம் வெடித்தது.\n\n🎙️ 'ஏன் என்ற கேள்வி' நிகழ்ச்சியில் திமுக, காங்கிரஸ், தவெக மற்றும் பிற கட்சிப் பிரதிநிதிகள் கலந்துகொண்டு விவாதித்தனர்.\n\n⚖️ அப்துல் மற்றும் டி.வி. சோமு இடையே ஏற்பட்ட கடுமையான வார்த்தைப்போர் தமிழக அரசியலில் பேசுபொருளாகியுள்ளது.\n\nWhat is your take on this? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "DMK TVK debate",
+    "Chennai political updates",
+    "MK Stalin",
+    "Vijay TVK"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -24088,5 +24197,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
