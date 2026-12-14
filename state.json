@@ -1,54 +1,5 @@
 {
  "posts": {
-  "DgzpD0lNKY8": {
-   "source": "ndtv",
-   "createdUtc": 1796989201,
-   "code": "DgzpD0lNKY8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local audience"
-  },
-  "DgzolIwHBQ1": {
-   "source": "ndtv",
-   "createdUtc": 1796988910,
-   "code": "DgzolIwHBQ1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "DgzoEsFBPyY": {
-   "source": "ndtv",
-   "createdUtc": 1796988603,
-   "code": "DgzoEsFBPyY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery / show clip about tech demonstration without direct local impact"
-  },
-  "DgzmkiCT2CE": {
-   "source": "ndtv",
-   "createdUtc": 1796987894,
-   "code": "DgzmkiCT2CE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity visit gallery, lacks high local appeal for Chennai"
-  },
-  "DgymFzdPMAk": {
-   "source": "hindustantimes",
-   "createdUtc": 1796988601,
-   "code": "DgymFzdPMAk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Editorial opinion piece rather than a direct factual news report"
-  },
-  "DgznhO3tN1l": {
-   "source": "hindustantimes",
-   "createdUtc": 1796988454,
-   "code": "DgznhO3tN1l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery and event promo for literature festival"
-  },
   "Dgzsgh-BbLs": {
    "source": "timesnow",
    "createdUtc": 1796990970,
@@ -140,21 +91,6 @@
    "status": "skipped",
    "reason": "Religion or caste conflict or sensitive topic"
   },
-  "DgzowypNmMV": {
-   "source": "timesnow",
-   "createdUtc": 1796989055,
-   "code": "DgzowypNmMV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzohRrTuxp": {
-   "source": "timesnow",
-   "createdUtc": 1796988899,
-   "code": "DgzohRrTuxp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgzsjcMvAeo": {
    "source": "cnnnews18",
    "createdUtc": 1796991017,
@@ -179,41 +115,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: elections (including results)"
-  },
-  "DgznREZPCi-": {
-   "source": "cnnnews18",
-   "createdUtc": 1796988325,
-   "code": "DgznREZPCi-",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "janhvi-kapoor-intruder",
-   "scene": "cinema",
-   "head": [
-    "Man Allegedly Enters Home"
-   ],
-   "sub": "Man allegedly enters Janhvi Kapoor's residence",
-   "photo": "modern apartment building exterior",
-   "caption": "🚨 Security breach reported at Janhvi Kapoor's Mumbai residence!\n\n🏠 A man allegedly posed as a scriptwriter to enter the actress's home, took a shower, changed into clothes worth ₹50,000, and spent nearly two hours inside.\n\n👮 Reports state he also referred to the actress as 'my wife' before the incident came to light.\n\nHave you ever faced a strange security lapse? 👇",
-   "tags": [
-    "Janhvi Kapoor",
-    "Mumbai security",
-    "Chennai cinema",
-    "Tamil Nadu entertainment",
-    "crime news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgzmtKuxlxc": {
-   "source": "cnnnews18",
-   "createdUtc": 1796988040,
-   "code": "DgzmtKuxlxc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: religion or caste conflict / cattle protection laws."
   },
   "Dgzs5RMnbAT": {
    "source": "polimernews",
@@ -246,39 +147,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "DgzoyVqmXMD": {
-   "source": "polimernews",
-   "createdUtc": 1796989075,
-   "code": "DgzoyVqmXMD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "anbil-mahesh-bail"
-  },
-  "DgzovoHjyOU": {
-   "source": "polimernews",
-   "createdUtc": 1796989036,
-   "code": "DgzovoHjyOU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgzovK3nRSz": {
-   "source": "polimernews",
-   "createdUtc": 1796988993,
-   "code": "DgzovK3nRSz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgznYNbDJ2P": {
-   "source": "polimernews",
-   "createdUtc": 1796988335,
-   "code": "DgznYNbDJ2P",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations"
   },
   "DgzvjKVNLjP": {
    "source": "sunnews",
@@ -359,14 +227,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "DgzooT-IpyC": {
-   "source": "sunnews",
-   "createdUtc": 1796988991,
-   "code": "DgzooT-IpyC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgzuBBHiQIV": {
    "source": "the_hindu",
    "createdUtc": 1796991874,
@@ -390,15 +250,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgzpZKWEs_E": {
-   "source": "the_hindu",
-   "createdUtc": 1796989336,
-   "code": "DgzpZKWEs_E",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
   },
   "DgzvLWTJ25y": {
    "source": "puthiyathalaimurai",
@@ -23152,6 +23003,340 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "madras-hc-police-inquiry"
+  },
+  "Dg7XlNDI2dv": {
+   "source": "sunnews",
+   "createdUtc": 1797248458,
+   "code": "Dg7XlNDI2dv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiruchengode-lorry-accident"
+  },
+  "Dg7WAJ9Iiuw": {
+   "source": "sunnews",
+   "createdUtc": 1797247609,
+   "code": "Dg7WAJ9Iiuw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vaibhav-sooryavanshi-century",
+   "scene": "cricket",
+   "head": [
+    "Vaibhav Century in Trophy"
+   ],
+   "sub": "Star batter shines in Vijay Hazare match",
+   "photo": "cricket bat and ball",
+   "caption": "🏏 Vaibhav Sooryavanshi shines with a brilliant century!\n\n⭐ In the Vijay Hazare Trophy, young batter Vaibhav Sooryavanshi delivered a stellar performance by scoring a magnificent century to impress fans.\n\nDid you watch this exciting cricket knock? 👇",
+   "tags": [
+    "Tamil Nadu sports",
+    "Vijay Hazare Trophy",
+    "Vaibhav Sooryavanshi",
+    "cricket news today",
+    "Chennai cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7Vs-4Cdm_": {
+   "source": "sunnews",
+   "createdUtc": 1797247481,
+   "code": "Dg7Vs-4Cdm_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "congress-delimitation-seminar",
+   "scene": "politics",
+   "head": [
+    "Congress Holds Seminar"
+   ],
+   "sub": "Event discusses constituency delimitation",
+   "photo": "meeting hall conference",
+   "caption": "📢 Congress holds seminar on delimitation impact!\n\n📍 A seminar titled 'Constituency Delimitation is a Great Danger to Tamil Nadu' was held today, organized by the Congress party to discuss the major concerns surrounding the issue.\n\nWhat are your views on constituency delimitation? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "Delimitation Tamil Nadu",
+    "Congress party",
+    "Chennai seminar"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg7TMMZIQNW": {
+   "source": "sunnews",
+   "createdUtc": 1797246177,
+   "code": "Dg7TMMZIQNW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7TMUxkiXK": {
+   "source": "sunnews",
+   "createdUtc": 1797246133,
+   "code": "Dg7TMUxkiXK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7SKzXIhQR": {
+   "source": "sunnews",
+   "createdUtc": 1797245648,
+   "code": "Dg7SKzXIhQR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7RXt2Bb-n": {
+   "source": "sunnews",
+   "createdUtc": 1797245194,
+   "code": "Dg7RXt2Bb-n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7RPDyoIJl": {
+   "source": "sunnews",
+   "createdUtc": 1797245180,
+   "code": "Dg7RPDyoIJl",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "touch-the-car-challenge",
+   "scene": "general",
+   "head": [
+    "Touch The Car Win Car"
+   ],
+   "sub": "Two men win a car after a 9-day endurance test",
+   "photo": "new car parked outside",
+   "caption": "🚗 Who could keep their hand on a car the longest?\n\n🏆 Sham Kumar and Rahul from Bihar won first place in the 'Touch the Car' competition in Bihar after an intense 9-day challenge.\n\n🤝 The strict rule of the contest was simple: contestants had to keep their hand on the Citroen Basalt car without taking it off. The third-place winner received a bike as a prize.\n\nWould you be able to last 9 days touching a car? 👇",
+   "tags": [
+    "Touch the car challenge",
+    "Bihar car contest",
+    "Tamil Nadu trending news",
+    "Chennai viral updates",
+    "Citroen Basalt winner"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg7WtKoiGvj": {
+   "source": "the_hindu",
+   "createdUtc": 1797248134,
+   "code": "Dg7WtKoiGvj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7SNEvEoEL": {
+   "source": "the_hindu",
+   "createdUtc": 1797245614,
+   "code": "Dg7SNEvEoEL",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-gate-basmati-recall",
+   "scene": "business",
+   "head": [
+    "India Gate Rice Recall"
+   ],
+   "sub": "FSSAI recalls a batch of India Gate basmati rice",
+   "photo": "bag of basmati rice",
+   "caption": "🍚 FSSAI orders recall of India Gate basmati rice!\n\n📋 The Food Safety and Standards Authority of India (FSSAI) has asked KRBL Ltd. to recall a specific batch of its 'India Gate' Pure Basmati Rice.\n\n🧪 A sample from this batch was found unsafe due to the presence of a fungicide, prompting the safety order issued in Delhi on Monday (December 14, 2026).\n\nHave you checked your rice packets at home? 👇",
+   "tags": [
+    "India Gate Basmati Rice",
+    "FSSAI food safety",
+    "Tamil Nadu news today",
+    "Chennai shopping updates",
+    "rice recall India"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7Qic_iAx3": {
+   "source": "the_hindu",
+   "createdUtc": 1797244925,
+   "code": "Dg7Qic_iAx3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7KDgHiPge": {
+   "source": "the_hindu",
+   "createdUtc": 1797241553,
+   "code": "Dg7KDgHiPge",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "business",
+   "head": [
+    "IndiGo Cancels Flights"
+   ],
+   "sub": "Microsoft Azure outage cancels 282 flights nationwide",
+   "photo": "airport terminal crowd",
+   "caption": "✈️ Microsoft server outage hits IndiGo flights!\n\n🛑 Union Civil Aviation Minister Kinjarapu Ram Mohan Naidu announced that IndiGo cancelled 282 flights across India after a Microsoft Azure server outage disrupted check-in systems.\n\n⏱️ Speaking in Delhi, the Minister stated that the outage began around midnight and services were restored at 6:10 a.m., affecting about 51,000 passengers. Around 35,000 passengers have been re-accommodated on alternative flights and 5,000 received refunds, with efforts ongoing for the rest.\n\nHave your travel plans been affected by flight cancellations? 👇",
+   "tags": [
+    "IndiGo flight cancellation",
+    "Microsoft server outage",
+    "Chennai airport news",
+    "Tamil Nadu travel updates",
+    "aviation minister Delhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7WMTmpbEn": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247812,
+   "code": "Dg7WMTmpbEn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7VxviH2iv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247499,
+   "code": "Dg7VxviH2iv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7VsPQzM9i": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247463,
+   "code": "Dg7VsPQzM9i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "subbarayan-bjp-congress",
+   "scene": "politics",
+   "head": [
+    "Subbarayan Slams BJP"
+   ],
+   "sub": "MP criticizes political tactics",
+   "photo": "politician speaking at mike",
+   "caption": "🗣️ MP K. Subbarayan criticizes BJP actions!\n\n💬 Speaking on political developments, MP K. Subbarayan remarked that this is the very lesson which the BJP has learned and brought forward.\n\nHow do you view these political remarks? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Chennai news",
+    "K Subbarayan",
+    "DMK alliance news",
+    "Tamil Nadu MPs"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg7VroepSVR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247440,
+   "code": "Dg7VroepSVR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "madurai-hc-plastic-ban",
+   "scene": "general",
+   "head": [
+    "Madurai HC on Plastics"
+   ],
+   "sub": "Court questions action on manufacturing firm",
+   "photo": "Madurai high court building",
+   "caption": "⚖️ Madras High Court questions plastic bag action!\n\n🏛️ The Madurai Bench of the Madras High Court raised questions asking what action has been taken against the company that manufactured plastic bags.\n\nHave you noticed a reduction of plastic use near you? 👇",
+   "tags": [
+    "Madurai HC",
+    "Tamil Nadu court news",
+    "plastic ban Madurai",
+    "Chennai high court",
+    "Tamil Nadu pollution"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg7VfhJpAOR": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247393,
+   "code": "Dg7VfhJpAOR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "mannargudi-crop-failure",
+   "scene": "general",
+   "head": [
+    "DMK Team Inspects Crops"
+   ],
+   "sub": "Leaders check withered samba crops in Mannargudi",
+   "photo": "withered paddy crops in field",
+   "caption": "🌾 DMK agricultural team inspects withered crops!\n\n📍 Near Mannargudi, samba crops are drying up due to a lack of adequate water. A DMK agricultural team led by former Minister M.R.K. Panneerselvam conducted a direct field inspection and interacted with affected farmers to hear their grievances.\n\nAre farmers in your area facing water shortages? 👇",
+   "tags": [
+    "Mannargudi news",
+    "Tamil Nadu agriculture",
+    "MRK Panneerselvam",
+    "DMK farming team",
+    "Tamil Nadu crops"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg7VWoBJQHp": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247270,
+   "code": "Dg7VWoBJQHp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ramanathapuram-drone-ban",
+   "scene": "general",
+   "head": [
+    "Drone Ban in Ramanathapuram"
+   ],
+   "sub": "Restrictions ordered for President's visit",
+   "photo": "drone flying in sky",
+   "caption": "🚁 Drone flying prohibited in Ramanathapuram!\n\n📍 Authorities have announced a strict ban on operating drones in Ramanathapuram district in connection with the visit of the President of India, Droupadi Murmu.\n\nHave you seen security restrictions in your area? 👇",
+   "tags": [
+    "Ramanathapuram news",
+    "President Droupadi Murmu",
+    "Tamil Nadu security",
+    "drone ban",
+    "Chennai and TN updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg7VI29hUnY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247163,
+   "code": "Dg7VI29hUnY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7U9lhNoNB": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797247077,
+   "code": "Dg7U9lhNoNB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24255,5 +24440,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
