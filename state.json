@@ -22034,7 +22034,7 @@
    "createdUtc": 1797228981,
    "code": "Dg6w4FIy89I",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "meta-global-outage",
    "scene": "business",
@@ -22673,22 +22673,6 @@
  },
  "published": [
   {
-   "id": "Dgy37mhvyf9",
-   "mediaId": "17998874556068165",
-   "story": "india-eu-fta-signing",
-   "source": "newindianexpress",
-   "scene": "national",
-   "at": 1796971540
-  },
-  {
-   "id": "DgzD_FLjOoR",
-   "mediaId": "18363410413217501",
-   "story": "vandalur-zoo-wall-maintenance",
-   "source": "news18tamilnadu",
-   "scene": "general",
-   "at": 1796977023
-  },
-  {
    "id": "DgzNVAvTGTp",
    "mediaId": "17968220664229497",
    "story": "vadipatti-farmers-protest",
@@ -22863,6 +22847,14 @@
    "source": "sathiyamnews",
    "scene": "chennai",
    "at": 1797229003
+  },
+  {
+   "id": "Dg6w4FIy89I",
+   "mediaId": "17984642838137997",
+   "story": "meta-global-outage",
+   "source": "timesofindia",
+   "scene": "business",
+   "at": 1797239845
   }
  ],
  "log": [
@@ -23756,6 +23748,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797228934/l8hoaahmf2slunprdhve.jpg",
    "permalink": "https://www.instagram.com/p/Dg6ybV1oGmj/",
    "synced": true
+  },
+  {
+   "number": 82,
+   "at": 1797239845,
+   "headline": "Meta Apps Go Down",
+   "caption": "📱 Meta-owned platforms including WhatsApp, Instagram, and Facebook suffered a major global outage, with apps failing to load and messages not sending. \n\n🌍 Users across the United States, India, Spain, Indonesia, and parts of Latin America reported sudden disruptions to feeds and messaging services. \n\n👇 Did your WhatsApp and Instagram stop working too?\n\n[Chennai news, Tamil Nadu tech, Instagram down, WhatsApp down, Meta outage]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "The Times of India",
+   "sourceUrl": "https://www.instagram.com/p/Dg6w4FIy89I/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797239834/qrypame24qyt7qwvzmlw.jpg",
+   "permalink": "https://www.instagram.com/p/Dg7HL7xjyaX/",
+   "synced": false
   }
  ],
  "cursor": 3
