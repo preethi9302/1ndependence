@@ -1,86 +1,5 @@
 {
  "posts": {
-  "Dg0swsNpxXm": {
-   "source": "indianexpress",
-   "createdUtc": 1797024605,
-   "code": "Dg0swsNpxXm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0vk3FlW2K": {
-   "source": "cnnnews18",
-   "createdUtc": 1797026165,
-   "code": "Dg0vk3FlW2K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensationalized diaspora event coverage without tangible local impact or surprising facts."
-  },
-  "Dg0rkFxE2v7": {
-   "source": "cnnnews18",
-   "createdUtc": 1797024029,
-   "code": "Dg0rkFxE2v7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International politics outside Tamil Nadu and India."
-  },
-  "Dg0u-pJhJgM": {
-   "source": "polimernews",
-   "createdUtc": 1797025853,
-   "code": "Dg0u-pJhJgM",
-   "rising": true,
-   "status": "published",
-   "appeal": 2,
-   "story": "tn-theater-screen-rules",
-   "scene": "cinema",
-   "head": [
-    "TN Theater Screen Rules"
-   ],
-   "sub": "Government order revised for theater screenings.",
-   "photo": "cinema theater screen",
-   "caption": "🎬 Changes announced to the government order regulating theater screenings in Tamil Nadu!\n\n🏛️ The state government has issued an amendment regarding the regulations for screening schedules in theaters across the state.\n\n📝 The exact details of the revised rules have been noted through official administrative updates.\n\nWhat are your thoughts on this update for theaters? 👇\n\n[Tamil Nadu news, Chennai news today, TN cinemas, government order, theater screenings]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Tamil Nadu news",
-    "Chennai news today",
-    "TN cinemas",
-    "government order",
-    "theater screenings"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0u-pJhJgM.jpg",
-   "photoPage": "https://www.rawpixel.com/image/3371519/free-photo-image-classroom-screen-audience-auditorium",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797036336/z7cqtqljf66bgaa80gy5.jpg",
-   "publishingAt": 1797036273
-  },
-  "Dg0rbndhToz": {
-   "source": "polimernews",
-   "createdUtc": 1797024021,
-   "code": "Dg0rbndhToz",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "erode-minister-inspection",
-   "scene": "politics",
-   "head": [
-    "Erode Minister Inspection"
-   ],
-   "sub": "Minister checks civic issues in Erode wards.",
-   "photo": "street drainage cleaning",
-   "caption": "🔍 Minister Vijay Balaji inspects civic issues across all 60 wards in Erode!\n\n📍 The inspection took place in Erode, covering drainage, streetlights, and traffic problems.\n\n🌙 During a night visit to the Sampath Nagar area, the minister instructed officials to clear stagnant sewage and reduce traffic congestion.\n\nHave you noticed similar inspections in your locality? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Chennai seithigal",
-    "Erode news",
-    "Minister Vijay Balaji",
-    "civic issues"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "Dg06dpeBEZD": {
    "source": "indiatoday",
    "createdUtc": 1797031806,
@@ -96,14 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0I902SReO": {
-   "source": "indiatoday",
-   "createdUtc": 1797024603,
-   "code": "Dg0I902SReO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "Dg1FewZhytS": {
    "source": "hindustantimes",
@@ -23221,6 +23132,208 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg8diUXBmFv": {
+   "source": "timesnow",
+   "createdUtc": 1797285121,
+   "code": "Dg8diUXBmFv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "india-us-trade-deal"
+  },
+  "Dg8ZmwBt0W7": {
+   "source": "timesnow",
+   "createdUtc": 1797283068,
+   "code": "Dg8ZmwBt0W7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Sign Trade Pact"
+   ],
+   "sub": "Agreement signed in Miami with Modi and Trump present.",
+   "photo": "G20 summit venue Miami",
+   "caption": "🇺🇸🇮🇳 India and the United States make trade history!\n\n📍 In Miami, USA, India and the United States officially signed a major trade deal in the presence of Prime Minister Narendra Modi and US President Donald Trump.\n\n💼 The agreement aims to boost bilateral economic ties and improve market access between the two nations.\n\nAre you following the G20 summit updates? 👇",
+   "tags": [
+    "India US trade deal",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai economic news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg8Pu-FhnwE": {
+   "source": "timesnow",
+   "createdUtc": 1797277927,
+   "code": "Dg8Pu-FhnwE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "US Confirms India Trade Deal"
+   ],
+   "sub": "United States President confirms pact at G20 Summit.",
+   "photo": "breaking news studio screen",
+   "caption": "🚨 Big economic updates from the international stage!\n\n📍 United States President Donald Trump has officially confirmed a trade deal with India at the G20 Summit 2026.\n\n🤝 The announcement puts the much-anticipated bilateral agreement directly into focus for both nations.\n\nAre you excited about this trade development? 👇",
+   "tags": [
+    "India US trade deal",
+    "G20 Summit 2026",
+    "Donald Trump",
+    "Chennai news today",
+    "Tamil Nadu trade updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg8d1LEDJZ-": {
+   "source": "cnnnews18",
+   "createdUtc": 1797285265,
+   "code": "Dg8d1LEDJZ-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & US Sign Trade Deal"
+   ],
+   "sub": "First phase signed at G20 Summit in Miami.",
+   "photo": "US and Indian flags",
+   "caption": "🌍 A massive trade agreement has just been signed between India and the US!\n\nPrime Minister Narendra Modi and US President Donald Trump have signed the first phase of the India–US trade agreement during the G20 Leaders’ Summit in Miami. President Trump stated that the deal involves trade worth over $500 billion, focusing on expanding bilateral trade, easing tariff barriers, and improving market access.\n\n🤝 The pact aims to strengthen economic ties between New Delhi and Washington, though legal and procedural formalities are still required before it is fully implemented.\n\nWhat do you think this means for the global economy? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Chennai economy",
+    "Narendra Modi",
+    "G20 Summit"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg8dGDfGYZz": {
+   "source": "cnnnews18",
+   "createdUtc": 1797284917,
+   "code": "Dg8dGDfGYZz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg8UMXxtwbR": {
+   "source": "cnnnews18",
+   "createdUtc": 1797280377,
+   "code": "Dg8UMXxtwbR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg8TdsqgAF7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797279848,
+   "code": "Dg8TdsqgAF7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "US Confirms India Trade Deal"
+   ],
+   "sub": "Deal to be signed at G20 Leaders' Summit in Miami.",
+   "photo": "US President podium microphone",
+   "caption": "🇺🇸 A major breakthrough in India-US economic relations!\n\n📍 US President Donald Trump confirmed that a trade deal with India will be signed at the G20 Leaders’ Summit in Miami.\n\n🤝 Tariffs, market access, and bilateral trade cooperation remain the key areas of focus for both New Delhi and Washington.\n\nWhat are your thoughts on this new partnership? 👇",
+   "tags": [
+    "India US trade deal",
+    "Donald Trump",
+    "Narendra Modi",
+    "Chennai business news",
+    "Tamil Nadu economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg8SCPsk3j4": {
+   "source": "cnnnews18",
+   "createdUtc": 1797279080,
+   "code": "Dg8SCPsk3j4",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "politics",
+   "head": [
+    "PM Modi at G20 in Miami"
+   ],
+   "sub": "Modi shares photos from the 21st G20 Leaders' Summit.",
+   "photo": "international conference hall",
+   "caption": "🌍 World leaders gather for the 21st G20 Leaders’ Summit in Miami!\n\n📸 Prime Minister Narendra Modi shared pictures from the two-day gathering hosted under the US presidency.\n\n💬 Discussions at the summit center around global economic growth, international trade, artificial intelligence, and global peace.\n\nDid you catch any highlights from the summit? 👇",
+   "tags": [
+    "G20 Summit 2026",
+    "Narendra Modi",
+    "Modi in Miami",
+    "Chennai news today",
+    "Tamil Nadu global updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg8OsE1ExUm": {
+   "source": "cnnnews18",
+   "createdUtc": 1797277326,
+   "code": "Dg8OsE1ExUm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "US-India Trade Deal Set"
+   ],
+   "sub": "Agreement announced at G20 Summit 2026 in Miami.",
+   "photo": "global flags lined up",
+   "caption": "⚡ Trade ties set to strengthen between New Delhi and Washington!\n\n📍 U.S. President Donald Trump announced that the United States will sign a trade deal with India at the G20 Summit 2026.\n\n💼 Discussions center on tariffs, market access, and deepening economic cooperation between the two countries.\n\nHow will this impact global markets? 👇",
+   "tags": [
+    "India US relations",
+    "Donald Trump",
+    "Narendra Modi",
+    "Chennai business news",
+    "Tamil Nadu latest news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg8NbyoAgOs": {
+   "source": "polimernews",
+   "createdUtc": 1797276699,
+   "code": "Dg8NbyoAgOs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics: crime accusations"
   }
  },
  "published": [
@@ -24346,5 +24459,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
