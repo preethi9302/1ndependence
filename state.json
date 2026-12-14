@@ -1,179 +1,5 @@
 {
  "posts": {
-  "Dg0HgvfiHvS": {
-   "source": "the_hindu",
-   "createdUtc": 1797005179,
-   "code": "Dg0HgvfiHvS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0FGHfiTwl": {
-   "source": "the_hindu",
-   "createdUtc": 1797003935,
-   "code": "Dg0FGHfiTwl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Chennai and Tamil Nadu scope with low local appeal"
-  },
-  "Dg0IS2EJorI": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797005541,
-   "code": "Dg0IS2EJorI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0Huo7p_QJ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797005245,
-   "code": "Dg0Huo7p_QJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0G6SjJbx7": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797004855,
-   "code": "Dg0G6SjJbx7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0GSNhpE7L": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797004487,
-   "code": "Dg0GSNhpE7L",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bbl-tickets-chennai",
-   "scene": "cricket",
-   "head": [
-    "BBL Match Timing Changed"
-   ],
-   "sub": "Big Bash League match timings have been updated.",
-   "photo": "cricket stadium match lights",
-   "caption": "🏏 Big Bash League match timing has officially been changed!\n\n🕒 The announcement was made regarding the upcoming schedule adjustments for the tournament.\n\n📍 The update applies to the ongoing league matches, drawing attention from cricket fans.\n\nHave you planned to watch the match? 👇",
-   "tags": [
-    "Big Bash League",
-    "Chennai news today",
-    "BBL 2026",
-    "Tamil Nadu sports",
-    "BBL match time"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg0GOyopvP6": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797004460,
-   "code": "Dg0GOyopvP6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine local discovery lacking broader daily impact"
-  },
-  "Dg0Fej1JoC7": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797004064,
-   "code": "Dg0Fej1JoC7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by another post in the batch"
-  },
-  "Dg0FGNhpU_j": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797003972,
-   "code": "Dg0FGNhpU_j",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political reaction with low appeal"
-  },
-  "Dg0FRfvpxqP": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797003958,
-   "code": "Dg0FRfvpxqP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by another post in the batch"
-  },
-  "Dg0IbkPhx7D": {
-   "source": "thanthitv",
-   "createdUtc": 1797005612,
-   "code": "Dg0IbkPhx7D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0IKn5GlVt": {
-   "source": "thanthitv",
-   "createdUtc": 1797005471,
-   "code": "Dg0IKn5GlVt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ambattur-bike-theft"
-  },
-  "Dg0HoXBCd9e": {
-   "source": "thanthitv",
-   "createdUtc": 1797005228,
-   "code": "Dg0HoXBCd9e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "puducherry-child-death"
-  },
-  "Dg0HLPhgHix": {
-   "source": "thanthitv",
-   "createdUtc": 1797005016,
-   "code": "Dg0HLPhgHix",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0HC7aOwaN": {
-   "source": "thanthitv",
-   "createdUtc": 1797005002,
-   "code": "Dg0HC7aOwaN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0GofhBD4g": {
-   "source": "thanthitv",
-   "createdUtc": 1797004669,
-   "code": "Dg0GofhBD4g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0GjQMMoxe": {
-   "source": "thanthitv",
-   "createdUtc": 1797004626,
-   "code": "Dg0GjQMMoxe",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine statement or visit with low appeal rating"
-  },
-  "Dg0GIKfGr1x": {
-   "source": "thanthitv",
-   "createdUtc": 1797004402,
-   "code": "Dg0GIKfGr1x",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg0GmvcBxZa": {
-   "source": "newindianexpress",
-   "createdUtc": 1797004680,
-   "code": "Dg0GmvcBxZa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg0L05wuJL7": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797007463,
@@ -220,21 +46,6 @@
    "status": "skipped",
    "reason": "vague caption"
   },
-  "Dg0IhVfv-6w": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797005708,
-   "code": "Dg0IhVfv-6w",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg0HoFLSLZY": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797005312,
-   "code": "Dg0HoFLSLZY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
   "Dg0L-GqmUQX": {
    "source": "news18tamilnadu",
    "createdUtc": 1797007495,
@@ -249,63 +60,6 @@
    "code": "Dg0LviqjahM",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg0G7wZyj6Y": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797004888,
-   "code": "Dg0G7wZyj6Y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0G6xsHKkp": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797004841,
-   "code": "Dg0G6xsHKkp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg0GYB8Pzsj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797004593,
-   "code": "Dg0GYB8Pzsj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0FSXrRI_t": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797004018,
-   "code": "Dg0FSXrRI_t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0FU4nDO8d": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797004007,
-   "code": "Dg0FU4nDO8d",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "punch-monkey-passes-away",
-   "scene": "general",
-   "head": [
-    "RIP Punch the monkey"
-   ],
-   "sub": "Sad news mourned online",
-   "photo": "Japanese macaque monkey",
-   "caption": "💔 Sad news from Japan as Punch passes away!\n\nNews channels and animal lovers are mourning the demise of Punch in Japan, sharing heartfelt tributes.\n\n🐵 Further details about the beloved animal's passing are awaited as fans express grief.\n\nHave you heard about this story? 👇",
-   "tags": [
-    "Punch monkey",
-    "Japan news",
-    "World news",
-    "Chennai trending",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dg0KwXehiVZ": {
    "source": "news7tamil",
@@ -377,78 +131,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg0IbgcnEor": {
-   "source": "news7tamil",
-   "createdUtc": 1797005656,
-   "code": "Dg0IbgcnEor",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "gold-price-drop-chennai",
-   "scene": "business",
-   "head": [
-    "Gold Price Drops Today"
-   ],
-   "sub": "Gold rates record a sharp fall in the market.",
-   "photo": "gold jewellery showroom display",
-   "caption": "📉 Is gold becoming more affordable?\n\n✨ Gold prices have seen a continuous drop, with a significant decrease recorded in just a single day.\n\n📍 The market update was reported by News 7 Tamil.\n\n👇 Are you planning to buy gold at this rate? Let us know! 👇",
-   "tags": [
-    "Gold rate today",
-    "Chennai gold market",
-    "Tamil Nadu news",
-    "Gold price drop",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg0Ib2sojt2": {
-   "source": "news7tamil",
-   "createdUtc": 1797005644,
-   "code": "Dg0Ib2sojt2",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sensex-market-update",
-   "scene": "business",
-   "head": [
-    "Sensex Sudden Shift"
-   ],
-   "sub": "Major changes recorded in the stock market index.",
-   "photo": "stock market trading board graph",
-   "caption": "📈 Did you notice the market shift today?\n\n💼 The Sensex has witnessed major fluctuations in a single day, drawing the attention of investors across the region.\n\n📍 The financial update was shared by News 7 Tamil.\n\n👇 How has this market change affected your investments? 👇",
-   "tags": [
-    "Sensex today",
-    "Stock market Tamil Nadu",
-    "Chennai business news",
-    "Share market update",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg0GRaUh4fG": {
-   "source": "news7tamil",
-   "createdUtc": 1797004478,
-   "code": "Dg0GRaUh4fG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0Fw6Ahg7Q": {
-   "source": "news7tamil",
-   "createdUtc": 1797004212,
-   "code": "Dg0Fw6Ahg7Q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg0PERbhfcd": {
    "source": "indiatoday",
    "createdUtc": 1797009036,
@@ -490,49 +172,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg0IbSuAqeq": {
-   "source": "indiatoday",
-   "createdUtc": 1797005607,
-   "code": "Dg0IbSuAqeq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bcci-denies-gambhir-warning",
-   "scene": "cricket",
-   "head": [
-    "BCCI Advises Virat Kohli"
-   ],
-   "sub": "Board asks Kohli to avoid comments on Gambhir.",
-   "photo": "cricket pitch stadium",
-   "caption": "⚠️ Did the BCCI step in to maintain dressing room harmony?\n\n🏏 The BCCI has reportedly asked Virat Kohli to remain calm and refrain from making public comments on Gautam Gambhir's controversial press conference following India's Test series against New Zealand.\n\n🏏 The board aims to prevent the issue from escalating ahead of India's upcoming ODI series against Sri Lanka.\n\n🏏 Gambhir's earlier remarks about former cricketers and commentators had triggered heavy backlash and sparked speculation regarding his equation with Kohli.\n\nWhat are your thoughts on this situation? 👇",
-   "tags": [
-    "Virat Kohli",
-    "Gautam Gambhir",
-    "BCCI",
-    "Chennai news today",
-    "Tamil Nadu cricket"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg0GYeQyjAo": {
-   "source": "indiatoday",
-   "createdUtc": 1797004540,
-   "code": "Dg0GYeQyjAo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0FKlDDUOB": {
-   "source": "indiatoday",
-   "createdUtc": 1797003897,
-   "code": "Dg0FKlDDUOB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "Dg0MK_3lhuP": {
    "source": "abpnadu",
    "createdUtc": 1797007572,
@@ -557,49 +196,6 @@
    "status": "skipped",
    "reason": "photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg0GeGrk6E-": {
-   "source": "abpnadu",
-   "createdUtc": 1797004581,
-   "code": "Dg0GeGrk6E-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0FkTWONjt": {
-   "source": "abpnadu",
-   "createdUtc": 1797004110,
-   "code": "Dg0FkTWONjt",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-school-holiday",
-   "scene": "weather",
-   "head": [
-    "Vandalur Schools Holiday"
-   ],
-   "sub": "Colleges and schools in Vandalur closed on Dec 12.",
-   "photo": "empty school gate",
-   "caption": "🏫 Are schools and colleges closed in your area due to the ongoing safety operations?\n\n🌧️ The district administration has announced a holiday for all schools and colleges within the Vandalur taluk limits for tomorrow, December 12.\n\n🐾 The precautionary closure has been extended as rescue teams continue operations following recent developments in the Vandalur region.\n\nDid this holiday affect your plans for the day? 👇",
-   "tags": [
-    "Vandalur school holiday",
-    "Chengalpattu district",
-    "Chennai news today",
-    "Tamil Nadu education",
-    "Vandalur tiger rescue"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg0FeqXFOVi": {
-   "source": "abpnadu",
-   "createdUtc": 1797004078,
-   "code": "Dg0FeqXFOVi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
   "Dg0LIBFTQwM": {
    "source": "jayaplusnews",
    "createdUtc": 1797007025,
@@ -623,46 +219,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dg0IBmhTEr4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797005524,
-   "code": "Dg0IBmhTEr4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0HhHdTsBR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797005201,
-   "code": "Dg0HhHdTsBR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0HR5iTtFy": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797005082,
-   "code": "Dg0HR5iTtFy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0G7ILTCz8": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797004891,
-   "code": "Dg0G7ILTCz8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0GzdmTZdw": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797004832,
-   "code": "Dg0GzdmTZdw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg0WZtKhTOF": {
    "source": "timesofindia",
@@ -718,14 +274,6 @@
    "code": "Dg0MIgbSHqk",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg0INSSkvYt": {
-   "source": "timesofindia",
-   "createdUtc": 1797005492,
-   "code": "Dg0INSSkvYt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity visit in Mumbai, no direct connection to Chennai or Tamil Nadu."
   },
   "Dg0W3zdE19_": {
    "source": "ndtv",
@@ -814,14 +362,6 @@
    "status": "skipped",
    "reason": "National law enforcement operation across Maharashtra, Uttar Pradesh and Delhi."
   },
-  "DgzoCmon0p-": {
-   "source": "hindustantimes",
-   "createdUtc": 1797004801,
-   "code": "DgzoCmon0p-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Local library anecdote from Delhi, no impact on daily life in Chennai."
-  },
   "Dg0YD1wJjF6": {
    "source": "indianexpress",
    "createdUtc": 1797013805,
@@ -837,33 +377,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg0Fz4AETsU": {
-   "source": "indianexpress",
-   "createdUtc": 1797004801,
-   "code": "Dg0Fz4AETsU",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "rahul-gandhi-vrindavan",
-   "scene": "politics",
-   "head": [
-    "Rahul Visits Vrindavan"
-   ],
-   "sub": "Congress leader offers prayers at Banke Bihari temple.",
-   "photo": "temple lamps ritual",
-   "caption": "🛕 Congress leader Rahul Gandhi offered prayers at the Banke Bihari temple in Vrindavan on Friday.\n\n🕯️ He performed traditional rituals and lit a lamp during his visit to the spiritual destination.\n\n🎁 Temple authorities presented him with a traditional scarf and a silver flute during the occasion.\n\nHave you ever visited this famous temple? 👇",
-   "tags": [
-    "Rahul Gandhi Vrindavan",
-    "Banke Bihari temple",
-    "Indian politics",
-    "Chennai updates",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dg0W1-uh-J5": {
    "source": "timesnow",
@@ -23231,6 +22744,225 @@
    ],
    "urgent": false,
    "flags": []
+  },
+  "Dg7weM3NXHB": {
+   "source": "thenewsminute",
+   "createdUtc": 1797261579,
+   "code": "Dg7weM3NXHB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "meta-global-outage",
+   "scene": "general",
+   "head": [
+    "Meta Blocks Media"
+   ],
+   "sub": "Meta restricts media reels and posts under IT rules.",
+   "photo": "smartphone social media",
+   "caption": "📱 Are your favorite shows disappearing online?\n\n🚫 Meta has taken down Instagram reels and blocked full-length episodes on Facebook in India from 'Let Me Explain'.\n\n📝 The restrictions were reportedly imposed under India's IT Rules without clear explanations given to the creators.\n\nHave you noticed missing posts on your feed? 👇",
+   "tags": [
+    "Meta India",
+    "digital rights",
+    "Chennai media",
+    "Tamil Nadu news",
+    "social media ban"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg7oHNxNFId": {
+   "source": "thenewsminute",
+   "createdUtc": 1797257104,
+   "code": "Dg7oHNxNFId",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7lJUJNZx4": {
+   "source": "thenewsminute",
+   "createdUtc": 1797255548,
+   "code": "Dg7lJUJNZx4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7jmmelHS7": {
+   "source": "thenewsminute",
+   "createdUtc": 1797254702,
+   "code": "Dg7jmmelHS7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg72btDhx7k": {
+   "source": "news7tamil",
+   "createdUtc": 1797264610,
+   "code": "Dg72btDhx7k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg72Ka7hn5J": {
+   "source": "news7tamil",
+   "createdUtc": 1797264468,
+   "code": "Dg72Ka7hn5J",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-gate-basmati-recall",
+   "scene": "business",
+   "head": [
+    "India Gate Rice Unsafe"
+   ],
+   "sub": "FSSAI flags India Gate Basmati rice as unsafe.",
+   "photo": "basmati rice packet",
+   "caption": "⚠️ Is the rice in your kitchen safe?\n\n📦 FSSAI has flagged India Gate Basmati rice as unsafe in recent reports.\n\n🍚 The food safety authority highlighted concerns regarding the popular brand.\n\nHave you checked your rice packets? 👇",
+   "tags": [
+    "India Gate rice",
+    "FSSAI news",
+    "Tamil Nadu food safety",
+    "Chennai market",
+    "basmati rice recall"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg72BRNp1sO": {
+   "source": "news7tamil",
+   "createdUtc": 1797264426,
+   "code": "Dg72BRNp1sO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg71mimBrap": {
+   "source": "news7tamil",
+   "createdUtc": 1797264174,
+   "code": "Dg71mimBrap",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg71S2zhGa3": {
+   "source": "news7tamil",
+   "createdUtc": 1797264012,
+   "code": "Dg71S2zhGa3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg71BJXhwwW": {
+   "source": "news7tamil",
+   "createdUtc": 1797263868,
+   "code": "Dg71BJXhwwW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg70unlBc1L": {
+   "source": "news7tamil",
+   "createdUtc": 1797263750,
+   "code": "Dg70unlBc1L",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "golden-tiger-kaziranga",
+   "scene": "general",
+   "head": [
+    "Rare Golden Tiger Seen"
+   ],
+   "sub": "Tourists spot a rare golden tiger in Kaziranga.",
+   "photo": "golden tiger wildlife",
+   "caption": "🐅 Have you ever seen a golden tiger?\n\n🌿 Tourists at Kaziranga National Park in Assam witnessed a rare golden tiger swimming right in front of them.\n\n🐅 The majestic animal was captured in a rare sighting that amazed visitors.\n\nWould you like to spot this rare animal? 👇",
+   "tags": [
+    "Golden Tiger",
+    "Kaziranga National Park",
+    "Chennai wildlife",
+    "Tamil Nadu animal news",
+    "rare tiger"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg70d2cBzmU": {
+   "source": "news7tamil",
+   "createdUtc": 1797263604,
+   "code": "Dg70d2cBzmU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7r-WVhnFD": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797259200,
+   "code": "Dg7r-WVhnFD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7rxwsh3Hj": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797259089,
+   "code": "Dg7rxwsh3Hj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7rlf4BxVz": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258960,
+   "code": "Dg7rlf4BxVz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7rRykhFFx": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258827,
+   "code": "Dg7rRykhFFx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7rI8LBqYU": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258727,
+   "code": "Dg7rI8LBqYU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7quzvBM8G": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258636,
+   "code": "Dg7quzvBM8G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7qXq-hJ-o": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258346,
+   "code": "Dg7qXq-hJ-o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7qaPYBTb2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797258307,
+   "code": "Dg7qaPYBTb2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tamil-nadu-road-accidents-2025"
   }
  },
  "published": [
@@ -24356,5 +24088,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
