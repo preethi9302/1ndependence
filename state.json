@@ -22570,7 +22570,7 @@
    "createdUtc": 1797237901,
    "code": "Dg7DfhmB-PM",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "india-vs-sri-lanka-vizag",
    "scene": "cricket",
@@ -23156,14 +23156,6 @@
  },
  "published": [
   {
-   "id": "DgzNVAvTGTp",
-   "mediaId": "17968220664229497",
-   "story": "vadipatti-farmers-protest",
-   "source": "jayaplusnews",
-   "scene": "politics",
-   "at": 1796984186
-  },
-  {
    "id": "DgzqwC8IT3Q",
    "mediaId": "18106008077534454",
    "story": "irulan-teaser",
@@ -23338,6 +23330,14 @@
    "source": "timesofindia",
    "scene": "business",
    "at": 1797239845
+  },
+  {
+   "id": "Dg7DfhmB-PM",
+   "mediaId": "18041632274888543",
+   "story": "india-vs-sri-lanka-vizag",
+   "source": "indiatoday",
+   "scene": "cricket",
+   "at": 1797247053
   }
  ],
  "log": [
@@ -24242,6 +24242,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797239834/qrypame24qyt7qwvzmlw.jpg",
    "permalink": "https://www.instagram.com/p/Dg7HL7xjyaX/",
    "synced": true
+  },
+  {
+   "number": 83,
+   "at": 1797247053,
+   "headline": "Gavaskar Slams Middle-Order",
+   "caption": "🏏 Is the Indian batting lineup leaning too heavily on its veterans?\n\n🏏 Legendary cricketer Sunil Gavaskar has criticised India's middle-order following a dramatic batting collapse in the first ODI against Sri Lanka in Visakhapatnam.\n\n🏏 Despite centuries from Virat Kohli and Rohit Sharma alongside a 230-run partnership, India crumbled from 234/1 to be bowled out for 340.\n\n🏏 Gavaskar stated that the team cannot depend entirely on the veteran duo and urged the middle-order to step up. He also questioned all-rounder Nitish Kumar Reddy's spot in the playing XI, labelling him a weak link.\n\nWhat are your thoughts on India's middle-order performance? 👇\n\n[Chennai sports news, Tamil Nadu cricket, Sunil Gavaskar, Virat Kohli, IND vs SL]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "India Today",
+   "sourceUrl": "https://www.instagram.com/p/Dg7DfhmB-PM/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797247043/vf7pfyzbailsujd2fhaj.jpg",
+   "permalink": "https://www.instagram.com/p/Dg7U78TjaN5/",
+   "synced": false
   }
  ],
  "cursor": 1
