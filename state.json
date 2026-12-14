@@ -1,152 +1,5 @@
 {
  "posts": {
-  "DgzDLA9uCHs": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796969343,
-   "code": "DgzDLA9uCHs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Already handled by another post in the batch"
-  },
-  "DgzC-SbvkmX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796969217,
-   "code": "DgzC-SbvkmX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "DgzCwKOJilT": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796969081,
-   "code": "DgzCwKOJilT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "DgzCQp5MjPx": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796968835,
-   "code": "DgzCQp5MjPx",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzCHKqhk3M": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796968805,
-   "code": "DgzCHKqhk3M",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topics"
-  },
-  "DgzCGVqpRpL": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796968767,
-   "code": "DgzCGVqpRpL",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Minister on Vandalur Tiger"
-   ],
-   "sub": "Efforts are underway to catch the escaped tiger.",
-   "photo": "forest search operation",
-   "caption": "🐅 Minister says teams are working on a war footing to catch the escaped tiger!\n\n🌿 Minister Nirmal Kumar stated that forest department officials and ministers are taking urgent actions to track and capture the animal that escaped near Vandalur.\n\n🔍 Search operations continue as authorities deploy teams to secure the area and locate the tiger safely.\n\nHave you heard updates about this in your area? 👇",
-   "tags": [
-    "Vandalur Tiger",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Nirmal Kumar",
-    "Vandalur Zoo"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "DgzB8yupUGl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796968706,
-   "code": "DgzB8yupUGl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Tamilisai Soundararajan criticises the government on safety without a specific reported incident."
-  },
-  "DgzB2tfpTPJ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796968610,
-   "code": "DgzB2tfpTPJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement by a leader."
-  },
-  "DgzDhXsNYFj": {
-   "source": "thanthitv",
-   "createdUtc": 1796969484,
-   "code": "DgzDhXsNYFj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "DgzDTuZB0SU": {
-   "source": "thanthitv",
-   "createdUtc": 1796969372,
-   "code": "DgzDTuZB0SU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull"
-  },
-  "DgzC0CRmcjq": {
-   "source": "thanthitv",
-   "createdUtc": 1796969150,
-   "code": "DgzC0CRmcjq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "DgzCZqLkVK8": {
-   "source": "thanthitv",
-   "createdUtc": 1796968927,
-   "code": "DgzCZqLkVK8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Already handled by another post in the batch"
-  },
-  "DgzCU1eGiAF": {
-   "source": "thanthitv",
-   "createdUtc": 1796968854,
-   "code": "DgzCU1eGiAF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "anbil-mahesh-bail"
-  },
-  "DgzB-eOicPj": {
-   "source": "thanthitv",
-   "createdUtc": 1796968711,
-   "code": "DgzB-eOicPj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political remarks without a clear decision or event."
-  },
-  "DgzB_weBBEC": {
-   "source": "thanthitv",
-   "createdUtc": 1796968684,
-   "code": "DgzB_weBBEC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine ministerial celebration event."
-  },
-  "DgzB3csNLEo": {
-   "source": "thanthitv",
-   "createdUtc": 1796968616,
-   "code": "DgzB3csNLEo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Global celebrity news outside Tamil Nadu."
-  },
   "DgzGxSaBkW8": {
    "source": "newindianexpress",
    "createdUtc": 1796971235,
@@ -154,14 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgzDHXJhVQ5": {
-   "source": "newindianexpress",
-   "createdUtc": 1796969312,
-   "code": "DgzDHXJhVQ5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news"
   },
   "DgzHIJoDcof": {
    "source": "newstamil24x7digital",
@@ -354,69 +199,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796977012/dhtbgvkduck4wtqtcpuf.jpg",
    "publishingAt": 1796976950
   },
-  "DgzDs4vFOc-": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796969602,
-   "code": "DgzDs4vFOc-",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "nirmalkumar-dmk-delimitation",
-   "scene": "politics",
-   "head": [
-    "Delimitation Betrayal Claim"
-   ],
-   "sub": "Minister Nirmalkumar accuses DMK on delimitation.",
-   "photo": "political meeting podium",
-   "caption": "🗳️ Minister Nirmalkumar accuses the DMK of betraying India over the constituency delimitation issue!\n\n🗣️ The strong political statement was made during an address.\n\nWhat is your take on this issue? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "DMK news",
-    "Minister Nirmalkumar",
-    "Chennai political news",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "breaking"
-   ]
-  },
-  "DgzCC57jWVi": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796968736,
-   "code": "DgzCC57jWVi",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "bullet-train-trial-run",
-   "scene": "general",
-   "head": [
-    "Japan E5 Bullet Train"
-   ],
-   "sub": "Videos of the red livery train go viral.",
-   "photo": "bullet train on tracks",
-   "caption": "Videos of the new red-liveried Japan E5 Series Shinkansen bullet train have gone viral on social media! 🚄\n\n📌 The high-speed train is set to be brought in for trial runs on the Mumbai-Ahmedabad high-speed rail corridor.\n\nWould you want to travel on this bullet train? 👇",
-   "tags": [
-    "Bullet Train India",
-    "Mumbai Ahmedabad",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Japan Shinkansen"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgzBYrMjWTo": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796968362,
-   "code": "DgzBYrMjWTo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
-  },
   "DgzKrKmnBb7": {
    "source": "news7tamil",
    "createdUtc": 1796973258,
@@ -548,13 +330,6 @@
    "source": "sathiyamnews",
    "createdUtc": 1796970280,
    "code": "DgzErUjh-1E",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzDUFyBPfp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796969432,
-   "code": "DgzDUFyBPfp",
    "rising": false,
    "status": "unjudged"
   },
@@ -995,15 +770,6 @@
    "status": "skipped",
    "reason": "Global health statistics report without direct local action or Chennai focus."
   },
-  "DgzB3kIBynG": {
-   "source": "ndtv",
-   "createdUtc": 1796968656,
-   "code": "DgzB3kIBynG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "nashik-truck-driver-suicide"
-  },
   "DgzPllOn8af": {
    "source": "hindustantimes",
    "createdUtc": 1796975807,
@@ -1072,14 +838,6 @@
    "source": "indianexpress",
    "createdUtc": 1796970920,
    "code": "DgzF_53iDZo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzAo-BEZ8u": {
-   "source": "indianexpress",
-   "createdUtc": 1796967970,
-   "code": "DgzAo-BEZ8u",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -23284,6 +23042,105 @@
    "credit": "Photo: Robert Couse-Baker · CC BY 2.0 · Flickr",
    "publishingAt": 1797227110,
    "reason": "Instagram 17841437221609013/media: An unknown error has occurred."
+  },
+  "Dg6jELDBLfH": {
+   "source": "news7tamil",
+   "createdUtc": 1797220901,
+   "code": "Dg6jELDBLfH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6gqwnBnRl": {
+   "source": "news7tamil",
+   "createdUtc": 1797219644,
+   "code": "Dg6gqwnBnRl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6fMBJBSDU": {
+   "source": "news7tamil",
+   "createdUtc": 1797218868,
+   "code": "Dg6fMBJBSDU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6e6uGBJ2P": {
+   "source": "news7tamil",
+   "createdUtc": 1797218727,
+   "code": "Dg6e6uGBJ2P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6iZrfB1Vp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797220660,
+   "code": "Dg6iZrfB1Vp",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "chennai-airport-indigo-flights-cancelled",
+   "scene": "chennai",
+   "head": [
+    "40 Flights Cancelled"
+   ],
+   "sub": "Technical glitch at Chennai airport affects travel.",
+   "photo": "Chennai Airport terminal",
+   "caption": "✈️ 40 flights cancelled at Chennai airport due to technical issues!\n\n🧳 Passengers faced sudden disruptions as multiple IndiGo flights were grounded following a Microsoft outage and technical glitch.\n\n📍 The disruption hit Chennai International Airport, leaving travellers stranded and causing widespread confusion at the terminals.\n\n🔄 Authorities are working to restore normal operations as technical teams address the system failure.\n\nHave your travel plans been affected by this? 👇\n\n[Chennai airport, IndiGo flights, Chennai news today, flight cancellation, Tamil Nadu travel]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "tags": [
+    "Chennai airport",
+    "IndiGo flights",
+    "Chennai news today",
+    "flight cancellation",
+    "Tamil Nadu travel"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg6iZrfB1Vp.jpg",
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=5268456",
+   "credit": "Photo: L.vivian.richard at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797228934/l8hoaahmf2slunprdhve.jpg",
+   "publishingAt": 1797228873
+  },
+  "Dg6h-6qhRXZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797220490,
+   "code": "Dg6h-6qhRXZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6f0e7BgHa": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797219201,
+   "code": "Dg6f0e7BgHa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6e_6Fhbwv": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797218866,
+   "code": "Dg6e_6Fhbwv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6eJzlh2Ol": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797218505,
+   "code": "Dg6eJzlh2Ol",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24354,5 +24211,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
