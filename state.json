@@ -7,93 +7,12 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgz3PW3Fc70": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796996622,
-   "code": "Dgz3PW3Fc70",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz2R0KGoMc": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796996117,
-   "code": "Dgz2R0KGoMc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz2HAPCQ5Z": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796996004,
-   "code": "Dgz2HAPCQ5Z",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz06SrCTs7": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796995376,
-   "code": "Dgz06SrCTs7",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgz3oDVBMoa": {
    "source": "news7tamil",
    "createdUtc": 1796996817,
    "code": "Dgz3oDVBMoa",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgz2v4-PFCv": {
-   "source": "news7tamil",
-   "createdUtc": 1796996360,
-   "code": "Dgz2v4-PFCv",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz2MrDh0Lw": {
-   "source": "news7tamil",
-   "createdUtc": 1796996051,
-   "code": "Dgz2MrDh0Lw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz19gtRKGR": {
-   "source": "news7tamil",
-   "createdUtc": 1796995982,
-   "code": "Dgz19gtRKGR",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgz1wYAh0FC": {
-   "source": "news7tamil",
-   "createdUtc": 1796995819,
-   "code": "Dgz1wYAh0FC",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgz1Xroq1t5": {
-   "source": "news7tamil",
-   "createdUtc": 1796995715,
-   "code": "Dgz1Xroq1t5",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgz1W7Fh7Qb": {
-   "source": "news7tamil",
-   "createdUtc": 1796995611,
-   "code": "Dgz1W7Fh7Qb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz0_g_hAg7": {
-   "source": "news7tamil",
-   "createdUtc": 1796995419,
-   "code": "Dgz0_g_hAg7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgz5kCNBVii": {
    "source": "sathiyamnews",
@@ -110,30 +29,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: politics"
-  },
-  "Dgz29qBB_Oi": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796996635,
-   "code": "Dgz29qBB_Oi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results) or political speculation"
-  },
-  "Dgz2F7vBNgm": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796996206,
-   "code": "Dgz2F7vBNgm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results) or political speculation"
-  },
-  "Dgzz_ENh42C": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796995014,
-   "code": "Dgzz_ENh42C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgz6G1syBIw": {
    "source": "indiatoday",
@@ -159,30 +54,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Appeal rating is 1 (routine diplomatic statements)"
-  },
-  "Dgz2X5pGLRp": {
-   "source": "indiatoday",
-   "createdUtc": 1796996142,
-   "code": "Dgz2X5pGLRp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz1uRNSv51": {
-   "source": "indiatoday",
-   "createdUtc": 1796995824,
-   "code": "Dgz1uRNSv51",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz02OzStSu": {
-   "source": "indiatoday",
-   "createdUtc": 1796995446,
-   "code": "Dgz02OzStSu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgz55EXuVMS": {
    "source": "abpnadu",
@@ -220,21 +91,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
-  },
-  "Dgz1eAouFqH": {
-   "source": "abpnadu",
-   "createdUtc": 1796995670,
-   "code": "Dgz1eAouFqH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz1UVTCgQ4": {
-   "source": "abpnadu",
-   "createdUtc": 1796995611,
-   "code": "Dgz1UVTCgQ4",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgz96-5TDNS": {
    "source": "jayaplusnews",
@@ -292,14 +148,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
   },
-  "Dgz3QuqTUt3": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796996611,
-   "code": "Dgz3QuqTUt3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
   "Dgz8zSjyddo": {
    "source": "timesofindia",
    "createdUtc": 1796999632,
@@ -315,14 +163,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life."
-  },
-  "Dgz10PxB2Ug": {
-   "source": "timesofindia",
-   "createdUtc": 1796995804,
-   "code": "Dgz10PxB2Ug",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
   },
   "Dgz9aORBfGj": {
    "source": "ndtv",
@@ -356,30 +196,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Show clips"
-  },
-  "Dgz2rDDOoAa": {
-   "source": "ndtv",
-   "createdUtc": 1796996375,
-   "code": "Dgz2rDDOoAa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague or opinion-based."
-  },
-  "Dgz2mNTvNQB": {
-   "source": "ndtv",
-   "createdUtc": 1796996285,
-   "code": "Dgz2mNTvNQB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "Dgz0wAoHN6i": {
-   "source": "ndtv",
-   "createdUtc": 1796995291,
-   "code": "Dgz0wAoHN6i",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
   },
   "DgzyXIjH0do": {
    "source": "hindustantimes",
@@ -439,14 +255,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgz8qfqJrHI": {
-   "source": "indianexpress",
-   "createdUtc": 1796995802,
-   "code": "Dgz8qfqJrHI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: unverified or misleading political claim / AI-generated or satirical context involving political figures"
   },
   "Dg0B4qYBd0g": {
    "source": "timesnow",
@@ -1002,15 +810,6 @@
    "code": "Dgz6vnQiUpc",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgz2IxGDWZD": {
-   "source": "the_hindu",
-   "createdUtc": 1796996018,
-   "code": "Dgz2IxGDWZD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rahul-gandhi-karnataka-vote"
   },
   "Dg0IS2EJorI": {
    "source": "puthiyathalaimurai",
@@ -23401,6 +23200,210 @@
    "code": "Dg7ejG-OOjV",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg7lgz9zW85": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797255800,
+   "code": "Dg7lgz9zW85",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7j83vTdMh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797254978,
+   "code": "Dg7j83vTdMh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7j06FTxy9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797254857,
+   "code": "Dg7j06FTxy9",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kl-rahul-delhi-capitals-captain",
+   "scene": "cricket",
+   "head": [
+    "KL Rahul Delhi Captain"
+   ],
+   "sub": "KL Rahul named Delhi Capitals captain for IPL 2027.",
+   "photo": "cricket stadium pitch",
+   "caption": "🏏 KL Rahul is set to lead Delhi Capitals!\n\n📋 The franchise has officially announced that KL Rahul will take over as the captain of the Delhi Capitals team for the 2027 IPL season.\n\n🏟️ The announcement marks a major leadership change for the team ahead of future tournaments.\n\n💭 What do you expect from this new captaincy? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu sports",
+    "KL Rahul",
+    "Delhi Capitals",
+    "IPL 2027"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7iy6vTKhK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797254316,
+   "code": "Dg7iy6vTKhK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7iF6gTEV-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797253927,
+   "code": "Dg7iF6gTEV-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7h3zKzYjr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797253831,
+   "code": "Dg7h3zKzYjr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7g_w5zKYu": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797253373,
+   "code": "Dg7g_w5zKYu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7f2tdzGbs": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797252850,
+   "code": "Dg7f2tdzGbs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "caption too vague to tell what happened"
+  },
+  "Dg7iK-HAw4f": {
+   "source": "timesofindia",
+   "createdUtc": 1797254026,
+   "code": "Dg7iK-HAw4f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7XLzOAjOq": {
+   "source": "timesofindia",
+   "createdUtc": 1797251403,
+   "code": "Dg7XLzOAjOq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7Z0_7Ek9k": {
+   "source": "timesofindia",
+   "createdUtc": 1797249607,
+   "code": "Dg7Z0_7Ek9k",
+   "rising": true,
+   "status": "skipped",
+   "reason": "appeal 1: routine local wage controversy"
+  },
+  "Dg6mUb1Evov": {
+   "source": "timesofindia",
+   "createdUtc": 1797247803,
+   "code": "Dg6mUb1Evov",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: children",
+   "story": "atiqa-mir-fia-rising-stars"
+  },
+  "Dg7TB7phUGG": {
+   "source": "timesofindia",
+   "createdUtc": 1797246005,
+   "code": "Dg7TB7phUGG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "srirangam-vaikunta-ekadasi",
+   "scene": "general",
+   "head": [
+    "Vaikunta Ekadasi Crowd"
+   ],
+   "sub": "Thousands visit Srirangam temple",
+   "photo": "Hindu temple festival crowd",
+   "caption": "🙏 Thousands of devotees gather for Vaikunta Ekadasi!\n\n✨ Thousands of devotees gathered at the Sri Ranganathaswamy Temple in Srirangam, Tamil Nadu, on the fifth day of the Vaikunta Ekadasi festival.\n\n🏛️ The presiding deity, Namperumal, appeared in different forms of decoration and was taken in processions through the temple corridors, blessing devotees.\n\nHave you visited any temples for the festival this season? 👇",
+   "tags": [
+    "Srirangam temple",
+    "Tamil Nadu news",
+    "Vaikunta Ekadasi",
+    "Sri Ranganathaswamy Temple",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg7iPc9TH66": {
+   "source": "ndtv",
+   "createdUtc": 1797254071,
+   "code": "Dg7iPc9TH66",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7fbRPB0Y9": {
+   "source": "ndtv",
+   "createdUtc": 1797252949,
+   "code": "Dg7fbRPB0Y9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7dSXQhcy9": {
+   "source": "ndtv",
+   "createdUtc": 1797251493,
+   "code": "Dg7dSXQhcy9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "appeal 1: routine interview statement"
+  },
+  "Dg7cXg5gJMn": {
+   "source": "ndtv",
+   "createdUtc": 1797251028,
+   "code": "Dg7cXg5gJMn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: crime accusations",
+   "story": "gurugram-golf-course-brawl"
+  },
+  "Dg7aIv4hDGx": {
+   "source": "ndtv",
+   "createdUtc": 1797249770,
+   "code": "Dg7aIv4hDGx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7Zp4jsgtz": {
+   "source": "ndtv",
+   "createdUtc": 1797249541,
+   "code": "Dg7Zp4jsgtz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo for app feature"
+  },
+  "Dg7Y7rLBBW6": {
+   "source": "ndtv",
+   "createdUtc": 1797249210,
+   "code": "Dg7Y7rLBBW6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "appeal 1: routine concert remarks and reactions"
+  },
+  "Dg7Wbx0k6I2": {
+   "source": "ndtv",
+   "createdUtc": 1797247803,
+   "code": "Dg7Wbx0k6I2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "appeal 1: routine political meeting"
   }
  },
  "published": [
@@ -24515,5 +24518,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
