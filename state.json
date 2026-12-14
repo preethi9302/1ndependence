@@ -1,224 +1,5 @@
 {
  "posts": {
-  "DgzyXIjH0do": {
-   "source": "hindustantimes",
-   "createdUtc": 1797002101,
-   "code": "DgzyXIjH0do",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Escaped Vandalur Tiger Found"
-   ],
-   "sub": "12-year-old tiger tracked down in Chennai.",
-   "photo": "Bengal tiger wildlife rescue forest",
-   "caption": "🐅 The 12-year-old male tiger that escaped from the Vandalur Wildlife Rescue and Rehabilitation Centre has been spotted!\n\n📍 The animal was captured on camera on Friday morning in Chennai, reportedly moments before being hit by a tranquilliser dart.\n\n🎯 A veterinary team administered a tranquilliser dart to the tiger at around 5 am.\n\n🌿 However, after being hit by the dart, the tiger moved away from the spot and entered a nearby thicket.\n\nHave you heard any updates about this in your area? 👇",
-   "tags": [
-    "Vandalur Tiger",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Chennai rescue",
-    "Tiger escape Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg0B4qYBd0g": {
-   "source": "timesnow",
-   "createdUtc": 1797002177,
-   "code": "Dg0B4qYBd0g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg0B14KsmIk": {
-   "source": "timesnow",
-   "createdUtc": 1797002154,
-   "code": "Dg0B14KsmIk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "Dg0FCNRiJph": {
-   "source": "cnnnews18",
-   "createdUtc": 1797003828,
-   "code": "Dg0FCNRiJph",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story or not Chennai/TN focused"
-  },
-  "Dg0EyslCT2o": {
-   "source": "cnnnews18",
-   "createdUtc": 1797003701,
-   "code": "Dg0EyslCT2o",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu focused"
-  },
-  "Dg0DDsXA6l6": {
-   "source": "cnnnews18",
-   "createdUtc": 1797002835,
-   "code": "Dg0DDsXA6l6",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "rajinikanth-thoothukudi-banner",
-   "scene": "politics",
-   "head": [
-    "Rajini Fans Banner Hint"
-   ],
-   "sub": "A birthday banner sparks alliance rumors in Thoothukudi",
-   "photo": "political flex banner street",
-   "caption": "🔥 A birthday banner put up by Rajinikanth fans in Thoothukudi, Tamil Nadu, has sparked major political speculation.\n\n📍 The banner features a slogan hinting at a possible DMK-BJP alliance in 2029, catching the attention of locals and political observers.\n\n🗳️ Such fan-made displays often trigger discussions about future political realignments in the state.\n\n💬 Do you think political alliances will shift by 2029? 👇",
-   "tags": [
-    "Rajinikanth fans",
-    "Thoothukudi news",
-    "Tamil Nadu politics",
-    "DMK BJP alliance",
-    "Chennai political updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg0EvLxihHc": {
-   "source": "polimernews",
-   "createdUtc": 1797003751,
-   "code": "Dg0EvLxihHc",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "manickam-tagore-dmk-bjp",
-   "scene": "politics",
-   "head": [
-    "Manickam Tagore Alleges"
-   ],
-   "sub": "Claims ED led to DMK compromise with BJP",
-   "photo": "politician speaking microphone press meet",
-   "caption": "⚠️ \"ED is the reason DMK surrendered to BJP like Ettappan did to the British,\" alleges Congress leader Manickam Tagore.\n\n🏛️ Speaking in Delhi, Manickam Tagore made strong remarks against the DMK regarding political developments.\n\n⚖️ He claimed that relief was given first to Anbil Mahesh, adding that more will follow as events unfold.\n\n🗣️ What are your thoughts on these political remarks? 👇",
-   "tags": [
-    "Manickam Tagore",
-    "DMK news today",
-    "Tamil Nadu politics",
-    "Congress party",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg0DTabJeUF": {
-   "source": "polimernews",
-   "createdUtc": 1797002951,
-   "code": "Dg0DTabJeUF",
-   "rising": true,
-   "status": "published",
-   "appeal": 3,
-   "story": "sivakarthikeyan-phone-wish",
-   "scene": "cinema",
-   "head": [
-    "Sivakarthikeyan's Phone Wish"
-   ],
-   "sub": "Actor shares a fun update about calling his leader",
-   "photo": "kollywood actor press meet event",
-   "caption": "🎬 \"I will definitely call in the morning and wish the leader,\" shares actor Sivakarthikeyan in a recent statement.\n\n📍 The actor made this remark during a media interaction in Chennai regarding his upcoming projects.\n\n🎥 Fans are thrilled to hear updates about his upcoming film Mr Bhaarath.\n\n💬 Are you excited to watch his next movie on the big screen? 👇\n\n[Sivakarthikeyan, Mr Bhaarath movie, Chennai cinema news, Kollywood updates, Tamil Nadu entertainment]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Sivakarthikeyan",
-    "Mr Bhaarath movie",
-    "Chennai cinema news",
-    "Kollywood updates",
-    "Tamil Nadu entertainment"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0DTabJeUF.jpg",
-   "photoPage": "https://www.flickr.com/photos/10222491@N06/5327465471",
-   "credit": "Photo: Ashok666 · CC BY-SA 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797005750/m0wbdryhdpc0lrxjs231.jpg",
-   "publishingAt": 1797005684
-  },
-  "Dg0DDeRHV-Q": {
-   "source": "polimernews",
-   "createdUtc": 1797002790,
-   "code": "Dg0DDeRHV-Q",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate story"
-  },
-  "Dg0CSmNkwzr": {
-   "source": "polimernews",
-   "createdUtc": 1797002413,
-   "code": "Dg0CSmNkwzr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu focused"
-  },
-  "Dg0Dr7kI7k7": {
-   "source": "sunnews",
-   "createdUtc": 1797003201,
-   "code": "Dg0Dr7kI7k7",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "pattinapakkam-hotels-seal",
-   "scene": "general",
-   "head": [
-    "Pattinapakkam Shops Sealed"
-   ],
-   "sub": "Loop Road shops removed following court orders.",
-   "photo": "coastal road street shops chennai",
-   "caption": "🌊 Fishermen in Chennai have expressed deep anguish after shops illegally constructed by encroaching on the Pattinapakkam Loop Road were removed and sealed following court orders.\n\n⚠️ Affected locals questioned the action, raising concerns over their livelihood and asking how they were left without protection.\n\nHave you visited this area recently? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu news",
-    "Pattinapakkam",
-    "Loop Road",
-    "Chennai fishermen"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg0DNiJorT6": {
-   "source": "sunnews",
-   "createdUtc": 1797002877,
-   "code": "Dg0DNiJorT6",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-school-holiday",
-   "scene": "weather",
-   "head": [
-    "Vandalur Holiday Extended"
-   ],
-   "sub": "Schools and colleges get holiday for 5th day.",
-   "photo": "school building gate closed india",
-   "caption": "🏫 A holiday has been officially announced for schools and colleges in Vandalur for the fifth consecutive day.\n\n🐅 The ongoing precautionary measure comes in the wake of the tiger escape situation in the area.\n\nDid this holiday affect your schedule? 👇",
-   "tags": [
-    "Chennai school holiday",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "Tiger escape Chennai",
-    "Vandalur holiday"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
   "Dg0HgvfiHvS": {
    "source": "the_hindu",
    "createdUtc": 1797005179,
@@ -234,14 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Chennai and Tamil Nadu scope with low local appeal"
-  },
-  "Dg0CiM_CNqP": {
-   "source": "the_hindu",
-   "createdUtc": 1797002613,
-   "code": "Dg0CiM_CNqP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Informational health interview without urgent local daily impact"
   },
   "Dg0IS2EJorI": {
    "source": "puthiyathalaimurai",
@@ -401,24 +174,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg0EspZhqeV": {
-   "source": "newindianexpress",
-   "createdUtc": 1797003694,
-   "code": "Dg0EspZhqeV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "nimisha-priya-yemen-prison"
-  },
-  "Dg0EcvGhuSB": {
-   "source": "newindianexpress",
-   "createdUtc": 1797003623,
-   "code": "Dg0EcvGhuSB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "anbil-mahesh-bail"
-  },
   "Dg0L05wuJL7": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797007463,
@@ -551,34 +306,6 @@
    ],
    "urgent": false,
    "flags": []
-  },
-  "Dg0ECELAeQI": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797003303,
-   "code": "Dg0ECELAeQI",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-school-holiday",
-   "scene": "weather",
-   "head": [
-    "Vandalur schools closed"
-   ],
-   "sub": "Collector Veerappan declares holiday",
-   "photo": "heavy rain school closed",
-   "caption": "🌧️ Holiday declared for schools and colleges!\n\nChengalpattu Collector Veerappan has announced that all schools and colleges coming under the Vandalur taluk will remain closed tomorrow (Dec 12).\n\n🏫 Students and parents in the area are advised to take note of the holiday announcement.\n\nIs it raining in your area? 👇",
-   "tags": [
-    "Vandalur holiday",
-    "Chennai school holiday",
-    "Chengalpattu Collector",
-    "Tamil Nadu weather",
-    "Chennai rain news"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
   },
   "Dg0KwXehiVZ": {
    "source": "news7tamil",
@@ -872,22 +599,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "Dg0EKHck12B": {
-   "source": "abpnadu",
-   "createdUtc": 1797003369,
-   "code": "Dg0EKHck12B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg0D_hfEgV9": {
-   "source": "abpnadu",
-   "createdUtc": 1797003301,
-   "code": "Dg0D_hfEgV9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "Dg0LIBFTQwM": {
    "source": "jayaplusnews",
@@ -23319,6 +23030,207 @@
    "code": "Dg7nBBFgYJs",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg7tnYklDKJ": {
+   "source": "newindianexpress",
+   "createdUtc": 1797260057,
+   "code": "Dg7tnYklDKJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg7tVPKAAs2": {
+   "source": "newindianexpress",
+   "createdUtc": 1797259913,
+   "code": "Dg7tVPKAAs2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg7rg2VHC8P": {
+   "source": "newindianexpress",
+   "createdUtc": 1797258922,
+   "code": "Dg7rg2VHC8P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7pJPBCtyl": {
+   "source": "newindianexpress",
+   "createdUtc": 1797257679,
+   "code": "Dg7pJPBCtyl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-kalindi-kunj-accident"
+  },
+  "Dg7ozXzDnfU": {
+   "source": "newindianexpress",
+   "createdUtc": 1797257499,
+   "code": "Dg7ozXzDnfU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7kLAUDOM7": {
+   "source": "newindianexpress",
+   "createdUtc": 1797255061,
+   "code": "Dg7kLAUDOM7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7fOQ_DSG4": {
+   "source": "newindianexpress",
+   "createdUtc": 1797252471,
+   "code": "Dg7fOQ_DSG4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Involves Chief Minister Joseph Vijay which is factually incorrect as Vijay is not the CM of Tamil Nadu in reality."
+  },
+  "Dg7ywcfGipW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797262682,
+   "code": "Dg7ywcfGipW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement without immediate impact or specific new incident"
+  },
+  "Dg7yRc9Dh_q": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797262490,
+   "code": "Dg7yRc9Dh_q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7x_bzGbRV": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797262383,
+   "code": "Dg7x_bzGbRV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement/reaction"
+  },
+  "Dg7xk6CAK1M": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797262118,
+   "code": "Dg7xk6CAK1M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7xcwripTj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797262071,
+   "code": "Dg7xcwripTj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7wTsEClS4": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797261577,
+   "code": "Dg7wTsEClS4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement/reaction"
+  },
+  "Dg7vz8wE-EE": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797261170,
+   "code": "Dg7vz8wE-EE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine security check"
+  },
+  "Dg7vorbD2Tb": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797261118,
+   "code": "Dg7vorbD2Tb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7ym83je7m": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797262622,
+   "code": "Dg7ym83je7m",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement/reaction"
+  },
+  "Dg7tC94EU00": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797259725,
+   "code": "Dg7tC94EU00",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg7opq_iFyO": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797257410,
+   "code": "Dg7opq_iFyO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7nb5OAcPQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797256746,
+   "code": "Dg7nb5OAcPQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7mAc4EYwV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797256051,
+   "code": "Dg7mAc4EYwV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg7jhB9EQbl": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797254712,
+   "code": "Dg7jhB9EQbl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7hAGOj8Tb": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797253411,
+   "code": "Dg7hAGOj8Tb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Horoscope/astrology content is not suitable for news."
+  },
+  "Dg7g0BHDQsl": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797253274,
+   "code": "Dg7g0BHDQsl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tamil-nadu-palm-development-corporation",
+   "scene": "business",
+   "head": [
+    "Rs 16 Cr for Palm Board"
+   ],
+   "sub": "Tamil Nadu forms palm corporation with Rs 16 crore fund",
+   "photo": "palm trees in sunlight",
+   "caption": "🌴 A new board for Tamil Nadu's palm trees!\n\n🏢 The Tamil Nadu government has issued an order establishing the Tamil Nadu Palm Development Corporation to boost production, sales, and exports of palm trees and related products.\n\n💰 An amount of Rs 16 crore has been allocated for this new state government enterprise.\n\nWhat are your thoughts on this initiative? 👇",
+   "tags": [
+    "Tamil Nadu",
+    "Chennai news today",
+    "Tamil Nadu palm development",
+    "Palm trees TN",
+    "TN government scheme"
+   ],
+   "urgent": false,
+   "flags": []
   }
  },
  "published": [
@@ -24444,5 +24356,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
