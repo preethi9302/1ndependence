@@ -81,14 +81,6 @@
     "politics"
    ]
   },
-  "Dg0nwGqk9rN": {
-   "source": "thanthitv",
-   "createdUtc": 1797022231,
-   "code": "Dg0nwGqk9rN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg06dpeBEZD": {
    "source": "indiatoday",
    "createdUtc": 1797031806,
@@ -23131,6 +23123,104 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
+  },
+  "Dg8Xjf7uGUM": {
+   "source": "ndtv",
+   "createdUtc": 1797282108,
+   "code": "Dg8Xjf7uGUM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8ThpLvYqU": {
+   "source": "ndtv",
+   "createdUtc": 1797280054,
+   "code": "Dg8ThpLvYqU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8R5qknAAw": {
+   "source": "ndtv",
+   "createdUtc": 1797279010,
+   "code": "Dg8R5qknAAw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7Pnq6hYhe": {
+   "source": "ndtv",
+   "createdUtc": 1797276602,
+   "code": "Dg7Pnq6hYhe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-kalindi-kunj-accident"
+  },
+  "Dg8Kr94zo3o": {
+   "source": "ndtv",
+   "createdUtc": 1797275277,
+   "code": "Dg8Kr94zo3o",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg8F4sDBlrU": {
+   "source": "ndtv",
+   "createdUtc": 1797272706,
+   "code": "Dg8F4sDBlrU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8YJ0PCF14": {
+   "source": "indianexpress",
+   "createdUtc": 1797282477,
+   "code": "Dg8YJ0PCF14",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7Md2OCBiA": {
+   "source": "indianexpress",
+   "createdUtc": 1797280203,
+   "code": "Dg7Md2OCBiA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg8NZmJJLAj": {
+   "source": "indianexpress",
+   "createdUtc": 1797276605,
+   "code": "Dg8NZmJJLAj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-sundar-pichai-g20",
+   "scene": "business",
+   "head": [
+    "Modi Meets Sundar Pichai"
+   ],
+   "sub": "Google CEO discusses AI and data centre with PM.",
+   "photo": "technology data centre server",
+   "caption": "💻 What did Google discuss with PM Modi in Miami?\n\n🇺🇸 Google and Alphabet CEO Sundar Pichai met Prime Minister Narendra Modi on the sidelines of the G20 summit in Miami.\n\n📊 Discussions centered around India’s AI development, Google’s upcoming data centre project in Visakhapatnam, and initiatives in healthcare, education, and agriculture.\n\n🤝 Pichai reaffirmed Google's commitment to supporting the growth of the Indian economy.\n\nAre you excited about new tech investments in India? 👇",
+   "tags": [
+    "Sundar Pichai Modi",
+    "Google Visakhapatnam data centre",
+    "G20 Miami summit",
+    "Chennai technology",
+    "Tamil Nadu tech news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg71KR8Ccoh": {
+   "source": "indianexpress",
+   "createdUtc": 1797273001,
+   "code": "Dg71KR8Ccoh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -24256,5 +24346,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
