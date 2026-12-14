@@ -1,286 +1,5 @@
 {
  "posts": {
-  "DgyrP5coGlL": {
-   "source": "sunnews",
-   "createdUtc": 1796956830,
-   "code": "DgyrP5coGlL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgyqyjIiRzM": {
-   "source": "sunnews",
-   "createdUtc": 1796956515,
-   "code": "DgyqyjIiRzM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, crime accusations"
-  },
-  "DgyqiSWIpPQ": {
-   "source": "sunnews",
-   "createdUtc": 1796956409,
-   "code": "DgyqiSWIpPQ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Minister On Tiger Hunt"
-   ],
-   "sub": "Catching the escaped tiger alive is challenging.",
-   "photo": "forest wildlife rescue",
-   "caption": "🐅 Catching the escaped tiger alive remains a huge challenge!\n\n📍 Minister Ranjith Kumar stated that capturing the escaped tiger safely is proving to be difficult.\n\n🌲 Search operations and efforts by authorities are underway following the tiger's escape near Vandalur.\n\nHave you been following this wildlife alert? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dgyp17oI4lH": {
-   "source": "sunnews",
-   "createdUtc": 1796956022,
-   "code": "Dgyp17oI4lH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgyo7BTozu4": {
-   "source": "sunnews",
-   "createdUtc": 1796955540,
-   "code": "Dgyo7BTozu4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "international news not relevant to chennai or tamil nadu daily life"
-  },
-  "DgyoxRWIbDx": {
-   "source": "sunnews",
-   "createdUtc": 1796955460,
-   "code": "DgyoxRWIbDx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "too vague caption"
-  },
-  "DgyrNMGpMUy": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796956783,
-   "code": "DgyrNMGpMUy",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgyq6DNJ_sw": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796956696,
-   "code": "Dgyq6DNJ_sw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgyqBeeJFK8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796956288,
-   "code": "DgyqBeeJFK8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgyp8JtIXtE": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796956088,
-   "code": "Dgyp8JtIXtE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgypN78z3ye": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796955709,
-   "code": "DgypN78z3ye",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgyo774JH6s": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796955575,
-   "code": "Dgyo774JH6s",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-urs-festival",
-   "scene": "general",
-   "head": [
-    "Faith In Supreme Court"
-   ],
-   "sub": "Dargah secretary expresses faith in judges for justice.",
-   "photo": "historic temple gateway",
-   "caption": "🏛️ Dargah secretary reposes faith in the judiciary!\n\n📍 Speaking in Madurai, Arif Khan, the Dargah school secretary, stated they have full faith in the honorable judges regarding the Thiruparankundram issue.\n\n⚖️ He expressed confidence that justice will certainly prevail.\n\nWhat are your thoughts on this legal matter? 👇",
-   "tags": [
-    "Madurai news",
-    "Tamil Nadu courts",
-    "Thiruparankundram",
-    "Supreme Court India",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "DgyobknFJdZ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796955346,
-   "code": "DgyobknFJdZ",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Tranquiliser Administered"
-   ],
-   "sub": "Forest department confirms tranquiliser given to tiger.",
-   "photo": "forest wildlife rescue",
-   "caption": "🐅 Tranquiliser administered to the escaped tiger in Vandalur!\n\n📍 The forest department confirmed that a tranquiliser dose has been given to the animal.\n\n🚨 Live updates from the scene indicate intensive efforts are underway to safely secure the tiger.\n\nDid you expect this development in the rescue? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "DgyvDVSGozY": {
-   "source": "thanthitv",
-   "createdUtc": 1796958749,
-   "code": "DgyvDVSGozY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "child"
-  },
-  "Dgyt-cauzJE": {
-   "source": "thanthitv",
-   "createdUtc": 1796958187,
-   "code": "Dgyt-cauzJE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgytvCMGvB4": {
-   "source": "thanthitv",
-   "createdUtc": 1796958059,
-   "code": "DgytvCMGvB4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgytlgXD6gr": {
-   "source": "thanthitv",
-   "createdUtc": 1796958006,
-   "code": "DgytlgXD6gr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgytMA7tuyz": {
-   "source": "thanthitv",
-   "createdUtc": 1796957775,
-   "code": "DgytMA7tuyz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgys8IDtNrL": {
-   "source": "thanthitv",
-   "createdUtc": 1796957688,
-   "code": "Dgys8IDtNrL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgyszFgjotK": {
-   "source": "thanthitv",
-   "createdUtc": 1796957600,
-   "code": "DgyszFgjotK",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgyrsOnBv3j": {
-   "source": "thanthitv",
-   "createdUtc": 1796956990,
-   "code": "DgyrsOnBv3j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgyu8rGDaHq": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796958767,
-   "code": "Dgyu8rGDaHq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgytsbDs0ib": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796958130,
-   "code": "DgytsbDs0ib",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgytW0DhK35": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796957970,
-   "code": "DgytW0DhK35",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "DgytULTgZuu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796957970,
-   "code": "DgytULTgZuu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "DgytKeoAcrT": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796957785,
-   "code": "DgytKeoAcrT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgysyj9FDXw": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796957669,
-   "code": "Dgysyj9FDXw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgyrc4aji5G": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796956870,
-   "code": "Dgyrc4aji5G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgyq_FmCJzo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796956692,
-   "code": "Dgyq_FmCJzo",
-   "rising": true,
-   "status": "unjudged"
-  },
   "DgyymlQmxNu": {
    "source": "news18tamilnadu",
    "createdUtc": 1796960648,
@@ -302,126 +21,6 @@
    "code": "DgywxY0CQEd",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgysDEHibjr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796957175,
-   "code": "DgysDEHibjr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgysAkHCez0": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796957154,
-   "code": "DgysAkHCez0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgyporYDry5": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796955946,
-   "code": "DgyporYDry5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgyofeMCeyY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796955310,
-   "code": "DgyofeMCeyY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pamban-fishermen-arrest"
-  },
-  "DgyuT2XhbY4": {
-   "source": "news7tamil",
-   "createdUtc": 1796958361,
-   "code": "DgyuT2XhbY4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgytyufhwEa": {
-   "source": "news7tamil",
-   "createdUtc": 1796958090,
-   "code": "DgytyufhwEa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgytXBiB43g": {
-   "source": "news7tamil",
-   "createdUtc": 1796957862,
-   "code": "DgytXBiB43g",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgytAamhHZv": {
-   "source": "news7tamil",
-   "createdUtc": 1796957678,
-   "code": "DgytAamhHZv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgyrhrmhBnQ": {
-   "source": "news7tamil",
-   "createdUtc": 1796956902,
-   "code": "DgyrhrmhBnQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pamban-fishermen-arrest"
-  },
-  "DgyrGgyBM3F": {
-   "source": "news7tamil",
-   "createdUtc": 1796956679,
-   "code": "DgyrGgyBM3F",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgyqiNghp9f": {
-   "source": "news7tamil",
-   "createdUtc": 1796956382,
-   "code": "DgyqiNghp9f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgyoxbvhBvI": {
-   "source": "news7tamil",
-   "createdUtc": 1796955458,
-   "code": "DgyoxbvhBvI",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgyt2NBhpzB": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796958120,
-   "code": "Dgyt2NBhpzB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgyrTX3heOq": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796956786,
-   "code": "DgyrTX3heOq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International leadership change outside India and Tamil Nadu."
-  },
-  "DgypSjuBMmw": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796955731,
-   "code": "DgypSjuBMmw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kallakurichi-school-crime"
   },
   "Dgy1gYQSJeO": {
    "source": "indiatoday",
@@ -446,22 +45,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgyr97QSF7H": {
-   "source": "indiatoday",
-   "createdUtc": 1796957204,
-   "code": "Dgyr97QSF7H",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Out-of-state assembly protest without direct impact on Tamil Nadu or Chennai."
-  },
-  "DgyqdrDDUxt": {
-   "source": "indiatoday",
-   "createdUtc": 1796956343,
-   "code": "DgyqdrDDUxt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news regarding Nobel Peace Prize reactions and the ICC."
   },
   "Dgy2ETDp9c-": {
    "source": "abpnadu",
@@ -491,39 +74,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgyutQ6J-Mb": {
-   "source": "abpnadu",
-   "createdUtc": 1796958570,
-   "code": "DgyutQ6J-Mb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgyugkFJkyY": {
-   "source": "abpnadu",
-   "createdUtc": 1796958465,
-   "code": "DgyugkFJkyY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgytpzeDLxZ": {
-   "source": "abpnadu",
-   "createdUtc": 1796958075,
-   "code": "DgytpzeDLxZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement without sufficient detail on the incident or local impact."
-  },
-  "DgyqcVQpOaL": {
-   "source": "abpnadu",
-   "createdUtc": 1796956334,
-   "code": "DgyqcVQpOaL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pamban-fishermen-arrest"
   },
   "Dgy5QSjzgin": {
    "source": "jayaplusnews",
@@ -595,22 +145,6 @@
    "status": "skipped",
    "reason": "Photo galleries"
   },
-  "Dgytt0NBXkZ": {
-   "source": "timesofindia",
-   "createdUtc": 1796958005,
-   "code": "Dgytt0NBXkZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgyq36KhUxB": {
-   "source": "timesofindia",
-   "createdUtc": 1796956613,
-   "code": "Dgyq36KhUxB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dgy4BhOnE-w": {
    "source": "ndtv",
    "createdUtc": 1796963401,
@@ -651,30 +185,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgymaB7vMN8": {
-   "source": "ndtv",
-   "createdUtc": 1796958003,
-   "code": "DgymaB7vMN8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths"
-  },
-  "DgyqyDEnAN7": {
-   "source": "ndtv",
-   "createdUtc": 1796956502,
-   "code": "DgyqyDEnAN7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "DgypSAVtT1w": {
-   "source": "ndtv",
-   "createdUtc": 1796955844,
-   "code": "DgypSAVtT1w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgy5rApTzJ7": {
    "source": "hindustantimes",
    "createdUtc": 1796964305,
@@ -699,14 +209,6 @@
    "status": "skipped",
    "reason": "Opinion piece/editorial with no local breaking news event"
   },
-  "DgyqR15H5aT": {
-   "source": "hindustantimes",
-   "createdUtc": 1796956246,
-   "code": "DgyqR15H5aT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National court proceeding involving minor local parties with no Chennai connection"
-  },
   "Dgy4M07iOvB": {
    "source": "indianexpress",
    "createdUtc": 1796963641,
@@ -730,21 +232,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Newspaper promo/gallery post"
-  },
-  "DgxLOq0iNdL": {
-   "source": "indianexpress",
-   "createdUtc": 1796958001,
-   "code": "DgxLOq0iNdL",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgyqQiQkYh3": {
-   "source": "indianexpress",
-   "createdUtc": 1796956202,
-   "code": "DgyqQiQkYh3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Exclusive profile piece rather than a direct breaking news event for Chennai"
   },
   "Dgy6Hl9OHYU": {
    "source": "timesnow",
@@ -23002,6 +22489,301 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6dkYkhJue": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797218021,
+   "code": "Dg6dkYkhJue",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6dF9yh4kK": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797217856,
+   "code": "Dg6dF9yh4kK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6aw0wBRBS": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797216627,
+   "code": "Dg6aw0wBRBS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6Z-neBVAa": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797216226,
+   "code": "Dg6Z-neBVAa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6Y0BfB0MG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797215603,
+   "code": "Dg6Y0BfB0MG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6YLNkBmyc": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797215325,
+   "code": "Dg6YLNkBmyc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6XbelBuIe": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797214847,
+   "code": "Dg6XbelBuIe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6WNpyBhYN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797214245,
+   "code": "Dg6WNpyBhYN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6a-cXoQXd": {
+   "source": "indiatoday",
+   "createdUtc": 1797216684,
+   "code": "Dg6a-cXoQXd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "politics",
+   "head": [
+    "Modi Receives Gita in Miami"
+   ],
+   "sub": "Indian diaspora presents special edition at G20",
+   "photo": "Bhagavad Gita book",
+   "caption": "🙏 Prime Minister Narendra Modi was presented with a special edition of the Bhagavad Gita by members of the Indian diaspora in Miami!\n\n📖 The presentation took place at Loews Coral Gables upon his arrival for the 21st G20 Leaders' Summit. The event was part of the Song of the Soul – Bhagavad Gita Exhibition, featuring artwork inspired by the ancient scripture.\n\n🤝 During the visit, the Prime Minister also interacted warmly with members of the Indian community who had gathered to meet him.\n\nHave you attended any cultural exhibitions recently? 👇",
+   "tags": [
+    "PM Modi Miami visit",
+    "Bhagavad Gita exhibition",
+    "G20 Summit 2026",
+    "Tamil Nadu news",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6ZGuUSJq3": {
+   "source": "indiatoday",
+   "createdUtc": 1797215716,
+   "code": "Dg6ZGuUSJq3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tim-cook-modi-g20",
+   "scene": "business",
+   "head": [
+    "Modi Meets Apple's Tim Cook"
+   ],
+   "sub": "Discussions held on expanding manufacturing in India",
+   "photo": "Apple iPhone store",
+   "caption": "🤝 Prime Minister Narendra Modi met Apple Executive Chair and former CEO Tim Cook on the sidelines of the G20 Leaders' Summit in Miami!\n\n🏭 The Prime Minister highlighted Apple's expanding manufacturing footprint in India and the integration of Indian companies into global supply chains during the meeting, according to MEA Spokesperson Randhir Jaiswal.\n\n🇮🇳 PM Modi welcomed Apple as a trusted partner in India's journey toward becoming a global hub for manufacturing, innovation, and technology.\n\nWhat do you think of Apple's growing manufacturing presence in India? 👇",
+   "tags": [
+    "PM Modi Tim Cook meeting",
+    "Apple India manufacturing",
+    "G20 Summit",
+    "Chennai business",
+    "Tamil Nadu tech"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6ZGCcmE8F": {
+   "source": "indiatoday",
+   "createdUtc": 1797215672,
+   "code": "Dg6ZGCcmE8F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6X4gFSFt8": {
+   "source": "indiatoday",
+   "createdUtc": 1797215078,
+   "code": "Dg6X4gFSFt8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "modi-miami-exhibition"
+  },
+  "Dg6VcrwSBkX": {
+   "source": "indiatoday",
+   "createdUtc": 1797213764,
+   "code": "Dg6VcrwSBkX",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "general",
+   "head": [
+    "IndiGo Cancels 269 Flights"
+   ],
+   "sub": "Global Microsoft outage disrupts airline operations",
+   "photo": "airplane in sky",
+   "caption": "✈️ IndiGo has cancelled 269 flights scheduled for December 14 due to a global Microsoft service outage!\n\n💻 The technical disruption has affected some of the airline's systems and online services, prompting schedule adjustments.\n\n🔄 Affected passengers can choose a full refund or free rescheduling on the same sector, with the airline advising travelers to check their flight status before heading to the airport.\n\nHave your travel plans ever been disrupted by a tech outage? 👇",
+   "tags": [
+    "IndiGo flight cancellations",
+    "Microsoft outage",
+    "Chennai airport news",
+    "Tamil Nadu travel",
+    "flight status today"
+   ],
+   "urgent": true,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6Utm8yLmY": {
+   "source": "indiatoday",
+   "createdUtc": 1797213405,
+   "code": "Dg6Utm8yLmY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6SNObIEa_": {
+   "source": "indiatoday",
+   "createdUtc": 1797212090,
+   "code": "Dg6SNObIEa_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-sundar-pichai-g20",
+   "scene": "business",
+   "head": [
+    "Modi Meets Sundar Pichai"
+   ],
+   "sub": "Vizag data centre and AI development discussed",
+   "photo": "computer servers",
+   "caption": "💻 Prime Minister Narendra Modi met Google and Alphabet CEO Sundar Pichai on the sidelines of the G20 Summit 2026!\n\n🤖 The two leaders discussed Google's upcoming data centre project in Visakhapatnam, the development of artificial intelligence in India, and the company's various initiatives across healthcare, education, and agriculture.\n\n🌍 The meeting emphasized expanding technological collaboration and digital growth in the country.\n\nWhich Google service do you use the most every day? 👇",
+   "tags": [
+    "Sundar Pichai PM Modi meeting",
+    "Google Vizag data centre",
+    "AI development India",
+    "Tamil Nadu tech news",
+    "Chennai business update"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6QH6VmCjG": {
+   "source": "indiatoday",
+   "createdUtc": 1797210969,
+   "code": "Dg6QH6VmCjG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "microsoft-global-outage-indigo"
+  },
+  "Dg6cfk7AQ4w": {
+   "source": "abpnadu",
+   "createdUtc": 1797217518,
+   "code": "Dg6cfk7AQ4w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6cJ_ZJrzE": {
+   "source": "abpnadu",
+   "createdUtc": 1797217279,
+   "code": "Dg6cJ_ZJrzE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6Yr2Fpy1x": {
+   "source": "abpnadu",
+   "createdUtc": 1797215459,
+   "code": "Dg6Yr2Fpy1x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6XVcmJjrl": {
+   "source": "abpnadu",
+   "createdUtc": 1797214751,
+   "code": "Dg6XVcmJjrl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "china-earthquake-baiyin"
+  },
+  "Dg6U1bsJKrA": {
+   "source": "abpnadu",
+   "createdUtc": 1797213440,
+   "code": "Dg6U1bsJKrA",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6TfToEjjz": {
+   "source": "abpnadu",
+   "createdUtc": 1797212772,
+   "code": "Dg6TfToEjjz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "thilakavathi-powerlifting-medals",
+   "scene": "general",
+   "head": [
+    "Journalist Wins Powerlifting"
+   ],
+   "sub": "Thilakavathi Sivapragasam shines on world stage",
+   "photo": "heavy gym weights",
+   "caption": "🏋️‍♀️ Journalist Thilakavathi Sivapragasam has achieved global glory by becoming a powerlifter and winning on the world stage!\n\n🏆 The inspiring athlete has made waves with her remarkable feat at the international level, transitioning from journalism to competitive powerlifting.\n\n🌟 Her dedication and success at the Asian Games have brought immense pride to the sporting community.\n\nDid this incredible achievement inspire you today? 👇",
+   "tags": [
+    "Thilakavathi Sivapragasam",
+    "powerlifting athlete",
+    "Tamil Nadu sports",
+    "Chennai achiever",
+    "Asian Games news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg6Ry7dJYZS": {
+   "source": "abpnadu",
+   "createdUtc": 1797211846,
+   "code": "Dg6Ry7dJYZS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6QpFNEqW4": {
+   "source": "abpnadu",
+   "createdUtc": 1797211271,
+   "code": "Dg6QpFNEqW4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24053,5 +23835,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
