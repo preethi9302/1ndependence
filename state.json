@@ -1,220 +1,5 @@
 {
  "posts": {
-  "DgzNv7YSWej": {
-   "source": "indiatoday",
-   "createdUtc": 1796974846,
-   "code": "DgzNv7YSWej",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Mumbai restaurant licence issue outside Tamil Nadu."
-  },
-  "DgzNXlNyRaI": {
-   "source": "indiatoday",
-   "createdUtc": 1796974646,
-   "code": "DgzNXlNyRaI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Karnataka assembly legislation."
-  },
-  "DgzLNEfSkzb": {
-   "source": "indiatoday",
-   "createdUtc": 1796973554,
-   "code": "DgzLNEfSkzb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensory topic or low local relevance for Chennai"
-  },
-  "DgzNVsEptor": {
-   "source": "abpnadu",
-   "createdUtc": 1796974629,
-   "code": "DgzNVsEptor",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political statement by Udhayanidhi Stalin on alliances."
-  },
-  "DgzMXekpdZW": {
-   "source": "abpnadu",
-   "createdUtc": 1796974217,
-   "code": "DgzMXekpdZW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Tiger Search"
-   ],
-   "sub": "Intense overnight operation to tranquilize Tiger T37.",
-   "photo": "forest rescue operation wildlife",
-   "caption": "🐅 Dramatic rescue operations continue inside Vandalur Zoo!\n\n📍 Forest department teams worked through the night in an intense operation involving tranquilizer darts to secure Tiger T37.\n\n🌲 Officials are tirelessly tracking the animal as it moves through the area.\n\nHave you heard about this wildlife rescue? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai tiger escape",
-    "Tamil Nadu forest department",
-    "Vandalur news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgzLBQtklHu": {
-   "source": "abpnadu",
-   "createdUtc": 1796973447,
-   "code": "DgzLBQtklHu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzOER5T8ji": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796975013,
-   "code": "DgzOER5T8ji",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine district collector visit with no major impact on daily life."
-  },
-  "DgzNzYUTymu": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796974875,
-   "code": "DgzNzYUTymu",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "yogi-babu-arjun-per-pathu",
-   "scene": "cinema",
-   "head": [
-    "Yogi Babu's 300th Film"
-   ],
-   "sub": "Arjunan Per Pathu releases on Jan 1, 2027.",
-   "photo": "film slate movie clapperboard",
-   "caption": "🎬 Yogi Babu hits a major milestone in Kollywood!\n\n🏢 Comedian Yogi Babu's 300th film titled ‘Arjunan Per Pathu’ has been officially announced for release.\n\n📅 The movie is scheduled to hit the big screens on January 1, 2027.\n\nHave you been following Yogi Babu's career? 👇",
-   "tags": [
-    "Yogi Babu",
-    "Tamil cinema news",
-    "Kollywood updates",
-    "Chennai entertainment",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgzNVAvTGTp": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796974626,
-   "code": "DgzNVAvTGTp",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "vadipatti-farmers-protest",
-   "scene": "politics",
-   "head": [
-    "Farmers Protest in Vadipatti"
-   ],
-   "sub": "Over 200 farmers siege PWD office over water sharing.",
-   "photo": "farmers protest crowd India",
-   "caption": "🌾 Tension erupts over Vaigai river water sharing in Madurai district!\n\n📍 Over 200 farmers staged a protest by surrounding the PWD office in Vadipatti.\n\n💧 The agitation was led over the Vaigai basin water sharing dispute affecting local agriculture.\n\nHave you faced water sharing issues in your area? 👇\n\n[Vadipatti protest, Madurai news, Tamil Nadu farmers, Vaigai water sharing, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Vadipatti protest",
-    "Madurai news",
-    "Tamil Nadu farmers",
-    "Vaigai water sharing",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzNVAvTGTp.jpg",
-   "photoPage": "https://www.flickr.com/photos/8831683@N05/5565020428",
-   "credit": "Photo: mrbichel · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796984172/focoldh6gxnprmehk8zz.jpg",
-   "publishingAt": 1796984102
-  },
-  "DgzMixTzf5p": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796974206,
-   "code": "DgzMixTzf5p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interview anecdote about an on-set incident."
-  },
-  "DgzMi6jTvE2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796974205,
-   "code": "DgzMi6jTvE2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political opinion and criticism."
-  },
-  "DgzLqYHzaS2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796973802,
-   "code": "DgzLqYHzaS2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine court petition dismissal for a political figure."
-  },
-  "DgzKt4BzFJZ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796973305,
-   "code": "DgzKt4BzFJZ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "ilaiyaraaja-simran-movie-pooja",
-   "scene": "cinema",
-   "head": [
-    "Ilaiyaraaja & Simran"
-   ],
-   "sub": "New movie pooja video released.",
-   "photo": "film slate movie pooja",
-   "caption": "🎬 Ilaiyaraaja and Simran team up for a new movie!\n\n🎥 A pooja video of the upcoming film featuring music by Ilaiyaraaja and starring Simran has been released.\n\n🍿 Are you excited for this musical combination? Tell us in the comments! 👇",
-   "tags": [
-    "Ilaiyaraaja",
-    "Simran",
-    "Tamil Cinema",
-    "Chennai cinema",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgzKy3-zbIc": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796973298,
-   "code": "DgzKy3-zbIc",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "tamilisai-modi-bharathi",
-   "scene": "politics",
-   "head": [
-    "Modi is Bharathi"
-   ],
-   "sub": "Tamilisai Soundararajan praises PM Narendra Modi.",
-   "photo": "Indian flag political event",
-   "caption": "🗣️ Tamilisai Soundararajan compares PM Modi to Bharathiyar!\n\n🇮🇳 Tamilisai Soundararajan stated that they see Prime Minister Narendra Modi as the reincarnation of Bharathiyar.\n\n💭 What are your thoughts on this statement? Let us know below! 👇",
-   "tags": [
-    "Tamilisai Soundararajan",
-    "Narendra Modi",
-    "BJP Tamil Nadu",
-    "Chennai politics",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "DgzRCg4jLH9": {
    "source": "timesofindia",
    "createdUtc": 1796976606,
@@ -231,46 +16,6 @@
    "status": "skipped",
    "reason": "Promo post."
   },
-  "DgzNL0jSx46": {
-   "source": "timesofindia",
-   "createdUtc": 1796974618,
-   "code": "DgzNL0jSx46",
-   "rising": false,
-   "status": "skipped",
-   "reason": "News from Jammu and Kashmir (Kathua), not relevant to Chennai or Tamil Nadu."
-  },
-  "DgzLtuPHABL": {
-   "source": "timesofindia",
-   "createdUtc": 1796973814,
-   "code": "DgzLtuPHABL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "News from Delhi, not relevant to Chennai or Tamil Nadu."
-  },
-  "DgzLnrfk46j": {
-   "source": "timesofindia",
-   "createdUtc": 1796973762,
-   "code": "DgzLnrfk46j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political statement from Uttarakhand, not relevant to Chennai or Tamil Nadu."
-  },
-  "DgzN0k4B52V": {
-   "source": "ndtv",
-   "createdUtc": 1796974958,
-   "code": "DgzN0k4B52V",
-   "rising": true,
-   "status": "skipped",
-   "reason": "News from Bihar (Darbhanga), not relevant to Chennai or Tamil Nadu."
-  },
-  "DgzKxCjnJfg": {
-   "source": "ndtv",
-   "createdUtc": 1796973279,
-   "code": "DgzKxCjnJfg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life and appeal is low for local audience."
-  },
   "DgzPllOn8af": {
    "source": "hindustantimes",
    "createdUtc": 1796975807,
@@ -286,22 +31,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime / legal case involving children, which falls under sensitive topics."
-  },
-  "DgylN5QxWFK": {
-   "source": "hindustantimes",
-   "createdUtc": 1796975103,
-   "code": "DgylN5QxWFK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece / article without direct local Chennai news relevance."
-  },
-  "DgzNmCzBwAk": {
-   "source": "hindustantimes",
-   "createdUtc": 1796974764,
-   "code": "DgzNmCzBwAk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo post."
   },
   "DgzPakUkUzk": {
    "source": "indianexpress",
@@ -359,22 +88,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
   },
-  "DgzNQYFhmrR": {
-   "source": "timesnow",
-   "createdUtc": 1796974620,
-   "code": "DgzNQYFhmrR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened, international news"
-  },
-  "DgzNCUMydC2": {
-   "source": "timesnow",
-   "createdUtc": 1796974505,
-   "code": "DgzNCUMydC2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statements and political reactions"
-  },
   "DgzT7gdBCMR": {
    "source": "cnnnews18",
    "createdUtc": 1796978173,
@@ -406,38 +119,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: animal death, wildlife hunting"
-  },
-  "DgzOEqROPEK": {
-   "source": "cnnnews18",
-   "createdUtc": 1796975016,
-   "code": "DgzOEqROPEK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime, attempted murder"
-  },
-  "DgzNnwLRtC9": {
-   "source": "cnnnews18",
-   "createdUtc": 1796974817,
-   "code": "DgzNnwLRtC9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened, lacks local connection"
-  },
-  "DgzM3E4iIRN": {
-   "source": "cnnnews18",
-   "createdUtc": 1796974377,
-   "code": "DgzM3E4iIRN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political protest, procedural assembly events"
-  },
-  "DgzMHTWiCRf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796973986,
-   "code": "DgzMHTWiCRf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgzVxlTjNbO": {
    "source": "polimernews",
@@ -649,22 +330,6 @@
     "chennai"
    ]
   },
-  "DgzOAkFFKvV": {
-   "source": "sunnews",
-   "createdUtc": 1796974992,
-   "code": "DgzOAkFFKvV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips, memes or general wishes"
-  },
-  "DgzNgMEo-qC": {
-   "source": "sunnews",
-   "createdUtc": 1796974717,
-   "code": "DgzNgMEo-qC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "DgzXU5clA1w": {
    "source": "the_hindu",
    "createdUtc": 1796979886,
@@ -707,29 +372,6 @@
    "createdUtc": 1796978686,
    "code": "DgzVAnnDvG7",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgzNfK1Cn4f": {
-   "source": "the_hindu",
-   "createdUtc": 1796974760,
-   "code": "DgzNfK1Cn4f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzNYmSB9qt": {
-   "source": "the_hindu",
-   "createdUtc": 1796974652,
-   "code": "DgzNYmSB9qt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: death"
-  },
-  "DgzK5oLt9bv": {
-   "source": "the_hindu",
-   "createdUtc": 1796973349,
-   "code": "DgzK5oLt9bv",
-   "rising": true,
    "status": "unjudged"
   },
   "Dgzb0hvpEn_": {
@@ -886,13 +528,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgzMFatjNtm": {
-   "source": "newindianexpress",
-   "createdUtc": 1796974003,
-   "code": "DgzMFatjNtm",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgze7rKRlTX": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796984053,
@@ -1019,14 +654,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive child death topic"
-  },
-  "DgzMUfYuBgy": {
-   "source": "thenewsminute",
-   "createdUtc": 1796974131,
-   "code": "DgzMUfYuBgy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo or informational video clip"
   },
   "DgzikkehWQt": {
    "source": "news7tamil",
@@ -23067,6 +22694,268 @@
     "breaking",
     "major"
    ]
+  },
+  "Dg67zP5CPJZ": {
+   "source": "indianexpress",
+   "createdUtc": 1797233873,
+   "code": "Dg67zP5CPJZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague caption about Meta technical difficulties without specific local impact or details."
+  },
+  "Dg6mWZ_kiqB": {
+   "source": "indianexpress",
+   "createdUtc": 1797230702,
+   "code": "Dg6mWZ_kiqB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg6zItEib2B": {
+   "source": "indianexpress",
+   "createdUtc": 1797229334,
+   "code": "Dg6zItEib2B",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "business",
+   "head": [
+    "IndiGo Flights Grounded"
+   ],
+   "sub": "Global Microsoft Azure outage cancels 281 flights.",
+   "photo": "airport departures board",
+   "caption": "✈️ A global Microsoft Azure outage severely disrupted IndiGo operations on Monday, December 14.\n\ncancelations A total of 281 flights were cancelled across the airline's network by 8.30 am, affecting thousands of passengers.\n\nnetwork Technical teams scrambled to restore systems as aviation authorities monitored the widespread IT failure.\n\nWere your travel plans affected by this? 👇",
+   "tags": [
+    "Chennai airport",
+    "Tamil Nadu travel",
+    "IndiGo flight cancellation",
+    "Microsoft Azure outage",
+    "global IT failure"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6xPvuCT2e": {
+   "source": "indianexpress",
+   "createdUtc": 1797228748,
+   "code": "Dg6xPvuCT2e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg67gJfQ7Jy": {
+   "source": "timesnow",
+   "createdUtc": 1797233712,
+   "code": "Dg67gJfQ7Jy",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-vizag",
+   "scene": "cricket",
+   "head": [
+    "Fans Rage At Gambhir"
+   ],
+   "sub": "India suffers a six-wicket defeat against Sri Lanka.",
+   "photo": "cricket stadium crowd",
+   "caption": "🏏 India head coach Gautam Gambhir faced the wrath of fans in Vizag after Sri Lanka handed India a six-wicket defeat in the opening ODI.\n\nruns Despite centuries from Virat Kohli and Rohit Sharma, India failed to defend a total of 340, with Sri Lanka completing the chase in just 42.1 overs.\n\nfans Fans also expressed frustration over Mohammed Siraj's continued omission from India's playing XI during the match.\n\nWere you watching this match? 👇",
+   "tags": [
+    "Chennai sports",
+    "Tamil Nadu cricket fans",
+    "Gautam Gambhir",
+    "India vs Sri Lanka",
+    "Virat Kohli century"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg66Hk5BY2C": {
+   "source": "timesnow",
+   "createdUtc": 1797232987,
+   "code": "Dg66Hk5BY2C",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "Dg65aDeyWGc": {
+   "source": "timesnow",
+   "createdUtc": 1797232665,
+   "code": "Dg65aDeyWGc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Uttar Pradesh minister crying over reservation is not relevant to Chennai or Tamil Nadu readers."
+  },
+  "Dg65Wb_hXly": {
+   "source": "timesnow",
+   "createdUtc": 1797232585,
+   "code": "Dg65Wb_hXly",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg64VH_BWOv": {
+   "source": "timesnow",
+   "createdUtc": 1797232050,
+   "code": "Dg64VH_BWOv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Raghav Chadha joining BJP in Punjab has no connection to Chennai or Tamil Nadu daily life."
+  },
+  "Dg63_bYujxy": {
+   "source": "timesnow",
+   "createdUtc": 1797231898,
+   "code": "Dg63_bYujxy",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "meta-global-outage",
+   "scene": "general",
+   "head": [
+    "Meta Platforms Hit Out"
+   ],
+   "sub": "WhatsApp, Instagram and Facebook down globally.",
+   "photo": "smartphone screen error",
+   "caption": "📱 Meta platforms including WhatsApp, Instagram and Facebook experienced a sudden and widespread outage on Monday.\n\nissues Users reported slow performance and login issues while trying to access the popular social media applications.\n\nservices Platforms faced widespread disruptions globally before services began recovering.\n\nDid your apps stop working too? 👇",
+   "tags": [
+    "Chennai technology",
+    "Tamil Nadu internet",
+    "Meta outage",
+    "WhatsApp down",
+    "Instagram crash"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg63yPCBPrD": {
+   "source": "timesnow",
+   "createdUtc": 1797231801,
+   "code": "Dg63yPCBPrD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg63fpMB2-V": {
+   "source": "timesnow",
+   "createdUtc": 1797231611,
+   "code": "Dg63fpMB2-V",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mallepally-lift-accident"
+  },
+  "Dg68b5bB8HJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797234244,
+   "code": "Dg68b5bB8HJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "chennai",
+   "head": [
+    "CM Vijay Meets Officials"
+   ],
+   "sub": "Reviewing the safe capture of the Vandalur tiger.",
+   "photo": "forest office secretariat building",
+   "caption": "🐅 Tamil Nadu Chief Minister C. Joseph Vijay met Forest Minister R.V. Ranjith Kumar and senior forest officials at the Secretariat on December 14.\n\n🌳 The high-level meeting followed the successful capture of the tiger that had escaped from Arignar Anna Zoological Park in Vandalur.\n\n📋 Officials briefed the Chief Minister on the safe operation, with senior forest department representatives also present at the Secretariat.\n\nHave you been following this tiger rescue? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Vandalur zoo tiger",
+    "CM Vijay meeting",
+    "Chennai animals"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics",
+    "major"
+   ]
+  },
+  "Dg66pSsjvpB": {
+   "source": "cnnnews18",
+   "createdUtc": 1797233262,
+   "code": "Dg66pSsjvpB",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "accenture-iit-placement-withdrawals",
+   "scene": "business",
+   "head": [
+    "IITs Allege Job Fraud"
+   ],
+   "sub": "Accenture withdraws 80 offers over suspected cheating.",
+   "photo": "university campus building",
+   "caption": "💼 Accenture has reportedly withdrawn around 80 IIT placement offers over suspected cheating during virtual recruitment assessments.\n\nstudents The move has left nearly 50 students without jobs, though 30 managed to secure alternative placements elsewhere.\n\nmeeting The incident has triggered an emergency meeting of the All IITs Placement Committee as institutions seek clarity from the company.\n\nHave you heard about campus placement issues? 👇",
+   "tags": [
+    "Chennai education",
+    "Tamil Nadu jobs",
+    "IIT placements",
+    "Accenture job withdrawal",
+    "campus recruitment news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg65nWWucGV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797232799,
+   "code": "Dg65nWWucGV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg64TjbhdEb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797232080,
+   "code": "Dg64TjbhdEb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "Dg625xjDuvj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797231300,
+   "code": "Dg625xjDuvj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg6zsqBDdaN": {
+   "source": "cnnnews18",
+   "createdUtc": 1797229620,
+   "code": "Dg6zsqBDdaN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg6zdhBlHHi": {
+   "source": "cnnnews18",
+   "createdUtc": 1797229496,
+   "code": "Dg6zdhBlHHi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg6zEjnBEqM": {
+   "source": "cnnnews18",
+   "createdUtc": 1797229342,
+   "code": "Dg6zEjnBEqM",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24156,5 +24045,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
