@@ -8,22 +8,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
-  "Dg0e_uBhFIX": {
-   "source": "indiatoday",
-   "createdUtc": 1797017405,
-   "code": "Dg0e_uBhFIX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg0e8Fkhr2j": {
-   "source": "ndtv",
-   "createdUtc": 1797017404,
-   "code": "Dg0e8Fkhr2j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg0swsNpxXm": {
    "source": "indianexpress",
    "createdUtc": 1797024605,
@@ -31,14 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0e7ZvJyL-": {
-   "source": "indianexpress",
-   "createdUtc": 1797017405,
-   "code": "Dg0e7ZvJyL-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg0vk3FlW2K": {
    "source": "cnnnews18",
@@ -164,15 +140,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine film pre-release event statements."
-  },
-  "Dg0e3jBjdda": {
-   "source": "polimernews",
-   "createdUtc": 1797017412,
-   "code": "Dg0e3jBjdda",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate story already handled.",
-   "story": "makkal-kaavalan-thirumavalavan"
   },
   "Dg0nwGqk9rN": {
    "source": "thanthitv",
@@ -23087,6 +23054,76 @@
    "code": "Dg8AEEnBzkj",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg8EOCxjx0e": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797271862,
+   "code": "Dg8EOCxjx0e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg76pmqgYHo": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797266820,
+   "code": "Dg76pmqgYHo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dg76ccqAXcV": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797266712,
+   "code": "Dg76ccqAXcV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg78fBdzfIN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797267857,
+   "code": "Dg78fBdzfIN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg78HHeAYO8": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797267586,
+   "code": "Dg78HHeAYO8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg7755kiQW4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797267497,
+   "code": "Dg7755kiQW4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg77Jg2BsQx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797267127,
+   "code": "Dg77Jg2BsQx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Debate show clip"
+  },
+  "Dg77FtFgYyz": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797267050,
+   "code": "Dg77FtFgYyz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg764LAheSD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797266986,
+   "code": "Dg764LAheSD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Debate show clip"
   }
  },
  "published": [
@@ -24212,5 +24249,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
