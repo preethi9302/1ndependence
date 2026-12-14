@@ -1,88 +1,5 @@
 {
  "posts": {
-  "Dgym_G1Oa-O": {
-   "source": "timesnow",
-   "createdUtc": 1796954520,
-   "code": "Dgym_G1Oa-O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news without local connection"
-  },
-  "DgyoAmniM2G": {
-   "source": "cnnnews18",
-   "createdUtc": 1796955056,
-   "code": "DgyoAmniM2G",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic / Celebrity news without local relevance"
-  },
-  "DgymjoWiN1L": {
-   "source": "cnnnews18",
-   "createdUtc": 1796954295,
-   "code": "DgymjoWiN1L",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/International record news without local relevance"
-  },
-  "DgylRePMetV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796953625,
-   "code": "DgylRePMetV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
-  "DgyncKuOS2-": {
-   "source": "polimernews",
-   "createdUtc": 1796954862,
-   "code": "DgyncKuOS2-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: Child crime and murder"
-  },
-  "DgynQXaBDcQ": {
-   "source": "polimernews",
-   "createdUtc": 1796954757,
-   "code": "DgynQXaBDcQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgynVwOI7dU": {
-   "source": "polimernews",
-   "createdUtc": 1796954707,
-   "code": "DgynVwOI7dU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgym4gcJaLr": {
-   "source": "polimernews",
-   "createdUtc": 1796954525,
-   "code": "Dgym4gcJaLr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgymmmyFLyV": {
-   "source": "polimernews",
-   "createdUtc": 1796954345,
-   "code": "DgymmmyFLyV",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgymcOKCjdv": {
-   "source": "polimernews",
-   "createdUtc": 1796954263,
-   "code": "DgymcOKCjdv",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgylbm7lNOM": {
-   "source": "polimernews",
-   "createdUtc": 1796953798,
-   "code": "Dgylbm7lNOM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgyrP5coGlL": {
    "source": "sunnews",
    "createdUtc": 1796956830,
@@ -149,44 +66,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "too vague caption"
-  },
-  "DgymQqroMbE": {
-   "source": "sunnews",
-   "createdUtc": 1796954144,
-   "code": "DgymQqroMbE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pamban-fishermen-arrest"
-  },
-  "DgylclSI8R_": {
-   "source": "sunnews",
-   "createdUtc": 1796953717,
-   "code": "DgylclSI8R_",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Update On Escaped Tiger"
-   ],
-   "sub": "Reports state tranquiliser given to Vandalur tiger.",
-   "photo": "zoo entrance park",
-   "caption": "🚨 Tranquiliser given to the tiger that escaped from Vandalur!\n\n📍 Reports emerged stating that the forest department successfully administered a tranquiliser to Tiger T37.\n\n🌲 Authorities are working round the clock to handle the situation safely.\n\nWhat are your thoughts on the rescue operation? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai breaking news",
-    "Tamil Nadu forest department",
-    "Vandalur zoo",
-    "Chennai seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
   },
   "DgyrNMGpMUy": {
    "source": "puthiyathalaimurai",
@@ -277,15 +156,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "DgyoLj_BYJq": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796955192,
-   "code": "DgyoLj_BYJq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topics: crime accusations and children",
-   "story": "kallakurichi-school-crime"
   },
   "DgyvDVSGozY": {
    "source": "thanthitv",
@@ -465,13 +335,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "pamban-fishermen-arrest"
   },
-  "DgylvczCdcq": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796953868,
-   "code": "DgylvczCdcq",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgyuT2XhbY4": {
    "source": "news7tamil",
    "createdUtc": 1796958361,
@@ -560,13 +423,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "kallakurichi-school-crime"
   },
-  "DgynbcFhVPR": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796954760,
-   "code": "DgynbcFhVPR",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgy1gYQSJeO": {
    "source": "indiatoday",
    "createdUtc": 1796962136,
@@ -606,20 +462,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International news regarding Nobel Peace Prize reactions and the ICC."
-  },
-  "Dgym3dUS5oc": {
-   "source": "indiatoday",
-   "createdUtc": 1796954508,
-   "code": "Dgym3dUS5oc",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgymIIvE9w0": {
-   "source": "indiatoday",
-   "createdUtc": 1796954070,
-   "code": "DgymIIvE9w0",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dgy2ETDp9c-": {
    "source": "abpnadu",
@@ -766,14 +608,6 @@
    "createdUtc": 1796956613,
    "code": "Dgyq36KhUxB",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgymx3xEgSA": {
-   "source": "timesofindia",
-   "createdUtc": 1796954401,
-   "code": "Dgymx3xEgSA",
-   "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
@@ -23077,6 +22911,97 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6VbSeDhIG": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797213786,
+   "code": "Dg6VbSeDhIG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6UNJLiYWB": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797213110,
+   "code": "Dg6UNJLiYWB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6TX_oGfc_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797212698,
+   "code": "Dg6TX_oGfc_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6ShDuiMUL": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797212225,
+   "code": "Dg6ShDuiMUL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6SLI1iCmW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797212045,
+   "code": "Dg6SLI1iCmW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg6RyAliBfH": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797211840,
+   "code": "Dg6RyAliBfH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6VBfOInWp": {
+   "source": "news7tamil",
+   "createdUtc": 1797213540,
+   "code": "Dg6VBfOInWp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6Uq4johtV": {
+   "source": "news7tamil",
+   "createdUtc": 1797213355,
+   "code": "Dg6Uq4johtV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg6R2wKIiSC": {
+   "source": "news7tamil",
+   "createdUtc": 1797211879,
+   "code": "Dg6R2wKIiSC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6Ob-vo6nc": {
+   "source": "news7tamil",
+   "createdUtc": 1797210086,
+   "code": "Dg6Ob-vo6nc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6NPC7IyMD": {
+   "source": "news7tamil",
+   "createdUtc": 1797209456,
+   "code": "Dg6NPC7IyMD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6MJh-IFjF": {
+   "source": "news7tamil",
+   "createdUtc": 1797208887,
+   "code": "Dg6MJh-IFjF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24128,5 +24053,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
