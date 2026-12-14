@@ -1,48 +1,10 @@
 {
  "posts": {
-  "DgyymlQmxNu": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796960648,
-   "code": "DgyymlQmxNu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgyxK6RiSkf": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796959860,
-   "code": "DgyxK6RiSkf",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgywxY0CQEd": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796959651,
-   "code": "DgywxY0CQEd",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgy1gYQSJeO": {
    "source": "indiatoday",
    "createdUtc": 1796962136,
    "code": "Dgy1gYQSJeO",
    "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgyxeibS653": {
-   "source": "indiatoday",
-   "createdUtc": 1796960062,
-   "code": "DgyxeibS653",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgywf8cyEh0": {
-   "source": "indiatoday",
-   "createdUtc": 1796959543,
-   "code": "Dgywf8cyEh0",
-   "rising": true,
    "status": "skipped",
    "reason": "Routine"
   },
@@ -52,28 +14,6 @@
    "code": "Dgy2ETDp9c-",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgyxaMQpQ-m": {
-   "source": "abpnadu",
-   "createdUtc": 1796959985,
-   "code": "DgyxaMQpQ-m",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgywgAdJUvw": {
-   "source": "abpnadu",
-   "createdUtc": 1796959509,
-   "code": "DgywgAdJUvw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgywObdGO97": {
-   "source": "abpnadu",
-   "createdUtc": 1796959465,
-   "code": "DgywObdGO97",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dgy5QSjzgin": {
    "source": "jayaplusnews",
@@ -169,22 +109,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "Dgyx08hOLmD": {
-   "source": "ndtv",
-   "createdUtc": 1796960281,
-   "code": "Dgyx08hOLmD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgyv_7nnKgC": {
-   "source": "ndtv",
-   "createdUtc": 1796959229,
-   "code": "Dgyv_7nnKgC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dgy5rApTzJ7": {
    "source": "hindustantimes",
    "createdUtc": 1796964305,
@@ -201,14 +125,6 @@
    "status": "skipped",
    "reason": "children"
   },
-  "DgyvaS7EmdG": {
-   "source": "hindustantimes",
-   "createdUtc": 1796958902,
-   "code": "DgyvaS7EmdG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece/editorial with no local breaking news event"
-  },
   "Dgy4M07iOvB": {
    "source": "indianexpress",
    "createdUtc": 1796963641,
@@ -216,22 +132,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "children"
-  },
-  "DgysyUkiyfA": {
-   "source": "indianexpress",
-   "createdUtc": 1796959803,
-   "code": "DgysyUkiyfA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International news with no direct connection to Chennai or Tamil Nadu"
-  },
-  "DgyrV-lCDdX": {
-   "source": "indianexpress",
-   "createdUtc": 1796959202,
-   "code": "DgyrV-lCDdX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Newspaper promo/gallery post"
   },
   "Dgy6Hl9OHYU": {
    "source": "timesnow",
@@ -349,14 +249,6 @@
    "source": "cnnnews18",
    "createdUtc": 1796961989,
    "code": "Dgy1O0lCNkQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgyyEamiCiK": {
-   "source": "cnnnews18",
-   "createdUtc": 1796960331,
-   "code": "DgyyEamiCiK",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -22328,7 +22220,7 @@
    "createdUtc": 1797212014,
    "code": "Dg6SEcQlCvW",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "modi-merz-g20",
    "scene": "politics",
@@ -22337,7 +22229,7 @@
    ],
    "sub": "Leaders discuss trade and defense at G20 summit.",
    "photo": "G20 summit handshake leaders",
-   "caption": "🤝 What key areas did PM Narendra Modi and German leaders focus on during their G20 meeting?\n\n🌍 Prime Minister Narendra Modi met with German Chancellor candidate Friedrich Merz on the sidelines of the G20 Summit.\n\n💬 The high-level discussions centered on deepening bilateral trade, enhancing defense cooperation, and addressing key international matters.\n\n🌐 Both leaders emphasized the importance of stronger strategic partnerships between India and Germany on the global stage.\n\nHow do you view international partnerships impacting local growth? 👇",
+   "caption": "🤝 What key areas did PM Narendra Modi and German leaders focus on during their G20 meeting?\n\n🌍 Prime Minister Narendra Modi met with German Chancellor candidate Friedrich Merz on the sidelines of the G20 Summit.\n\n💬 The high-level discussions centered on deepening bilateral trade, enhancing defense cooperation, and addressing key international matters.\n\n🌐 Both leaders emphasized the importance of stronger strategic partnerships between India and Germany on the global stage.\n\nHow do you view international partnerships impacting local growth? 👇\n\n[Narendra Modi, G20 Summit, India Germany relations, Tamil Nadu global news, Chennai world news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Narendra Modi",
     "G20 Summit",
@@ -22349,7 +22241,12 @@
    "flags": [
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg6SEcQlCvW.jpg",
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=137646896",
+   "credit": "Photo: G20 · CC BY 3.0 · Wikimedia Commons",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797219950/dfoazsa0qgmgsi9cf7lo.jpg",
+   "publishingAt": 1797219883
   },
   "Dg6Q9htAhip": {
    "source": "newstamil24x7digital",
@@ -22784,6 +22681,192 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6f9gDz0zi": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797219276,
+   "code": "Dg6f9gDz0zi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "Dg6fZNlzskN": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797219041,
+   "code": "Dg6fZNlzskN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6eD7TzxFX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797218410,
+   "code": "Dg6eD7TzxFX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg6bdNyTQsR": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797216946,
+   "code": "Dg6bdNyTQsR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg6aonzTuM6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797216484,
+   "code": "Dg6aonzTuM6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6aGDKz8dS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797216238,
+   "code": "Dg6aGDKz8dS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Sensitive natural disaster topic"
+  },
+  "Dg6ZcZbTS7z": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797215858,
+   "code": "Dg6ZcZbTS7z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Sensitive crime topic"
+  },
+  "Dg6ZD2Qzjdv": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797215724,
+   "code": "Dg6ZD2Qzjdv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6g4AREs-3": {
+   "source": "timesofindia",
+   "createdUtc": 1797219751,
+   "code": "Dg6g4AREs-3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6fkkSgMW4": {
+   "source": "timesofindia",
+   "createdUtc": 1797219083,
+   "code": "Dg6fkkSgMW4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "china-earthquake-baiyin"
+  },
+  "Dg6eYQyhy_9": {
+   "source": "timesofindia",
+   "createdUtc": 1797218405,
+   "code": "Dg6eYQyhy_9",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "traffic",
+   "head": [
+    "IndiGo Cancels 269 Flights"
+   ],
+   "sub": "Major disruptions affect Chennai and other cities",
+   "photo": "airport terminal crowd",
+   "caption": "✈️ Massive flight cancellations disrupt travel across India!\n\n📋 IndiGo has listed 269 flights scheduled for December 14 as cancelled. Delhi emerged as the worst-affected airport with 90 cancellations, followed by Mumbai with 53, Kolkata with 46, Hyderabad with 43, and Bengaluru with 42.\n\n🏙️ Chennai also features prominently on the list, with 38 flights cancelled. Passengers have been advised to check their flight status before heading to the airport.\n\nHave your travel plans been affected by this? 👇",
+   "tags": [
+    "Chennai airport",
+    "Tamil Nadu flights",
+    "IndiGoFlights",
+    "FlightCancellations",
+    "DelhiAirport"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6bRGogVKK": {
+   "source": "timesofindia",
+   "createdUtc": 1797216851,
+   "code": "Dg6bRGogVKK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "does not affect Chennai or Tamil Nadu and lacks local connection"
+  },
+  "Dg6aOlBAQKP": {
+   "source": "timesofindia",
+   "createdUtc": 1797216372,
+   "code": "Dg6aOlBAQKP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "does not affect Chennai or Tamil Nadu and lacks local connection"
+  },
+  "Dg6YM8CgLST": {
+   "source": "timesofindia",
+   "createdUtc": 1797215228,
+   "code": "Dg6YM8CgLST",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Routine religious gathering"
+  },
+  "Dg6VLX-h8rh": {
+   "source": "timesofindia",
+   "createdUtc": 1797213605,
+   "code": "Dg6VLX-h8rh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine social media video / Low appeal"
+  },
+  "Dg6Zle2kynf": {
+   "source": "ndtv",
+   "createdUtc": 1797215930,
+   "code": "Dg6Zle2kynf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "does not affect Chennai or Tamil Nadu and lacks local connection"
+  },
+  "Dg6VkYSkziC": {
+   "source": "ndtv",
+   "createdUtc": 1797213824,
+   "code": "Dg6VkYSkziC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "business",
+   "head": [
+    "Microsoft Azure Outage"
+   ],
+   "sub": "Cloud disruption affects IndiGo and other businesses",
+   "photo": "airport terminal computers",
+   "caption": "💻 Did your digital services face sudden glitches recently?\n\nA major disruption at Microsoft Azure, one of the world's biggest cloud computing platforms, hit dependent businesses across multiple regions on December 13.\n\n✈️ India's largest airline, IndiGo, was among the affected businesses relying on Azure's underlying storage infrastructure.\n\nThe airline has confirmed that its systems are now back up and running, with services gradually returning to normal.\n\nDid you face any travel or tech delays due to this outage? 👇",
+   "tags": [
+    "Microsoft Azure outage",
+    "IndiGo flight services",
+    "Chennai tech news",
+    "Tamil Nadu business",
+    "Cloud computing disruption"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6RxS5BLaU": {
+   "source": "ndtv",
+   "createdUtc": 1797211804,
+   "code": "Dg6RxS5BLaU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "does not affect Chennai or Tamil Nadu and lacks local connection"
   }
  },
  "published": [
@@ -23835,5 +23918,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
