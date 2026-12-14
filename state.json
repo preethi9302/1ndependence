@@ -1,29 +1,5 @@
 {
  "posts": {
-  "DgyewNHBu4O": {
-   "source": "abpnadu",
-   "createdUtc": 1796950205,
-   "code": "DgyewNHBu4O",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Motivation post"
-  },
-  "DgyhXweTbvs": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796951628,
-   "code": "DgyhXweTbvs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu focus"
-  },
-  "DgyhEKjTdz4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796951419,
-   "code": "DgyhEKjTdz4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
   "Dgyii6WHE13": {
    "source": "ndtv",
    "createdUtc": 1796952192,
@@ -40,38 +16,6 @@
    "status": "skipped",
    "reason": "Conference promo, no hard news."
   },
-  "DgyfnDVkz7G": {
-   "source": "ndtv",
-   "createdUtc": 1796950653,
-   "code": "DgyfnDVkz7G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Event snippet/promo, no hard news."
-  },
-  "DgyfFM6Rq_w": {
-   "source": "ndtv",
-   "createdUtc": 1796950438,
-   "code": "DgyfFM6Rq_w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Event snippet/statement, no local relevance."
-  },
-  "DgyfBuKxTNI": {
-   "source": "ndtv",
-   "createdUtc": 1796950398,
-   "code": "DgyfBuKxTNI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interview snippet/show clip, no hard news."
-  },
-  "DgyeKPONsjF": {
-   "source": "ndtv",
-   "createdUtc": 1796949959,
-   "code": "DgyeKPONsjF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Conference panel discussion, no hard news."
-  },
   "Dgyija2Eqlc": {
    "source": "hindustantimes",
    "createdUtc": 1796952196,
@@ -79,14 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political reaction statement, low appeal rating."
-  },
-  "Dgyf8Jmnx5C": {
-   "source": "hindustantimes",
-   "createdUtc": 1796950801,
-   "code": "Dgyf8Jmnx5C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Court order from Allahabad High Court regarding Noida, not relevant to Tamil Nadu."
   },
   "DgwkwZuCw34": {
    "source": "indianexpress",
@@ -186,13 +122,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgye617jkI9": {
-   "source": "polimernews",
-   "createdUtc": 1796950312,
-   "code": "Dgye617jkI9",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgyrP5coGlL": {
    "source": "sunnews",
@@ -22892,6 +22821,151 @@
    ],
    "urgent": false,
    "flags": []
+  },
+  "Dg6O4LkIt2_": {
+   "source": "sunnews",
+   "createdUtc": 1797210390,
+   "code": "Dg6O4LkIt2_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6O6oOjyc2": {
+   "source": "sunnews",
+   "createdUtc": 1797210336,
+   "code": "Dg6O6oOjyc2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6OloAI0-c": {
+   "source": "sunnews",
+   "createdUtc": 1797210270,
+   "code": "Dg6OloAI0-c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6NjN8In2t": {
+   "source": "sunnews",
+   "createdUtc": 1797209692,
+   "code": "Dg6NjN8In2t",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg6M-yOoIWv": {
+   "source": "sunnews",
+   "createdUtc": 1797209326,
+   "code": "Dg6M-yOoIWv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6LKQNIVqP": {
+   "source": "sunnews",
+   "createdUtc": 1797208371,
+   "code": "Dg6LKQNIVqP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "petrol-diesel-cng-price",
+   "scene": "business",
+   "head": [
+    "Today Fuel & CNG Prices"
+   ],
+   "sub": "Latest rates for petrol, diesel, and CNG.",
+   "photo": "fuel pump nozzle",
+   "caption": "⛽ Today's fuel and CNG rates are out!\n\n💰 Petrol, diesel, and CNG prices have been updated for consumers across the region.\n\n🚗 Drivers are advised to check the revised rates at their nearest fuel stations.\n\nDid your daily commute cost more today? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu fuel price",
+    "CNG price Chennai",
+    "Petrol diesel rate",
+    "Chennai business"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6PupZhZD0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797210805,
+   "code": "Dg6PupZhZD0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6PfMJpli8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797210639,
+   "code": "Dg6PfMJpli8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6PblvpVv3": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797210609,
+   "code": "Dg6PblvpVv3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6PI-4JF6m": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797210457,
+   "code": "Dg6PI-4JF6m",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6OwkzJxp6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797210256,
+   "code": "Dg6OwkzJxp6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6NBWHpsLa": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797209345,
+   "code": "Dg6NBWHpsLa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6L2X3pCYM": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797208731,
+   "code": "Dg6L2X3pCYM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "petrol-diesel-price-update",
+   "scene": "business",
+   "head": [
+    "Petrol & Diesel Price Update"
+   ],
+   "sub": "Check today's fuel rates across Tamil Nadu.",
+   "photo": "petrol pump fuel station",
+   "caption": "📉 Fuel rates update for today!\n\n⛽ The daily prices for petrol and diesel have been announced across Tamil Nadu.\n\n🚗 Commuters can check the latest rates at local fuel stations before heading out.\n\nHave you noticed any change in fuel prices near you? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu petrol price",
+    "Diesel price today",
+    "Fuel price TN",
+    "Chennai petrol rate"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
   }
  },
  "published": [
@@ -23943,5 +24017,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
