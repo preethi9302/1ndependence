@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg06dpeBEZD": {
-   "source": "indiatoday",
-   "createdUtc": 1797031806,
-   "code": "Dg06dpeBEZD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "Dg1FewZhytS": {
    "source": "hindustantimes",
    "createdUtc": 1797037673,
@@ -33,14 +25,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
-  },
-  "Dg06fBvkYF6": {
-   "source": "indianexpress",
-   "createdUtc": 1797031801,
-   "code": "Dg06fBvkYF6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu focused; high court ruling concerns Mumbai infrastructure."
   },
   "Dg1F7Wuk0Qj": {
    "source": "cnnnews18",
@@ -101,22 +85,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg07sE_nbVQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797032483,
-   "code": "Dg07sE_nbVQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dg06DILhR-J": {
-   "source": "cnnnews18",
-   "createdUtc": 1797031664,
-   "code": "Dg06DILhR-J",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai, Tamil Nadu, or major national news with local daily impact"
   },
   "Dg1JSdnlR7u": {
    "source": "polimernews",
@@ -23369,6 +23337,28 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "Dg8o3rdGOGI": {
+   "source": "indiatoday",
+   "createdUtc": 1797291000,
+   "code": "Dg8o3rdGOGI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8bFm2mPIO": {
+   "source": "indiatoday",
+   "createdUtc": 1797287402,
+   "code": "Dg8bFm2mPIO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8o0gMjX_o": {
+   "source": "indiatoday",
+   "createdUtc": 1797283801,
+   "code": "Dg8o0gMjX_o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24494,5 +24484,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
