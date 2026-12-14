@@ -1,204 +1,5 @@
 {
  "posts": {
-  "DgzGxSaBkW8": {
-   "source": "newindianexpress",
-   "createdUtc": 1796971235,
-   "code": "DgzGxSaBkW8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgzHIJoDcof": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796971426,
-   "code": "DgzHIJoDcof",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgzG8OUhfce": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796971332,
-   "code": "DgzG8OUhfce",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague"
-  },
-  "DgzGCFDlAKZ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796970869,
-   "code": "DgzGCFDlAKZ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "anbil-mahesh-bail",
-   "scene": "politics",
-   "head": [
-    "Anbil Mahesh Gets Bail"
-   ],
-   "sub": "Lawyer Wilson welcomes the court order.",
-   "photo": "court building law symbol",
-   "caption": "A conditional bail has been granted to former DMK minister Anbil Mahesh! ⚖️\n\n📌 Advocate Wilson stated in an interview that the complaint was filed only after a regime change and claimed there is an intention to bring a bad name to the DMK, adding that they welcome the court's verdict.\n\nWhat are your thoughts on this legal development? 👇",
-   "tags": [
-    "Anbil Mahesh",
-    "DMK news",
-    "Tamil Nadu politics",
-    "Chennai seithigal",
-    "bail news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "DgzGGs3kUzc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796970868,
-   "code": "DgzGGs3kUzc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "DgzGCtUjqzu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796970811,
-   "code": "DgzGCtUjqzu",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bmw-price-hike-2027",
-   "scene": "business",
-   "head": [
-    "BMW Cars Price Hike"
-   ],
-   "sub": "Prices to go up by 3% starting from January.",
-   "photo": "luxury car showroom Chennai",
-   "caption": "💔 Bad news for car lovers as prices are set to rise!\n\n🚗 BMW has announced that it will increase the prices of all its car models by up to 3% starting from January.\n\n📈 The company stated that the hike is due to rising costs of raw materials needed for production, along with increased transportation and freight handling expenses.\n\nWill this affect your dream car purchase? 👇",
-   "tags": [
-    "BMW price hike",
-    "Chennai business news",
-    "Tamil Nadu auto news",
-    "Car price increase",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "DgzFZTOjsfH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796970473,
-   "code": "DgzFZTOjsfH",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Search"
-   ],
-   "sub": "Forest department continues search on the 7th day.",
-   "photo": "dense forest greenery Tamil Nadu",
-   "caption": "🐅 Is the search for the escaped tiger still ongoing?\n\n🌲 The forest department is continuing its search for the tiger that escaped from Vandalur in Chennai, now entering the 7th day of operations.\n\n📱 Former minister Ma. Subramanian shared a post on X clarifying an old photo from a foreign zoo trip to address confusion, stating it was not AI-generated.\n\nHave you been following this wildlife search? 👇",
-   "tags": [
-    "Vandalur tiger Chennai",
-    "Ma Subramanian",
-    "Chennai wildlife news",
-    "Tamil Nadu forest department",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "DgzEv-zD4Ha": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796970156,
-   "code": "DgzEv-zD4Ha",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Sensitive topic"
-  },
-  "DgzEVnQCdXj": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796969948,
-   "code": "DgzEVnQCdXj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzGoYcG5ub": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796971112,
-   "code": "DgzGoYcG5ub",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgzFTfJkQvw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796970454,
-   "code": "DgzFTfJkQvw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo"
-  },
-  "DgzE9Y3kVvT": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796970274,
-   "code": "DgzE9Y3kVvT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "DgzE6qaDWrF": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796970233,
-   "code": "DgzE6qaDWrF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "nellai-ice-cream-godown-fire"
-  },
-  "DgzD_FLjOoR": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796969749,
-   "code": "DgzD_FLjOoR",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "vandalur-zoo-wall-maintenance",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Wall Issue"
-   ],
-   "sub": "Minister Nirmalkumar comments on Vandalur Zoo wall.",
-   "photo": "zoo park boundary wall",
-   "caption": "🐅 Minister Nirmalkumar states that the Vandalur Zoo compound wall was not maintained properly in the past!\n\n🌳 The remarks were made regarding the maintenance standards at the prominent park.\n\nHave you visited Vandalur Zoo recently? 👇\n\n[Vandalur Zoo Chennai, Tamil Nadu politics, Minister Nirmalkumar, Chennai news today, Vandalur park]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Vandalur Zoo Chennai",
-    "Tamil Nadu politics",
-    "Minister Nirmalkumar",
-    "Chennai news today",
-    "Vandalur park"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics",
-    "breaking"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzD_FLjOoR.jpg",
-   "photoPage": "https://www.flickr.com/photos/28752865@N08/8728237803",
-   "credit": "Photo: Karen Roe · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796977012/dhtbgvkduck4wtqtcpuf.jpg",
-   "publishingAt": 1796976950
-  },
   "DgzKrKmnBb7": {
    "source": "news7tamil",
    "createdUtc": 1796973258,
@@ -311,28 +112,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgzGxWehBg0": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796971236,
-   "code": "DgzGxWehBg0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzFnzyhJom": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796970849,
-   "code": "DgzFnzyhJom",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzErUjh-1E": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796970280,
-   "code": "DgzErUjh-1E",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgzNv7YSWej": {
    "source": "indiatoday",
    "createdUtc": 1796974846,
@@ -372,30 +151,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgzGZZUjZA3": {
-   "source": "indiatoday",
-   "createdUtc": 1796970988,
-   "code": "DgzGZZUjZA3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "DgzFtH9yQDY": {
-   "source": "indiatoday",
-   "createdUtc": 1796970628,
-   "code": "DgzFtH9yQDY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzE3juhUnM": {
-   "source": "indiatoday",
-   "createdUtc": 1796970187,
-   "code": "DgzE3juhUnM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "junagadh-woman-crime"
   },
   "DgzNVsEptor": {
    "source": "abpnadu",
@@ -714,14 +469,6 @@
    "status": "skipped",
    "reason": "International wildlife news."
   },
-  "DgzEYFggGd2": {
-   "source": "timesofindia",
-   "createdUtc": 1796969932,
-   "code": "DgzEYFggGd2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Mumbai restaurant news without connection to Chennai."
-  },
   "DgzN0k4B52V": {
    "source": "ndtv",
    "createdUtc": 1796974958,
@@ -745,30 +492,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "General international/national tech news without local connection."
-  },
-  "DgzGRQfBQMc": {
-   "source": "ndtv",
-   "createdUtc": 1796971067,
-   "code": "DgzGRQfBQMc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Event outside Tamil Nadu."
-  },
-  "DgzFuaZnDxh": {
-   "source": "ndtv",
-   "createdUtc": 1796970602,
-   "code": "DgzFuaZnDxh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Panel discussion without local impact."
-  },
-  "DgzFOwSnGKL": {
-   "source": "ndtv",
-   "createdUtc": 1796970377,
-   "code": "DgzFOwSnGKL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Global health statistics report without direct local action or Chennai focus."
   },
   "DgzPllOn8af": {
    "source": "hindustantimes",
@@ -810,22 +533,6 @@
    "status": "skipped",
    "reason": "National politics/diplomacy without specific local impact."
   },
-  "DgzFqoPOeKb": {
-   "source": "hindustantimes",
-   "createdUtc": 1796970673,
-   "code": "DgzFqoPOeKb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "North Indian state politics without relevance to Tamil Nadu."
-  },
-  "DgzD94Wn6vS": {
-   "source": "hindustantimes",
-   "createdUtc": 1796969701,
-   "code": "DgzD94Wn6vS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime incident in Delhi."
-  },
   "DgzPakUkUzk": {
    "source": "indianexpress",
    "createdUtc": 1796975716,
@@ -833,14 +540,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and lacks local daily impact."
-  },
-  "DgzF_53iDZo": {
-   "source": "indianexpress",
-   "createdUtc": 1796970920,
-   "code": "DgzF_53iDZo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgzU2R_HT3h": {
    "source": "timesnow",
@@ -1262,14 +961,6 @@
    "code": "DgzK5oLt9bv",
    "rising": true,
    "status": "unjudged"
-  },
-  "DgzE2BjCrpP": {
-   "source": "the_hindu",
-   "createdUtc": 1796970226,
-   "code": "DgzE2BjCrpP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, international relations policy issues involving sensitive groups"
   },
   "Dgzb0hvpEn_": {
    "source": "puthiyathalaimurai",
@@ -23141,6 +22832,250 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6zHmkST5_": {
+   "source": "indiatoday",
+   "createdUtc": 1797229358,
+   "code": "Dg6zHmkST5_",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6yBBWmB8j": {
+   "source": "indiatoday",
+   "createdUtc": 1797228738,
+   "code": "Dg6yBBWmB8j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime involving children"
+  },
+  "Dg6xBASS5iy": {
+   "source": "indiatoday",
+   "createdUtc": 1797228247,
+   "code": "Dg6xBASS5iy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6rReiy54-": {
+   "source": "indiatoday",
+   "createdUtc": 1797225282,
+   "code": "Dg6rReiy54-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6imMUo3NY": {
+   "source": "indiatoday",
+   "createdUtc": 1797220706,
+   "code": "Dg6imMUo3NY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg61pIPO0ch": {
+   "source": "abpnadu",
+   "createdUtc": 1797230642,
+   "code": "Dg61pIPO0ch",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg61d8yoVW7": {
+   "source": "abpnadu",
+   "createdUtc": 1797230565,
+   "code": "Dg61d8yoVW7",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "modi-miami-exhibition",
+   "scene": "politics",
+   "head": [
+    "PM Modi in Miami"
+   ],
+   "sub": "National flag displayed on Miami skyline during visit",
+   "photo": "American flag skyline night",
+   "caption": "🇺🇸 The Indian national flag was displayed on the Miami skyline during Prime Minister Narendra Modi's visit to the United States.\n\n🏙️ The illumination lit up the Miami skyline in a special acknowledgment.\n\n🌍 The visit marks another chapter in India-USA relations.\n\nHave you seen pictures from this event yet? 👇",
+   "tags": [
+    "PM Modi",
+    "MiamiVisit",
+    "IndiaUSA",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg60HueCuis": {
+   "source": "abpnadu",
+   "createdUtc": 1797229882,
+   "code": "Dg60HueCuis",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption without clear details of the incident or event"
+  },
+  "Dg6zyfiBCfD": {
+   "source": "abpnadu",
+   "createdUtc": 1797229669,
+   "code": "Dg6zyfiBCfD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Procedural or routine service issue notice"
+  },
+  "Dg6zi1ghFfb": {
+   "source": "abpnadu",
+   "createdUtc": 1797229541,
+   "code": "Dg6zi1ghFfb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "International news outside Tamil Nadu or India"
+  },
+  "Dg6zQNxBeYR": {
+   "source": "abpnadu",
+   "createdUtc": 1797229389,
+   "code": "Dg6zQNxBeYR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
+  },
+  "Dg6hyZ4gH2X": {
+   "source": "abpnadu",
+   "createdUtc": 1797220263,
+   "code": "Dg6hyZ4gH2X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6hZRthSXE": {
+   "source": "abpnadu",
+   "createdUtc": 1797220026,
+   "code": "Dg6hZRthSXE",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg61BxkzKOC": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230410,
+   "code": "Dg61BxkzKOC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg60x6fzdwG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230264,
+   "code": "Dg60x6fzdwG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "udhayanidhi-stalin-congress-protest",
+   "scene": "politics",
+   "head": [
+    "Congress Protest"
+   ],
+   "sub": "Effigies of Stalin and Udhayanidhi hanged in protest",
+   "photo": "political protest street banner",
+   "caption": "📢 Congress workers staged a protest by hanging effigies of Chief Minister MK Stalin and Minister Udhayanidhi Stalin.\n\n🪧 The demonstration involved local party members expressing their discontent.\n\nWhat are your thoughts on this protest? 👇",
+   "tags": [
+    "MKStalin",
+    "UdhayanidhiStalin",
+    "CongressProtest",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg60yUqzZK2": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230194,
+   "code": "Dg60yUqzZK2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg60qqMzQZd": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230131,
+   "code": "Dg60qqMzQZd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Reopens"
+   ],
+   "sub": "Vandalur park reopens following earlier tiger escape",
+   "photo": "zoo entrance gate park",
+   "caption": "🐅 The Vandalur Zoo has officially reopened to visitors after being temporarily closed following a tiger escape incident.\n\n📍 Located in Vandalur, the facility is now welcoming the public back after safety measures were ensured.\n\nHave you planned a visit to the zoo soon? 👇",
+   "tags": [
+    "VandalurZoo",
+    "TigerEscape",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg60m9azKIp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230102,
+   "code": "Dg60m9azKIp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg60ckwz7Rk": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797230015,
+   "code": "Dg60ckwz7Rk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg60WbXTJLI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797229966,
+   "code": "Dg60WbXTJLI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "udhayanidhi-stalin-congress-protest",
+   "scene": "politics",
+   "head": [
+    "Udhayanidhi on Congress"
+   ],
+   "sub": "Says Congress lacks adequate man-power strength",
+   "photo": "politician speaking podium",
+   "caption": "🗣️ Minister Udhayanidhi Stalin remarked that the Congress party lacks sufficient man-power strength.\n\n💬 The statement was made regarding political dynamics involving alliance parties and Rahul Gandhi's camp.\n\nHow do you view these political remarks? 👇",
+   "tags": [
+    "UdhayanidhiStalin",
+    "Congress",
+    "DMK",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg60SLFzmQz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797229931,
+   "code": "Dg60SLFzmQz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24230,5 +24165,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
