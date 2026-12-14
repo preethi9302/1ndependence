@@ -22721,7 +22721,7 @@
    "createdUtc": 1797202607,
    "code": "Dg6AH97vkZ1",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "tim-cook-modi-g20",
    "scene": "business",
@@ -22896,22 +22896,6 @@
  },
  "published": [
   {
-   "id": "Dgxd5zdo-N_",
-   "mediaId": "18106061903448700",
-   "story": "sim-binding-dropped",
-   "source": "sunnews",
-   "scene": "business",
-   "at": 1796921234
-  },
-  {
-   "id": "Dgxq_s5vHh4",
-   "mediaId": "18196452304414879",
-   "story": "vandalur-school-holiday",
-   "source": "polimernews",
-   "scene": "weather",
-   "at": 1796930200
-  },
-  {
    "id": "Dgy37mhvyf9",
    "mediaId": "17998874556068165",
    "story": "india-eu-fta-signing",
@@ -23078,6 +23062,14 @@
    "source": "sunnews",
    "scene": "general",
    "at": 1797176763
+  },
+  {
+   "id": "Dg6AH97vkZ1",
+   "mediaId": "17927407707221061",
+   "story": "tim-cook-modi-g20",
+   "source": "timesnow",
+   "scene": "business",
+   "at": 1797209168
   }
  ],
  "log": [
@@ -23938,6 +23930,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797176751/jhtseh1nhn6lndpedhut.jpg",
    "permalink": "https://www.instagram.com/p/Dg5O3R_DM-H/",
    "synced": true
+  },
+  {
+   "number": 79,
+   "at": 1797209168,
+   "headline": "Tim Cook Meets PM",
+   "caption": "⚡ Apple CEO Tim Cook met with Prime Minister Narendra Modi in Miami.\n\n📍 The meeting took place on the sidelines of the ongoing G20 events.\n\n🤝 Both leaders discussed ongoing engagement between India and Apple.\n\nDid you expect this meeting? 👇\n\n[Tim Cook, Narendra Modi, Apple CEO, Chennai tech updates, Tamil Nadu news]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Times Now",
+   "sourceUrl": "https://www.instagram.com/p/Dg6AH97vkZ1/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797209155/ykaji8osksy5zbflnsas.jpg",
+   "permalink": "https://www.instagram.com/p/Dg6MrGUoFpb/",
+   "synced": false
   }
  ],
  "cursor": 1
