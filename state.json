@@ -1,80 +1,5 @@
 {
  "posts": {
-  "Dg0WZtKhTOF": {
-   "source": "timesofindia",
-   "createdUtc": 1797012979,
-   "code": "Dg0WZtKhTOF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0W3zdE19_": {
-   "source": "ndtv",
-   "createdUtc": 1797013180,
-   "code": "Dg0W3zdE19_",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0Wa1tn7zo": {
-   "source": "hindustantimes",
-   "createdUtc": 1797012902,
-   "code": "Dg0Wa1tn7zo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg0YD1wJjF6": {
-   "source": "indianexpress",
-   "createdUtc": 1797013805,
-   "code": "Dg0YD1wJjF6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
-  },
-  "Dg0W1-uh-J5": {
-   "source": "timesnow",
-   "createdUtc": 1797013202,
-   "code": "Dg0W1-uh-J5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0W3KVBp01": {
-   "source": "cnnnews18",
-   "createdUtc": 1797013380,
-   "code": "Dg0W3KVBp01",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "chennai",
-   "head": [
-    "Escaped Chennai Tiger Hides"
-   ],
-   "sub": "Tranquillised Bengal tiger slips into thick vegetation.",
-   "photo": "dense forest trees",
-   "caption": "🐅 A tranquiliser dart hit Chennai's escaped tiger Kumar, but the big cat slipped into dense vegetation before forest officials could secure it.\n\n🌳 The 12-year-old Bengal tiger proved difficult to capture due to the time tranquilising drugs take to kick in and the challenges of tracking through thick forest cover.\n\n🎯 Forest officials continue operations to safely secure the animal.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Vandalur Zoo",
-    "Chennai tiger escape",
-    "Tiger rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg0W2ZOHKEW": {
-   "source": "cnnnews18",
-   "createdUtc": 1797013236,
-   "code": "Dg0W2ZOHKEW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
   "Dg0ctKlJ7vk": {
    "source": "polimernews",
    "createdUtc": 1797016287,
@@ -82,42 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dg0WQgshsnw": {
-   "source": "polimernews",
-   "createdUtc": 1797012906,
-   "code": "Dg0WQgshsnw",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "ponneri-anganwadi-protest",
-   "scene": "general",
-   "head": [
-    "Anganwadi Locked 3 Months"
-   ],
-   "sub": "Parents protest in Ponneri as MLA skips opening.",
-   "photo": "rural school building India",
-   "caption": "🚪 Anganwadi centre locked for 3 months in Ponneri!\n\n📍 Parents staged a protest demanding the immediate opening of a newly built Anganwadi centre in Ponneri, Tiruvallur district, which remained closed for three months because the local MLA had not come to inaugurate it.\n\n🔍 The delay caused severe hardship for local families and young children who rely on the facility for daily care and nutritional support.\n\n👥 Frustrated parents gathered at the spot to voice their anger and urged district authorities to intervene and open the centre without waiting for political figures.\n\nHave you faced delays in public facilities near you? 👇",
-   "tags": [
-    "Ponneri news",
-    "Tiruvallur district",
-    "Anganwadi protest",
-    "Tamil Nadu local news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
-  "Dg0YD6RHEJb": {
-   "source": "sunnews",
-   "createdUtc": 1797013805,
-   "code": "Dg0YD6RHEJb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
   },
   "Dg0atbpgbCp": {
    "source": "thanthitv",
@@ -143,14 +32,6 @@
    "status": "skipped",
    "reason": "Wishes"
   },
-  "Dg0YLMlE88_": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797013864,
-   "code": "Dg0YLMlE88_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
-  },
   "Dg0e-ggAt5f": {
    "source": "indiatoday",
    "createdUtc": 1797021001,
@@ -164,23 +45,6 @@
    "createdUtc": 1797017405,
    "code": "Dg0e_uBhFIX",
    "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg0X7TYAmzQ": {
-   "source": "indiatoday",
-   "createdUtc": 1797013733,
-   "code": "Dg0X7TYAmzQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic: crime accusations",
-   "story": "pune-metro-man-death"
-  },
-  "Dg0Wjxly6dB": {
-   "source": "indiatoday",
-   "createdUtc": 1797013057,
-   "code": "Dg0Wjxly6dB",
-   "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
@@ -22933,6 +22797,213 @@
    "rising": false,
    "status": "skipped",
    "reason": "not Chennai news"
+  },
+  "Dg8GQgojjnF": {
+   "source": "polimernews",
+   "createdUtc": 1797272945,
+   "code": "Dg8GQgojjnF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "appeal below 2"
+  },
+  "Dg8CgrKHCt3": {
+   "source": "polimernews",
+   "createdUtc": 1797270971,
+   "code": "Dg8CgrKHCt3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8AoZPEsyQ": {
+   "source": "polimernews",
+   "createdUtc": 1797270019,
+   "code": "Dg8AoZPEsyQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "appeal below 2"
+  },
+  "Dg77zHtiHb5": {
+   "source": "polimernews",
+   "createdUtc": 1797267478,
+   "code": "Dg77zHtiHb5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg77y70FfEM": {
+   "source": "polimernews",
+   "createdUtc": 1797267444,
+   "code": "Dg77y70FfEM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "appeal below 2"
+  },
+  "Dg76nLhlSO4": {
+   "source": "polimernews",
+   "createdUtc": 1797266882,
+   "code": "Dg76nLhlSO4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "news headlines roundup"
+  },
+  "Dg75G1hmCeI": {
+   "source": "polimernews",
+   "createdUtc": 1797266011,
+   "code": "Dg75G1hmCeI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg73F0RDhaA": {
+   "source": "polimernews",
+   "createdUtc": 1797264986,
+   "code": "Dg73F0RDhaA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg76dbdIDva": {
+   "source": "sunnews",
+   "createdUtc": 1797266724,
+   "code": "Dg76dbdIDva",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: religion",
+   "story": "rn-ravi-sikandar-dargah"
+  },
+  "Dg74iNjB2uG": {
+   "source": "sunnews",
+   "createdUtc": 1797265732,
+   "code": "Dg74iNjB2uG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg74YBwogdH": {
+   "source": "sunnews",
+   "createdUtc": 1797265723,
+   "code": "Dg74YBwogdH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg74BjiIa9s": {
+   "source": "sunnews",
+   "createdUtc": 1797265487,
+   "code": "Dg74BjiIa9s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg73IwjoKEZ": {
+   "source": "sunnews",
+   "createdUtc": 1797264982,
+   "code": "Dg73IwjoKEZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "rcb-goa-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "RCB Team Reaches Goa"
+   ],
+   "sub": "Management arrives for the IPL mini-auction.",
+   "photo": "cricket stadium and team",
+   "caption": "🏏 RCB management arrives in Goa for the IPL mini-auction!\n\n🌴 RCB team officials have reached Goa ahead of the upcoming IPL mini-auction, with mentor Dinesh Karthik sharing a photo from the trip.\n\n👇 Who are you hoping your favorite team picks up in this auction?",
+   "tags": [
+    "IPL 2027 auction",
+    "RCB team Goa",
+    "Dinesh Karthik",
+    "Tamil Nadu sports",
+    "Chennai cricket news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg72jFuIwEq": {
+   "source": "sunnews",
+   "createdUtc": 1797264714,
+   "code": "Dg72jFuIwEq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg71H1qoB2c": {
+   "source": "sunnews",
+   "createdUtc": 1797263993,
+   "code": "Dg71H1qoB2c",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-alternate-water-supply",
+   "scene": "chennai",
+   "head": [
+    "Chennai Water Supply Shift"
+   ],
+   "sub": "Alternate day drinking water supply announced.",
+   "photo": "water tanker lorry street",
+   "caption": "🚰 Alternate day drinking water supply in Chennai?\n\n📍 Minister Aadhav Arjuna has shared important information regarding the implementation of a one-day-gap drinking water supply system across Chennai.\n\n👇 How is the water supply situation in your neighborhood right now?",
+   "tags": [
+    "Chennai water supply",
+    "Tamil Nadu news",
+    "Aadhav Arjuna",
+    "Chennai corporation",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg705q0ExT7": {
+   "source": "sunnews",
+   "createdUtc": 1797263805,
+   "code": "Dg705q0ExT7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-vs-sri-lanka-bengaluru",
+   "scene": "cricket",
+   "head": [
+    "Team India in Bengaluru"
+   ],
+   "sub": "Players arrive for the 2nd ODI against Lanka.",
+   "photo": "cricket team players",
+   "caption": "🏏 Indian squad lands in Bengaluru for the 2nd ODI!\n\n✈️ Indian team players have arrived in Bengaluru to participate in the second ODI match against Sri Lanka.\n\n👇 Can India seal the series in this match?",
+   "tags": [
+    "IND vs SL ODI",
+    "Team India Bengaluru",
+    "Cricket news India",
+    "Tamil Nadu sports",
+    "Chennai cricket update"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7_fzjCCSh": {
+   "source": "the_hindu",
+   "createdUtc": 1797269471,
+   "code": "Dg7_fzjCCSh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: death",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg79rfLi1hN": {
+   "source": "the_hindu",
+   "createdUtc": 1797268495,
+   "code": "Dg79rfLi1hN",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg76P4Kifc8": {
+   "source": "the_hindu",
+   "createdUtc": 1797266730,
+   "code": "Dg76P4Kifc8",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24058,5 +24129,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
