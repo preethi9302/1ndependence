@@ -22501,7 +22501,7 @@
    "createdUtc": 1797245614,
    "code": "Dg7SNEvEoEL",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "india-gate-basmati-recall",
    "scene": "business",
@@ -23405,14 +23405,6 @@
  },
  "published": [
   {
-   "id": "DgzqwC8IT3Q",
-   "mediaId": "18106008077534454",
-   "story": "irulan-teaser",
-   "source": "sunnews",
-   "scene": "cinema",
-   "at": 1796993317
-  },
-  {
    "id": "DgzsPRQyPZR",
    "mediaId": "17948516001391779",
    "story": "bcci-denies-gambhir-warning",
@@ -23587,6 +23579,14 @@
    "source": "indiatoday",
    "scene": "cricket",
    "at": 1797247053
+  },
+  {
+   "id": "Dg7SNEvEoEL",
+   "mediaId": "18402359644160171",
+   "story": "india-gate-basmati-recall",
+   "source": "the_hindu",
+   "scene": "business",
+   "at": 1797254363
   }
  ],
  "log": [
@@ -24502,6 +24502,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797247043/vf7pfyzbailsujd2fhaj.jpg",
    "permalink": "https://www.instagram.com/p/Dg7U78TjaN5/",
    "synced": true
+  },
+  {
+   "number": 84,
+   "at": 1797254363,
+   "headline": "India Gate Rice Recall",
+   "caption": "🍚 FSSAI orders recall of India Gate basmati rice!\n\n📋 The Food Safety and Standards Authority of India (FSSAI) has asked KRBL Ltd. to recall a specific batch of its 'India Gate' Pure Basmati Rice.\n\n🧪 A sample from this batch was found unsafe due to the presence of a fungicide, prompting the safety order issued in Delhi on Monday (December 14, 2026).\n\nHave you checked your rice packets at home? 👇\n\n[India Gate Basmati Rice, FSSAI food safety, Tamil Nadu news today, Chennai shopping updates, rice recall India]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "The Hindu",
+   "sourceUrl": "https://www.instagram.com/p/Dg7SNEvEoEL/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797254341/sbqgppgowjzotsqmvm5q.jpg",
+   "permalink": "https://www.instagram.com/p/Dg7i21yDnwu/",
+   "synced": false
   }
  ],
  "cursor": 13
