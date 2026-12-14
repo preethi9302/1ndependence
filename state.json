@@ -1,19 +1,5 @@
 {
  "posts": {
-  "Dgz3y3CzqRj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796996890,
-   "code": "Dgz3y3CzqRj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz3oDVBMoa": {
-   "source": "news7tamil",
-   "createdUtc": 1796996817,
-   "code": "Dgz3oDVBMoa",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgz5kCNBVii": {
    "source": "sathiyamnews",
    "createdUtc": 1796998633,
@@ -21,76 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: politics, political commentary"
-  },
-  "Dgz4DbNBOop": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796997213,
-   "code": "Dgz4DbNBOop",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: politics"
-  },
-  "Dgz6G1syBIw": {
-   "source": "indiatoday",
-   "createdUtc": 1796998139,
-   "code": "Dgz6G1syBIw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Appeal rating is 1 (routine restaurant food safety inspection and statement)"
-  },
-  "Dgz5MhVGDaE": {
-   "source": "indiatoday",
-   "createdUtc": 1796997621,
-   "code": "Dgz5MhVGDaE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dgz3ncXyqQS": {
-   "source": "indiatoday",
-   "createdUtc": 1796996893,
-   "code": "Dgz3ncXyqQS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Appeal rating is 1 (routine diplomatic statements)"
-  },
-  "Dgz55EXuVMS": {
-   "source": "abpnadu",
-   "createdUtc": 1796997989,
-   "code": "Dgz55EXuVMS",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz4h_UAghD": {
-   "source": "abpnadu",
-   "createdUtc": 1796997300,
-   "code": "Dgz4h_UAghD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgz4IT0SMnp": {
-   "source": "abpnadu",
-   "createdUtc": 1796997064,
-   "code": "Dgz4IT0SMnp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz4ICbOS3d": {
-   "source": "abpnadu",
-   "createdUtc": 1796997063,
-   "code": "Dgz4ICbOS3d",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgz3jtwgXTq": {
-   "source": "abpnadu",
-   "createdUtc": 1796996788,
-   "code": "Dgz3jtwgXTq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
   },
   "Dgz96-5TDNS": {
    "source": "jayaplusnews",
@@ -132,22 +48,6 @@
    "status": "skipped",
    "reason": "Vague"
   },
-  "Dgz5KP1zY3z": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796997605,
-   "code": "Dgz5KP1zY3z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz4hYvzSmh": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796997271,
-   "code": "Dgz4hYvzSmh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
   "Dgz8zSjyddo": {
    "source": "timesofindia",
    "createdUtc": 1796999632,
@@ -155,14 +55,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague"
-  },
-  "Dgz5MNtEqSy": {
-   "source": "timesofindia",
-   "createdUtc": 1796997605,
-   "code": "Dgz5MNtEqSy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life."
   },
   "Dgz9aORBfGj": {
    "source": "ndtv",
@@ -172,30 +64,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
-  },
-  "Dgz5-Zlh3S5": {
-   "source": "ndtv",
-   "createdUtc": 1796998026,
-   "code": "Dgz5-Zlh3S5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips"
-  },
-  "Dgz5wWzsMPr": {
-   "source": "ndtv",
-   "createdUtc": 1796997960,
-   "code": "Dgz5wWzsMPr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos"
-  },
-  "Dgz5lJnkw_h": {
-   "source": "ndtv",
-   "createdUtc": 1796997823,
-   "code": "Dgz5lJnkw_h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Show clips"
   },
   "DgzyXIjH0do": {
    "source": "hindustantimes",
@@ -239,14 +107,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: sports federation disciplinary conflict / personal dispute"
-  },
-  "Dgz3LTph22_": {
-   "source": "hindustantimes",
-   "createdUtc": 1796996754,
-   "code": "Dgz3LTph22_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgzaWLwJeZO": {
    "source": "indianexpress",
@@ -403,42 +263,6 @@
    ],
    "urgent": false,
    "flags": []
-  },
-  "Dgz5F9iiCNI": {
-   "source": "cnnnews18",
-   "createdUtc": 1796997568,
-   "code": "Dgz5F9iiCNI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "google-year-in-search-2026"
-  },
-  "Dgz4ZzjhZtO": {
-   "source": "cnnnews18",
-   "createdUtc": 1796997314,
-   "code": "Dgz4ZzjhZtO",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "mumtaz-patel-patriarchy-politics",
-   "scene": "politics",
-   "head": [
-    "Mumtaz Patel on Politics"
-   ],
-   "sub": "Recalls her father Ahmed Patel's reaction to her entry",
-   "photo": "woman politician press conference",
-   "caption": "🏛️ \"Did you ask your husband?\" Mumtaz Patel recalled when expressing her desire to enter politics to her father, veteran Congress leader Ahmed Patel.\n\n⚖️ Sharing her personal experience with patriarchy at home, she highlighted the persistent gender barriers women encounter even within their own families.\n\n👥 Her remarks shed light on the challenges faced by women aspiring to step into public leadership roles.\n\n💬 What are your thoughts on breaking family barriers for women in leadership? 👇",
-   "tags": [
-    "Mumtaz Patel",
-    "Ahmed Patel daughter",
-    "Women in politics",
-    "Tamil Nadu politics",
-    "Chennai gender equality"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dg0EvLxihHc": {
    "source": "polimernews",
@@ -743,33 +567,6 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
-  },
-  "Dgz6ZMTIrhJ": {
-   "source": "sunnews",
-   "createdUtc": 1796998322,
-   "code": "Dgz6ZMTIrhJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "dharmapuri-tourist-bus-fire",
-   "scene": "general",
-   "head": [
-    "Tourist Bus Catches Fire"
-   ],
-   "sub": "70 passengers escape safely near Morappur in Dharmapuri",
-   "photo": "burned bus highway road",
-   "caption": "🔥 A tourist bus suddenly caught fire near Morappur in the Dharmapuri district, leading to tense moments.\n\n👥 Around 70 family members returning home after visiting a groom's house spotted smoke coming from the vehicle.\n\n🏃 Everyone managed to get down safely in time, and fire and rescue personnel successfully extinguished the flames with no casualties reported.\n\n💬 Have you ever witnessed an emergency travel situation like this? 👇",
-   "tags": [
-    "Dharmapuri bus fire",
-    "Morappur accident",
-    "Tamil Nadu news",
-    "Chennai to Dharmapuri highway",
-    "Tamil Nadu safety"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
    ]
   },
   "Dg0HgvfiHvS": {
@@ -23404,6 +23201,174 @@
    "rising": false,
    "status": "skipped",
    "reason": "appeal 1: routine political meeting"
+  },
+  "Dg7ltxEjIW3": {
+   "source": "hindustantimes",
+   "createdUtc": 1797255844,
+   "code": "Dg7ltxEjIW3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7kLNHzRFM": {
+   "source": "hindustantimes",
+   "createdUtc": 1797255008,
+   "code": "Dg7kLNHzRFM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7fD3cnx7U": {
+   "source": "hindustantimes",
+   "createdUtc": 1797252301,
+   "code": "Dg7fD3cnx7U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7Uu4NH2sb": {
+   "source": "hindustantimes",
+   "createdUtc": 1797249602,
+   "code": "Dg7Uu4NH2sb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global tech news with no direct local Chennai or Tamil Nadu impact, failing appeal and relevance criteria."
+  },
+  "Dg7XqHfps-4": {
+   "source": "hindustantimes",
+   "createdUtc": 1797248565,
+   "code": "Dg7XqHfps-4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Broad analytical discussion on national trade deals with no specific local Chennai or Tamil Nadu impact to meet the priority guidelines."
+  },
+  "Dg7nuiGkcQ8": {
+   "source": "indianexpress",
+   "createdUtc": 1797256898,
+   "code": "Dg7nuiGkcQ8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7kJmJkSvo": {
+   "source": "indianexpress",
+   "createdUtc": 1797255002,
+   "code": "Dg7kJmJkSvo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7WjnHRMqX": {
+   "source": "indianexpress",
+   "createdUtc": 1797248077,
+   "code": "Dg7WjnHRMqX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political statements and rallies do not meet appeal thresholds"
+  },
+  "Dg7nvB0o148": {
+   "source": "timesnow",
+   "createdUtc": 1797256902,
+   "code": "Dg7nvB0o148",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7iDmGtFTk": {
+   "source": "timesnow",
+   "createdUtc": 1797253925,
+   "code": "Dg7iDmGtFTk",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "matsya-6000-bay-of-bengal",
+   "scene": "general",
+   "head": [
+    "Matsya-6000 Ocean Trial"
+   ],
+   "sub": "Submersible reaches 504 metres depth in Bay of Bengal.",
+   "photo": "deep sea ocean underwater",
+   "caption": "🌊 Deep sea milestone for India!\n\n🤿 The National Institute of Ocean Technology (NIOT) has released the first images of the Matsya-6000’s maiden uncrewed ocean trial under India’s Samudrayaan mission, conducted in the Bay of Bengal.\n\n⚙️ The indigenous submersible successfully reached a depth of 504 metres, validating key technologies including power systems, acoustic communication and emergency safety mechanisms.\n\n🎯 The mission ultimately aims to send three people to a depth of 6,000 metres for deep-sea research and exploration.\n\nWould you brave the deep ocean in a submersible? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu science",
+    "Matsya 6000",
+    "Samudrayaan mission",
+    "NIOT"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg7h5gioo2S": {
+   "source": "timesnow",
+   "createdUtc": 1797253863,
+   "code": "Dg7h5gioo2S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7emoVI5sY": {
+   "source": "timesnow",
+   "createdUtc": 1797252115,
+   "code": "Dg7emoVI5sY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "dmk-congress-ai-video-war",
+   "scene": "politics",
+   "head": [
+    "DMK-Congress AI War"
+   ],
+   "sub": "Parties exchange AI videos mocking rival leaders.",
+   "photo": "artificial intelligence technology screen",
+   "caption": "🤖 AI takes over Tamil Nadu politics!\n\n🎥 The DMK and Congress have taken their political rivalry into the world of artificial intelligence by exchanging AI-generated videos mocking each other’s leaders in Tamil Nadu.\n\n🐘 The DMK youth wing shared a video depicting Rahul Gandhi as a colour-changing chameleon, claiming the Congress has no consistent political stance.\n\n⚡ In response, the Indian Youth Congress released two AI-generated videos mocking DMK chief MK Stalin and his son Udhayanidhi Stalin.\n\nHave you seen these AI videos online? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "DMK Congress",
+    "MK Stalin",
+    "Rahul Gandhi"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg7cUWUytqR": {
+   "source": "timesnow",
+   "createdUtc": 1797250919,
+   "code": "Dg7cUWUytqR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7aoUJNVzm": {
+   "source": "timesnow",
+   "createdUtc": 1797250072,
+   "code": "Dg7aoUJNVzm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips and interviews do not meet appeal standards"
+  },
+  "Dg7aiH_BAYi": {
+   "source": "timesnow",
+   "createdUtc": 1797250002,
+   "code": "Dg7aiH_BAYi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips and interviews do not meet appeal standards"
+  },
+  "Dg7YNmkJp9I": {
+   "source": "timesnow",
+   "createdUtc": 1797248805,
+   "code": "Dg7YNmkJp9I",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion/commentary style post about airline fares and general commentary without enough specific local facts for a news update."
   }
  },
  "published": [
@@ -24518,5 +24483,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
