@@ -22473,7 +22473,7 @@
    "createdUtc": 1797254069,
    "code": "Dg7iUyFOHUG",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "egg-price-hike-namakkal",
    "scene": "business",
@@ -23323,14 +23323,6 @@
  },
  "published": [
   {
-   "id": "DgzsPRQyPZR",
-   "mediaId": "17948516001391779",
-   "story": "bcci-denies-gambhir-warning",
-   "source": "timesnow",
-   "scene": "cricket",
-   "at": 1796998824
-  },
-  {
    "id": "Dg0DTabJeUF",
    "mediaId": "18103093097105159",
    "story": "sivakarthikeyan-phone-wish",
@@ -23505,6 +23497,14 @@
    "source": "the_hindu",
    "scene": "business",
    "at": 1797254363
+  },
+  {
+   "id": "Dg7iUyFOHUG",
+   "mediaId": "17931703509245837",
+   "story": "egg-price-hike-namakkal",
+   "source": "abpnadu",
+   "scene": "business",
+   "at": 1797261460
   }
  ],
  "log": [
@@ -24431,6 +24431,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797254341/sbqgppgowjzotsqmvm5q.jpg",
    "permalink": "https://www.instagram.com/p/Dg7i21yDnwu/",
    "synced": true
+  },
+  {
+   "number": 85,
+   "at": 1797261460,
+   "headline": "Egg Prices Rise",
+   "caption": "📈 Egg prices witness an upward revision in the state!\n\n🥚 The price of eggs has increased in Namakkal, impacting poultry markets and household budgets across Tamil Nadu.\n\nWhat led to this sudden price change in the region? 👇\n\n[Namakkal, Egg price hike, Tamil Nadu news, Poultry farming, Chennai seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/Dg7iUyFOHUG/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797261447/a98qw9bicr0kdwjbajgc.jpg",
+   "permalink": "https://www.instagram.com/p/Dg7waJ6lUm1/",
+   "synced": false
   }
  ],
  "cursor": 5
