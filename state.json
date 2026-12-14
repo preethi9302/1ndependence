@@ -1,125 +1,5 @@
 {
  "posts": {
-  "DgzikkehWQt": {
-   "source": "news7tamil",
-   "createdUtc": 1796985762,
-   "code": "DgzikkehWQt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzhU-EB1T0": {
-   "source": "news7tamil",
-   "createdUtc": 1796985110,
-   "code": "DgzhU-EB1T0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgzhMjxK2_X": {
-   "source": "news7tamil",
-   "createdUtc": 1796985062,
-   "code": "DgzhMjxK2_X",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzgONChIHX": {
-   "source": "news7tamil",
-   "createdUtc": 1796984529,
-   "code": "DgzgONChIHX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgzfx7RB0sB": {
-   "source": "news7tamil",
-   "createdUtc": 1796984298,
-   "code": "Dgzfx7RB0sB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgzfp3ZBiMY": {
-   "source": "news7tamil",
-   "createdUtc": 1796984255,
-   "code": "Dgzfp3ZBiMY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzfiOkhUpW": {
-   "source": "news7tamil",
-   "createdUtc": 1796984169,
-   "code": "DgzfiOkhUpW",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzfcSaJDWj": {
-   "source": "news7tamil",
-   "createdUtc": 1796984150,
-   "code": "DgzfcSaJDWj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgziThBBgdj": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796985714,
-   "code": "DgziThBBgdj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgzh6iwBBGh": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796985515,
-   "code": "Dgzh6iwBBGh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "tn-police-recruitment-change"
-  },
-  "DgzhjEfhyy-": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796985262,
-   "code": "DgzhjEfhyy-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chennai-traffic-accidents-explanation"
-  },
-  "DgzgnyhhZc-": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796984826,
-   "code": "DgzgnyhhZc-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgzfSuwhKW8": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796984092,
-   "code": "DgzfSuwhKW8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chennai-traffic-accidents-explanation"
-  },
-  "DgziJkUyLO0": {
-   "source": "indiatoday",
-   "createdUtc": 1796985695,
-   "code": "DgziJkUyLO0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "DgzgeSYNOti": {
-   "source": "indiatoday",
-   "createdUtc": 1796984701,
-   "code": "DgzgeSYNOti",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "Dgzk7dlOyvf": {
    "source": "abpnadu",
    "createdUtc": 1796986999,
@@ -158,29 +38,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgzg14njPxF": {
-   "source": "abpnadu",
-   "createdUtc": 1796984871,
-   "code": "Dgzg14njPxF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzghsqgA7D": {
-   "source": "abpnadu",
-   "createdUtc": 1796984706,
-   "code": "DgzghsqgA7D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dgzf9IAAKa0": {
-   "source": "abpnadu",
-   "createdUtc": 1796984426,
-   "code": "Dgzf9IAAKa0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgzlXn8TmAw": {
    "source": "jayaplusnews",
    "createdUtc": 1796987229,
@@ -196,60 +53,12 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgzhpsETdvc": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796985311,
-   "code": "DgzhpsETdvc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzhNI0z25l": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796985010,
-   "code": "DgzhNI0z25l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzgxmJTu2W": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796984821,
-   "code": "DgzgxmJTu2W",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgzgm4dTXqo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796984776,
-   "code": "Dgzgm4dTXqo",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzf4tjzulZ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796984355,
-   "code": "Dgzf4tjzulZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "DgzkqkbhFMX": {
    "source": "timesofindia",
    "createdUtc": 1796986804,
    "code": "DgzkqkbhFMX",
    "rising": false,
    "status": "unjudged"
-  },
-  "DgzfgSNAgaJ": {
-   "source": "timesofindia",
-   "createdUtc": 1796985603,
-   "code": "DgzfgSNAgaJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ayodhya-child-crime-ayodhya"
   },
   "DgzpD0lNKY8": {
    "source": "ndtv",
@@ -283,15 +92,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Celebrity visit gallery, lacks high local appeal for Chennai"
-  },
-  "Dgzior9TlHM": {
-   "source": "ndtv",
-   "createdUtc": 1796985828,
-   "code": "Dgzior9TlHM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
   },
   "DgymFzdPMAk": {
    "source": "hindustantimes",
@@ -340,14 +140,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine diplomatic meeting photo gallery"
-  },
-  "DgzgxJqi7cb": {
-   "source": "indianexpress",
-   "createdUtc": 1796984899,
-   "code": "DgzgxJqi7cb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dgzsgh-BbLs": {
    "source": "timesnow",
@@ -530,14 +322,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, low local appeal."
-  },
-  "Dgzil0MHRwb": {
-   "source": "cnnnews18",
-   "createdUtc": 1796985770,
-   "code": "Dgzil0MHRwb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National cricket news without direct Chennai or Tamil Nadu local impact, appeal below threshold."
   },
   "Dgzs5RMnbAT": {
    "source": "polimernews",
@@ -889,20 +673,6 @@
    "createdUtc": 1796986810,
    "code": "DgzkkoKHc1m",
    "rising": false,
-   "status": "unjudged"
-  },
-  "DgzgtBxhTWs": {
-   "source": "newindianexpress",
-   "createdUtc": 1796984846,
-   "code": "DgzgtBxhTWs",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgzfoazh0to": {
-   "source": "newindianexpress",
-   "createdUtc": 1796984221,
-   "code": "Dgzfoazh0to",
-   "rising": true,
    "status": "unjudged"
   },
   "Dgzzcz4BIg0": {
@@ -23135,6 +22905,160 @@
    "code": "Dg67miDkryI",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg7QXxhTYTF": {
+   "source": "ndtv",
+   "createdUtc": 1797244711,
+   "code": "Dg7QXxhTYTF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg7AGdLBU3Y": {
+   "source": "ndtv",
+   "createdUtc": 1797243301,
+   "code": "Dg7AGdLBU3Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries"
+  },
+  "Dg7MSxchPCQ": {
+   "source": "ndtv",
+   "createdUtc": 1797242516,
+   "code": "Dg7MSxchPCQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips"
+  },
+  "Dg7DikbBv7h": {
+   "source": "ndtv",
+   "createdUtc": 1797241502,
+   "code": "Dg7DikbBv7h",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mallepally-lift-accident"
+  },
+  "Dg7IprQPztb": {
+   "source": "ndtv",
+   "createdUtc": 1797240675,
+   "code": "Dg7IprQPztb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "Dg7NzvynH_P": {
+   "source": "ndtv",
+   "createdUtc": 1797239858,
+   "code": "Dg7NzvynH_P",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7FN57BXD2": {
+   "source": "ndtv",
+   "createdUtc": 1797238838,
+   "code": "Dg7FN57BXD2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promotional show clip / PR interview"
+  },
+  "Dg7FQOgnI6Y": {
+   "source": "ndtv",
+   "createdUtc": 1797237919,
+   "code": "Dg7FQOgnI6Y",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6bI3jMWuE": {
+   "source": "hindustantimes",
+   "createdUtc": 1797244200,
+   "code": "Dg6bI3jMWuE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vandalur-tiger-search"
+  },
+  "Dg7For_Ma1x": {
+   "source": "hindustantimes",
+   "createdUtc": 1797241513,
+   "code": "Dg7For_Ma1x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dg7GL99nziQ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797239314,
+   "code": "Dg7GL99nziQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promotional post"
+  },
+  "Dg7FUDIH6SO": {
+   "source": "hindustantimes",
+   "createdUtc": 1797238856,
+   "code": "Dg7FUDIH6SO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "accident / disaster with trapped workers and lathi charge",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg7G7-an-Zv": {
+   "source": "hindustantimes",
+   "createdUtc": 1797238547,
+   "code": "Dg7G7-an-Zv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "india-canada-trade-deal"
+  },
+  "Dg6W3gBBUko": {
+   "source": "hindustantimes",
+   "createdUtc": 1797237003,
+   "code": "Dg6W3gBBUko",
+   "rising": false,
+   "status": "skipped",
+   "reason": "opinion piece / Punjab elections"
+  },
+  "Dg7AhYxlU8K": {
+   "source": "hindustantimes",
+   "createdUtc": 1797236344,
+   "code": "Dg7AhYxlU8K",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6-biGH0ko": {
+   "source": "hindustantimes",
+   "createdUtc": 1797235203,
+   "code": "Dg6-biGH0ko",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7Md5oCc15": {
+   "source": "indianexpress",
+   "createdUtc": 1797242659,
+   "code": "Dg7Md5oCc15",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg7JmaZiKzb": {
+   "source": "indianexpress",
+   "createdUtc": 1797241109,
+   "code": "Dg7JmaZiKzb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg676z9CNTD": {
+   "source": "indianexpress",
+   "createdUtc": 1797237004,
+   "code": "Dg676z9CNTD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "personal family dispute / crime accusation"
   }
  },
  "published": [
@@ -24227,5 +24151,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
