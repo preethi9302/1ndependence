@@ -1,37 +1,5 @@
 {
  "posts": {
-  "Dgyii6WHE13": {
-   "source": "ndtv",
-   "createdUtc": 1796952192,
-   "code": "Dgyii6WHE13",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International news, not relevant to Chennai or India's local daily life."
-  },
-  "Dgyh6VHHEY4": {
-   "source": "ndtv",
-   "createdUtc": 1796951859,
-   "code": "Dgyh6VHHEY4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Conference promo, no hard news."
-  },
-  "Dgyija2Eqlc": {
-   "source": "hindustantimes",
-   "createdUtc": 1796952196,
-   "code": "Dgyija2Eqlc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political reaction statement, low appeal rating."
-  },
-  "DgwkwZuCw34": {
-   "source": "indianexpress",
-   "createdUtc": 1796952601,
-   "code": "DgwkwZuCw34",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, global business news."
-  },
   "Dgym_G1Oa-O": {
    "source": "timesnow",
    "createdUtc": 1796954520,
@@ -63,14 +31,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu"
-  },
-  "DgykWHCyJl8": {
-   "source": "cnnnews18",
-   "createdUtc": 1796953247,
-   "code": "DgykWHCyJl8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside India"
   },
   "DgyncKuOS2-": {
    "source": "polimernews",
@@ -607,15 +567,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgykOsmhwSr": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796953078,
-   "code": "DgykOsmhwSr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "pamban-fishermen-arrest"
-  },
   "Dgy1gYQSJeO": {
    "source": "indiatoday",
    "createdUtc": 1796962136,
@@ -667,13 +618,6 @@
    "source": "indiatoday",
    "createdUtc": 1796954070,
    "code": "DgymIIvE9w0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgykwr_NzOK": {
-   "source": "indiatoday",
-   "createdUtc": 1796953387,
-   "code": "Dgykwr_NzOK",
    "rising": false,
    "status": "unjudged"
   },
@@ -22966,6 +22910,173 @@
     "breaking",
     "major"
    ]
+  },
+  "Dg6TGlQiN3z": {
+   "source": "thanthitv",
+   "createdUtc": 1797212533,
+   "code": "Dg6TGlQiN3z",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Talks"
+   ],
+   "sub": "Negotiations enter final stages, says Donald Trump.",
+   "photo": "US India flags trade meeting",
+   "caption": "🤝 Are trade ties between India and the US about to reach a major milestone?\n\n🇺🇸 Negotiations for the India-US trade agreement have reached their final stages, according to important information shared by Donald Trump.\n\n💼 The discussions are advancing as both nations look to strengthen economic ties and global trade cooperation.\n\n📈 Further updates on the agreement are expected soon as talks progress.\n\nWhat are your thoughts on this trade partnership? 👇",
+   "tags": [
+    "India US trade",
+    "Tamil Nadu business news",
+    "Donald Trump news",
+    "Global economy",
+    "Chennai business updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6SjWfCEg7": {
+   "source": "thanthitv",
+   "createdUtc": 1797212244,
+   "code": "Dg6SjWfCEg7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6SSF-DczW": {
+   "source": "thanthitv",
+   "createdUtc": 1797212199,
+   "code": "Dg6SSF-DczW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SQGRGMfs": {
+   "source": "thanthitv",
+   "createdUtc": 1797212118,
+   "code": "Dg6SQGRGMfs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SNDcjHne": {
+   "source": "thanthitv",
+   "createdUtc": 1797212088,
+   "code": "Dg6SNDcjHne",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SKp2IIj5": {
+   "source": "thanthitv",
+   "createdUtc": 1797212070,
+   "code": "Dg6SKp2IIj5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SIm0mUaV": {
+   "source": "thanthitv",
+   "createdUtc": 1797212054,
+   "code": "Dg6SIm0mUaV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SGlRFfah": {
+   "source": "thanthitv",
+   "createdUtc": 1797212035,
+   "code": "Dg6SGlRFfah",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6SY38Cn6-": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797212186,
+   "code": "Dg6SY38Cn6-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg6SEcQlCvW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797212014,
+   "code": "Dg6SEcQlCvW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-merz-g20",
+   "scene": "politics",
+   "head": [
+    "Modi Meets Friedrich Merz"
+   ],
+   "sub": "Leaders discuss trade and defense at G20 summit.",
+   "photo": "G20 summit handshake leaders",
+   "caption": "🤝 What key areas did PM Narendra Modi and German leaders focus on during their G20 meeting?\n\n🌍 Prime Minister Narendra Modi met with German Chancellor candidate Friedrich Merz on the sidelines of the G20 Summit.\n\n💬 The high-level discussions centered on deepening bilateral trade, enhancing defense cooperation, and addressing key international matters.\n\n🌐 Both leaders emphasized the importance of stronger strategic partnerships between India and Germany on the global stage.\n\nHow do you view international partnerships impacting local growth? 👇",
+   "tags": [
+    "Narendra Modi",
+    "G20 Summit",
+    "India Germany relations",
+    "Tamil Nadu global news",
+    "Chennai world news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6Q9htAhip": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797211442,
+   "code": "Dg6Q9htAhip",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6Q-MBDO2c": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797211436,
+   "code": "Dg6Q-MBDO2c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6QW2ajCRS": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797211112,
+   "code": "Dg6QW2ajCRS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6PzeLCEAF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797210835,
+   "code": "Dg6PzeLCEAF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6PtnZlSsr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797210787,
+   "code": "Dg6PtnZlSsr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6PnnJE7Am": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797210737,
+   "code": "Dg6PnnJE7Am",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24017,5 +24128,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
