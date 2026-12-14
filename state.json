@@ -23124,6 +23124,65 @@
    "rising": false,
    "status": "skipped",
    "reason": "Debate show clip"
+  },
+  "Dg8QI0Bys8r": {
+   "source": "indiatoday",
+   "createdUtc": 1797278158,
+   "code": "Dg8QI0Bys8r",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8NVu-GHME": {
+   "source": "indiatoday",
+   "createdUtc": 1797276602,
+   "code": "Dg8NVu-GHME",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict"
+  },
+  "Dg8IEsiSH4A": {
+   "source": "indiatoday",
+   "createdUtc": 1797273924,
+   "code": "Dg8IEsiSH4A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics"
+  },
+  "Dg8E04qSAUF": {
+   "source": "indiatoday",
+   "createdUtc": 1797272202,
+   "code": "Dg8E04qSAUF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8EZR5mP6-": {
+   "source": "indiatoday",
+   "createdUtc": 1797271929,
+   "code": "Dg8EZR5mP6-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8DI4Dy67z": {
+   "source": "indiatoday",
+   "createdUtc": 1797271293,
+   "code": "Dg8DI4Dy67z",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8BkeAmBET": {
+   "source": "indiatoday",
+   "createdUtc": 1797270447,
+   "code": "Dg8BkeAmBET",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7_e8GyEkv": {
+   "source": "indiatoday",
+   "createdUtc": 1797269356,
+   "code": "Dg7_e8GyEkv",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24249,5 +24308,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
