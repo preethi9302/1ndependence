@@ -14,20 +14,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgzbcPXEXTx": {
-   "source": "thanthitv",
-   "createdUtc": 1796982051,
-   "code": "DgzbcPXEXTx",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzbbJCNXeu": {
-   "source": "thanthitv",
-   "createdUtc": 1796982017,
-   "code": "DgzbbJCNXeu",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgzb5QKBbr5": {
    "source": "newindianexpress",
    "createdUtc": 1796982262,
@@ -22748,6 +22734,209 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7JuWRI6x6": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797241222,
+   "code": "Dg7JuWRI6x6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg7I97EDGhY": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797240820,
+   "code": "Dg7I97EDGhY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7IfVViPj2": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797240590,
+   "code": "Dg7IfVViPj2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg7IHDhlCUu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797240347,
+   "code": "Dg7IHDhlCUu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "low appeal"
+  },
+  "Dg7H_reCIDe": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797240302,
+   "code": "Dg7H_reCIDe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "low appeal"
+  },
+  "Dg7HCDxPrhA": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797239760,
+   "code": "Dg7HCDxPrhA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "too vague"
+  },
+  "Dg7G5QznKO4": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797239719,
+   "code": "Dg7G5QznKO4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg7GsSLlmMV": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797239615,
+   "code": "Dg7GsSLlmMV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "low appeal"
+  },
+  "Dg7HWCTDCdn": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797239950,
+   "code": "Dg7HWCTDCdn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7GroQAFY4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797239598,
+   "code": "Dg7GroQAFY4",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7EvSUjr15": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797238575,
+   "code": "Dg7EvSUjr15",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Children involved in street dog chase incident in Kerala"
+  },
+  "Dg7EECBHyaW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797238201,
+   "code": "Dg7EECBHyaW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madras-hc-police-inquiry"
+  },
+  "Dg7D1D_jxj3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797238078,
+   "code": "Dg7D1D_jxj3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "supreme-court-two-language-policy",
+   "scene": "politics",
+   "head": [
+    "No Two-Language Change"
+   ],
+   "sub": "TN govt firmly states stand in Supreme Court",
+   "photo": "Supreme Court of India Delhi",
+   "caption": "🗣️ No Change in Two-Language Policy\n\n🏛️ The Tamil Nadu government has firmly stated in the Supreme Court that there will be no change in the state's two-language policy.\n\n⚖️ The official stand was submitted before the Supreme Court bench during the hearing, reaffirming the state's longstanding linguistic stance.\n\n❓ What are your thoughts on the language policy debate? 👇",
+   "tags": [
+    "Supreme Court",
+    "Tamil Nadu government",
+    "Two Language policy",
+    "Tamil Nadu politics",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg7B3hzj8RP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797237082,
+   "code": "Dg7B3hzj8RP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Ravikumar on Delimitation"
+   ],
+   "sub": "VCK MP slams attempts to mask political poison",
+   "photo": "Parliament House New Delhi",
+   "caption": "⚠️ VCK MP Ravikumar Slams Delimitation\n\n🎙️ VCK MP Ravikumar stated that attempting to give poison and trying to prove it is jaggery is a mistake, speaking at a seminar titled 'What Happened in Parliament? Parliamentary Constituency Delimitation: A Great Danger to India and Tamil Nadu'.\n\n🏛️ He strongly criticized the constituency delimitation process during the event, calling it a major threat to the nation and the state.\n\n❓ Are you following the parliamentary delimitation discussions? 👇",
+   "tags": [
+    "VCK Ravikumar",
+    "Parliament Delimitation",
+    "Tamil Nadu politics",
+    "DMK news",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "Dg7AAwaH76_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797236107,
+   "code": "Dg7AAwaH76_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-zoo-reopen",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Reopens"
+   ],
+   "sub": "Visitors express joy as park reopens after 8 days",
+   "photo": "Vandalur zoo entrance arch",
+   "caption": "🐅 Vandalur Zoo Opens After 8 Days\n\n🌳 Visitors have expressed immense happiness following the reopening of the Arignar Anna Zoological Park in Vandalur after being closed for 8 days.\n\n📍 Located in Vandalur near Chennai, the popular wildlife park welcomed back tourists who shared their excitement to see the animals again.\n\n❓ Have you planned a visit to Vandalur Zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai tourist spots",
+    "Tamil Nadu wildlife",
+    "Chennai news today",
+    "Vandalur"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg6-Ss5TC1k": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797235265,
+   "code": "Dg6-Ss5TC1k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sponsored insurance promotional post"
+  },
+  "Dg6_TyYtiex": {
+   "source": "thenewsminute",
+   "createdUtc": 1797235863,
+   "code": "Dg6_TyYtiex",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Health awareness article about stroke symptoms"
+  },
+  "Dg61c3_t6F8": {
+   "source": "thenewsminute",
+   "createdUtc": 1797230542,
+   "code": "Dg61c3_t6F8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Karnataka private sector job reservation committee formation"
   }
  },
  "published": [
@@ -23840,5 +24029,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
