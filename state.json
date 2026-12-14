@@ -23080,7 +23080,7 @@
    "createdUtc": 1797220660,
    "code": "Dg6iZrfB1Vp",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-airport-indigo-flights-cancelled",
    "scene": "chennai",
@@ -23327,6 +23327,14 @@
    "source": "newstamil24x7digital",
    "scene": "politics",
    "at": 1797219960
+  },
+  {
+   "id": "Dg6iZrfB1Vp",
+   "mediaId": "18133556455853325",
+   "story": "chennai-airport-indigo-flights-cancelled",
+   "source": "sathiyamnews",
+   "scene": "chennai",
+   "at": 1797229003
   }
  ],
  "log": [
@@ -24209,6 +24217,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797219950/dfoazsa0qgmgsi9cf7lo.jpg",
    "permalink": "https://www.instagram.com/p/Dg6hQpnm_Ot/",
    "synced": true
+  },
+  {
+   "number": 81,
+   "at": 1797229003,
+   "headline": "40 Flights Cancelled",
+   "caption": "✈️ 40 flights cancelled at Chennai airport due to technical issues!\n\n🧳 Passengers faced sudden disruptions as multiple IndiGo flights were grounded following a Microsoft outage and technical glitch.\n\n📍 The disruption hit Chennai International Airport, leaving travellers stranded and causing widespread confusion at the terminals.\n\n🔄 Authorities are working to restore normal operations as technical teams address the system failure.\n\nHave your travel plans been affected by this? 👇\n\n[Chennai airport, IndiGo flights, Chennai news today, flight cancellation, Tamil Nadu travel]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg6iZrfB1Vp/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797228934/l8hoaahmf2slunprdhve.jpg",
+   "permalink": "https://www.instagram.com/p/Dg6ybV1oGmj/",
+   "synced": false
   }
  ],
  "cursor": 11
