@@ -1,26 +1,5 @@
 {
  "posts": {
-  "Dgzb0hvpEn_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796982224,
-   "code": "Dgzb0hvpEn_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzb30bmsAb": {
-   "source": "thanthitv",
-   "createdUtc": 1796982248,
-   "code": "Dgzb30bmsAb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzb5QKBbr5": {
-   "source": "newindianexpress",
-   "createdUtc": 1796982262,
-   "code": "Dgzb5QKBbr5",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgze7rKRlTX": {
    "source": "newstamil24x7digital",
    "createdUtc": 1796984053,
@@ -76,14 +55,6 @@
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
   },
-  "DgzbpHnhJ6j": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796982274,
-   "code": "DgzbpHnhJ6j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive or low appeal routine politics"
-  },
   "DgzedY9jXpJ": {
    "source": "news18tamilnadu",
    "createdUtc": 1796983629,
@@ -107,13 +78,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
-  },
-  "Dgzb3uzie6J": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796982247,
-   "code": "Dgzb3uzie6J",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgzikkehWQt": {
    "source": "news7tamil",
@@ -255,14 +219,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "DgzbrWGDQXq": {
-   "source": "indiatoday",
-   "createdUtc": 1796982145,
-   "code": "DgzbrWGDQXq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dgzk7dlOyvf": {
    "source": "abpnadu",
@@ -457,14 +413,6 @@
    "source": "ndtv",
    "createdUtc": 1796983758,
    "code": "DgzeKK7v72e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgzbn9lgyDQ": {
-   "source": "ndtv",
-   "createdUtc": 1796982201,
-   "code": "Dgzbn9lgyDQ",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -22937,6 +22885,213 @@
    "rising": false,
    "status": "skipped",
    "reason": "Karnataka private sector job reservation committee formation"
+  },
+  "Dg7KLNJFRbR": {
+   "source": "news7tamil",
+   "createdUtc": 1797241424,
+   "code": "Dg7KLNJFRbR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7KEGfS4K4": {
+   "source": "news7tamil",
+   "createdUtc": 1797241384,
+   "code": "Dg7KEGfS4K4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7J_w3hBef": {
+   "source": "news7tamil",
+   "createdUtc": 1797241312,
+   "code": "Dg7J_w3hBef",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7JRCrh7AN": {
+   "source": "news7tamil",
+   "createdUtc": 1797240929,
+   "code": "Dg7JRCrh7AN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7Hejlhk1Z": {
+   "source": "news7tamil",
+   "createdUtc": 1797239990,
+   "code": "Dg7Hejlhk1Z",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7HELVPaCF": {
+   "source": "news7tamil",
+   "createdUtc": 1797239872,
+   "code": "Dg7HELVPaCF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political statement"
+  },
+  "Dg7CddNhIZc": {
+   "source": "news7tamil",
+   "createdUtc": 1797237361,
+   "code": "Dg7CddNhIZc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7BB19BqWS": {
+   "source": "news7tamil",
+   "createdUtc": 1797236638,
+   "code": "Dg7BB19BqWS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7JyndB9G6": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797241259,
+   "code": "Dg7JyndB9G6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7JpJaB3b8": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797241247,
+   "code": "Dg7JpJaB3b8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7J1aroMLL": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797241226,
+   "code": "Dg7J1aroMLL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7IOnHBq3K": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797240608,
+   "code": "Dg7IOnHBq3K",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7Ies4BUk9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797240552,
+   "code": "Dg7Ies4BUk9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7GwDYhyXU": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797239612,
+   "code": "Dg7GwDYhyXU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7Gc8XBwow": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797239521,
+   "code": "Dg7Gc8XBwow",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political meeting"
+  },
+  "Dg7D77xBZew": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797238244,
+   "code": "Dg7D77xBZew",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political meeting"
+  },
+  "Dg7KEnomPF2": {
+   "source": "indiatoday",
+   "createdUtc": 1797241351,
+   "code": "Dg7KEnomPF2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7JVKgyQLP": {
+   "source": "indiatoday",
+   "createdUtc": 1797240965,
+   "code": "Dg7JVKgyQLP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7IwagNVjX": {
+   "source": "indiatoday",
+   "createdUtc": 1797240706,
+   "code": "Dg7IwagNVjX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7IfKDwGZ2": {
+   "source": "indiatoday",
+   "createdUtc": 1797240519,
+   "code": "Dg7IfKDwGZ2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7IInjS2A-": {
+   "source": "indiatoday",
+   "createdUtc": 1797240508,
+   "code": "Dg7IInjS2A-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7F_TBy1zZ": {
+   "source": "indiatoday",
+   "createdUtc": 1797239250,
+   "code": "Dg7F_TBy1zZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: deaths and mining disaster tragedy",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg7DfhmB-PM": {
+   "source": "indiatoday",
+   "createdUtc": 1797237901,
+   "code": "Dg7DfhmB-PM",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-vizag",
+   "scene": "cricket",
+   "head": [
+    "Gavaskar Slams Middle-Order"
+   ],
+   "sub": "India collapse from 234/1 to 340 in Visakhapatnam ODI",
+   "photo": "cricket bat stadium",
+   "caption": "🏏 Is the Indian batting lineup leaning too heavily on its veterans?\n\n🏏 Legendary cricketer Sunil Gavaskar has criticised India's middle-order following a dramatic batting collapse in the first ODI against Sri Lanka in Visakhapatnam.\n\n🏏 Despite centuries from Virat Kohli and Rohit Sharma alongside a 230-run partnership, India crumbled from 234/1 to be bowled out for 340.\n\n🏏 Gavaskar stated that the team cannot depend entirely on the veteran duo and urged the middle-order to step up. He also questioned all-rounder Nitish Kumar Reddy's spot in the playing XI, labelling him a weak link.\n\nWhat are your thoughts on India's middle-order performance? 👇",
+   "tags": [
+    "Chennai sports news",
+    "Tamil Nadu cricket",
+    "Sunil Gavaskar",
+    "Virat Kohli",
+    "IND vs SL"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7Cew2iBKs": {
+   "source": "indiatoday",
+   "createdUtc": 1797237370,
+   "code": "Dg7Cew2iBKs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   }
  },
  "published": [
@@ -24029,5 +24184,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
