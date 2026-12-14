@@ -118,14 +118,6 @@
    "status": "skipped",
    "reason": "Not Chennai, Tamil Nadu, or major national news with local daily impact"
   },
-  "Dg03nGPGdsQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797030345,
-   "code": "Dg03nGPGdsQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International crime news outside India, not relevant to Chennai or Tamil Nadu"
-  },
   "Dg1JSdnlR7u": {
    "source": "polimernews",
    "createdUtc": 1797039639,
@@ -24502,5 +24494,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
