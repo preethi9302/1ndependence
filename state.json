@@ -1,70 +1,5 @@
 {
  "posts": {
-  "Dgz5kCNBVii": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796998633,
-   "code": "Dgz5kCNBVii",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: politics, political commentary"
-  },
-  "Dgz96-5TDNS": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797000103,
-   "code": "Dgz96-5TDNS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo"
-  },
-  "Dgz9RVpTSWj": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796999851,
-   "code": "Dgz9RVpTSWj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo"
-  },
-  "Dgz9VNKTqx4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796999793,
-   "code": "Dgz9VNKTqx4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo"
-  },
-  "Dgz8qVyTja8": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796999406,
-   "code": "Dgz8qVyTja8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague"
-  },
-  "Dgz7mO7zGvk": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796998935,
-   "code": "Dgz7mO7zGvk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Vague"
-  },
-  "Dgz8zSjyddo": {
-   "source": "timesofindia",
-   "createdUtc": 1796999632,
-   "code": "Dgz8zSjyddo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague"
-  },
-  "Dgz9aORBfGj": {
-   "source": "ndtv",
-   "createdUtc": 1796999926,
-   "code": "Dgz9aORBfGj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
   "DgzyXIjH0do": {
    "source": "hindustantimes",
    "createdUtc": 1797002101,
@@ -99,22 +34,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz8qv-nxUb": {
-   "source": "hindustantimes",
-   "createdUtc": 1796999401,
-   "code": "Dgz8qv-nxUb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: sports federation disciplinary conflict / personal dispute"
-  },
-  "DgzaWLwJeZO": {
-   "source": "indianexpress",
-   "createdUtc": 1796999401,
-   "code": "DgzaWLwJeZO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg0B4qYBd0g": {
    "source": "timesnow",
@@ -171,14 +90,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dgz-VTjQ8os": {
-   "source": "timesnow",
-   "createdUtc": 1797000315,
-   "code": "Dgz-VTjQ8os",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations"
   },
   "Dg0FCNRiJph": {
    "source": "cnnnews18",
@@ -238,31 +149,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz64S9CNdA": {
-   "source": "cnnnews18",
-   "createdUtc": 1796998504,
-   "code": "Dgz64S9CNdA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "meetmaxxing-dating-trend",
-   "scene": "general",
-   "head": [
-    "Meetmaxxing Dating Trend"
-   ],
-   "sub": "Singles shift to face-to-face interactions in 2027",
-   "photo": "people talking cafe date",
-   "caption": "💬 Tired of endless swiping and dry conversations? Meetmaxxing is emerging as the dating reset singles need in 2027.\n\n🤝 The trend prioritizes face-to-face interactions over endless texting to give real-life chemistry a genuine chance.\n\n📱 Many are wondering if taking dating offline is the ultimate answer to dating app fatigue.\n\n💬 Would you prefer meeting people offline instead of using apps? 👇",
-   "tags": [
-    "Meetmaxxing trend",
-    "Modern dating 2027",
-    "Chennai lifestyle",
-    "Tamil Nadu relationships",
-    "Dating app fatigue"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dg0EvLxihHc": {
    "source": "polimernews",
@@ -542,33 +428,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dgz84VoohDf": {
-   "source": "sunnews",
-   "createdUtc": 1796999557,
-   "code": "Dgz84VoohDf",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "punjab-kings-bcci-purse",
-   "scene": "cricket",
-   "head": [
-    "PBKS Confirms BCCI Letter"
-   ],
-   "sub": "Mohit Burman asks to return 7 crores to purse.",
-   "photo": "cricket auction sign board",
-   "caption": "🏏 Did Punjab Kings officially write to the BCCI regarding the player auction purse?\n\n📝 Punjab co-owner Mohit Burman has confirmed writing a letter to the BCCI requesting them to return 7 crores to the team's auction purse.\n\n🏏 Are you following the IPL auction updates closely? 👇",
-   "tags": [
-    "IPL auction",
-    "Punjab Kings",
-    "BCCI news",
-    "Tamil Nadu sports",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg0HgvfiHvS": {
    "source": "the_hindu",
    "createdUtc": 1797005179,
@@ -592,21 +451,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Informational health interview without urgent local daily impact"
-  },
-  "Dgz9Cm-iOmM": {
-   "source": "the_hindu",
-   "createdUtc": 1796999981,
-   "code": "Dgz9Cm-iOmM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General national defence update without immediate local daily impact"
-  },
-  "Dgz6vnQiUpc": {
-   "source": "the_hindu",
-   "createdUtc": 1796998543,
-   "code": "Dgz6vnQiUpc",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg0IS2EJorI": {
    "source": "puthiyathalaimurai",
@@ -793,14 +637,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "rahul-gandhi-karnataka-vote"
   },
-  "Dgz8Zbvhv51": {
-   "source": "newindianexpress",
-   "createdUtc": 1796999423,
-   "code": "Dgz8Zbvhv51",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic or outside local focus"
-  },
   "Dg0L05wuJL7": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797007463,
@@ -961,14 +797,6 @@
     "chennai",
     "dailyLife"
    ]
-  },
-  "Dgz9QN9Ns2J": {
-   "source": "thenewsminute",
-   "createdUtc": 1796999832,
-   "code": "Dgz9QN9Ns2J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0KwXehiVZ": {
    "source": "news7tamil",
@@ -23369,6 +23197,186 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion/commentary style post about airline fares and general commentary without enough specific local facts for a news update."
+  },
+  "Dg7sglDCPDG": {
+   "source": "cnnnews18",
+   "createdUtc": 1797259405,
+   "code": "Dg7sglDCPDG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7mLPiCLwF": {
+   "source": "cnnnews18",
+   "createdUtc": 1797256085,
+   "code": "Dg7mLPiCLwF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7jfo_PDgU": {
+   "source": "cnnnews18",
+   "createdUtc": 1797254752,
+   "code": "Dg7jfo_PDgU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7isDBiKVs": {
+   "source": "cnnnews18",
+   "createdUtc": 1797254256,
+   "code": "Dg7isDBiKVs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7fdW7iIjv": {
+   "source": "cnnnews18",
+   "createdUtc": 1797252563,
+   "code": "Dg7fdW7iIjv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu region"
+  },
+  "Dg7dNf_iDUj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797251385,
+   "code": "Dg7dNf_iDUj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu region"
+  },
+  "Dg7Y3mwCLBA": {
+   "source": "cnnnews18",
+   "createdUtc": 1797249108,
+   "code": "Dg7Y3mwCLBA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7YygMCAIF": {
+   "source": "cnnnews18",
+   "createdUtc": 1797249066,
+   "code": "Dg7YygMCAIF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu region"
+  },
+  "Dg7ryIpkcx3": {
+   "source": "polimernews",
+   "createdUtc": 1797259061,
+   "code": "Dg7ryIpkcx3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7rFP7gaj_": {
+   "source": "polimernews",
+   "createdUtc": 1797258658,
+   "code": "Dg7rFP7gaj_",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7q4zdji--": {
+   "source": "polimernews",
+   "createdUtc": 1797258581,
+   "code": "Dg7q4zdji--",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7n37bBtZ_": {
+   "source": "polimernews",
+   "createdUtc": 1797257032,
+   "code": "Dg7n37bBtZ_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7nzL1AsML": {
+   "source": "polimernews",
+   "createdUtc": 1797256966,
+   "code": "Dg7nzL1AsML",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7lx8qAzhq": {
+   "source": "polimernews",
+   "createdUtc": 1797255964,
+   "code": "Dg7lx8qAzhq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7kr5-gKW_": {
+   "source": "polimernews",
+   "createdUtc": 1797255340,
+   "code": "Dg7kr5-gKW_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7kSq3jtOi": {
+   "source": "polimernews",
+   "createdUtc": 1797255136,
+   "code": "Dg7kSq3jtOi",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7sj1ioamV": {
+   "source": "sunnews",
+   "createdUtc": 1797259437,
+   "code": "Dg7sj1ioamV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7sC_foE1V": {
+   "source": "sunnews",
+   "createdUtc": 1797259167,
+   "code": "Dg7sC_foE1V",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7pS9Ood9A": {
+   "source": "sunnews",
+   "createdUtc": 1797257724,
+   "code": "Dg7pS9Ood9A",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7nGovIXrd": {
+   "source": "sunnews",
+   "createdUtc": 1797256649,
+   "code": "Dg7nGovIXrd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7mzeOoEqE": {
+   "source": "sunnews",
+   "createdUtc": 1797256418,
+   "code": "Dg7mzeOoEqE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7k1u4H6lW": {
+   "source": "sunnews",
+   "createdUtc": 1797255385,
+   "code": "Dg7k1u4H6lW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7kaHDI5fu": {
+   "source": "sunnews",
+   "createdUtc": 1797255162,
+   "code": "Dg7kaHDI5fu",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7iajLoPD6": {
+   "source": "sunnews",
+   "createdUtc": 1797254205,
+   "code": "Dg7iajLoPD6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague to tell what happened"
   }
  },
  "published": [
@@ -24483,5 +24491,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
