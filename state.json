@@ -23255,7 +23255,7 @@
    "createdUtc": 1797217677,
    "code": "Dg6c6w4Dp_u",
    "rising": false,
-   "status": "publishing",
+   "status": "failed",
    "appeal": 3,
    "story": "chennai-airport-indigo-flights-cancelled",
    "scene": "traffic",
@@ -23282,7 +23282,8 @@
    "proof": null,
    "photoPage": "https://www.flickr.com/photos/29233640@N07/7470038980",
    "credit": "Photo: Robert Couse-Baker · CC BY 2.0 · Flickr",
-   "publishingAt": 1797227110
+   "publishingAt": 1797227110,
+   "reason": "Instagram 17841437221609013/media: An unknown error has occurred."
   }
  },
  "published": [
