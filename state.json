@@ -1,38 +1,5 @@
 {
  "posts": {
-  "Dg0L-GqmUQX": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797007495,
-   "code": "Dg0L-GqmUQX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague caption"
-  },
-  "Dg0PERbhfcd": {
-   "source": "indiatoday",
-   "createdUtc": 1797009036,
-   "code": "Dg0PERbhfcd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: children, crime accusations",
-   "story": "kallakurichi-school-crime"
-  },
-  "Dg0MK_3lhuP": {
-   "source": "abpnadu",
-   "createdUtc": 1797007572,
-   "code": "Dg0MK_3lhuP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0MEUkl-pN": {
-   "source": "abpnadu",
-   "createdUtc": 1797007517,
-   "code": "Dg0MEUkl-pN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg0WZtKhTOF": {
    "source": "timesofindia",
    "createdUtc": 1797012979,
@@ -64,29 +31,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
-  },
-  "Dg0RZQGR1Y-": {
-   "source": "timesofindia",
-   "createdUtc": 1797010357,
-   "code": "Dg0RZQGR1Y-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sports profile feature, not a major Chennai or daily life impact story."
-  },
-  "Dg0QstvB4so": {
-   "source": "timesofindia",
-   "createdUtc": 1797009601,
-   "code": "Dg0QstvB4so",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Political event in Mathura without direct connection to Chennai or Tamil Nadu."
-  },
-  "Dg0MIgbSHqk": {
-   "source": "timesofindia",
-   "createdUtc": 1797007613,
-   "code": "Dg0MIgbSHqk",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dg0W3zdE19_": {
    "source": "ndtv",
@@ -127,22 +71,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg0RqCHE4oe": {
-   "source": "ndtv",
-   "createdUtc": 1797010446,
-   "code": "Dg0RqCHE4oe",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, national politics routine visit."
-  },
-  "Dg0L2XKBFKn": {
-   "source": "ndtv",
-   "createdUtc": 1797007589,
-   "code": "Dg0L2XKBFKn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Personal interview about childhood experience in Canada, not relevant to Chennai."
-  },
   "Dg0Wa1tn7zo": {
    "source": "hindustantimes",
    "createdUtc": 1797012902,
@@ -150,22 +78,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dg0RTFDTeP3": {
-   "source": "hindustantimes",
-   "createdUtc": 1797010206,
-   "code": "Dg0RTFDTeP3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Filmmaker interview about cinema and past films, no immediate local impact."
-  },
-  "Dg0MChQnxFr": {
-   "source": "hindustantimes",
-   "createdUtc": 1797007500,
-   "code": "Dg0MChQnxFr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National law enforcement operation across Maharashtra, Uttar Pradesh and Delhi."
   },
   "Dg0YD1wJjF6": {
    "source": "indianexpress",
@@ -191,55 +103,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "Dg0RTTtikHM": {
-   "source": "timesnow",
-   "createdUtc": 1797010260,
-   "code": "Dg0RTTtikHM",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "solang-valley-snowfall",
-   "scene": "weather",
-   "head": [
-    "Fresh Snow at Solang"
-   ],
-   "sub": "Solang Valley in Manali turns into a winter wonderland.",
-   "photo": "snow covered mountain peaks",
-   "caption": "❄️ Fresh snowfall has transformed the Solang Valley near Manali into a stunning winter wonderland!\n\n🏔️ Visitors are flocking to the Himalayan tourist destination to enjoy snow-covered mountain views and adventure activities.\n\n🏂 Popular outdoor experiences currently adding to the charm include ziplining, giant swings, and paragliding.\n\nWould you visit this snow-covered destination this winter? 👇",
-   "tags": [
-    "Solang Valley snow",
-    "Manali winter tourism",
-    "Himachal Pradesh weather",
-    "Chennai travellers",
-    "Tamil Nadu tourists"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg0Pc0lSke7": {
-   "source": "timesnow",
-   "createdUtc": 1797009289,
-   "code": "Dg0Pc0lSke7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0O58oSgIG": {
-   "source": "timesnow",
-   "createdUtc": 1797009005,
-   "code": "Dg0O58oSgIG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0NMHvp1Y_": {
-   "source": "timesnow",
-   "createdUtc": 1797008105,
-   "code": "Dg0NMHvp1Y_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punjab-bjp-sad-alliance"
   },
   "Dg0W3KVBp01": {
    "source": "cnnnews18",
@@ -381,14 +244,6 @@
     "politics"
    ]
   },
-  "Dg0MEJfk_3x": {
-   "source": "polimernews",
-   "createdUtc": 1797007553,
-   "code": "Dg0MEJfk_3x",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
-  },
   "Dg0YD6RHEJb": {
    "source": "sunnews",
    "createdUtc": 1797013805,
@@ -396,132 +251,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "wishes"
-  },
-  "Dg0MUnso-cv": {
-   "source": "sunnews",
-   "createdUtc": 1797007701,
-   "code": "Dg0MUnso-cv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "Dg0NRxDi8sS": {
-   "source": "the_hindu",
-   "createdUtc": 1797008278,
-   "code": "Dg0NRxDi8sS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics (routine statements and alliance friction)"
-  },
-  "Dg0PgR3poAk": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797009320,
-   "code": "Dg0PgR3poAk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg0PPj4p5Iz": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797009184,
-   "code": "Dg0PPj4p5Iz",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "chennai-extra-water",
-   "scene": "chennai",
-   "head": [
-    "Extra 215M L Drinking Water"
-   ],
-   "sub": "Officials instructed to boost supply in Chennai.",
-   "photo": "Chennai water reservoir",
-   "caption": "💧 More drinking water is on the way for residents!\n\n🚰 Officials have been instructed to supply an additional 215 million litres of drinking water.\n\n📍 The announcement affects areas across Chennai as part of ongoing water management efforts.\n\n👇 Are you facing water supply issues in your street? Let us know below! 👇\n\n[Chennai water supply, Chennai news today, Tamil Nadu news, Metro Water, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Chennai water supply",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Metro Water",
-    "Chennai seithigal"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg0PPj4p5Iz.jpg",
-   "photoPage": "https://www.rawpixel.com/image/14323014/madras-beach",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797018362/u9pusq7kivkjx0liynij.jpg",
-   "publishingAt": 1797018301
-  },
-  "Dg0O7szMayi": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797009106,
-   "code": "Dg0O7szMayi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings"
-  },
-  "Dg0Odq_koSO": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797008772,
-   "code": "Dg0Odq_koSO",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-alternate-water-supply",
-   "scene": "chennai",
-   "head": [
-    "Alternate Day Water Supply"
-   ],
-   "sub": "Check your zone and area schedule in Chennai.",
-   "photo": "water tanker truck Chennai",
-   "caption": "🚰 Is your area getting water today?\n\n📅 Metro Water has announced an alternate-day drinking water supply schedule.\n\n📍 The distribution plan specifies exact dates and timings for different zones and localities across Chennai.\n\n👇 Have you checked your zone's water schedule yet? Let us know in the comments! 👇",
-   "tags": [
-    "Chennai water supply",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Metro Water Chennai",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg0OP9_p3UA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797008711,
-   "code": "Dg0OP9_p3UA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0N3I1yury": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797008538,
-   "code": "Dg0N3I1yury",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings"
-  },
-  "Dg0NbnRBAQj": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797008290,
-   "code": "Dg0NbnRBAQj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption about political remarks with no clear factual event."
-  },
-  "Dg0M8GIpf4K": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797008025,
-   "code": "Dg0M8GIpf4K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague political commentary about a politician's demeanor."
   },
   "Dg0atbpgbCp": {
    "source": "thanthitv",
@@ -555,30 +284,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "thiruparankundram-urs-festival"
-  },
-  "Dg0NSDKhG-f": {
-   "source": "thanthitv",
-   "createdUtc": 1797008156,
-   "code": "Dg0NSDKhG-f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption containing political statements and opinions without specific actionable news."
-  },
-  "Dg0MhDgv9Zd": {
-   "source": "thanthitv",
-   "createdUtc": 1797007846,
-   "code": "Dg0MhDgv9Zd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague political remarks and opinions by a party member."
-  },
-  "Dg0L-jLgpUD": {
-   "source": "thanthitv",
-   "createdUtc": 1797007526,
-   "code": "Dg0L-jLgpUD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague quote from an interview without enough context or specific news value."
   },
   "Dg0YLMlE88_": {
    "source": "newstamil24x7digital",
@@ -23072,6 +22777,184 @@
     "chennai",
     "politics"
    ]
+  },
+  "Dg8ArUsGYk7": {
+   "source": "timesofindia",
+   "createdUtc": 1797270012,
+   "code": "Dg8ArUsGYk7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, children, religion or caste"
+  },
+  "Dg79tSGktnJ": {
+   "source": "timesofindia",
+   "createdUtc": 1797268422,
+   "code": "Dg79tSGktnJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg73R-ng9lp": {
+   "source": "timesofindia",
+   "createdUtc": 1797265123,
+   "code": "Dg73R-ng9lp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "old, pinned or already handled posts"
+  },
+  "Dg73R3Nl_Uj": {
+   "source": "timesofindia",
+   "createdUtc": 1797265071,
+   "code": "Dg73R3Nl_Uj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg7pAuTAnL_": {
+   "source": "timesofindia",
+   "createdUtc": 1797259503,
+   "code": "Dg7pAuTAnL_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg8ANkJBVEx": {
+   "source": "ndtv",
+   "createdUtc": 1797269704,
+   "code": "Dg8ANkJBVEx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, children, religion or caste"
+  },
+  "Dg797LdBCJd": {
+   "source": "ndtv",
+   "createdUtc": 1797268504,
+   "code": "Dg797LdBCJd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg78shKk-Hb": {
+   "source": "ndtv",
+   "createdUtc": 1797267892,
+   "code": "Dg78shKk-Hb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg77FcCh0SV": {
+   "source": "ndtv",
+   "createdUtc": 1797267014,
+   "code": "Dg77FcCh0SV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg74Gd1hzeD": {
+   "source": "ndtv",
+   "createdUtc": 1797265580,
+   "code": "Dg74Gd1hzeD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg7v7Nuv7eE": {
+   "source": "ndtv",
+   "createdUtc": 1797261301,
+   "code": "Dg7v7Nuv7eE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7s2rnhJSB": {
+   "source": "ndtv",
+   "createdUtc": 1797259581,
+   "code": "Dg7s2rnhJSB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "Dg7_vcKn5Of": {
+   "source": "hindustantimes",
+   "createdUtc": 1797269489,
+   "code": "Dg7_vcKn5Of",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Modi Meets Trump & Xi"
+   ],
+   "sub": "PM Modi attends the G20 Summit in Miami.",
+   "photo": "world leaders summit meeting",
+   "caption": "🌍 Prime Minister Narendra Modi attended the G20 Leaders' Summit in Florida's Miami on Monday and shared pictures with world leaders at the event.\n\n🤝 The photos included a group photograph with Chinese President Xi Jinping and US President Donald Trump, where Trump gave a thumbs-up, along with selfies with Japanese Prime Minister Sanae Takaichi and Italian Prime Minister Giorgia Meloni.\n\n📍 The gathering took place in Miami during the international summit, marking key diplomatic engagements for Indian leadership.\n\nWhat do you think of this global meeting? 👇",
+   "tags": [
+    "PM Modi",
+    "G20 Miami",
+    "Donald Trump",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg7e-ftn7Nl": {
+   "source": "hindustantimes",
+   "createdUtc": 1797268502,
+   "code": "Dg7e-ftn7Nl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg79Ch-B85G": {
+   "source": "hindustantimes",
+   "createdUtc": 1797268104,
+   "code": "Dg79Ch-B85G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7787ZB9kH": {
+   "source": "hindustantimes",
+   "createdUtc": 1797267589,
+   "code": "Dg7787ZB9kH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg77tjavloH": {
+   "source": "hindustantimes",
+   "createdUtc": 1797267402,
+   "code": "Dg77tjavloH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7zp3Xn-Uw": {
+   "source": "hindustantimes",
+   "createdUtc": 1797265802,
+   "code": "Dg7zp3Xn-Uw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: accidents and trapped workers"
+  },
+  "Dg74AOuJz25": {
+   "source": "hindustantimes",
+   "createdUtc": 1797265479,
+   "code": "Dg74AOuJz25",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg712ZTgtz4": {
+   "source": "hindustantimes",
+   "createdUtc": 1797264343,
+   "code": "Dg712ZTgtz4",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24197,5 +24080,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
