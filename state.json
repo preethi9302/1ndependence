@@ -27,14 +27,6 @@
     "chennai"
    ]
   },
-  "Dg0MDLWTOEg": {
-   "source": "hindustantimes",
-   "createdUtc": 1797000358,
-   "code": "Dg0MDLWTOEg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg0B4qYBd0g": {
    "source": "timesnow",
    "createdUtc": 1797002177,
@@ -50,46 +42,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime accusations"
-  },
-  "Dg0BLp5Ce2W": {
-   "source": "timesnow",
-   "createdUtc": 1797001898,
-   "code": "Dg0BLp5Ce2W",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0BCeRhK1q": {
-   "source": "timesnow",
-   "createdUtc": 1797001754,
-   "code": "Dg0BCeRhK1q",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dgz_hmQBQNL": {
-   "source": "timesnow",
-   "createdUtc": 1797000940,
-   "code": "Dgz_hmQBQNL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz_EDuhtvV": {
-   "source": "timesnow",
-   "createdUtc": 1797000732,
-   "code": "Dgz_EDuhtvV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz-a8PHODm": {
-   "source": "timesnow",
-   "createdUtc": 1797000361,
-   "code": "Dgz-a8PHODm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg0FCNRiJph": {
    "source": "cnnnews18",
@@ -133,22 +85,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "Dg0AeW4mlqa": {
-   "source": "cnnnews18",
-   "createdUtc": 1797001461,
-   "code": "Dg0AeW4mlqa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dgz__O5mtw9": {
-   "source": "cnnnews18",
-   "createdUtc": 1797001208,
-   "code": "Dgz__O5mtw9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0EvLxihHc": {
    "source": "polimernews",
@@ -226,79 +162,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu focused"
   },
-  "Dg0Bdi4lSh9": {
-   "source": "polimernews",
-   "createdUtc": 1797002029,
-   "code": "Dg0Bdi4lSh9",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "traffic",
-   "head": [
-    "Tiger Evades Capture"
-   ],
-   "sub": "Vandalur-Kelambakkam road closed amid heavy jam.",
-   "photo": "heavy traffic road barricade police india",
-   "caption": "🐅 Entering its seventh day, the tiger continues to evade capture near Vandalur, causing severe traffic disruptions in the region.\n\n🚧 With the Vandalur-Kelambakkam road temporarily closed for safety, vehicles are being diverted via Perungalathur Sadanandapuram, leading to heavy congestion.\n\nAre you stuck in this traffic today? 👇",
-   "tags": [
-    "Chennai traffic updates",
-    "Tamil Nadu news",
-    "Vandalur Zoo",
-    "Missing Tiger",
-    "Chengalpattu"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg0BAQ0imYk": {
-   "source": "polimernews",
-   "createdUtc": 1797001756,
-   "code": "Dg0BAQ0imYk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "mariya-wilson-tvk-dmk",
-   "scene": "politics",
-   "head": [
-    "Karthi Chidambaram on TVK"
-   ],
-   "sub": "Congress leader speaks on political controversies.",
-   "photo": "politician speaking microphone press meet",
-   "caption": "🗳️ Are politicians consulting astrologers becoming a major political debate in Tamil Nadu?\n\n🗣️ Congress leader Karthi Chidambaram has stated that visits by astrologers and magicians to politicians are mere illusionary work and should not be made into a big issue. Speaking in Pudukkottai, he questioned whether Rathan Pandit was appointed to a government job, demanding that the TVK government clarify the matter.\n\n🤔 What are your thoughts on this political statement? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Karthi Chidambaram",
-    "TVK party",
-    "Pudukkottai news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dgz_3j1AD9s": {
-   "source": "polimernews",
-   "createdUtc": 1797001154,
-   "code": "Dgz_3j1AD9s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "karur-traffic-inspection"
-  },
-  "Dgz_T51jqqE": {
-   "source": "polimernews",
-   "createdUtc": 1797000854,
-   "code": "Dgz_T51jqqE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rahul-gandhi-karnataka-vote"
-  },
   "Dg0Dr7kI7k7": {
    "source": "sunnews",
    "createdUtc": 1797003201,
@@ -355,78 +218,6 @@
     "dailyLife",
     "breaking"
    ]
-  },
-  "Dg0An_Ykzve": {
-   "source": "sunnews",
-   "createdUtc": 1797001516,
-   "code": "Dg0An_Ykzve",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0AL-doDkJ": {
-   "source": "sunnews",
-   "createdUtc": 1797001291,
-   "code": "Dg0AL-doDkJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-school-holiday",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Closed Tomorrow"
-   ],
-   "sub": "Continuation of closure announced by authorities.",
-   "photo": "zoo entrance gate closed sign",
-   "caption": "🐅 Is Vandalur Zoo remaining closed for visitors tomorrow as well?\n\n🎫 Authorities have officially announced that the Arignar Anna Zoological Park in Vandalur will continue to remain closed tomorrow amid ongoing safety measures following the tiger escape incident.\n\n🎟️ Have you planned to visit the zoo recently? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai zoo",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Vandalur"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dgz-654ofxg": {
-   "source": "sunnews",
-   "createdUtc": 1797000627,
-   "code": "Dgz-654ofxg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bbl-tickets-chennai",
-   "scene": "cricket",
-   "head": [
-    "BBL Tickets in Chennai"
-   ],
-   "sub": "Counter sales announced for tomorrow's match at Chepauk",
-   "photo": "cricket stadium ticket counter",
-   "caption": "🏏 Tickets for tomorrow's BBL match taking place in Chennai will be sold at physical counters, authorities have announced.\n\n📍 The sales will be held at the Chepauk Stadium counters for cricket fans looking to catch the action live.\n\n🎟️ Supporters can now purchase their passes directly from the venue ahead of the game.\n\n💬 Are you planning to watch the match live at the stadium? 👇",
-   "tags": [
-    "BBL tickets Chennai",
-    "Chepauk Stadium",
-    "Chennai cricket news",
-    "Tamil Nadu sports",
-    "Chennai match updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dgz-n7Loj2R": {
-   "source": "sunnews",
-   "createdUtc": 1797000603,
-   "code": "Dgz-n7Loj2R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0HgvfiHvS": {
    "source": "the_hindu",
@@ -627,15 +418,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "anbil-mahesh-bail"
-  },
-  "Dg0AxdzhXWw": {
-   "source": "newindianexpress",
-   "createdUtc": 1797001597,
-   "code": "Dg0AxdzhXWw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rahul-gandhi-karnataka-vote"
   },
   "Dg0L05wuJL7": {
    "source": "newstamil24x7digital",
@@ -22691,7 +22473,7 @@
    "createdUtc": 1797254069,
    "code": "Dg7iUyFOHUG",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "egg-price-hike-namakkal",
    "scene": "business",
@@ -22700,7 +22482,7 @@
    ],
    "sub": "Rates go up in Namakkal region.",
    "photo": "white eggs in carton",
-   "caption": "📈 Egg prices witness an upward revision in the state!\n\n🥚 The price of eggs has increased in Namakkal, impacting poultry markets and household budgets across Tamil Nadu.\n\nWhat led to this sudden price change in the region? 👇",
+   "caption": "📈 Egg prices witness an upward revision in the state!\n\n🥚 The price of eggs has increased in Namakkal, impacting poultry markets and household budgets across Tamil Nadu.\n\nWhat led to this sudden price change in the region? 👇\n\n[Namakkal, Egg price hike, Tamil Nadu news, Poultry farming, Chennai seithigal]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Namakkal",
     "Egg price hike",
@@ -22712,7 +22494,12 @@
    "flags": [
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg7iUyFOHUG.jpg",
+   "photoPage": "https://www.flickr.com/photos/53255320@N07/6790188871",
+   "credit": "Photo: 16:9clue · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797261447/a98qw9bicr0kdwjbajgc.jpg",
+   "publishingAt": 1797261379
   },
   "Dg7iKA3Ch7n": {
    "source": "abpnadu",
@@ -23377,6 +23164,161 @@
    "rising": false,
    "status": "skipped",
    "reason": "Too vague to tell what happened"
+  },
+  "Dg7qMU2jduD": {
+   "source": "the_hindu",
+   "createdUtc": 1797258191,
+   "code": "Dg7qMU2jduD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7lnecilgd": {
+   "source": "the_hindu",
+   "createdUtc": 1797255856,
+   "code": "Dg7lnecilgd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7hfDCEieH": {
+   "source": "the_hindu",
+   "createdUtc": 1797253626,
+   "code": "Dg7hfDCEieH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "china-earthquake-baiyin"
+  },
+  "Dg7cFkxisy7": {
+   "source": "the_hindu",
+   "createdUtc": 1797250848,
+   "code": "Dg7cFkxisy7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7us4Pp3kB": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797260693,
+   "code": "Dg7us4Pp3kB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7ugIahzI1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797260494,
+   "code": "Dg7ugIahzI1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7ueTepbrJ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797260489,
+   "code": "Dg7ueTepbrJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7tOBYpSOz": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797259824,
+   "code": "Dg7tOBYpSOz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7rzJLJsyZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797259038,
+   "code": "Dg7rzJLJsyZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7rGJmBn93": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797258695,
+   "code": "Dg7rGJmBn93",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7qYX1JpGV": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797258294,
+   "code": "Dg7qYX1JpGV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7paU-hB_p": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797257853,
+   "code": "Dg7paU-hB_p",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7uZTCAVEn": {
+   "source": "thanthitv",
+   "createdUtc": 1797260395,
+   "code": "Dg7uZTCAVEn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7tFVXATeP": {
+   "source": "thanthitv",
+   "createdUtc": 1797259708,
+   "code": "Dg7tFVXATeP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7pt7YgfH7": {
+   "source": "thanthitv",
+   "createdUtc": 1797257943,
+   "code": "Dg7pt7YgfH7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7pk9VgRKv": {
+   "source": "thanthitv",
+   "createdUtc": 1797257869,
+   "code": "Dg7pk9VgRKv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pamban-bridge-ayyappa-devotees"
+  },
+  "Dg7pNh4gQpW": {
+   "source": "thanthitv",
+   "createdUtc": 1797257677,
+   "code": "Dg7pNh4gQpW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tamilan-prasanna-complaint-tuticorin"
+  },
+  "Dg7o4lAAefp": {
+   "source": "thanthitv",
+   "createdUtc": 1797257506,
+   "code": "Dg7o4lAAefp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anand-tvk-madurai-meeting"
+  },
+  "Dg7oG7rgUwW": {
+   "source": "thanthitv",
+   "createdUtc": 1797257099,
+   "code": "Dg7oG7rgUwW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7nBBFgYJs": {
+   "source": "thanthitv",
+   "createdUtc": 1797256526,
+   "code": "Dg7nBBFgYJs",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24491,5 +24433,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
