@@ -1,66 +1,10 @@
 {
  "posts": {
-  "Dgy5QSjzgin": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796964150,
-   "code": "Dgy5QSjzgin",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgy5DyiT5OU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796964027,
-   "code": "Dgy5DyiT5OU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgy3X0nTSeD": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796963191,
-   "code": "Dgy3X0nTSeD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgy3MPITYVR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796963019,
-   "code": "Dgy3MPITYVR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dgy21zNTG5S": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796962921,
-   "code": "Dgy21zNTG5S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dgy4BhOnE-w": {
-   "source": "ndtv",
-   "createdUtc": 1796963401,
-   "code": "Dgy4BhOnE-w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos"
-  },
   "Dgy5rApTzJ7": {
    "source": "hindustantimes",
    "createdUtc": 1796964305,
    "code": "Dgy5rApTzJ7",
    "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy4M07iOvB": {
-   "source": "indianexpress",
-   "createdUtc": 1796963641,
-   "code": "Dgy4M07iOvB",
-   "rising": false,
    "status": "skipped",
    "reason": "children"
   },
@@ -80,22 +24,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "kallakurichi-school-crime"
-  },
-  "Dgy3-VRTLr4": {
-   "source": "timesnow",
-   "createdUtc": 1796963439,
-   "code": "Dgy3-VRTLr4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy21TPO8HH": {
-   "source": "timesnow",
-   "createdUtc": 1796962830,
-   "code": "Dgy21TPO8HH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
   },
   "Dgy_PONiO9d": {
    "source": "cnnnews18",
@@ -135,14 +63,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths and suicide"
-  },
-  "Dgy23vniOt6": {
-   "source": "cnnnews18",
-   "createdUtc": 1796962848,
-   "code": "Dgy23vniOt6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgzATUMiisK": {
    "source": "polimernews",
@@ -260,14 +180,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgy5a7woNGL": {
-   "source": "sunnews",
-   "createdUtc": 1796964189,
-   "code": "Dgy5a7woNGL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dgy_09LDf8Y": {
    "source": "the_hindu",
    "createdUtc": 1796967544,
@@ -295,14 +207,6 @@
     "chennai",
     "major"
    ]
-  },
-  "Dgy4H8FjcAy": {
-   "source": "the_hindu",
-   "createdUtc": 1796963505,
-   "code": "Dgy4H8FjcAy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic news without local impact."
   },
   "DgzDLA9uCHs": {
    "source": "puthiyathalaimurai",
@@ -482,39 +386,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International news"
-  },
-  "Dgy37mhvyf9": {
-   "source": "newindianexpress",
-   "createdUtc": 1796963405,
-   "code": "Dgy37mhvyf9",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "india-eu-fta-signing",
-   "scene": "national",
-   "head": [
-    "India-EU FTA To Be Signed"
-   ],
-   "sub": "PM Modi starts a four-nation tour.",
-   "photo": "globe trade flags",
-   "caption": "India and the European Union are set to sign their long-delayed free trade agreement in Brussels! 🤝\n\n📌 Prime Minister Narendra Modi began a four-nation tour including Prague, Canada, and the G20 Leaders' Summit in Miami, with the FTA signing in Brussels scheduled for December 16.\n\nHow do you think this trade deal will impact the economy? 👇\n\n[India EU FTA, Narendra Modi tour, Chennai business news, Tamil Nadu economy, global trade]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "India EU FTA",
-    "Narendra Modi tour",
-    "Chennai business news",
-    "Tamil Nadu economy",
-    "global trade"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dgy37mhvyf9.jpg",
-   "photoPage": "https://www.flickr.com/photos/41284017@N08/28312418945",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796971527/sreqzoq6qmvcqoqt2oiq.jpg",
-   "publishingAt": 1796971478
   },
   "DgzHIJoDcof": {
    "source": "newstamil24x7digital",
@@ -769,13 +640,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Too vague to tell what happened"
-  },
-  "Dgy4L7TuWA-": {
-   "source": "thenewsminute",
-   "createdUtc": 1796963573,
-   "code": "Dgy4L7TuWA-",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgzKrKmnBb7": {
    "source": "news7tamil",
@@ -22961,6 +22825,370 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive topic (keyword check)"
+  },
+  "Dg6itLwCFKV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797220711,
+   "code": "Dg6itLwCFKV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "national",
+   "head": [
+    "Tiranga Lights Up Miami"
+   ],
+   "sub": "Miami skyline lit up in Tiranga colors for G20.",
+   "photo": "city skyline illuminated lights",
+   "caption": "🇮🇳 The Miami skyline lit up in the colours of the Indian National Flag ahead of the G20 Leaders’ Summit!\n\n🇺🇸 Prime Minister Narendra Modi arrived in Miami on December 13 to attend the summit, with the Indian Consulate in Atlanta sharing visuals of the tricolour illuminating the city skyline.\n\nDid you see these visuals from Miami? 👇",
+   "tags": [
+    "PM Modi Miami",
+    "G20 Summit 2026",
+    "India US relations",
+    "Tamil Nadu national news",
+    "Chennai news updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg6fyKbPUPv": {
+   "source": "cnnnews18",
+   "createdUtc": 1797219270,
+   "code": "Dg6fyKbPUPv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6ef7uCHMj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797218506,
+   "code": "Dg6ef7uCHMj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6eWFBCHNh": {
+   "source": "cnnnews18",
+   "createdUtc": 1797218425,
+   "code": "Dg6eWFBCHNh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6YWs4CDTc": {
+   "source": "cnnnews18",
+   "createdUtc": 1797215284,
+   "code": "Dg6YWs4CDTc",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "business",
+   "head": [
+    "IndiGo Flights Hit"
+   ],
+   "sub": "Global IT outage causes major flight cancellations.",
+   "photo": "airport terminal crowd",
+   "caption": "✈️ Are you stuck at the airport today due to sudden flight cancellations?\n\n💻 A global Microsoft service outage severely disrupted IndiGo operations across major airports like Delhi and Mumbai on Monday, December 14.\n\n📋 Over 250 flights were cancelled as the airline adjusted schedules, with Delhi emerging as the worst-affected airport.\n\n🧍 Passengers faced massive queues and difficulties getting boarding passes due to a lack of timely information.\n\nHave you faced any travel delays this week? 👇",
+   "tags": [
+    "Chennai airport news",
+    "Tamil Nadu flights",
+    "IndiGo flight cancellation",
+    "Microsoft outage",
+    "aviation news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg6X9CQCG-b": {
+   "source": "cnnnews18",
+   "createdUtc": 1797215074,
+   "code": "Dg6X9CQCG-b",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "virat-kohli-century-anushka",
+   "scene": "cricket",
+   "head": [
+    "Kohli's Record Century"
+   ],
+   "sub": "Virat Kohli scores 136 runs against Sri Lanka.",
+   "photo": "cricket stadium celebration",
+   "caption": "🏏 Did you witness Virat Kohli's masterclass knock in Visakhapatnam?\n\n🔥 Virat Kohli smashed a sensational 136 off just 96 balls against Sri Lanka, bringing up his 87th international century.\n\n📈 This milestone marked his 61st in List A cricket, surpassing Sachin Tendulkar’s record of 60.\n\n🎉 Kohli celebrated by recreating his iconic 'let the bat do the talk' gesture, drawing praise from teammate Ravichandran Ashwin.\n\nWhat is your favourite Kohli innings of all time? 👇",
+   "tags": [
+    "Chennai cricket fans",
+    "Tamil Nadu sports",
+    "Virat Kohli century",
+    "IND vs SL",
+    "Team India"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg6iMtvjD2H": {
+   "source": "polimernews",
+   "createdUtc": 1797220470,
+   "code": "Dg6iMtvjD2H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tirupattur-temple-chain-snatching"
+  },
+  "Dg6f5C3h2lD": {
+   "source": "polimernews",
+   "createdUtc": 1797219325,
+   "code": "Dg6f5C3h2lD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6fibUFzEK": {
+   "source": "polimernews",
+   "createdUtc": 1797219050,
+   "code": "Dg6fibUFzEK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6eyUcl3x1": {
+   "source": "polimernews",
+   "createdUtc": 1797218657,
+   "code": "Dg6eyUcl3x1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6edAjDJi7": {
+   "source": "polimernews",
+   "createdUtc": 1797218512,
+   "code": "Dg6edAjDJi7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-car-well-accident"
+  },
+  "Dg6cP9bivan": {
+   "source": "polimernews",
+   "createdUtc": 1797217354,
+   "code": "Dg6cP9bivan",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "ramanathapuram-paddy-failure",
+   "scene": "business",
+   "head": [
+    "Paddy Crops Wither"
+   ],
+   "sub": "Farmers let cattle graze on withered rain-fed paddy.",
+   "photo": "dry paddy field crop",
+   "caption": "Hard times for farmers in Ramanathapuram district!\n\n🌾 Rain-fed paddy crops have completely withered away due to a severe lack of water near Kamuthi.\n\n🐄 Left with no other option, distressed farmers were forced to let their cattle graze on the dried-up fields.\n\nHave you witnessed crop failures due to lack of rain this season? 👇",
+   "tags": [
+    "Ramanathapuram news",
+    "Tamil Nadu agriculture",
+    "Kamuthi paddy",
+    "Tamil Nadu farmers",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg6cCKoEUkC": {
+   "source": "polimernews",
+   "createdUtc": 1797217241,
+   "code": "Dg6cCKoEUkC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6bnb5nE95": {
+   "source": "polimernews",
+   "createdUtc": 1797217016,
+   "code": "Dg6bnb5nE95",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "srivilliputhur-wrong-injection",
+   "scene": "general",
+   "head": [
+    "Wrong Injection Given"
+   ],
+   "sub": "A nurse gave an antidote instead of an iron injection.",
+   "photo": "medical syringe hospital",
+   "caption": "A shocking medical mix-up has come to light in Virudhunagar district!\n\n💉 A woman who visited a facility to receive an iron injection was mistakenly administered an antidote (poison-neutralising) injection by a nurse near Srivilliputhur.\n\n🏥 Doctors quickly intervened and provided alternative treatment to safeguard the patient's health.\n\nHave you ever faced medical negligence? 👇",
+   "tags": [
+    "Virudhunagar news",
+    "Tamil Nadu medical news",
+    "Srivilliputhur hospital",
+    "Tamil Nadu health",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg6jApaIsjb": {
+   "source": "sunnews",
+   "createdUtc": 1797220918,
+   "code": "Dg6jApaIsjb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-airport-indigo-flights-cancelled",
+   "scene": "traffic",
+   "head": [
+    "40 Indigo Flights Cancelled"
+   ],
+   "sub": "40 flights cancelled at Chennai airport.",
+   "photo": "Chennai airport airplane runway",
+   "caption": "✈️ 40 Indigo flights have been cancelled in Chennai!\n\n✈️ The cancellations were reported at Chennai Airport, affecting passengers and flight schedules.\n\nHave you been affected by these cancellations? 👇",
+   "tags": [
+    "Chennai airport",
+    "Indigo flights Chennai",
+    "Chennai news today",
+    "Tamil Nadu flight updates",
+    "Chennai travel"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg6grrHIbkG": {
+   "source": "sunnews",
+   "createdUtc": 1797219654,
+   "code": "Dg6grrHIbkG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement without major impact or urgent alert"
+  },
+  "Dg6gWIDoUo_": {
+   "source": "sunnews",
+   "createdUtc": 1797219522,
+   "code": "Dg6gWIDoUo_",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-meteor-sight",
+   "scene": "weather",
+   "head": [
+    "Fireball Spotted in Sky?"
+   ],
+   "sub": "Mysterious fireball spotted in the sky over Chennai.",
+   "photo": "night sky meteor streak",
+   "caption": "🌠 A mysterious fireball was spotted in the sky over Chennai, sparking viral videos!\n\n📹 Visuals of the glowing object moving across the night sky have been widely shared across social media platforms.\n\nDid you spot this unusual sight in the sky? 👇",
+   "tags": [
+    "Chennai meteor",
+    "Chennai sky fireball",
+    "Chennai news today",
+    "Tamil Nadu weather news",
+    "Chennai viral video"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg6fJJjImgh": {
+   "source": "sunnews",
+   "createdUtc": 1797218848,
+   "code": "Dg6fJJjImgh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political statement without new impact"
+  },
+  "Dg6dlw8oCji": {
+   "source": "sunnews",
+   "createdUtc": 1797218033,
+   "code": "Dg6dlw8oCji",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6bhCAoNyH": {
+   "source": "sunnews",
+   "createdUtc": 1797216987,
+   "code": "Dg6bhCAoNyH",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-powerlifting-medals",
+   "scene": "sports",
+   "head": [
+    "8 Medals in Powerlifting"
+   ],
+   "sub": "A Tamil Nadu athlete won 5 gold and 3 other medals.",
+   "photo": "heavy weightlifting medals",
+   "caption": "A proud moment for Tamil Nadu on the international sports stage!\n\n💪 A powerlifting athlete from Tamil Nadu delivered an outstanding performance by winning a total of 8 medals, including 5 golds.\n\n🏅 The phenomenal achievement has brought immense pride to the state and the nation.\n\nDid you follow this international championship? 👇",
+   "tags": [
+    "Tamil Nadu sports",
+    "Chennai powerlifting",
+    "Tamil Nadu athletes",
+    "Mongolia sports news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg6azYbI3q4": {
+   "source": "sunnews",
+   "createdUtc": 1797216647,
+   "code": "Dg6azYbI3q4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manimutharu-falls-reopen",
+   "scene": "general",
+   "head": [
+    "Manimutharu Falls Open"
+   ],
+   "sub": "Tourists are allowed to bathe after 18 days.",
+   "photo": "waterfall flowing rocks",
+   "caption": "Great news for nature lovers and tourists visiting Ambasamudram!\n\n🌊 Tourists have been permitted to bathe in the Manimutharu Falls starting today, following a closure of 18 days.\n\n🧳 Visitors can now safely enjoy the scenic waterfall and surrounding areas.\n\nWould you visit Manimutharu this weekend? 👇",
+   "tags": [
+    "Ambasamudram news",
+    "Tamil Nadu tourism",
+    "Manimutharu falls",
+    "Tirunelveli district",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg6ZC2so_MS": {
+   "source": "sunnews",
+   "createdUtc": 1797215650,
+   "code": "Dg6ZC2so_MS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-airport-indigo-flights-cancelled",
+   "scene": "traffic",
+   "head": [
+    "40 Flights Cancelled"
+   ],
+   "sub": "40 IndiGo flights cancelled at Chennai airport.",
+   "photo": "airplane parked airport tarmac",
+   "caption": "Major travel disruptions hit Chennai International Airport!\n\n✈️ A total of 40 IndiGo flights have been cancelled at Chennai airport, causing severe distress and confusion among passengers.\n\n⏳ Travelers faced major delays and difficulties inside the terminals as they scrambled for alternative arrangements.\n\nWere your travel plans affected by these cancellations? 👇",
+   "tags": [
+    "Chennai airport",
+    "Chennai flight cancellation",
+    "IndiGo Chennai",
+    "Tamil Nadu travel",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking",
+    "major"
+   ]
   }
  },
  "published": [
@@ -24031,5 +24259,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
