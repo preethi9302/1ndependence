@@ -8,30 +8,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg0U56ngL0v": {
-   "source": "timesofindia",
-   "createdUtc": 1797012221,
-   "code": "Dg0U56ngL0v",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0S9B3piYs": {
-   "source": "timesofindia",
-   "createdUtc": 1797011177,
-   "code": "Dg0S9B3piYs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0S-NVBg6E": {
-   "source": "timesofindia",
-   "createdUtc": 1797011104,
-   "code": "Dg0S-NVBg6E",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg0W3zdE19_": {
    "source": "ndtv",
    "createdUtc": 1797013180,
@@ -39,37 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg0VBSbhrQW": {
-   "source": "ndtv",
-   "createdUtc": 1797012509,
-   "code": "Dg0VBSbhrQW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0UXEivFI4": {
-   "source": "ndtv",
-   "createdUtc": 1797011903,
-   "code": "Dg0UXEivFI4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg0TeWbvzxw": {
-   "source": "ndtv",
-   "createdUtc": 1797011612,
-   "code": "Dg0TeWbvzxw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg0SpOzh0Wl": {
-   "source": "ndtv",
-   "createdUtc": 1797011136,
-   "code": "Dg0SpOzh0Wl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg0Wa1tn7zo": {
    "source": "hindustantimes",
@@ -94,15 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0UDaJN6_e": {
-   "source": "timesnow",
-   "createdUtc": 1797011703,
-   "code": "Dg0UDaJN6_e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
   },
   "Dg0W3KVBp01": {
    "source": "cnnnews18",
@@ -138,75 +74,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0U0_gRfSo": {
-   "source": "cnnnews18",
-   "createdUtc": 1797012248,
-   "code": "Dg0U0_gRfSo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0UigrDHSR": {
-   "source": "cnnnews18",
-   "createdUtc": 1797012022,
-   "code": "Dg0UigrDHSR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0ULWwk9fA": {
-   "source": "cnnnews18",
-   "createdUtc": 1797011842,
-   "code": "Dg0ULWwk9fA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0T2K1DWkI": {
-   "source": "cnnnews18",
-   "createdUtc": 1797011662,
-   "code": "Dg0T2K1DWkI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rajendra-pal-gautam-jinnah"
-  },
-  "Dg0TbhZHHpa": {
-   "source": "cnnnews18",
-   "createdUtc": 1797011415,
-   "code": "Dg0TbhZHHpa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not enough local Chennai or Tamil Nadu relevance"
-  },
-  "Dg0TMERCKyj": {
-   "source": "cnnnews18",
-   "createdUtc": 1797011324,
-   "code": "Dg0TMERCKyj",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-eu-fta-signing",
-   "scene": "business",
-   "head": [
-    "Modi Canada Trade Deal"
-   ],
-   "sub": "PM Modi lands in Canada for a big-ticket trade pact.",
-   "photo": "cargo ships container port",
-   "caption": "🌍 Bharat is on a trade-deal spree across the globe!\n\n✈️ Prime Minister Modi has landed in Canada with a major trade deal in his briefcase, continuing an active diplomatic streak.\n\n🇬🇧 In under 18 months, India has sealed pacts with the UK, New Zealand, and the European Union, demonstrating global economic engagement.\n\n🤝 New Delhi's message to the world remains clear that it is open for business on its own terms.\n\nWhat are your thoughts on these global trade agreements? 👇",
-   "tags": [
-    "India trade deals",
-    "PM Modi Canada",
-    "bilateral trade",
-    "Chennai business",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dg0ctKlJ7vk": {
    "source": "polimernews",
@@ -276,15 +143,6 @@
    "status": "skipped",
    "reason": "Wishes"
   },
-  "Dg0TZHpgSf2": {
-   "source": "thanthitv",
-   "createdUtc": 1797011357,
-   "code": "Dg0TZHpgSf2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-urs-festival"
-  },
   "Dg0YLMlE88_": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797013864,
@@ -323,30 +181,6 @@
    "createdUtc": 1797013057,
    "code": "Dg0Wjxly6dB",
    "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg0WEK8gouj": {
-   "source": "indiatoday",
-   "createdUtc": 1797012757,
-   "code": "Dg0WEK8gouj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg0U-mKyISv": {
-   "source": "indiatoday",
-   "createdUtc": 1797012231,
-   "code": "Dg0U-mKyISv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg0THnBSMu0": {
-   "source": "indiatoday",
-   "createdUtc": 1797011371,
-   "code": "Dg0THnBSMu0",
-   "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
@@ -22955,6 +22789,150 @@
    "code": "Dg712ZTgtz4",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg8NWfSpZuX": {
+   "source": "indianexpress",
+   "createdUtc": 1797269402,
+   "code": "Dg8NWfSpZuX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Protest without direct impact on Tamil Nadu or Chennai"
+  },
+  "Dg74up6ikUE": {
+   "source": "indianexpress",
+   "createdUtc": 1797265911,
+   "code": "Dg74up6ikUE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7yeG0Efh8": {
+   "source": "indianexpress",
+   "createdUtc": 1797262531,
+   "code": "Dg7yeG0Efh8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not Chennai news"
+  },
+  "Dg8DEhphutO": {
+   "source": "timesnow",
+   "createdUtc": 1797271266,
+   "code": "Dg8DEhphutO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations, political conflict"
+  },
+  "Dg7_mtVI2qP": {
+   "source": "timesnow",
+   "createdUtc": 1797269402,
+   "code": "Dg7_mtVI2qP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7_by8qUIL": {
+   "source": "timesnow",
+   "createdUtc": 1797269380,
+   "code": "Dg7_by8qUIL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political debate and statements"
+  },
+  "Dg7_frFHaaA": {
+   "source": "timesnow",
+   "createdUtc": 1797269377,
+   "code": "Dg7_frFHaaA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg79-C0B41o": {
+   "source": "timesnow",
+   "createdUtc": 1797268639,
+   "code": "Dg79-C0B41o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political panel discussion and statements"
+  },
+  "Dg79n-nxxyl": {
+   "source": "timesnow",
+   "createdUtc": 1797268412,
+   "code": "Dg79n-nxxyl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg78KZTMRWC": {
+   "source": "timesnow",
+   "createdUtc": 1797267612,
+   "code": "Dg78KZTMRWC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg75mAKpvT_": {
+   "source": "timesnow",
+   "createdUtc": 1797266312,
+   "code": "Dg75mAKpvT_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8Bp05gEMW": {
+   "source": "cnnnews18",
+   "createdUtc": 1797270491,
+   "code": "Dg8Bp05gEMW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural award announcements"
+  },
+  "Dg8AloJDo6F": {
+   "source": "cnnnews18",
+   "createdUtc": 1797269953,
+   "code": "Dg8AloJDo6F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg79RmghRQc": {
+   "source": "cnnnews18",
+   "createdUtc": 1797268221,
+   "code": "Dg79RmghRQc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg77wYTkuu3": {
+   "source": "cnnnews18",
+   "createdUtc": 1797267399,
+   "code": "Dg77wYTkuu3",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg76ZsCklKn": {
+   "source": "cnnnews18",
+   "createdUtc": 1797266689,
+   "code": "Dg76ZsCklKn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg74cYGiCp9": {
+   "source": "cnnnews18",
+   "createdUtc": 1797265662,
+   "code": "Dg74cYGiCp9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "not Chennai news"
+  },
+  "Dg73foFiPuK": {
+   "source": "cnnnews18",
+   "createdUtc": 1797265165,
+   "code": "Dg73foFiPuK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not Chennai news"
+  },
+  "Dg72xXOObmX": {
+   "source": "cnnnews18",
+   "createdUtc": 1797264918,
+   "code": "Dg72xXOObmX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not Chennai news"
   }
  },
  "published": [
@@ -24080,5 +24058,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
