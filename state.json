@@ -7,20 +7,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dgzaq3HJQfx": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796981620,
-   "code": "Dgzaq3HJQfx",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzalE3p3TZ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796981573,
-   "code": "DgzalE3p3TZ",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgzb30bmsAb": {
    "source": "thanthitv",
    "createdUtc": 1796982248,
@@ -42,52 +28,10 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgzaqQlmmZ8": {
-   "source": "thanthitv",
-   "createdUtc": 1796981613,
-   "code": "DgzaqQlmmZ8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzakGhCNmB": {
-   "source": "thanthitv",
-   "createdUtc": 1796981601,
-   "code": "DgzakGhCNmB",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzaYmPR_eO": {
-   "source": "thanthitv",
-   "createdUtc": 1796981470,
-   "code": "DgzaYmPR_eO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "DgzaSq8h85O": {
-   "source": "thanthitv",
-   "createdUtc": 1796981422,
-   "code": "DgzaSq8h85O",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzaKcJh9Kr": {
-   "source": "thanthitv",
-   "createdUtc": 1796981399,
-   "code": "DgzaKcJh9Kr",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgzb5QKBbr5": {
    "source": "newindianexpress",
    "createdUtc": 1796982262,
    "code": "Dgzb5QKBbr5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzaQt5u0SJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796981405,
-   "code": "DgzaQt5u0SJ",
    "rising": false,
    "status": "unjudged"
   },
@@ -184,39 +128,6 @@
    "code": "Dgzb3uzie6J",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgzab4hE0Wl": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796981534,
-   "code": "Dgzab4hE0Wl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo or show clip"
-  },
-  "DgzaW7CjiVh": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796981478,
-   "code": "DgzaW7CjiVh",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thiruparankundram-protest"
-  },
-  "DgzaHCeCcqz": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796981325,
-   "code": "DgzaHCeCcqz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine procedural notice"
-  },
-  "DgzaAkZDLCQ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796981303,
-   "code": "DgzaAkZDLCQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive child death topic"
   },
   "DgzikkehWQt": {
    "source": "news7tamil",
@@ -367,29 +278,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "DgzaqKlDcPx": {
-   "source": "indiatoday",
-   "createdUtc": 1796981611,
-   "code": "DgzaqKlDcPx",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzZiJwBQfx": {
-   "source": "indiatoday",
-   "createdUtc": 1796981021,
-   "code": "DgzZiJwBQfx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive",
-   "story": "junagadh-woman-crime"
-  },
-  "DgzZAl_y4cR": {
-   "source": "indiatoday",
-   "createdUtc": 1796980841,
-   "code": "DgzZAl_y4cR",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgzk7dlOyvf": {
    "source": "abpnadu",
    "createdUtc": 1796986999,
@@ -537,15 +425,6 @@
    "status": "skipped",
    "reason": "National/international news not affecting daily life in Chennai or Tamil Nadu"
   },
-  "DgzZfj5yS4e": {
-   "source": "timesofindia",
-   "createdUtc": 1796981051,
-   "code": "DgzZfj5yS4e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
   "DgzpD0lNKY8": {
    "source": "ndtv",
    "createdUtc": 1796989201,
@@ -604,14 +483,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgzaXS-hzTf": {
-   "source": "ndtv",
-   "createdUtc": 1796981405,
-   "code": "DgzaXS-hzTf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgymFzdPMAk": {
    "source": "hindustantimes",
    "createdUtc": 1796988601,
@@ -665,14 +536,6 @@
    "createdUtc": 1796983202,
    "code": "DgzdyccnwCL",
    "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "DgzYm7Xnxgd": {
-   "source": "hindustantimes",
-   "createdUtc": 1796980502,
-   "code": "DgzYm7Xnxgd",
-   "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
@@ -22669,6 +22532,222 @@
    "code": "Dg60SPMDTix",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg7ImGKJosX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797240633,
+   "code": "Dg7ImGKJosX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement by a politician, low appeal rating."
+  },
+  "Dg7H_cLpA1q": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797240394,
+   "code": "Dg7H_cLpA1q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political allegation and counter-allegation, low appeal rating."
+  },
+  "Dg7IBtrJA20": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797240282,
+   "code": "Dg7IBtrJA20",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of the Supreme Court Navodaya school story."
+  },
+  "Dg7HHmxJk7R": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797239843,
+   "code": "Dg7HHmxJk7R",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "coimbatore-dmk-congress-protest"
+  },
+  "Dg7GEN2IMhU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797239269,
+   "code": "Dg7GEN2IMhU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political exchange and video criticism."
+  },
+  "Dg7Ftwggm4U": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797239080,
+   "code": "Dg7Ftwggm4U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7FJRQqdZ_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797238784,
+   "code": "Dg7FJRQqdZ_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7E9-_puQ4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797238678,
+   "code": "Dg7E9-_puQ4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7ItANgXUQ": {
+   "source": "thanthitv",
+   "createdUtc": 1797240634,
+   "code": "Dg7ItANgXUQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Political exchange of criticism, low appeal rating."
+  },
+  "Dg7IWu5gWJG": {
+   "source": "thanthitv",
+   "createdUtc": 1797240451,
+   "code": "Dg7IWu5gWJG",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supreme-court-navodaya-tamil-nadu",
+   "scene": "politics",
+   "head": [
+    "TN Rejects Navodaya Schools"
+   ],
+   "sub": "Two-language policy firmly maintained in court",
+   "photo": "Supreme Court of India Delhi",
+   "caption": "🏛️ The Tamil Nadu government has made its stand clear in the Supreme Court regarding the Navodaya school issue.\n\n⚖️ The state government has stated firmly before the court that it remains strictly committed to its two-language policy.\n\n📚 The issue concerns the establishment and policies of Navodaya schools within Tamil Nadu.\n\nWhat is your view on the language policy in schools? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai news today",
+    "Supreme Court India",
+    "Navodaya school",
+    "TN government"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg7H-alAWyC": {
+   "source": "thanthitv",
+   "createdUtc": 1797240252,
+   "code": "Dg7H-alAWyC",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-senior-citizens-spiritual-tour",
+   "scene": "general",
+   "head": [
+    "Free Spiritual Tour for TN"
+   ],
+   "sub": "State allocates Rs 20 crore for senior citizens",
+   "photo": "ancient Indian temple chariot",
+   "caption": "🛕 The Tamil Nadu government has announced a major financial allocation for senior citizens wishing to go on a spiritual tour.\n\n💰 An amount of Rs 20 crore has been sanctioned by the state government for this spiritual tourism initiative.\n\n👴 The program is aimed at helping senior citizens across the state undertake pilgrimage tours free of cost.\n\nWould you sign up for this pilgrimage tour? 👇",
+   "tags": [
+    "Tamil Nadu government",
+    "Chennai news today",
+    "TN senior citizens",
+    "spiritual tour Tamil Nadu",
+    "TN news"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg7H9rCAQ01": {
+   "source": "thanthitv",
+   "createdUtc": 1797240246,
+   "code": "Dg7H9rCAQ01",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Television show promo and debate announcement."
+  },
+  "Dg7F0y2Aerl": {
+   "source": "thanthitv",
+   "createdUtc": 1797239125,
+   "code": "Dg7F0y2Aerl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7EpYsAfXy": {
+   "source": "thanthitv",
+   "createdUtc": 1797238507,
+   "code": "Dg7EpYsAfXy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ganapathi-sivakumar-dmk-congress"
+  },
+  "Dg7DnhqgXom": {
+   "source": "thanthitv",
+   "createdUtc": 1797237968,
+   "code": "Dg7DnhqgXom",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7DiZQAc8D": {
+   "source": "thanthitv",
+   "createdUtc": 1797237926,
+   "code": "Dg7DiZQAc8D",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7IR07Bisc": {
+   "source": "newindianexpress",
+   "createdUtc": 1797240413,
+   "code": "Dg7IR07Bisc",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-gate-basmati-recall",
+   "scene": "business",
+   "head": [
+    "India Gate Rice Recalled"
+   ],
+   "sub": "FSSAI orders recall over fungicide limit exceed",
+   "photo": "basmati rice packet",
+   "caption": "🌾 A popular brand of basmati rice has been ordered for recall by food safety authorities due to safety compliance issues.\n\n📦 The Food Safety and Standards Authority of India ordered KRBL Ltd to recall a batch of 'India Gate Pure Basmati Rice'.\n\n🧪 A regulatory sample was found unsafe after testing revealed the presence of a fungicide exceeding the prescribed limit.\n\n⚖️ The food safety regulator has also granted sanction to initiate prosecution against the company for non-compliance.\n\nHave you checked your kitchen pantry bags recently? 👇",
+   "tags": [
+    "India Gate rice",
+    "Chennai news today",
+    "Food safety India",
+    "Basmati rice recall",
+    "Tamil Nadu business"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg69Woehqpv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797234696,
+   "code": "Dg69Woehqpv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg66rqih4oh": {
+   "source": "newindianexpress",
+   "createdUtc": 1797233284,
+   "code": "Dg66rqih4oh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg65jD4B6Ku": {
+   "source": "newindianexpress",
+   "createdUtc": 1797232690,
+   "code": "Dg65jD4B6Ku",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -23761,5 +23840,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
