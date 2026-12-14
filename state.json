@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "Dg0zjI2AnQc": {
-   "source": "indiatoday",
-   "createdUtc": 1797028201,
-   "code": "Dg0zjI2AnQc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1FewZhytS": {
    "source": "hindustantimes",
    "createdUtc": 1797037673,
@@ -49,14 +41,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu focused; high court ruling concerns Mumbai infrastructure."
-  },
-  "DgzuxjoiEKM": {
-   "source": "indianexpress",
-   "createdUtc": 1797028201,
-   "code": "DgzuxjoiEKM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu focused; concerns Bihar regional politics."
   },
   "Dg1F7Wuk0Qj": {
    "source": "cnnnews18",
@@ -23334,6 +23318,65 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive topics: crime accusations"
+  },
+  "Dg8fAIBARM9": {
+   "source": "thanthitv",
+   "createdUtc": 1797285879,
+   "code": "Dg8fAIBARM9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg8av6DgVY8": {
+   "source": "thanthitv",
+   "createdUtc": 1797283649,
+   "code": "Dg8av6DgVY8",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Pact"
+   ],
+   "sub": "Signed in front of PM Modi and US President Trump.",
+   "photo": "American and Indian flags",
+   "caption": "🤝 India and US sign major trade agreement!\n\n📄 Ministers signed the trade pact in the presence of US President Donald Trump and Prime Minister Narendra Modi.\n\n🌍 The signing took place during the ongoing G20 summit engagements.\n\n💼 What impact will this trade deal have on businesses locally? 👇",
+   "tags": [
+    "India US trade deal",
+    "PM Modi",
+    "Donald Trump",
+    "Chennai business news",
+    "Tamil Nadu trade"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg8Y9TSgQTu": {
+   "source": "thanthitv",
+   "createdUtc": 1797282710,
+   "code": "Dg8Y9TSgQTu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg8Xl8rkdgT": {
+   "source": "thanthitv",
+   "createdUtc": 1797282018,
+   "code": "Dg8Xl8rkdgT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg8PFl2gSx5": {
+   "source": "thanthitv",
+   "createdUtc": 1797277535,
+   "code": "Dg8PFl2gSx5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -24459,5 +24502,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
