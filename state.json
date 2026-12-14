@@ -1,85 +1,5 @@
 {
  "posts": {
-  "Dgzx5yemi79": {
-   "source": "thanthitv",
-   "createdUtc": 1796993798,
-   "code": "Dgzx5yemi79",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive: sexual assault and death of a child",
-   "story": "puducherry-child-death"
-  },
-  "Dgzz2HHhvWQ": {
-   "source": "newindianexpress",
-   "createdUtc": 1796994841,
-   "code": "Dgzz2HHhvWQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive: death incident",
-   "story": "pune-metro-man-death"
-  },
-  "DgzzkwEh8AU": {
-   "source": "newindianexpress",
-   "createdUtc": 1796994690,
-   "code": "DgzzkwEh8AU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzwXmFhMN1": {
-   "source": "newindianexpress",
-   "createdUtc": 1796993076,
-   "code": "DgzwXmFhMN1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzzcz4BIg0": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796994719,
-   "code": "Dgzzcz4BIg0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusation and assault complaint"
-  },
-  "DgzzhThjEW-": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796994654,
-   "code": "DgzzhThjEW-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "anbil-mahesh-bail"
-  },
-  "DgzyyFrmeiy": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796994297,
-   "code": "DgzyyFrmeiy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine minor event / promo (appeal 1)"
-  },
-  "Dgzyf8kDOfK": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796994119,
-   "code": "Dgzyf8kDOfK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "taj-mahal-marble-london-auction"
-  },
-  "DgzwxlJjOlz": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796993215,
-   "code": "DgzwxlJjOlz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzwmrlGNu1": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796993142,
-   "code": "DgzwmrlGNu1",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgz3y3CzqRj": {
    "source": "news18tamilnadu",
    "createdUtc": 1796996890,
@@ -114,29 +34,6 @@
    "createdUtc": 1796995376,
    "code": "Dgz06SrCTs7",
    "rising": true,
-   "status": "unjudged"
-  },
-  "DgzztxFDZ3S": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796994774,
-   "code": "DgzztxFDZ3S",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "DgzzseCCdwW": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796994738,
-   "code": "DgzzseCCdwW",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgzzd58iYld": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796994619,
-   "code": "Dgzzd58iYld",
-   "rising": false,
    "status": "unjudged"
   },
   "Dgz3oDVBMoa": {
@@ -238,13 +135,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "DgzylYdBklp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796994447,
-   "code": "DgzylYdBklp",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgz6G1syBIw": {
    "source": "indiatoday",
    "createdUtc": 1796998139,
@@ -293,22 +183,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "DgzzGfNCFn5": {
-   "source": "indiatoday",
-   "createdUtc": 1796994426,
-   "code": "DgzzGfNCFn5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzxtIODR4X": {
-   "source": "indiatoday",
-   "createdUtc": 1796993694,
-   "code": "DgzxtIODR4X",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections (including results)"
   },
   "Dgz55EXuVMS": {
    "source": "abpnadu",
@@ -360,13 +234,6 @@
    "createdUtc": 1796995611,
    "code": "Dgz1UVTCgQ4",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzzzm-OmUX": {
-   "source": "abpnadu",
-   "createdUtc": 1796994799,
-   "code": "Dgzzzm-OmUX",
-   "rising": true,
    "status": "unjudged"
   },
   "Dgz96-5TDNS": {
@@ -457,14 +324,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
   },
-  "Dgzxt_lEsV5": {
-   "source": "timesofindia",
-   "createdUtc": 1796993701,
-   "code": "Dgzxt_lEsV5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
   "Dgz9aORBfGj": {
    "source": "ndtv",
    "createdUtc": 1796999926,
@@ -522,14 +381,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
   },
-  "Dgzz1cDBdmN": {
-   "source": "ndtv",
-   "createdUtc": 1796994248,
-   "code": "Dgzz1cDBdmN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
   "DgzyXIjH0do": {
    "source": "hindustantimes",
    "createdUtc": 1797002101,
@@ -581,14 +432,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "DgzyVOGTlFJ": {
-   "source": "hindustantimes",
-   "createdUtc": 1796994007,
-   "code": "DgzyVOGTlFJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "DgzaWLwJeZO": {
    "source": "indianexpress",
    "createdUtc": 1796999401,
@@ -604,14 +447,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topics: unverified or misleading political claim / AI-generated or satirical context involving political figures"
-  },
-  "DgzyUjXETP4": {
-   "source": "indianexpress",
-   "createdUtc": 1796994001,
-   "code": "DgzyUjXETP4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg0B4qYBd0g": {
    "source": "timesnow",
@@ -22666,7 +22501,7 @@
    "createdUtc": 1797245614,
    "code": "Dg7SNEvEoEL",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "india-gate-basmati-recall",
    "scene": "business",
@@ -22675,7 +22510,7 @@
    ],
    "sub": "FSSAI recalls a batch of India Gate basmati rice",
    "photo": "bag of basmati rice",
-   "caption": "🍚 FSSAI orders recall of India Gate basmati rice!\n\n📋 The Food Safety and Standards Authority of India (FSSAI) has asked KRBL Ltd. to recall a specific batch of its 'India Gate' Pure Basmati Rice.\n\n🧪 A sample from this batch was found unsafe due to the presence of a fungicide, prompting the safety order issued in Delhi on Monday (December 14, 2026).\n\nHave you checked your rice packets at home? 👇",
+   "caption": "🍚 FSSAI orders recall of India Gate basmati rice!\n\n📋 The Food Safety and Standards Authority of India (FSSAI) has asked KRBL Ltd. to recall a specific batch of its 'India Gate' Pure Basmati Rice.\n\n🧪 A sample from this batch was found unsafe due to the presence of a fungicide, prompting the safety order issued in Delhi on Monday (December 14, 2026).\n\nHave you checked your rice packets at home? 👇\n\n[India Gate Basmati Rice, FSSAI food safety, Tamil Nadu news today, Chennai shopping updates, rice recall India]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "India Gate Basmati Rice",
     "FSSAI food safety",
@@ -22687,7 +22522,12 @@
    "flags": [
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg7SNEvEoEL.jpg",
+   "photoPage": "https://www.flickr.com/photos/63036259@N08/5944547399",
+   "credit": "Photo: EatandLiveGreen · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797254341/sbqgppgowjzotsqmvm5q.jpg",
+   "publishingAt": 1797254263
   },
   "Dg7Qic_iAx3": {
    "source": "the_hindu",
@@ -23238,6 +23078,329 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7h4biBpOq": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797253888,
+   "code": "Dg7h4biBpOq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "panneerselvam-food-shortage-warning",
+   "scene": "politics",
+   "head": [
+    "Food Shortage Warning"
+   ],
+   "sub": "Former Minister Panneerselvam warns TVK govt.",
+   "photo": "paddy field agriculture",
+   "caption": "🌾 A strong warning issued over upcoming food production challenges in the state.\n\n⚠️ Former Minister MRK Panneerselvam has raised concerns affecting agriculture, delta farmers, and samba crops in Nagapattinam and across Tamil Nadu.\n\nHave you noticed changes in agricultural output in your area? 👇",
+   "tags": [
+    "Nagapattinam",
+    "MRK Panneerselvam",
+    "Tamil Nadu agriculture",
+    "Delta farmers",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg7hH4uhz3r": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797253686,
+   "code": "Dg7hH4uhz3r",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "egg-price-hike-namakkal",
+   "scene": "business",
+   "head": [
+    "Egg Price Hike"
+   ],
+   "sub": "Namakkal rates surge, worrying households.",
+   "photo": "basket of fresh eggs",
+   "caption": "🍳 Egg prices shoot up rapidly, causing concern for households!\n\n💰 Rates have surged in Namakkal due to the Christmas season and New Year demand, according to NECC poultry updates.\n\nHow is this price rise affecting your monthly budget? 👇",
+   "tags": [
+    "Namakkal egg rate",
+    "Egg price hike",
+    "Tamil Nadu news",
+    "Christmas demand",
+    "Chennai market"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7gnODB5Wr": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797253171,
+   "code": "Dg7gnODB5Wr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "congress-delimitation-seminar",
+   "scene": "politics",
+   "head": [
+    "Delimitation Seminar Row"
+   ],
+   "sub": "DMK questions TVK absence at event.",
+   "photo": "conference meeting hall",
+   "caption": "📌 Questions raised over political party participation in a key seminar!\n\n🎙️ The DMK has criticized TVK for not attending the recent delimitation conference involving various political parties.\n\nShould all parties unite on such policy issues? 👇",
+   "tags": [
+    "Delimitation seminar",
+    "DMK TVK",
+    "Tamil Nadu politics",
+    "Joseph Vijay",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg7gXlyB7Qp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797253096,
+   "code": "Dg7gXlyB7Qp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madras-hc-police-inquiry"
+  },
+  "Dg7fn-Ih2t7": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797252677,
+   "code": "Dg7fn-Ih2t7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "captions too vague to tell what happened"
+  },
+  "Dg7eCiIBzlt": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797252369,
+   "code": "Dg7eCiIBzlt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7exk_hbdR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797252208,
+   "code": "Dg7exk_hbdR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7dQ2CB3He": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797251471,
+   "code": "Dg7dQ2CB3He",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics: politics"
+  },
+  "Dg7hGa9ydcG": {
+   "source": "indiatoday",
+   "createdUtc": 1797253540,
+   "code": "Dg7hGa9ydcG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Bengaluru-focused story outside Tamil Nadu and Chennai"
+  },
+  "Dg7e-2PGDWc": {
+   "source": "indiatoday",
+   "createdUtc": 1797252313,
+   "code": "Dg7e-2PGDWc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics: crime accusations"
+  },
+  "Dg7c01TDRUs": {
+   "source": "indiatoday",
+   "createdUtc": 1797251183,
+   "code": "Dg7c01TDRUs",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7cAARmI0Q": {
+   "source": "indiatoday",
+   "createdUtc": 1797250750,
+   "code": "Dg7cAARmI0Q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7ZGW7SLWx": {
+   "source": "indiatoday",
+   "createdUtc": 1797249232,
+   "code": "Dg7ZGW7SLWx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7WHS_DbMu": {
+   "source": "indiatoday",
+   "createdUtc": 1797247664,
+   "code": "Dg7WHS_DbMu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine procedural court withdrawal"
+  },
+  "Dg7VVANtvqE": {
+   "source": "indiatoday",
+   "createdUtc": 1797247290,
+   "code": "Dg7VVANtvqE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7UGgHDcQF": {
+   "source": "indiatoday",
+   "createdUtc": 1797246609,
+   "code": "Dg7UGgHDcQF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine career anniversary post"
+  },
+  "Dg7iUyFOHUG": {
+   "source": "abpnadu",
+   "createdUtc": 1797254069,
+   "code": "Dg7iUyFOHUG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "egg-price-hike-namakkal",
+   "scene": "business",
+   "head": [
+    "Egg Prices Rise"
+   ],
+   "sub": "Rates go up in Namakkal region.",
+   "photo": "white eggs in carton",
+   "caption": "📈 Egg prices witness an upward revision in the state!\n\n🥚 The price of eggs has increased in Namakkal, impacting poultry markets and household budgets across Tamil Nadu.\n\nWhat led to this sudden price change in the region? 👇",
+   "tags": [
+    "Namakkal",
+    "Egg price hike",
+    "Tamil Nadu news",
+    "Poultry farming",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7iKA3Ch7n": {
+   "source": "abpnadu",
+   "createdUtc": 1797254003,
+   "code": "Dg7iKA3Ch7n",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "premalatha-dmk-bjp-alliance",
+   "scene": "politics",
+   "head": [
+    "DMK-BJP Alliance?"
+   ],
+   "sub": "Premalatha Vijayakanth speaks out on rumors.",
+   "photo": "political meeting podium",
+   "caption": "🗣️ Is a political alliance forming between DMK and BJP?\n\n💬 DMDK leader Premalatha Vijayakanth has opened up about ongoing discussions regarding political realignments and the delimitation bill in Tamil Nadu.\n\nWhat are your thoughts on these political developments? 👇",
+   "tags": [
+    "Premalatha Vijayakanth",
+    "DMDK",
+    "Tamil Nadu politics",
+    "DMK BJP alliance",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg7hEQxDUy2": {
+   "source": "abpnadu",
+   "createdUtc": 1797253548,
+   "code": "Dg7hEQxDUy2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-mini-auction-mumbai",
+   "scene": "cricket",
+   "head": [
+    "IPL Mini Auction Plan"
+   ],
+   "sub": "Mumbai Indians strategy for Ben Stokes.",
+   "photo": "cricket stadium lights",
+   "caption": "🏏 Mumbai Indians chalk out a new strategy for the upcoming IPL mini auction!\n\n📋 Reports discuss potential player choices, with discussions around Ben Stokes and Rohit Sharma's plans for the squad.\n\nWhich player do you think your favorite team should target? 👇",
+   "tags": [
+    "IPL mini auction",
+    "Mumbai Indians",
+    "Ben Stokes",
+    "Tamil Nadu sports",
+    "Chennai IPL"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg7hLZtuzBS": {
+   "source": "abpnadu",
+   "createdUtc": 1797253468,
+   "code": "Dg7hLZtuzBS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-senior-citizens-spiritual-tour",
+   "scene": "general",
+   "head": [
+    "Free Spiritual Tour"
+   ],
+   "sub": "Tamil Nadu govt scheme for senior citizens.",
+   "photo": "ancient indian temple gopuram",
+   "caption": "🛕 A special spiritual tourism initiative launched for senior citizens in the state!\n\n🚌 The Tamil Nadu Government has introduced a free pilgrimage scheme to help elderly citizens visit various sacred places.\n\nWould you or someone you know benefit from this scheme? 👇",
+   "tags": [
+    "Tamil Nadu Government",
+    "Senior citizens pilgrimage",
+    "Spiritual tourism",
+    "Chennai news today",
+    "Tamil Nadu welfare"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg7g_03DqPO": {
+   "source": "abpnadu",
+   "createdUtc": 1797253397,
+   "code": "Dg7g_03DqPO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topics: politics and allegations"
+  },
+  "Dg7gf8Qh-wa": {
+   "source": "abpnadu",
+   "createdUtc": 1797253111,
+   "code": "Dg7gf8Qh-wa",
+   "rising": true,
+   "status": "skipped",
+   "reason": "photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7fZvxgjcV": {
+   "source": "abpnadu",
+   "createdUtc": 1797252574,
+   "code": "Dg7fZvxgjcV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topics: statements, reactions, meetings"
+  },
+  "Dg7ejG-OOjV": {
+   "source": "abpnadu",
+   "createdUtc": 1797252089,
+   "code": "Dg7ejG-OOjV",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24341,5 +24504,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
