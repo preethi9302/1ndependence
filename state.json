@@ -1,20 +1,5 @@
 {
  "posts": {
-  "Dgy1gYQSJeO": {
-   "source": "indiatoday",
-   "createdUtc": 1796962136,
-   "code": "Dgy1gYQSJeO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dgy2ETDp9c-": {
-   "source": "abpnadu",
-   "createdUtc": 1796962428,
-   "code": "Dgy2ETDp9c-",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dgy5QSjzgin": {
    "source": "jayaplusnews",
    "createdUtc": 1796964150,
@@ -55,36 +40,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dgy13qyztdr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796962326,
-   "code": "Dgy13qyztdr",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgy0v25TIL9": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796961767,
-   "code": "Dgy0v25TIL9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips"
-  },
-  "DgyzgMcTUT_": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796961190,
-   "code": "DgyzgMcTUT_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgyze6QSSke": {
-   "source": "timesofindia",
-   "createdUtc": 1796961323,
-   "code": "Dgyze6QSSke",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries"
-  },
   "Dgy4BhOnE-w": {
    "source": "ndtv",
    "createdUtc": 1796963401,
@@ -93,35 +48,11 @@
    "status": "skipped",
    "reason": "Promos"
   },
-  "Dgy0iI_nOQE": {
-   "source": "ndtv",
-   "createdUtc": 1796961623,
-   "code": "Dgy0iI_nOQE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries"
-  },
-  "DgyznNjBkn-": {
-   "source": "ndtv",
-   "createdUtc": 1796961129,
-   "code": "DgyznNjBkn-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dgy5rApTzJ7": {
    "source": "hindustantimes",
    "createdUtc": 1796964305,
    "code": "Dgy5rApTzJ7",
    "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy0gxVn2NI": {
-   "source": "hindustantimes",
-   "createdUtc": 1796961601,
-   "code": "Dgy0gxVn2NI",
-   "rising": false,
    "status": "skipped",
    "reason": "children"
   },
@@ -165,38 +96,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "children"
-  },
-  "Dgy2GPHBjV5": {
-   "source": "timesnow",
-   "createdUtc": 1796962443,
-   "code": "Dgy2GPHBjV5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy0bcxuECk": {
-   "source": "timesnow",
-   "createdUtc": 1796961569,
-   "code": "Dgy0bcxuECk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgyztJOnq5E": {
-   "source": "timesnow",
-   "createdUtc": 1796961223,
-   "code": "DgyztJOnq5E",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "DgyzI1KqY_U": {
-   "source": "timesnow",
-   "createdUtc": 1796960918,
-   "code": "DgyzI1KqY_U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensible policy/international trade discussion with no local impact or urgent event"
   },
   "Dgy_PONiO9d": {
    "source": "cnnnews18",
@@ -244,14 +143,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dgy1O0lCNkQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1796961989,
-   "code": "Dgy1O0lCNkQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "DgzATUMiisK": {
    "source": "polimernews",
@@ -624,14 +515,6 @@
    "credit": "",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796971527/sreqzoq6qmvcqoqt2oiq.jpg",
    "publishingAt": 1796971478
-  },
-  "Dgy0tfeBhc8": {
-   "source": "newindianexpress",
-   "createdUtc": 1796961718,
-   "code": "Dgy0tfeBhc8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece without factual reporting of an event."
   },
   "DgzHIJoDcof": {
    "source": "newstamil24x7digital",
@@ -22867,6 +22750,217 @@
    "rising": false,
    "status": "skipped",
    "reason": "does not affect Chennai or Tamil Nadu and lacks local connection"
+  },
+  "Dg6i9CMHztL": {
+   "source": "hindustantimes",
+   "createdUtc": 1797220802,
+   "code": "Dg6i9CMHztL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-uk-trade-deal",
+   "scene": "politics",
+   "head": [
+    "Modi and Burnham Meet"
+   ],
+   "sub": "PM Modi meets UK PM Andy Burnham at the G20.",
+   "photo": "G20 Summit flags",
+   "caption": "🤝 PM Modi meets UK counterpart Andy Burnham in Miami!\n\n🌍 Prime Minister Narendra Modi held a bilateral meeting with UK Prime Minister Andy Burnham on Monday during the G20 Leaders' Summit in Miami. The talks focused on boosting cooperation in areas ranging from trade to artificial intelligence.\n\n📈 Discussions centred on translating the India-UK Vision 2035 into tangible outcomes and achieving the target of doubling bilateral trade ahead of 2030.\n\nWhat are your thoughts on strengthening India-UK trade ties? 👇",
+   "tags": [
+    "India UK relations",
+    "G20 Summit",
+    "Narendra Modi",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6ggDDH8HJ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797219555,
+   "code": "Dg6ggDDH8HJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6dxa1H8Nb": {
+   "source": "hindustantimes",
+   "createdUtc": 1797218101,
+   "code": "Dg6dxa1H8Nb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6c-8fBYYD": {
+   "source": "hindustantimes",
+   "createdUtc": 1797217714,
+   "code": "Dg6c-8fBYYD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg6YnlZnyQV": {
+   "source": "hindustantimes",
+   "createdUtc": 1797215401,
+   "code": "Dg6YnlZnyQV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6Yeyyn4zm": {
+   "source": "hindustantimes",
+   "createdUtc": 1797215351,
+   "code": "Dg6Yeyyn4zm",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6U2prBKh4": {
+   "source": "hindustantimes",
+   "createdUtc": 1797213474,
+   "code": "Dg6U2prBKh4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6TQ34H2pN": {
+   "source": "hindustantimes",
+   "createdUtc": 1797212615,
+   "code": "Dg6TQ34H2pN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive"
+  },
+  "Dg6fdvdkZLN": {
+   "source": "indianexpress",
+   "createdUtc": 1797219001,
+   "code": "Dg6fdvdkZLN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg5GLmHJFbh": {
+   "source": "indianexpress",
+   "createdUtc": 1797215401,
+   "code": "Dg5GLmHJFbh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg6YrQ2kUGC": {
+   "source": "indianexpress",
+   "createdUtc": 1797211801,
+   "code": "Dg6YrQ2kUGC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague"
+  },
+  "Dg6iWv-BYyK": {
+   "source": "timesnow",
+   "createdUtc": 1797220528,
+   "code": "Dg6iWv-BYyK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg6iHsIhrbC": {
+   "source": "timesnow",
+   "createdUtc": 1797220404,
+   "code": "Dg6iHsIhrbC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6eu8BHq2-": {
+   "source": "timesnow",
+   "createdUtc": 1797218669,
+   "code": "Dg6eu8BHq2-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg6exRYB-5p": {
+   "source": "timesnow",
+   "createdUtc": 1797218665,
+   "code": "Dg6exRYB-5p",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tim-cook-modi-g20",
+   "scene": "business",
+   "head": [
+    "Tim Cook Praises Modi"
+   ],
+   "sub": "Apple chief Tim Cook meets PM Modi ahead of G20.",
+   "photo": "Apple iPhone store",
+   "caption": "🍎 Apple CEO praises PM Modi in Miami!\n\n🤝 Apple executive chairman Tim Cook expressed his admiration for Prime Minister Narendra Modi after meeting him ahead of the G20 Summit, stating that he loves the Prime Minister and looks forward to visiting India.\n\n📱 During the meeting, PM Modi highlighted Apple's expanding manufacturing presence in India and the growing integration of Indian companies into global supply chains.\n\nHave you bought an India-made Apple device yet? 👇",
+   "tags": [
+    "Tim Cook",
+    "Narendra Modi",
+    "Apple India",
+    "Chennai business",
+    "Tamil Nadu economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg6d58lCmVL": {
+   "source": "timesnow",
+   "createdUtc": 1797218194,
+   "code": "Dg6d58lCmVL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "politics",
+   "head": [
+    "Modi Receives Gita"
+   ],
+   "sub": "PM Modi receives special Bhagavad Gita in Miami.",
+   "photo": "Bhagavad Gita book",
+   "caption": "📖 PM Modi receives a special Bhagavad Gita in Miami!\n\n🇺🇸 Prime Minister Narendra Modi received a special edition of the Bhagavad Gita from members of the Indian diaspora upon his arrival in Miami for the G20 Leaders' Summit.\n\n🎨 The presentation took place at Loews Coral Gables as part of the 'Song of the Soul – Bhagavad Gita Exhibition', which showcases artwork inspired by the sacred scripture. PM Modi also interacted with members of the local Indian community.\n\nHave you visited any cultural exhibitions recently? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Bhagavad Gita",
+    "G20 Summit",
+    "Chennai news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg6dZEOoz9-": {
+   "source": "timesnow",
+   "createdUtc": 1797217925,
+   "code": "Dg6dZEOoz9-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg6ch8vy1WW": {
+   "source": "timesnow",
+   "createdUtc": 1797217507,
+   "code": "Dg6ch8vy1WW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "show clips, promos, or entertainment gossip"
+  },
+  "Dg6cGzBSXsA": {
+   "source": "timesnow",
+   "createdUtc": 1797217254,
+   "code": "Dg6cGzBSXsA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)"
   }
  },
  "published": [
@@ -23937,5 +24031,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
