@@ -1,65 +1,5 @@
 {
  "posts": {
-  "Dgzk7dlOyvf": {
-   "source": "abpnadu",
-   "createdUtc": 1796986999,
-   "code": "Dgzk7dlOyvf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzkwj7D3-Q": {
-   "source": "abpnadu",
-   "createdUtc": 1796986946,
-   "code": "Dgzkwj7D3-Q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzkNwyj4cZ": {
-   "source": "abpnadu",
-   "createdUtc": 1796986658,
-   "code": "DgzkNwyj4cZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "police-bribery-viral-video"
-  },
-  "Dgzi8Jcutrq": {
-   "source": "abpnadu",
-   "createdUtc": 1796985956,
-   "code": "Dgzi8Jcutrq",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dgzi1aeFjEq": {
-   "source": "abpnadu",
-   "createdUtc": 1796985931,
-   "code": "Dgzi1aeFjEq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzlXn8TmAw": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796987229,
-   "code": "DgzlXn8TmAw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzjScHT5bU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796986231,
-   "code": "DgzjScHT5bU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzkqkbhFMX": {
-   "source": "timesofindia",
-   "createdUtc": 1796986804,
-   "code": "DgzkqkbhFMX",
-   "rising": false,
-   "status": "unjudged"
-  },
   "DgzpD0lNKY8": {
    "source": "ndtv",
    "createdUtc": 1796989201,
@@ -108,38 +48,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo gallery and event promo for literature festival"
-  },
-  "DgzlB63jKHi": {
-   "source": "hindustantimes",
-   "createdUtc": 1796987076,
-   "code": "DgzlB63jKHi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Reel/video promo without substantial news content"
-  },
-  "DgzksjuTb9N": {
-   "source": "hindustantimes",
-   "createdUtc": 1796986867,
-   "code": "DgzksjuTb9N",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political travel update without direct local impact"
-  },
-  "DgzkrMQlMT2": {
-   "source": "hindustantimes",
-   "createdUtc": 1796986863,
-   "code": "DgzkrMQlMT2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Vague trade negotiations update without specific local announcements"
-  },
-  "DgzjEfgH1I-": {
-   "source": "hindustantimes",
-   "createdUtc": 1796986021,
-   "code": "DgzjEfgH1I-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine diplomatic meeting photo gallery"
   },
   "Dgzsgh-BbLs": {
    "source": "timesnow",
@@ -306,22 +214,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic: religion or caste conflict / cattle protection laws."
-  },
-  "DgzmJPSCJuV": {
-   "source": "cnnnews18",
-   "createdUtc": 1796987633,
-   "code": "DgzmJPSCJuV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: politics involving religious / community figures."
-  },
-  "DgzjDzbBNmK": {
-   "source": "cnnnews18",
-   "createdUtc": 1796986061,
-   "code": "DgzjDzbBNmK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, low local appeal."
   },
   "Dgzs5RMnbAT": {
    "source": "polimernews",
@@ -508,14 +400,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
   },
-  "DgzjiKNDbIj": {
-   "source": "the_hindu",
-   "createdUtc": 1796986264,
-   "code": "DgzjiKNDbIj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics and not local to Chennai or Tamil Nadu"
-  },
   "DgzvLWTJ25y": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1796992373,
@@ -665,13 +549,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796990062,
    "code": "DgzqxY3hL6n",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzkkoKHc1m": {
-   "source": "newindianexpress",
-   "createdUtc": 1796986810,
-   "code": "DgzkkoKHc1m",
    "rising": false,
    "status": "unjudged"
   },
@@ -22693,7 +22570,7 @@
    "createdUtc": 1797237901,
    "code": "Dg7DfhmB-PM",
    "rising": true,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "india-vs-sri-lanka-vizag",
    "scene": "cricket",
@@ -22702,7 +22579,7 @@
    ],
    "sub": "India collapse from 234/1 to 340 in Visakhapatnam ODI",
    "photo": "cricket bat stadium",
-   "caption": "🏏 Is the Indian batting lineup leaning too heavily on its veterans?\n\n🏏 Legendary cricketer Sunil Gavaskar has criticised India's middle-order following a dramatic batting collapse in the first ODI against Sri Lanka in Visakhapatnam.\n\n🏏 Despite centuries from Virat Kohli and Rohit Sharma alongside a 230-run partnership, India crumbled from 234/1 to be bowled out for 340.\n\n🏏 Gavaskar stated that the team cannot depend entirely on the veteran duo and urged the middle-order to step up. He also questioned all-rounder Nitish Kumar Reddy's spot in the playing XI, labelling him a weak link.\n\nWhat are your thoughts on India's middle-order performance? 👇",
+   "caption": "🏏 Is the Indian batting lineup leaning too heavily on its veterans?\n\n🏏 Legendary cricketer Sunil Gavaskar has criticised India's middle-order following a dramatic batting collapse in the first ODI against Sri Lanka in Visakhapatnam.\n\n🏏 Despite centuries from Virat Kohli and Rohit Sharma alongside a 230-run partnership, India crumbled from 234/1 to be bowled out for 340.\n\n🏏 Gavaskar stated that the team cannot depend entirely on the veteran duo and urged the middle-order to step up. He also questioned all-rounder Nitish Kumar Reddy's spot in the playing XI, labelling him a weak link.\n\nWhat are your thoughts on India's middle-order performance? 👇\n\n[Chennai sports news, Tamil Nadu cricket, Sunil Gavaskar, Virat Kohli, IND vs SL]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Chennai sports news",
     "Tamil Nadu cricket",
@@ -22713,7 +22590,12 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg7DfhmB-PM.jpg",
+   "photoPage": "https://www.flickr.com/photos/40837632@N05/5756500202",
+   "credit": "Photo: Gareth1953 All Right Now · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797247043/vf7pfyzbailsujd2fhaj.jpg",
+   "publishingAt": 1797246967
   },
   "Dg7Cew2iBKs": {
    "source": "indiatoday",
@@ -23059,6 +22941,217 @@
    "rising": false,
    "status": "skipped",
    "reason": "personal family dispute / crime accusation"
+  },
+  "Dg7TFMaFFoY": {
+   "source": "timesnow",
+   "createdUtc": 1797246096,
+   "code": "Dg7TFMaFFoY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine political statement / show clip promo"
+  },
+  "Dg7S7GQSqE1": {
+   "source": "timesnow",
+   "createdUtc": 1797245994,
+   "code": "Dg7S7GQSqE1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: coal mine blast with deaths and trapped workers",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg7QBSYRLXp": {
+   "source": "timesnow",
+   "createdUtc": 1797244488,
+   "code": "Dg7QBSYRLXp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7Pg1nSvM-": {
+   "source": "timesnow",
+   "createdUtc": 1797244206,
+   "code": "Dg7Pg1nSvM-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Does not involve Chennai or Tamil Nadu"
+  },
+  "Dg7O3nlBsec": {
+   "source": "timesnow",
+   "createdUtc": 1797243866,
+   "code": "Dg7O3nlBsec",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7OwVSSIPj": {
+   "source": "timesnow",
+   "createdUtc": 1797243809,
+   "code": "Dg7OwVSSIPj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gurdaspur-grenade-arrest"
+  },
+  "Dg7ORo3SKUh": {
+   "source": "timesnow",
+   "createdUtc": 1797243629,
+   "code": "Dg7ORo3SKUh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7MOeghE61": {
+   "source": "timesnow",
+   "createdUtc": 1797242480,
+   "code": "Dg7MOeghE61",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Does not involve Chennai or Tamil Nadu"
+  },
+  "Dg7TAKuCIQQ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797246033,
+   "code": "Dg7TAKuCIQQ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine statement / reaction between film bodies / Pakistan actor"
+  },
+  "Dg7SduPCHuD": {
+   "source": "cnnnews18",
+   "createdUtc": 1797245751,
+   "code": "Dg7SduPCHuD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine promo / box office quotes"
+  },
+  "Dg7NfnmRbB1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797243248,
+   "code": "Dg7NfnmRbB1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "delhi-kalindi-kunj-accident"
+  },
+  "Dg7MifyvSW7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797242667,
+   "code": "Dg7MifyvSW7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "china-earthquake-baiyin"
+  },
+  "Dg7JPtfRjTp": {
+   "source": "cnnnews18",
+   "createdUtc": 1797240960,
+   "code": "Dg7JPtfRjTp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu and lacks local impact"
+  },
+  "Dg7H36HBVl0": {
+   "source": "cnnnews18",
+   "createdUtc": 1797240242,
+   "code": "Dg7H36HBVl0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu and lacks local impact"
+  },
+  "Dg7GOhTiDDj": {
+   "source": "cnnnews18",
+   "createdUtc": 1797239335,
+   "code": "Dg7GOhTiDDj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not related to Chennai or Tamil Nadu and lacks local impact"
+  },
+  "Dg7F6qJCMrE": {
+   "source": "cnnnews18",
+   "createdUtc": 1797239172,
+   "code": "Dg7F6qJCMrE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips and promos are skipped under news pickup rules"
+  },
+  "Dg7TujwoJK6": {
+   "source": "polimernews",
+   "createdUtc": 1797246413,
+   "code": "Dg7TujwoJK6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7TfnwAvvH": {
+   "source": "polimernews",
+   "createdUtc": 1797246354,
+   "code": "Dg7TfnwAvvH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7TXG3RHgS": {
+   "source": "polimernews",
+   "createdUtc": 1797246286,
+   "code": "Dg7TXG3RHgS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Too vague: only mentions High Court asked what ingredients are in napkins without any further details or context"
+  },
+  "Dg7RrhjjYDy": {
+   "source": "polimernews",
+   "createdUtc": 1797245378,
+   "code": "Dg7RrhjjYDy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7RL3nO4s7": {
+   "source": "polimernews",
+   "createdUtc": 1797245171,
+   "code": "Dg7RL3nO4s7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: child deaths from poison"
+  },
+  "Dg7RKvOoFMn": {
+   "source": "polimernews",
+   "createdUtc": 1797245072,
+   "code": "Dg7RKvOoFMn",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7QdMLCpnU": {
+   "source": "polimernews",
+   "createdUtc": 1797244738,
+   "code": "Dg7QdMLCpnU",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "mettupalayam-elephant-camp",
+   "scene": "general",
+   "head": [
+    "Temple Elephant Camp"
+   ],
+   "sub": "5 years later, temple elephants enjoy a shower camp",
+   "photo": "elephant shower water stream",
+   "caption": "🐘 Temple elephants are enjoying a special rejuvenation camp after 5 years!\n\n🌿 The much-awaited camp has brought together temple elephants, including long-time companions Akila and Andal who reunited after five years.\n\n🚿 The pachyderms were seen joyfully taking shower baths and enjoying themselves at the special event.\n\nHave you ever seen temple elephants bathing? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Coimbatore news",
+    "Temple elephants",
+    "Elephant camp",
+    "Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg7PtCvus8T": {
+   "source": "polimernews",
+   "createdUtc": 1797244400,
+   "code": "Dg7PtCvus8T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "madras-hc-police-inquiry"
   }
  },
  "published": [
@@ -24151,5 +24244,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
