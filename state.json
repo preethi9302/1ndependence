@@ -1,30 +1,5 @@
 {
  "posts": {
-  "Dgy5rApTzJ7": {
-   "source": "hindustantimes",
-   "createdUtc": 1796964305,
-   "code": "Dgy5rApTzJ7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy6Hl9OHYU": {
-   "source": "timesnow",
-   "createdUtc": 1796964551,
-   "code": "Dgy6Hl9OHYU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dgy5yMuQ5W_": {
-   "source": "timesnow",
-   "createdUtc": 1796964404,
-   "code": "Dgy5yMuQ5W_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kallakurichi-school-crime"
-  },
   "Dgy_PONiO9d": {
    "source": "cnnnews18",
    "createdUtc": 1796967235,
@@ -40,29 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "International diplomatic gesture in Canada"
-  },
-  "Dgy8xG2iOmf": {
-   "source": "cnnnews18",
-   "createdUtc": 1796965940,
-   "code": "Dgy8xG2iOmf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dgy7lw5hjbS": {
-   "source": "cnnnews18",
-   "createdUtc": 1796965485,
-   "code": "Dgy7lw5hjbS",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgy6sFCNOCA": {
-   "source": "cnnnews18",
-   "createdUtc": 1796964955,
-   "code": "Dgy6sFCNOCA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths and suicide"
   },
   "DgzATUMiisK": {
    "source": "polimernews",
@@ -120,14 +72,6 @@
    "status": "skipped",
    "reason": "Politics not making the appeal threshold or specific local impact"
   },
-  "Dgy64kFNZez": {
-   "source": "polimernews",
-   "createdUtc": 1796965020,
-   "code": "Dgy64kFNZez",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dgy-xXvwpjY": {
    "source": "sunnews",
    "createdUtc": 1796967017,
@@ -155,28 +99,6 @@
    "source": "sunnews",
    "createdUtc": 1796966263,
    "code": "Dgy9N-_IxeU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgy7lbCof8a": {
-   "source": "sunnews",
-   "createdUtc": 1796965324,
-   "code": "Dgy7lbCof8a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and sensitive topics"
-  },
-  "Dgy6jMNok2K": {
-   "source": "sunnews",
-   "createdUtc": 1796964781,
-   "code": "Dgy6jMNok2K",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgy5uUWI04c": {
-   "source": "sunnews",
-   "createdUtc": 1796964458,
-   "code": "Dgy5uUWI04c",
    "rising": false,
    "status": "unjudged"
   },
@@ -23189,6 +23111,138 @@
     "breaking",
     "major"
    ]
+  },
+  "Dg6ZvrjiUhG": {
+   "source": "the_hindu",
+   "createdUtc": 1797216744,
+   "code": "Dg6ZvrjiUhG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg6h9qAIwe-": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797220345,
+   "code": "Dg6h9qAIwe-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg6gpmOMGn0": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797219654,
+   "code": "Dg6gpmOMGn0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6gMVmp37M": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797219397,
+   "code": "Dg6gMVmp37M",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg6e4kQpatY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797218711,
+   "code": "Dg6e4kQpatY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg6ep6mJoUW": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797218591,
+   "code": "Dg6ep6mJoUW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6eGXLAnpH": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797218318,
+   "code": "Dg6eGXLAnpH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg6d5H2h0Sc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797218221,
+   "code": "Dg6d5H2h0Sc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg6d0zOJADe": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797218156,
+   "code": "Dg6d0zOJADe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg6h_ppERS_": {
+   "source": "thanthitv",
+   "createdUtc": 1797220370,
+   "code": "Dg6h_ppERS_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg6h1VYkXlO": {
+   "source": "thanthitv",
+   "createdUtc": 1797220254,
+   "code": "Dg6h1VYkXlO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tirunelveli-rahul-effigy-case"
+  },
+  "Dg6hlrZj8wF": {
+   "source": "thanthitv",
+   "createdUtc": 1797220126,
+   "code": "Dg6hlrZj8wF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6hgFAD5Dz": {
+   "source": "thanthitv",
+   "createdUtc": 1797220080,
+   "code": "Dg6hgFAD5Dz",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sattai-duraimurugan-summons"
+  },
+  "Dg6gafaEo77": {
+   "source": "thanthitv",
+   "createdUtc": 1797219536,
+   "code": "Dg6gafaEo77",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg6gSZ_FaoK": {
+   "source": "thanthitv",
+   "createdUtc": 1797219469,
+   "code": "Dg6gSZ_FaoK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6gJD_iVOM": {
+   "source": "thanthitv",
+   "createdUtc": 1797219368,
+   "code": "Dg6gJD_iVOM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg6gFzvCcRd": {
+   "source": "thanthitv",
+   "createdUtc": 1797219341,
+   "code": "Dg6gFzvCcRd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
   }
  },
  "published": [
@@ -24259,5 +24313,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
