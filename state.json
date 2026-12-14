@@ -1,153 +1,5 @@
 {
  "posts": {
-  "Dgzsgh-BbLs": {
-   "source": "timesnow",
-   "createdUtc": 1796990970,
-   "code": "Dgzsgh-BbLs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzsPRQyPZR": {
-   "source": "timesnow",
-   "createdUtc": 1796990831,
-   "code": "DgzsPRQyPZR",
-   "rising": true,
-   "status": "published",
-   "appeal": 2,
-   "story": "bcci-denies-gambhir-warning",
-   "scene": "cricket",
-   "head": [
-    "BCCI Denies Gambhir Warning"
-   ],
-   "sub": "Board denies warning Gautam Gambhir or Virat Kohli",
-   "photo": "cricket stadium pitch bat",
-   "caption": "🏏 BCCI denies reports of issuing warnings to Team India members!\n\n📋 BCCI sources have denied reports that the board issued a warning to Team India head coach Gautam Gambhir or instructed Virat Kohli to refrain from commenting publicly.\n\n🗣️ The controversy follows recent remarks made by Gautam Gambhir against former cricketers and commentators after the New Zealand Test series.\n\n🏏 Conflicting reports had emerged over the board's intervention as the team prepares for the upcoming ODI series against Sri Lanka.\n\nWhat do you think about this team update? 👇\n\n[BCCI, Gautam Gambhir, Virat Kohli, Chennai cricket news, Tamil Nadu sports]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "BCCI",
-    "Gautam Gambhir",
-    "Virat Kohli",
-    "Chennai cricket news",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzsPRQyPZR.jpg",
-   "photoPage": "https://www.flickr.com/photos/52111934@N00/3512230822",
-   "credit": "Photo: tedkerwin · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796998810/gfwyul5e4xcgmmzqd4e3.jpg",
-   "publishingAt": 1796998729
-  },
-  "DgzrruZwMaN": {
-   "source": "timesnow",
-   "createdUtc": 1796990634,
-   "code": "DgzrruZwMaN",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "millennials-genz-mutual-funds",
-   "scene": "business",
-   "head": [
-    "Youth Driving Mutual Funds"
-   ],
-   "sub": "Millennials and Gen Z driving mutual fund growth",
-   "photo": "financial growth chart coins",
-   "caption": "📈 Millennials and Gen Z are leading a major shift in mutual funds!\n\n👥 Investors below 35 are now accounting for a growing share of new participation, emerging as the largest cohort of new customers in the mutual fund industry.\n\n💡 Dhirendra Kumar, Founder & CEO of Value Research, highlighted this generational shift at the India Economic Conclave 2026.\n\n📊 The trend reflects the growing interest of younger Indians in financial markets and investing.\n\nHave you started investing yet? 👇",
-   "tags": [
-    "mutual funds",
-    "India Economic Conclave",
-    "Chennai business",
-    "Tamil Nadu economy",
-    "investing"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "DgzrSlbC4Co": {
-   "source": "timesnow",
-   "createdUtc": 1796990331,
-   "code": "DgzrSlbC4Co",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results)"
-  },
-  "Dgzp__luAEs": {
-   "source": "timesnow",
-   "createdUtc": 1796989672,
-   "code": "Dgzp__luAEs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "DgzpuPHveso": {
-   "source": "timesnow",
-   "createdUtc": 1796989561,
-   "code": "DgzpuPHveso",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Religion or caste conflict or sensitive topic"
-  },
-  "DgzsjcMvAeo": {
-   "source": "cnnnews18",
-   "createdUtc": 1796991017,
-   "code": "DgzsjcMvAeo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results)"
-  },
-  "DgzsPGvhtA5": {
-   "source": "cnnnews18",
-   "createdUtc": 1796990830,
-   "code": "DgzsPGvhtA5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "shalini-singh-wfi-vice-president"
-  },
-  "DgzqxXLCHLC": {
-   "source": "cnnnews18",
-   "createdUtc": 1796990059,
-   "code": "DgzqxXLCHLC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results)"
-  },
-  "Dgzs5RMnbAT": {
-   "source": "polimernews",
-   "createdUtc": 1796991173,
-   "code": "Dgzs5RMnbAT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "DgzsitHkXmu": {
-   "source": "polimernews",
-   "createdUtc": 1796991027,
-   "code": "DgzsitHkXmu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: elections (including results)"
-  },
-  "DgzpvyKCSoi": {
-   "source": "polimernews",
-   "createdUtc": 1796989546,
-   "code": "DgzpvyKCSoi",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzpgeTAotw": {
-   "source": "polimernews",
-   "createdUtc": 1796989478,
-   "code": "DgzpgeTAotw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgzvjKVNLjP": {
    "source": "sunnews",
    "createdUtc": 1796992619,
@@ -163,70 +15,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "DgzsGA8I_N3": {
-   "source": "sunnews",
-   "createdUtc": 1796990800,
-   "code": "DgzsGA8I_N3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dgzr6PHo5FE": {
-   "source": "sunnews",
-   "createdUtc": 1796990660,
-   "code": "Dgzr6PHo5FE",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzq70ZIjsG": {
-   "source": "sunnews",
-   "createdUtc": 1796990229,
-   "code": "Dgzq70ZIjsG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
-  },
-  "DgzqwC8IT3Q": {
-   "source": "sunnews",
-   "createdUtc": 1796990052,
-   "code": "DgzqwC8IT3Q",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "irulan-teaser",
-   "scene": "cinema",
-   "head": [
-    "Arun Vijay's Irulan Teaser"
-   ],
-   "sub": "Teaser to be released by actor Suriya tomorrow morning.",
-   "photo": "film slate cinema clapboard",
-   "caption": "🎬 Get ready for a brand new action teaser!\n\n🎥 The official teaser for the film 'Irulan', starring actor Arun Vijay and directed by Muthaiah, is set to be released tomorrow morning at 10 AM.\n\n⭐ Actor Suriya will be launching the teaser for fans.\n\nAre you excited for this new movie? 👇\n\n[Chennai cinema news, Tamil Nadu movies, Irulan teaser, Arun Vijay, Suriya]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Chennai cinema news",
-    "Tamil Nadu movies",
-    "Irulan teaser",
-    "Arun Vijay",
-    "Suriya"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DgzqwC8IT3Q.jpg",
-   "photoPage": "https://www.flickr.com/photos/60291025@N05/13880957485",
-   "credit": "Photo: pavlinajane · CC BY-SA 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1796993306/wmveeallxvj54ndiu9cj.jpg",
-   "publishingAt": 1796993217
-  },
-  "DgzqEbLIg7b": {
-   "source": "sunnews",
-   "createdUtc": 1796989694,
-   "code": "DgzqEbLIg7b",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "DgzuBBHiQIV": {
    "source": "the_hindu",
    "createdUtc": 1796991874,
@@ -234,22 +22,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Interviews and general discussions do not meet the appeal threshold."
-  },
-  "Dgzs_7XDb8L": {
-   "source": "the_hindu",
-   "createdUtc": 1796991227,
-   "code": "Dgzs_7XDb8L",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime cases and trials outside Tamil Nadu are skipped."
-  },
-  "DgzqfhlianE": {
-   "source": "the_hindu",
-   "createdUtc": 1796990017,
-   "code": "DgzqfhlianE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "DgzvLWTJ25y": {
    "source": "puthiyathalaimurai",
@@ -297,22 +69,6 @@
    "code": "DgztdSWpG7N",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dgzs-jgJTYo": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796991219,
-   "code": "Dgzs-jgJTYo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "DgzsOYryCk8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1796990835,
-   "code": "DgzsOYryCk8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dgzx5yemi79": {
    "source": "thanthitv",
@@ -366,13 +122,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "DgztB5Vmsur": {
-   "source": "thanthitv",
-   "createdUtc": 1796991243,
-   "code": "DgztB5Vmsur",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dgzz2HHhvWQ": {
    "source": "newindianexpress",
    "createdUtc": 1796994841,
@@ -393,13 +142,6 @@
    "source": "newindianexpress",
    "createdUtc": 1796993076,
    "code": "DgzwXmFhMN1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzqxY3hL6n": {
-   "source": "newindianexpress",
-   "createdUtc": 1796990062,
-   "code": "DgzqxY3hL6n",
    "rising": false,
    "status": "unjudged"
   },
@@ -900,33 +642,6 @@
    "urgent": false,
    "flags": [
     "major"
-   ]
-  },
-  "DgzrbjWh5tq": {
-   "source": "timesofindia",
-   "createdUtc": 1796990404,
-   "code": "DgzrbjWh5tq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "rajendra-pal-gautam-jinnah",
-   "scene": "politics",
-   "head": [
-    "Congress Leader Jinnah Row"
-   ],
-   "sub": "BJP criticises tribute at Mathura rally.",
-   "photo": "political rally crowd India",
-   "caption": "⚡ A major political storm has erupted over a tribute paid at a rally in Mathura.\n\n🗣️ Uttar Pradesh Congress in-charge Rajendra Pal Gautam invoked Muhammad Ali Jinnah while opening his speech at Rahul Gandhi's rally on Friday.\n\n📍 The event took place in Mathura, Uttar Pradesh, where Gautam also named Gandhi, Nehru, Maulana Azad, and Sardar Patel.\n\n🏛️ The remark quickly drew sharp criticism from the BJP, sparking a heated political debate.\n\nWhat are your thoughts on this controversy? 👇",
-   "tags": [
-    "Rajendra Pal Gautam",
-    "Muhammad Ali Jinnah",
-    "Congress",
-    "Chennai politics",
-    "Tamil Nadu political news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
    ]
   },
   "Dgz9aORBfGj": {
@@ -23337,6 +23052,237 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7bKVTgf5x": {
+   "source": "thanthitv",
+   "createdUtc": 1797250311,
+   "code": "Dg7bKVTgf5x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7bE0sgTTG": {
+   "source": "thanthitv",
+   "createdUtc": 1797250266,
+   "code": "Dg7bE0sgTTG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7a-E6AbyA": {
+   "source": "thanthitv",
+   "createdUtc": 1797250211,
+   "code": "Dg7a-E6AbyA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7a6IxAee7": {
+   "source": "thanthitv",
+   "createdUtc": 1797250178,
+   "code": "Dg7a6IxAee7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg7aY2DEfYV": {
+   "source": "thanthitv",
+   "createdUtc": 1797249936,
+   "code": "Dg7aY2DEfYV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7ZLhSFBjv": {
+   "source": "thanthitv",
+   "createdUtc": 1797249308,
+   "code": "Dg7ZLhSFBjv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7YxNBgWgG": {
+   "source": "thanthitv",
+   "createdUtc": 1797249056,
+   "code": "Dg7YxNBgWgG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sattai-duraimurugan-summons"
+  },
+  "Dg7YriDAe1p": {
+   "source": "thanthitv",
+   "createdUtc": 1797249010,
+   "code": "Dg7YriDAe1p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7X7c_BY_G": {
+   "source": "newindianexpress",
+   "createdUtc": 1797248617,
+   "code": "Dg7X7c_BY_G",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Other state elections"
+  },
+  "Dg7XR55gmOA": {
+   "source": "newindianexpress",
+   "createdUtc": 1797248316,
+   "code": "Dg7XR55gmOA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos"
+  },
+  "Dg7O-aXBJTK": {
+   "source": "newindianexpress",
+   "createdUtc": 1797243938,
+   "code": "Dg7O-aXBJTK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Global news outside local scope"
+  },
+  "Dg7OiHBBPB8": {
+   "source": "newindianexpress",
+   "createdUtc": 1797243715,
+   "code": "Dg7OiHBBPB8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "microsoft-global-outage-indigo",
+   "scene": "business",
+   "head": [
+    "IndiGo Flight Chaos"
+   ],
+   "sub": "Microsoft outage disrupts airport operations.",
+   "photo": "airport ticket counter queue",
+   "caption": "✈️ Long queues and chaos witnessed at airport ticket counters across India!\n\n💻 Passengers were left stranded and scrambling for updates following widespread flight cancellations and severe delays at multiple airports.\n\n🌐 The massive travel disruption occurred after a global Microsoft Azure outage crippled IndiGo's reservation and operational systems.\n\nHave you ever faced a sudden travel delay like this? 👇",
+   "tags": [
+    "Chennai airport",
+    "Tamil Nadu travel",
+    "IndiGo flights",
+    "Microsoft outage",
+    "Flight cancellation"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7Kt3kBEMX": {
+   "source": "newindianexpress",
+   "createdUtc": 1797241723,
+   "code": "Dg7Kt3kBEMX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg7a_WdjJt5": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797250258,
+   "code": "Dg7a_WdjJt5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "namakkal-lorry-tyre-accident"
+  },
+  "Dg7an6kHIlX": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797250117,
+   "code": "Dg7an6kHIlX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7Z6P_E2Lr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797249681,
+   "code": "Dg7Z6P_E2Lr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7YudMjCqm": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797249068,
+   "code": "Dg7YudMjCqm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7YnnbFEuI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797249015,
+   "code": "Dg7YnnbFEuI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine event / official rehearsal"
+  },
+  "Dg7YjFJHJFb": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797248973,
+   "code": "Dg7YjFJHJFb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo / celebrity statement"
+  },
+  "Dg7YLzkiDVt": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797248850,
+   "code": "Dg7YLzkiDVt",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pongal-special-trains",
+   "scene": "traffic",
+   "head": [
+    "Pongal Special Trains"
+   ],
+   "sub": "Updates announced for festive season travelers.",
+   "photo": "railway station train crowd",
+   "caption": "🚂 Special train updates announced for passengers traveling home for Pongal!\n\n📅 With the festive season approaching, special train services are being planned to help passengers travel smoothly across Tamil Nadu and avoid heavy rush.\n\n🎟️ Travelers looking to head home for the holidays can check the latest schedule updates to book their journeys in advance.\n\nAre you planning to travel this Pongal? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu transport",
+    "Pongal special train",
+    "Indian Railways",
+    "Festival travel"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg7XMQXGM1s": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797248268,
+   "code": "Dg7XMQXGM1s",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sekar-babu-effigy-controversy",
+   "scene": "politics",
+   "head": [
+    "Effigy Burning Row"
+   ],
+   "sub": "Former Minister Sekar Babu condemns the incident.",
+   "photo": "protest burning banner",
+   "caption": "🔥 Former Minister Sekar Babu condemns the effigy burning controversy!\n\n🗣️ Reacting to slogans raised against Manickam Tagore and Rahul Gandhi alongside local protests, former minister Sekar Babu stated that the incident was deliberately orchestrated by mischief-makers.\n\n🔍 The political row has sparked sharp reactions among leaders across Tamil Nadu as investigations and discussions continue.\n\nWhat are your thoughts on this controversy? 👇",
+   "tags": [
+    "Chennai news",
+    "Tamil Nadu politics",
+    "Sekar Babu",
+    "Manickam Tagore",
+    "DMK Congress"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
   }
  },
  "published": [
@@ -24440,5 +24386,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
