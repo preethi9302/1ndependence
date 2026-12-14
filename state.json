@@ -22220,7 +22220,7 @@
    "createdUtc": 1797212014,
    "code": "Dg6SEcQlCvW",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "modi-merz-g20",
    "scene": "politics",
@@ -23045,6 +23045,14 @@
    "source": "timesnow",
    "scene": "business",
    "at": 1797209168
+  },
+  {
+   "id": "Dg6SEcQlCvW",
+   "mediaId": "17975400720196701",
+   "story": "modi-merz-g20",
+   "source": "newstamil24x7digital",
+   "scene": "politics",
+   "at": 1797219960
   }
  ],
  "log": [
@@ -23916,6 +23924,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797209155/ykaji8osksy5zbflnsas.jpg",
    "permalink": "https://www.instagram.com/p/Dg6MrGUoFpb/",
    "synced": true
+  },
+  {
+   "number": 80,
+   "at": 1797219960,
+   "headline": "Modi Meets Friedrich Merz",
+   "caption": "🤝 What key areas did PM Narendra Modi and German leaders focus on during their G20 meeting?\n\n🌍 Prime Minister Narendra Modi met with German Chancellor candidate Friedrich Merz on the sidelines of the G20 Summit.\n\n💬 The high-level discussions centered on deepening bilateral trade, enhancing defense cooperation, and addressing key international matters.\n\n🌐 Both leaders emphasized the importance of stronger strategic partnerships between India and Germany on the global stage.\n\nHow do you view international partnerships impacting local growth? 👇\n\n[Narendra Modi, G20 Summit, India Germany relations, Tamil Nadu global news, Chennai world news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "News Tamil 24x7",
+   "sourceUrl": "https://www.instagram.com/p/Dg6SEcQlCvW/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797219950/dfoazsa0qgmgsi9cf7lo.jpg",
+   "permalink": "https://www.instagram.com/p/Dg6hQpnm_Ot/",
+   "synced": false
   }
  ],
  "cursor": 16
