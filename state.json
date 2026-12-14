@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg0e-ggAt5f": {
-   "source": "indiatoday",
-   "createdUtc": 1797021001,
-   "code": "Dg0e-ggAt5f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "Dg0swsNpxXm": {
    "source": "indianexpress",
    "createdUtc": 1797024605,
@@ -31,22 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International politics outside Tamil Nadu and India."
-  },
-  "Dg0mpVXEwP7": {
-   "source": "cnnnews18",
-   "createdUtc": 1797021450,
-   "code": "Dg0mpVXEwP7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic visit without local daily impact."
-  },
-  "Dg0kmvfAeEu": {
-   "source": "cnnnews18",
-   "createdUtc": 1797020404,
-   "code": "Dg0kmvfAeEu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic visit without direct local impact."
   },
   "Dg0u-pJhJgM": {
    "source": "polimernews",
@@ -104,42 +80,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "Dg0maX8Mdms": {
-   "source": "polimernews",
-   "createdUtc": 1797021398,
-   "code": "Dg0maX8Mdms",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kaavalan-thirumavalavan",
-   "scene": "cinema",
-   "head": [
-    "Thirumavalavan Praises Film"
-   ],
-   "sub": "VCK leader lauds Makkal Kaavalan movie.",
-   "photo": "film reel and clapperboard",
-   "caption": "🎬 VCK leader Thol. Thirumavalavan has praised the team behind the upcoming movie 'Makkal Kaavalan'!\n\n📍 The event took place in Chennai, where the leader appreciated a scene in the film where the hero refuses to change his father's name and stands against opposition.\n\n🗣️ He also raised concerns and condemned the actions of the censor board from a democratic standpoint.\n\nHave you watched the teaser or trailer of this film? 👇",
-   "tags": [
-    "Chennai cinema",
-    "Tamil Nadu news",
-    "Thirumavalavan",
-    "Makkal Kaavalan movie",
-    "VCK news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dg0k6bWOfRZ": {
-   "source": "polimernews",
-   "createdUtc": 1797020649,
-   "code": "Dg0k6bWOfRZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine film pre-release event statements."
   },
   "Dg0nwGqk9rN": {
    "source": "thanthitv",
@@ -23183,6 +23123,14 @@
    "code": "Dg7_e8GyEkv",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg8CHoeAuGb": {
+   "source": "timesofindia",
+   "createdUtc": 1797270737,
+   "code": "Dg8CHoeAuGb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
   }
  },
  "published": [
@@ -24308,5 +24256,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
