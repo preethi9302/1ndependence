@@ -1,84 +1,5 @@
 {
  "posts": {
-  "Dgze7rKRlTX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796984053,
-   "code": "Dgze7rKRlTX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or procedural meeting"
-  },
-  "DgzdgDoh2Fj": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796983380,
-   "code": "DgzdgDoh2Fj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations"
-  },
-  "Dgzdu0nFIge": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796983275,
-   "code": "Dgzdu0nFIge",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths"
-  },
-  "DgzcX4VPENx": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796982631,
-   "code": "DgzcX4VPENx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or political speech"
-  },
-  "DgzcUtsDbTi": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796982540,
-   "code": "DgzcUtsDbTi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or political speech"
-  },
-  "DgzcFu7jI6M": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796982370,
-   "code": "DgzcFu7jI6M",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzcBSSGbgs": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1796982364,
-   "code": "DgzcBSSGbgs",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "DgzedY9jXpJ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796983629,
-   "code": "DgzedY9jXpJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Chennai region"
-  },
-  "DgzeIVdnGA3": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796983451,
-   "code": "DgzeIVdnGA3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or procedural meeting"
-  },
-  "DgzcDRyCSqa": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1796982342,
-   "code": "DgzcDRyCSqa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "DgzikkehWQt": {
    "source": "news7tamil",
    "createdUtc": 1796985762,
@@ -182,27 +103,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "chennai-traffic-accidents-explanation"
-  },
-  "DgzeY0kBSKT": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796983641,
-   "code": "DgzeY0kBSKT",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "DgzdqLah_CU": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796983223,
-   "code": "DgzdqLah_CU",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dgzcb21BtdH": {
-   "source": "sathiyamnews",
-   "createdUtc": 1796982741,
-   "code": "Dgzcb21BtdH",
-   "rising": false,
-   "status": "unjudged"
   },
   "DgziJkUyLO0": {
    "source": "indiatoday",
@@ -335,14 +235,6 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
   },
-  "DgzfRuhToyI": {
-   "source": "jayaplusnews",
-   "createdUtc": 1796984067,
-   "code": "DgzfRuhToyI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensational stunt outside Chennai with no local impact"
-  },
   "DgzkqkbhFMX": {
    "source": "timesofindia",
    "createdUtc": 1796986804,
@@ -358,14 +250,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "ayodhya-child-crime-ayodhya"
-  },
-  "DgzeRVCEt4h": {
-   "source": "timesofindia",
-   "createdUtc": 1796983538,
-   "code": "DgzeRVCEt4h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/international news not affecting daily life in Chennai or Tamil Nadu"
   },
   "DgzpD0lNKY8": {
    "source": "ndtv",
@@ -408,14 +292,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
-  },
-  "DgzeKK7v72e": {
-   "source": "ndtv",
-   "createdUtc": 1796983758,
-   "code": "DgzeKK7v72e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "DgymFzdPMAk": {
    "source": "hindustantimes",
@@ -464,14 +340,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine diplomatic meeting photo gallery"
-  },
-  "DgzdyccnwCL": {
-   "source": "hindustantimes",
-   "createdUtc": 1796983202,
-   "code": "DgzdyccnwCL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "DgzgxJqi7cb": {
    "source": "indianexpress",
@@ -860,14 +728,6 @@
    "source": "the_hindu",
    "createdUtc": 1796986264,
    "code": "DgzjiKNDbIj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics and not local to Chennai or Tamil Nadu"
-  },
-  "DgzeXYoEgfO": {
-   "source": "the_hindu",
-   "createdUtc": 1796983555,
-   "code": "DgzeXYoEgfO",
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics and not local to Chennai or Tamil Nadu"
@@ -23092,6 +22952,189 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7LyApkwIV": {
+   "source": "abpnadu",
+   "createdUtc": 1797242247,
+   "code": "Dg7LyApkwIV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg7LiJLCn9n": {
+   "source": "abpnadu",
+   "createdUtc": 1797242126,
+   "code": "Dg7LiJLCn9n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: children, religion or caste conflict, elections (including results)"
+  },
+  "Dg7KEArhCih": {
+   "source": "abpnadu",
+   "createdUtc": 1797241347,
+   "code": "Dg7KEArhCih",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg7JnodADAr": {
+   "source": "abpnadu",
+   "createdUtc": 1797241141,
+   "code": "Dg7JnodADAr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg7ImnIO0j9": {
+   "source": "abpnadu",
+   "createdUtc": 1797240583,
+   "code": "Dg7ImnIO0j9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7HgdUBiH2": {
+   "source": "abpnadu",
+   "createdUtc": 1797240007,
+   "code": "Dg7HgdUBiH2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7G8uziBfF": {
+   "source": "abpnadu",
+   "createdUtc": 1797239746,
+   "code": "Dg7G8uziBfF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg7GfqpDJmn": {
+   "source": "abpnadu",
+   "createdUtc": 1797239496,
+   "code": "Dg7GfqpDJmn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague caption"
+  },
+  "Dg7NgChzlzX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797243192,
+   "code": "Dg7NgChzlzX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: ship attack with casualties"
+  },
+  "Dg7NLlbzbml": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797242984,
+   "code": "Dg7NLlbzbml",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine protest notice without major impact"
+  },
+  "Dg7Mzm_z8UI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797242788,
+   "code": "Dg7Mzm_z8UI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Movie anniversary mention"
+  },
+  "Dg7MbAnT560": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797242703,
+   "code": "Dg7MbAnT560",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7MADwTecr": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797242467,
+   "code": "Dg7MADwTecr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine event coverage without major decision"
+  },
+  "Dg7LjWazzdt": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797242130,
+   "code": "Dg7LjWazzdt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate of Dg7NgChzlzX"
+  },
+  "Dg7LKvuze9f": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797241928,
+   "code": "Dg7LKvuze9f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "Dg7KpjvT64U": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797241656,
+   "code": "Dg7KpjvT64U",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg7MAY6AiLR": {
+   "source": "timesofindia",
+   "createdUtc": 1797242367,
+   "code": "Dg7MAY6AiLR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu and Chennai region"
+  },
+  "Dg7KXt5hDE0": {
+   "source": "timesofindia",
+   "createdUtc": 1797241504,
+   "code": "Dg7KXt5hDE0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg69_tfgNad": {
+   "source": "timesofindia",
+   "createdUtc": 1797239702,
+   "code": "Dg69_tfgNad",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic"
+  },
+  "Dg7Dmp2BicL": {
+   "source": "timesofindia",
+   "createdUtc": 1797237905,
+   "code": "Dg7Dmp2BicL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg69ORMA693": {
+   "source": "timesofindia",
+   "createdUtc": 1797236102,
+   "code": "Dg69ORMA693",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg696nKlM8u": {
+   "source": "timesofindia",
+   "createdUtc": 1797235004,
+   "code": "Dg696nKlM8u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensory or political routine without local Chennai impact"
+  },
+  "Dg69tHqkbIl": {
+   "source": "timesofindia",
+   "createdUtc": 1797234901,
+   "code": "Dg69tHqkbIl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Out-of-state religious event with no local impact"
+  },
+  "Dg67miDkryI": {
+   "source": "timesofindia",
+   "createdUtc": 1797233764,
+   "code": "Dg67miDkryI",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24184,5 +24227,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
