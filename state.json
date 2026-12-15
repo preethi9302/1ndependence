@@ -1,128 +1,5 @@
 {
  "posts": {
-  "Dg1JSdnlR7u": {
-   "source": "polimernews",
-   "createdUtc": 1797039639,
-   "code": "Dg1JSdnlR7u",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: children"
-  },
-  "Dg1JGMUncIi": {
-   "source": "polimernews",
-   "createdUtc": 1797039585,
-   "code": "Dg1JGMUncIi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, crime accusations"
-  },
-  "Dg1IFBSD_zG": {
-   "source": "polimernews",
-   "createdUtc": 1797039015,
-   "code": "Dg1IFBSD_zG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1HkiTjVV6": {
-   "source": "polimernews",
-   "createdUtc": 1797038750,
-   "code": "Dg1HkiTjVV6",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "rajinikanth-thoothukudi-banner",
-   "scene": "cinema",
-   "head": [
-    "Rajini Fans Celebration"
-   ],
-   "sub": "Midnight cake cutting and milk abhishekam for birthday",
-   "photo": "celebration cake and milk",
-   "caption": "🎉 Superstar fans are out in full force to celebrate a special day!\n\n🎂 Fans of actor Rajinikanth gathered in Chennai at midnight outside his residence to celebrate his birthday.\n\n🥛 The enthusiastic crowd cut cakes and performed milk abhishekam on his banner amidst loud cheers.\n\n🥳 Are you a fan of Thalaivar too? 👇",
-   "tags": [
-    "Rajinikanth birthday",
-    "Chennai news today",
-    "Tamil Nadu cinema",
-    "Rajini fans Chennai",
-    "Kollywood updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg1GwzCB2lA": {
-   "source": "polimernews",
-   "createdUtc": 1797038526,
-   "code": "Dg1GwzCB2lA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1Ge4nmfU8": {
-   "source": "polimernews",
-   "createdUtc": 1797038167,
-   "code": "Dg1Ge4nmfU8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1JcJGonn9": {
-   "source": "sunnews",
-   "createdUtc": 1797039696,
-   "code": "Dg1JcJGonn9",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "taj-mahal-marble-london-auction",
-   "scene": "general",
-   "head": [
-    "Taj Mahal Marble Sold"
-   ],
-   "sub": "Auctioned for ₹1.23 crore in London",
-   "photo": "white marble slab",
-   "caption": "🏛️ Did you know a piece of the Taj Mahal was auctioned abroad?\n\n🪙 A marble slab taken from the Taj Mahal has been sold for Rs 1.23 crore at an auction held in London.\n\n📍 The historical piece was reportedly removed from the iconic monument years ago before making its way to the international auction block.\n\nWould you visit such historical artifacts in museums? 👇",
-   "tags": [
-    "Taj Mahal marble",
-    "London auction",
-    "historical news",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg1HV7gouZ5": {
-   "source": "sunnews",
-   "createdUtc": 1797038758,
-   "code": "Dg1HV7gouZ5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Hunt On"
-   ],
-   "sub": "8th day of search operations for T37 tiger continues",
-   "photo": "forest search operation",
-   "caption": "🐅 The intense search for the missing big cat enters another day!\n\n🌲 Forest department teams are continuing their search operations for the T37 tiger near Vandalur for the 8th consecutive day.\n\n🔍 Officials are working tirelessly to trace and capture the animal safely as operations stretch on.\n\n⚠️ Have you been following this wildlife alert? 👇",
-   "tags": [
-    "Vandalur tiger search",
-    "Chennai tiger update",
-    "Tamil Nadu forest",
-    "Tiger T37 Chennai",
-    "Chennai news today"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
-  },
   "Dg1MwgTpqzy": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797041435,
@@ -366,22 +243,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg1JdOwpY1J": {
-   "source": "thanthitv",
-   "createdUtc": 1797039792,
-   "code": "Dg1JdOwpY1J",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1JZV3ibBw": {
-   "source": "thanthitv",
-   "createdUtc": 1797039742,
-   "code": "Dg1JZV3ibBw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1O_k2p_am": {
    "source": "newindianexpress",
    "createdUtc": 1797042605,
@@ -556,13 +417,6 @@
    "status": "skipped",
    "reason": "Crime accusations and sensitive topics are skipped."
   },
-  "Dg1Ho3hEpTd": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797038783,
-   "code": "Dg1Ho3hEpTd",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg1T7B1h4i5": {
    "source": "news7tamil",
    "createdUtc": 1797045189,
@@ -731,22 +585,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg1JPJ_he1b": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797039775,
-   "code": "Dg1JPJ_he1b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1GiUVBQX2": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797038330,
-   "code": "Dg1GiUVBQX2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague caption"
-  },
   "Dg1Up9ikT1i": {
    "source": "indiatoday",
    "createdUtc": 1797045573,
@@ -797,13 +635,6 @@
    "createdUtc": 1797040201,
    "code": "Dg1KToyyboF",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1I2opyONL": {
-   "source": "indiatoday",
-   "createdUtc": 1797039469,
-   "code": "Dg1I2opyONL",
-   "rising": false,
    "status": "unjudged"
   },
   "Dg1UZB1JVop": {
@@ -994,14 +825,6 @@
    "code": "Dg1KY-hho0h",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1IOoph3Ks": {
-   "source": "ndtv",
-   "createdUtc": 1797039006,
-   "code": "Dg1IOoph3Ks",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg1ak0oH8W9": {
    "source": "hindustantimes",
@@ -23369,6 +23192,293 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg83M5RpO6m": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797298569,
+   "code": "Dg83M5RpO6m",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Modi in G20 Row"
+   ],
+   "sub": "PM Modi placed in the 2nd row for the G20 photo.",
+   "photo": "international summit stage",
+   "caption": "📸 Prime Minister Modi was spotted in the second row during the G20 summit photo session, sparking discussions.\n\n🌐 The summit in Miami brought together global leaders for key diplomatic engagements.\n\nDid you follow the G20 updates this week? 👇",
+   "tags": [
+    "G20 Summit",
+    "PM Modi",
+    "Donald Trump",
+    "Tamil Nadu news",
+    "Chennai politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "Dg82pPQJg3W": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797298302,
+   "code": "Dg82pPQJg3W",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "anand-tvk-minister-speech",
+   "scene": "politics",
+   "head": [
+    "TVK Office Opened"
+   ],
+   "sub": "Minister N. Anand opens new MLA office in Karaikudi.",
+   "photo": "party office ribbon cutting",
+   "caption": "🏢 Minister N. Anand inaugurated a newly established assembly member office in Karaikudi.\n\n📍 Local party members and leaders gathered for the opening ceremony in the district.\n\nHave you visited this area recently? 👇",
+   "tags": [
+    "N Anand",
+    "TVK party",
+    "Karaikudi news",
+    "Tamil Nadu politics",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg82jnsJCug": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797298231,
+   "code": "Dg82jnsJCug",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "US Praises Trade Deal"
+   ],
+   "sub": "US President calls the agreement a major milestone.",
+   "photo": "global trade containers port",
+   "caption": "🌟 US President Donald Trump praised the bilateral trade agreement as one of the biggest trade deals ever finalized.\n\n🌐 The landmark pact follows extensive negotiations between Indian and American leadership.\n\nWhat are your expectations from this trade pact? 👇",
+   "tags": [
+    "India US trade deal",
+    "Donald Trump",
+    "PM Modi",
+    "Tamil Nadu commerce",
+    "Chennai business news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg816uFJaD4": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797297896,
+   "code": "Dg816uFJaD4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg81KwrpCzd": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797297503,
+   "code": "Dg81KwrpCzd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg80Vldp-RG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797297122,
+   "code": "Dg80Vldp-RG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg80WNfJbpi": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797297072,
+   "code": "Dg80WNfJbpi",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "500 billion dollar bilateral trade target announced.",
+   "photo": "US India flags trade",
+   "caption": "🤝 India and US seal a massive trade agreement!\n\n🏢 India and the United States have signed a new bilateral trade agreement with a target of 500 billion dollars.\n\n📈 The agreement aims to boost economic ties and expand commerce between the two nations.\n\nWhat are your thoughts on this trade pact? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Chennai business news",
+    "bilateral trade",
+    "US India relations"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg80SFdtgI8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797297048,
+   "code": "Dg80SFdtgI8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg832WuCJ6v": {
+   "source": "thanthitv",
+   "createdUtc": 1797298908,
+   "code": "Dg832WuCJ6v",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Trump Supports Modi"
+   ],
+   "sub": "US President Trump backs Modi for a 2029 win.",
+   "photo": "US flag and India flag",
+   "caption": "🤝 US President Donald Trump stated that he will support PM Modi if he runs again in 2029.\n\n🇺🇸 The remarks came following discussions at the G20 events, highlighting ongoing international ties.\n\nWhat are your thoughts on this global political development? 👇",
+   "tags": [
+    "PM Modi",
+    "Donald Trump",
+    "India US relations",
+    "Tamil Nadu politics",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg83suoiG7i": {
+   "source": "thanthitv",
+   "createdUtc": 1797298828,
+   "code": "Dg83suoiG7i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "PM Modi hails new partnership after talks with Trump.",
+   "photo": "business handshake agreement",
+   "caption": "📈 PM Modi announced the successful completion of India-US trade agreement talks following a meeting with US President Donald Trump at the Miami G20 summit.\n\n💼 The partnership is expected to boost 'Made in India' exports, create new jobs, and strengthen cooperation in energy and technology.\n\nWill this trade deal impact your industry? 👇",
+   "tags": [
+    "India US trade deal",
+    "PM Modi",
+    "Donald Trump",
+    "Tamil Nadu business",
+    "Chennai economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg83Q25CJGr": {
+   "source": "thanthitv",
+   "createdUtc": 1797298600,
+   "code": "Dg83Q25CJGr",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg83IrUAo3-": {
+   "source": "thanthitv",
+   "createdUtc": 1797298572,
+   "code": "Dg83IrUAo3-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg83AjjEahE": {
+   "source": "thanthitv",
+   "createdUtc": 1797298495,
+   "code": "Dg83AjjEahE",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Thirumavalavan Questions"
+   ],
+   "sub": "VCK leader asks what 39 MPs achieved for the state.",
+   "photo": "Thirumavalavan press meet",
+   "caption": "🗣️ VCK leader Thirumavalavan raised questions over the effectiveness of having 39 MPs, asking what was achieved and what difference 59 would make.\n\n📍 The remarks were made regarding issues including CAA and the citizenship of Sri Lankan Tamils.\n\nDo you agree with this view? 👇",
+   "tags": [
+    "Thirumavalavan",
+    "VCK party",
+    "Tamil Nadu politics",
+    "Chennai current affairs",
+    "DMK news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg82304COiK": {
+   "source": "thanthitv",
+   "createdUtc": 1797298395,
+   "code": "Dg82304COiK",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Trump Viral Video"
+   ],
+   "sub": "Video of US President dozing off at G20 goes viral.",
+   "photo": "smartphone showing video",
+   "caption": "📱 A video clip from the Miami G20 summit showing US President Donald Trump appearing to doze off has gone viral on social media.\n\n🌍 The footage drew widespread reactions online from users across the globe.\n\nHave you seen this viral video yet? 👇",
+   "tags": [
+    "Donald Trump",
+    "G20 Summit",
+    "Viral video",
+    "Chennai trends",
+    "Tamil Nadu social media"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg82Zf6EoeP": {
+   "source": "thanthitv",
+   "createdUtc": 1797298177,
+   "code": "Dg82Zf6EoeP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "horoscope"
+  },
+  "Dg82VWgk3Ib": {
+   "source": "thanthitv",
+   "createdUtc": 1797298139,
+   "code": "Dg82VWgk3Ib",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24494,5 +24604,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
