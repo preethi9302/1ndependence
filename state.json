@@ -1,57 +1,5 @@
 {
  "posts": {
-  "Dg3SPE_iIxb": {
-   "source": "cnnnews18",
-   "createdUtc": 1797111413,
-   "code": "Dg3SPE_iIxb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "politics",
-   "head": [
-    "PM Modi Canada Visit"
-   ],
-   "sub": "Canadian PM Mark Carney praises Modi in Ottawa.",
-   "photo": "Canadian Parliament building Ottawa",
-   "caption": "🤝 Canadian Prime Minister Mark Carney has praised Prime Minister Narendra Modi’s “We Dream, We Deliver” mantra during a visit to Ottawa.\n\n🏛️ Speaking alongside PM Modi at Parliament Hill, Carney highlighted that Canada and India are laying foundations for a deep strategic partnership covering trade, defence, security, technology, and culture.\n\n📈 The two leaders discussed giving fresh momentum to bilateral relations, with negotiations on a Comprehensive Economic Partnership Agreement nearing completion.\n\nHave you been following these international trade updates? 👇",
-   "tags": [
-    "India Canada relations",
-    "Narendra Modi",
-    "Mark Carney",
-    "Tamil Nadu politics",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg3PsqHFIr8": {
-   "source": "cnnnews18",
-   "createdUtc": 1797110107,
-   "code": "Dg3PsqHFIr8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
-   "story": "modi-canada-visit"
-  },
-  "Dg3SxzQAbYs": {
-   "source": "polimernews",
-   "createdUtc": 1797111737,
-   "code": "Dg3SxzQAbYs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine event involving a politician and students without significant impact or daily life disruption."
-  },
-  "Dg3RaA_FIMB": {
-   "source": "polimernews",
-   "createdUtc": 1797111000,
-   "code": "Dg3RaA_FIMB",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg3YaH1kb6u": {
    "source": "news18tamilnadu",
    "createdUtc": 1797114679,
@@ -75,15 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3RcyTBRIK": {
-   "source": "indiatoday",
-   "createdUtc": 1797111006,
-   "code": "Dg3RcyTBRIK",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
   },
   "Dg2Uneii5iy": {
    "source": "indianexpress",
@@ -23355,6 +23294,48 @@
    "rising": false,
    "status": "skipped",
    "reason": "caption too vague"
+  },
+  "Dg-6Gm3gWmD": {
+   "source": "thanthitv",
+   "createdUtc": 1797367197,
+   "code": "Dg-6Gm3gWmD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-5E8_gew7": {
+   "source": "thanthitv",
+   "createdUtc": 1797366659,
+   "code": "Dg-5E8_gew7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-4P6QgSE3": {
+   "source": "thanthitv",
+   "createdUtc": 1797366224,
+   "code": "Dg-4P6QgSE3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-3L6yAQjg": {
+   "source": "thanthitv",
+   "createdUtc": 1797365669,
+   "code": "Dg-3L6yAQjg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-2PDXgXdh": {
+   "source": "thanthitv",
+   "createdUtc": 1797365169,
+   "code": "Dg-2PDXgXdh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-1L0NgU5j": {
+   "source": "thanthitv",
+   "createdUtc": 1797364618,
+   "code": "Dg-1L0NgU5j",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24557,5 +24538,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
