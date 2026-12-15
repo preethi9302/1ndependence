@@ -1,98 +1,5 @@
 {
  "posts": {
-  "Dg2CjwgnxOC": {
-   "source": "hindustantimes",
-   "createdUtc": 1797073202,
-   "code": "Dg2CjwgnxOC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International politics regarding Israel, not relevant to Chennai."
-  },
-  "Dg2DU7CCge9": {
-   "source": "indianexpress",
-   "createdUtc": 1797073203,
-   "code": "Dg2DU7CCge9",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Still Free"
-   ],
-   "sub": "Escaped zoo tiger evades capture for 8 days.",
-   "photo": "dense forest trees",
-   "caption": "🐅 A tiger that escaped from Vandalur Zoo has been on the move for eight days!\n\n🌲 Forest officials report that the 12-year-old animal remains healthy and active, evading capture despite being spotted multiple times on automatic cameras.\n\n🌿 Dense vegetation and unpredictable movements have made the search difficult for teams on the ground in Tamil Nadu.\n\n📉 Meanwhile, the continued closure of the zoo has caused significant revenue losses and impacted local businesses around the area.\n\nHave you been following this search operation? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Chennai animal escape",
-    "Vandalur forest search"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg2Kx1vhoRi": {
-   "source": "timesnow",
-   "createdUtc": 1797073971,
-   "code": "Dg2Kx1vhoRi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption about bilateral ties without concrete local impact."
-  },
-  "Dg2KmfDxEIr": {
-   "source": "timesnow",
-   "createdUtc": 1797073915,
-   "code": "Dg2KmfDxEIr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Expert panel discussion on AI jobs, no local event."
-  },
-  "Dg2JzsESFN4": {
-   "source": "timesnow",
-   "createdUtc": 1797073496,
-   "code": "Dg2JzsESFN4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Financial commentary, no direct local news event."
-  },
-  "Dg2Jb4jqZJk": {
-   "source": "timesnow",
-   "createdUtc": 1797073321,
-   "code": "Dg2Jb4jqZJk",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Economic conference speech, no direct local news event."
-  },
-  "Dg2JSW5ybtU": {
-   "source": "timesnow",
-   "createdUtc": 1797073210,
-   "code": "Dg2JSW5ybtU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Policy discussion on manufacturing, no direct news event."
-  },
-  "Dg2I56KBvLQ": {
-   "source": "timesnow",
-   "createdUtc": 1797073028,
-   "code": "Dg2I56KBvLQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Astronaut speech segment, no breaking local news."
-  },
-  "Dg2IDMilswx": {
-   "source": "timesnow",
-   "createdUtc": 1797072555,
-   "code": "Dg2IDMilswx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Corporate executive interview, no direct local event."
-  },
   "Dg2OVHKJfxW": {
    "source": "cnnnews18",
    "createdUtc": 1797075811,
@@ -122,22 +29,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg2Kp6GCE36": {
-   "source": "cnnnews18",
-   "createdUtc": 1797073884,
-   "code": "Dg2Kp6GCE36",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2Jb_mkttY": {
-   "source": "cnnnews18",
-   "createdUtc": 1797073286,
-   "code": "Dg2Jb_mkttY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg2Nt1lmgEa": {
    "source": "polimernews",
    "createdUtc": 1797075490,
@@ -151,44 +42,6 @@
    "code": "Dg2MUv-DYVf",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2KtGDEm0V": {
-   "source": "polimernews",
-   "createdUtc": 1797073936,
-   "code": "Dg2KtGDEm0V",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2KKdODSUs": {
-   "source": "polimernews",
-   "createdUtc": 1797073666,
-   "code": "Dg2KKdODSUs",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2JFStDiio": {
-   "source": "polimernews",
-   "createdUtc": 1797073124,
-   "code": "Dg2JFStDiio",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "sekar-babu-tvk-attack"
-  },
-  "Dg2I5mGFW1C": {
-   "source": "polimernews",
-   "createdUtc": 1797073003,
-   "code": "Dg2I5mGFW1C",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2IBxQBa4y": {
-   "source": "polimernews",
-   "createdUtc": 1797072510,
-   "code": "Dg2IBxQBa4y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg2NsFjolIM": {
    "source": "sunnews",
@@ -228,50 +81,10 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg2KaGCoF9G": {
-   "source": "sunnews",
-   "createdUtc": 1797073759,
-   "code": "Dg2KaGCoF9G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2Jz_EoSte": {
-   "source": "sunnews",
-   "createdUtc": 1797073446,
-   "code": "Dg2Jz_EoSte",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2JKNYE8vM": {
-   "source": "sunnews",
-   "createdUtc": 1797073100,
-   "code": "Dg2JKNYE8vM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg2OK88CRl5": {
    "source": "the_hindu",
    "createdUtc": 1797075828,
    "code": "Dg2OK88CRl5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2KjTdisS1": {
-   "source": "the_hindu",
-   "createdUtc": 1797073906,
-   "code": "Dg2KjTdisS1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2H-dCit6j": {
-   "source": "the_hindu",
-   "createdUtc": 1797072565,
-   "code": "Dg2H-dCit6j",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -538,13 +351,6 @@
    "source": "newindianexpress",
    "createdUtc": 1797075009,
    "code": "Dg2MzE_tUPJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2JX8lp-ag": {
-   "source": "newindianexpress",
-   "createdUtc": 1797073214,
-   "code": "Dg2JX8lp-ag",
    "rising": false,
    "status": "unjudged"
   },
@@ -23507,6 +23313,203 @@
    "code": "Dg9xLIcxAjn",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg94-C1EmR5": {
+   "source": "cnnnews18",
+   "createdUtc": 1797333047,
+   "code": "Dg94-C1EmR5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg93NRYFcEV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797332123,
+   "code": "Dg93NRYFcEV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg92vfblesX": {
+   "source": "cnnnews18",
+   "createdUtc": 1797331879,
+   "code": "Dg92vfblesX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-modi-india-us-trade"
+  },
+  "Dg9zxjikjC2": {
+   "source": "cnnnews18",
+   "createdUtc": 1797330323,
+   "code": "Dg9zxjikjC2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg9yVeQFXCz": {
+   "source": "cnnnews18",
+   "createdUtc": 1797329569,
+   "code": "Dg9yVeQFXCz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, routine space event"
+  },
+  "Dg9xhZ3kgU_": {
+   "source": "cnnnews18",
+   "createdUtc": 1797329142,
+   "code": "Dg9xhZ3kgU_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, international politics"
+  },
+  "Dg9u7pMFcdw": {
+   "source": "cnnnews18",
+   "createdUtc": 1797327785,
+   "code": "Dg9u7pMFcdw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, protest in Chhattisgarh"
+  },
+  "Dg9taNnlWul": {
+   "source": "cnnnews18",
+   "createdUtc": 1797326986,
+   "code": "Dg9taNnlWul",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, incident in Indore"
+  },
+  "Dg95asogRQd": {
+   "source": "polimernews",
+   "createdUtc": 1797333283,
+   "code": "Dg95asogRQd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg95N7_gRsd": {
+   "source": "polimernews",
+   "createdUtc": 1797333178,
+   "code": "Dg95N7_gRsd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg946cRvb72": {
+   "source": "polimernews",
+   "createdUtc": 1797333022,
+   "code": "Dg946cRvb72",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg94NXVnRv6": {
+   "source": "polimernews",
+   "createdUtc": 1797332710,
+   "code": "Dg94NXVnRv6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9353mBF2f": {
+   "source": "polimernews",
+   "createdUtc": 1797332562,
+   "code": "Dg9353mBF2f",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "tvk-mla-cars"
+  },
+  "Dg936z2mXio": {
+   "source": "polimernews",
+   "createdUtc": 1797332536,
+   "code": "Dg936z2mXio",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg93LOQxMf4": {
+   "source": "polimernews",
+   "createdUtc": 1797332172,
+   "code": "Dg93LOQxMf4",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg93FnGEWSB": {
+   "source": "polimernews",
+   "createdUtc": 1797332090,
+   "code": "Dg93FnGEWSB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg943UkAblH": {
+   "source": "sunnews",
+   "createdUtc": 1797332993,
+   "code": "Dg943UkAblH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg94MlBIh_Q": {
+   "source": "sunnews",
+   "createdUtc": 1797332645,
+   "code": "Dg94MlBIh_Q",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "tvk-mla-cars"
+  },
+  "Dg94AzWIINI": {
+   "source": "sunnews",
+   "createdUtc": 1797332599,
+   "code": "Dg94AzWIINI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg92nWnoM2U": {
+   "source": "sunnews",
+   "createdUtc": 1797331817,
+   "code": "Dg92nWnoM2U",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg92RKNIGJM": {
+   "source": "sunnews",
+   "createdUtc": 1797331635,
+   "code": "Dg92RKNIGJM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg910smD7aW": {
+   "source": "sunnews",
+   "createdUtc": 1797331398,
+   "code": "Dg910smD7aW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg91fM9IZFc": {
+   "source": "sunnews",
+   "createdUtc": 1797331226,
+   "code": "Dg91fM9IZFc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg91NRhoUst": {
+   "source": "sunnews",
+   "createdUtc": 1797331206,
+   "code": "Dg91NRhoUst",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24687,5 +24690,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
