@@ -22553,7 +22553,7 @@
    "createdUtc": 1797339664,
    "code": "Dg-FiNiEX0g",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-water-lorry-price-hike",
    "scene": "business",
@@ -23272,14 +23272,6 @@
  },
  "published": [
   {
-   "id": "Dg2TxAMDF7J",
-   "mediaId": "18458323423125301",
-   "story": "shubman-gill-world-cups",
-   "source": "newstamil24x7digital",
-   "scene": "cricket",
-   "at": 1797081348
-  },
-  {
    "id": "Dg2UsCJuuor",
    "mediaId": "18150073285587715",
    "story": "kanimozhi-rajinikanth-birthday",
@@ -23454,6 +23446,14 @@
    "source": "news18tamilnadu",
    "scene": "cinema",
    "at": 1797338779
+  },
+  {
+   "id": "Dg-FiNiEX0g",
+   "mediaId": "18111385682636206",
+   "story": "chennai-water-lorry-price-hike",
+   "source": "abpnadu",
+   "scene": "business",
+   "at": 1797345977
   }
  ],
  "log": [
@@ -24457,6 +24457,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797338766/ga0b2ivqhl0eguwmeowd.jpg",
    "permalink": "https://www.instagram.com/p/Dg-D4qWF1h9/",
    "synced": true
+  },
+  {
+   "number": 92,
+   "at": 1797345977,
+   "headline": "Water Lorry Price Hike",
+   "caption": "💧 Private water lorry prices surge in Chennai due to water scarcity!\n\n🚛 Residents across Chennai are shocked as the cost of private tanker water goes up significantly.\n\n🏙️ The sudden price hike adds to daily struggles amid tightening water supplies in the city.\n\nHow is your area managing with water supply right now? 👇\n\n[Chennai news today, Tamil Nadu water scarcity, Water lorry price hike, Chennai water supply, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "ABP Nadu",
+   "sourceUrl": "https://www.instagram.com/p/Dg-FiNiEX0g/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797345960/tradnbqgtmy07z3uwcgh.jpg",
+   "permalink": "https://www.instagram.com/p/Dg-Rm77IImI/",
+   "synced": false
   }
  ],
  "cursor": 3
