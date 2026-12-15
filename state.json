@@ -1,77 +1,5 @@
 {
  "posts": {
-  "Dg2X3N7hW5s": {
-   "source": "news7tamil",
-   "createdUtc": 1797080810,
-   "code": "Dg2X3N7hW5s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2XNEWsucZ": {
-   "source": "news7tamil",
-   "createdUtc": 1797080515,
-   "code": "Dg2XNEWsucZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2XMUvIXLK": {
-   "source": "news7tamil",
-   "createdUtc": 1797080485,
-   "code": "Dg2XMUvIXLK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2WE-6BK7c": {
-   "source": "news7tamil",
-   "createdUtc": 1797079874,
-   "code": "Dg2WE-6BK7c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2VeJqHIMX": {
-   "source": "news7tamil",
-   "createdUtc": 1797079584,
-   "code": "Dg2VeJqHIMX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2VhKmBGFX": {
-   "source": "news7tamil",
-   "createdUtc": 1797079581,
-   "code": "Dg2VhKmBGFX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2Xrwch58K": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797080815,
-   "code": "Dg2Xrwch58K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2XBmPhU35": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797080432,
-   "code": "Dg2XBmPhU35",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2Vk75Bi8o": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797079686,
-   "code": "Dg2Vk75Bi8o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg2ahVZy4Yo": {
    "source": "indiatoday",
    "createdUtc": 1797082285,
@@ -79,22 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2X9tByEig": {
-   "source": "indiatoday",
-   "createdUtc": 1797080947,
-   "code": "Dg2X9tByEig",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2V7dTi6pG": {
-   "source": "indiatoday",
-   "createdUtc": 1797079836,
-   "code": "Dg2V7dTi6pG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2bGo4hhi-": {
    "source": "abpnadu",
@@ -120,21 +32,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "madurai-cop-scam"
-  },
-  "Dg2XXnIGddN": {
-   "source": "abpnadu",
-   "createdUtc": 1797080574,
-   "code": "Dg2XXnIGddN",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2WhFWM1kP": {
-   "source": "abpnadu",
-   "createdUtc": 1797080104,
-   "code": "Dg2WhFWM1kP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg2b37OTEUu": {
    "source": "jayaplusnews",
@@ -190,13 +87,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2Sx7yTzG-": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797081234,
-   "code": "Dg2Sx7yTzG-",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg2cTQRkmK-": {
    "source": "timesofindia",
    "createdUtc": 1797083102,
@@ -208,13 +98,6 @@
    "source": "timesofindia",
    "createdUtc": 1797081305,
    "code": "Dg2YzdIhXnp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2Tty7Eo1-": {
-   "source": "timesofindia",
-   "createdUtc": 1797079501,
-   "code": "Dg2Tty7Eo1-",
    "rising": false,
    "status": "unjudged"
   },
@@ -236,13 +119,6 @@
    "source": "hindustantimes",
    "createdUtc": 1797083102,
    "code": "Dg2JbDYTWKu",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2HomTn7na": {
-   "source": "hindustantimes",
-   "createdUtc": 1797080402,
-   "code": "Dg2HomTn7na",
    "rising": false,
    "status": "unjudged"
   },
@@ -23276,6 +23152,255 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-GPG7yP4o": {
+   "source": "indiatoday",
+   "createdUtc": 1797340006,
+   "code": "Dg-GPG7yP4o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crimes"
+  },
+  "Dg-F5IgmJe7": {
+   "source": "indiatoday",
+   "createdUtc": 1797339823,
+   "code": "Dg-F5IgmJe7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-Fjc1ywku": {
+   "source": "indiatoday",
+   "createdUtc": 1797339802,
+   "code": "Dg-Fjc1ywku",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-FDzCST9E": {
+   "source": "indiatoday",
+   "createdUtc": 1797339425,
+   "code": "Dg-FDzCST9E",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-Eqm1CP2p": {
+   "source": "indiatoday",
+   "createdUtc": 1797339179,
+   "code": "Dg-Eqm1CP2p",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-EEE7SXyK": {
+   "source": "indiatoday",
+   "createdUtc": 1797338907,
+   "code": "Dg-EEE7SXyK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg-DStiyeP_": {
+   "source": "indiatoday",
+   "createdUtc": 1797338462,
+   "code": "Dg-DStiyeP_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-CyVWNq7_": {
+   "source": "indiatoday",
+   "createdUtc": 1797338224,
+   "code": "Dg-CyVWNq7_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Gn7vBRXW": {
+   "source": "abpnadu",
+   "createdUtc": 1797340208,
+   "code": "Dg-Gn7vBRXW",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-bengaluru",
+   "scene": "cricket",
+   "head": [
+    "India vs Sri Lanka Match"
+   ],
+   "sub": "Crucial ODI match takes place in Bengaluru today.",
+   "photo": "cricket stadium match",
+   "caption": "🏏 Is this a 47-year sorrow ending or a 100th victory milestone?\n\n🏟️ Team India and Sri Lanka face off in an ODI match in Bengaluru.\n\n📊 Fans are eagerly watching to see what history will be written on the field today.\n\nHave you been following this series? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu cricket",
+    "India vs Sri Lanka",
+    "ODI Bengaluru",
+    "Team India"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg-FiNiEX0g": {
+   "source": "abpnadu",
+   "createdUtc": 1797339664,
+   "code": "Dg-FiNiEX0g",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-lorry-price-hike",
+   "scene": "business",
+   "head": [
+    "Water Lorry Price Hike"
+   ],
+   "sub": "Private water lorry prices rise due to scarcity.",
+   "photo": "water tanker lorry street",
+   "caption": "💧 Private water lorry prices surge in Chennai due to water scarcity!\n\n🚛 Residents across Chennai are shocked as the cost of private tanker water goes up significantly.\n\n🏙️ The sudden price hike adds to daily struggles amid tightening water supplies in the city.\n\nHow is your area managing with water supply right now? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu water scarcity",
+    "Water lorry price hike",
+    "Chennai water supply",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg-DQanBtCq": {
+   "source": "abpnadu",
+   "createdUtc": 1797338442,
+   "code": "Dg-DQanBtCq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-BTbADnL-": {
+   "source": "abpnadu",
+   "createdUtc": 1797337456,
+   "code": "Dg-BTbADnL-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "chattisgarh-tribal-protest"
+  },
+  "Dg9_yIxhniM": {
+   "source": "abpnadu",
+   "createdUtc": 1797336621,
+   "code": "Dg9_yIxhniM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9_Q5khRNQ": {
+   "source": "abpnadu",
+   "createdUtc": 1797336349,
+   "code": "Dg9_Q5khRNQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9-wDihtfM": {
+   "source": "abpnadu",
+   "createdUtc": 1797336080,
+   "code": "Dg9-wDihtfM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg994wjGX0m": {
+   "source": "abpnadu",
+   "createdUtc": 1797335651,
+   "code": "Dg994wjGX0m",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-GdAdTYmC": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797340120,
+   "code": "Dg-GdAdTYmC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-EzYxTWE_": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797339255,
+   "code": "Dg-EzYxTWE_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gemveeramani-high-court-query"
+  },
+  "Dg-EZl-zlKJ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797339044,
+   "code": "Dg-EZl-zlKJ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "supreme-court-tn-dgp-contempt",
+   "scene": "politics",
+   "head": [
+    "TN Contempt Case Jan 11"
+   ],
+   "sub": "Chief Secretary and DGP ordered to appear in court.",
+   "photo": "Supreme Court building Delhi",
+   "caption": "🏛️ Thiruparankundram Deepam contempt case adjourned to January 11!\n\n🛑 The Supreme Court has ordered the Chief Secretary and the DGP to appear in person.\n\n📄 The high-profile contempt of court matter continues to unfold with major official summons.\n\nDid you follow this legal development? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Supreme Court India",
+    "Chief Secretary DGP",
+    "Thiruparankundram Deepam"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg-DoB6zWuw": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797338638,
+   "code": "Dg-DoB6zWuw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-DWJpzVUU": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797338541,
+   "code": "Dg-DWJpzVUU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "jawadhu-hills-road-facility"
+  },
+  "Dg-DaneTHzn": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797338527,
+   "code": "Dg-DaneTHzn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-C1bSzO1v": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797338223,
+   "code": "Dg-C1bSzO1v",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-B6ddTZOc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797337687,
+   "code": "Dg-B6ddTZOc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -24467,5 +24592,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
