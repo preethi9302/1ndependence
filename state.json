@@ -1,155 +1,5 @@
 {
  "posts": {
-  "Dg2tPUljLPc": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797092036,
-   "code": "Dg2tPUljLPc",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Adds Gate"
-   ],
-   "sub": "New security steps taken after tiger escaped.",
-   "photo": "zoo entrance gate",
-   "caption": "🐅 A new inner gate is being installed at the main entrance of the Vandalur wildlife rehabilitation center following a tiger escape incident!\n\n🌳 The forest department is also setting up additional CCTV cameras to intensify the search along with the 75 cameras and 15 CCTV systems already deployed.\n\n📍 The measures are underway at the Vandalur Zoo in Tamil Nadu to enhance security and track the animal.\n\nHave you visited the zoo recently? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu news",
-    "Tiger search",
-    "Chennai animals"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg2tIEQibTz": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797092030,
-   "code": "Dg2tIEQibTz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2r91MgHeO": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797091561,
-   "code": "Dg2r91MgHeO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2rn_ijEQX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797091198,
-   "code": "Dg2rn_ijEQX",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "indian-army-ai-translator",
-   "scene": "general",
-   "head": [
-    "Army Gets AI Translator"
-   ],
-   "sub": "DAO Bhasha Setu deployed on China border.",
-   "photo": "mountain military radar",
-   "caption": "🤖 The Indian Army has deployed a new artificial intelligence translation platform called 'DAO Bhasha Setu' along the India-China border areas!\n\n🌐 This system allows users to convert Chinese speech directly into English and Hindi without requiring an internet connection.\n\n🔒 Since the translation data operates entirely on the device itself, the risk of cyber eavesdropping is successfully avoided.\n\nWhat do you think of this technology? 👇",
-   "tags": [
-    "Indian Army",
-    "Tamil Nadu news",
-    "Chennai technology",
-    "AI Translator",
-    "India China border"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg2remfjwnN": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797091131,
-   "code": "Dg2remfjwnN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2q8CdiaYA": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797090875,
-   "code": "Dg2q8CdiaYA",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "uthamapalayam-hospital-inspection",
-   "scene": "general",
-   "head": [
-    "MLA Inspects Hospital"
-   ],
-   "sub": "Beds and sheets found uncleaned in Theni.",
-   "photo": "government hospital ward",
-   "caption": "🏥 Cumbum MLA Jeganath Misra carried out a sudden inspection at the Uthamapalayam government hospital in Theni district!\n\n🛏️ Expressing deep grief after spotting uncleaned beds, mattresses, and bedsheets, the MLA strongly reprimanded the officials present.\n\n❓ Have you faced issues at local clinics? 👇",
-   "tags": [
-    "Uthamapalayam hospital",
-    "Tamil Nadu news",
-    "Chennai health",
-    "MLA inspection",
-    "Theni district"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
-  "Dg2q4zPjOcB": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797090803,
-   "code": "Dg2q4zPjOcB",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tamil-nadu-debt-clarification",
-   "scene": "politics",
-   "head": [
-    "TN Denies Debt Figure"
-   ],
-   "sub": "Government rejects Rs 83k crore populist claim.",
-   "photo": "government office building",
-   "caption": "📊 The Tamil Nadu government has officially clarified that recent reports claiming it spent Rs 83,000 crore on populist schemes are entirely false!\n\n📢 The clarification was issued in a news update to correct data regarding state finances.\n\nWhat are your thoughts on state spending? 👇",
-   "tags": [
-    "Tamil Nadu debt",
-    "Chennai politics",
-    "TN government data",
-    "Tamil Nadu news",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics"
-   ]
-  },
-  "Dg2qTSpDc5o": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797090635,
-   "code": "Dg2qTSpDc5o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2so32vU9B": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797091748,
-   "code": "Dg2so32vU9B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg2v6WJhU_I": {
    "source": "news7tamil",
    "createdUtc": 1797093418,
@@ -218,22 +68,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2tSavhbsr": {
-   "source": "news7tamil",
-   "createdUtc": 1797092043,
-   "code": "Dg2tSavhbsr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2sVyChpJ4": {
-   "source": "news7tamil",
-   "createdUtc": 1797091546,
-   "code": "Dg2sVyChpJ4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg2unyAyANY": {
    "source": "indiatoday",
    "createdUtc": 1797092792,
@@ -249,22 +83,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic / border security conflict"
-  },
-  "Dg2tNb6SYXj": {
-   "source": "indiatoday",
-   "createdUtc": 1797092043,
-   "code": "Dg2tNb6SYXj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2qOuCEdWS": {
-   "source": "indiatoday",
-   "createdUtc": 1797090438,
-   "code": "Dg2qOuCEdWS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chamoli-wedding-vehicle-accident"
   },
   "Dg2ynwhCuTm": {
    "source": "abpnadu",
@@ -333,38 +151,6 @@
     "major"
    ]
   },
-  "Dg2r_10DgfR": {
-   "source": "abpnadu",
-   "createdUtc": 1797091438,
-   "code": "Dg2r_10DgfR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2rqHOp_he": {
-   "source": "abpnadu",
-   "createdUtc": 1797091188,
-   "code": "Dg2rqHOp_he",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thiruparankundram-urs-festival",
-   "scene": "general",
-   "head": [
-    "Mansoor Ali Khan Protests"
-   ],
-   "sub": "Actor Mansoor Ali Khan joins Madurai protest",
-   "photo": "protest crowd banner",
-   "caption": "📢 What led to this protest gathering in Madurai district?\n\n🚶‍♂️ Actor Mansoor Ali Khan participated in a demonstration held in Thiruparankundram, Madurai, drawing attention from locals and authorities.\n\n📍 The protest brought together various participants to raise specific local demands in the area.\n\nHave you noticed similar gatherings in your neighborhood? 👇",
-   "tags": [
-    "Mansoor Ali Khan",
-    "Madurai protest",
-    "Thiruparankundram news",
-    "Tamil Nadu local news",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
   "Dg2vYhbzThd": {
    "source": "jayaplusnews",
    "createdUtc": 1797093232,
@@ -406,49 +192,6 @@
    "status": "skipped",
    "reason": "promo"
   },
-  "Dg2tCcazS42": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797091914,
-   "code": "Dg2tCcazS42",
-   "rising": false,
-   "status": "skipped",
-   "reason": "out of coverage area"
-  },
-  "Dg2sRJXzj_v": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797091597,
-   "code": "Dg2sRJXzj_v",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Rajini Fans Golden Chariot"
-   ],
-   "sub": "Fans pull golden chariot for Rajinikanth birthday",
-   "photo": "golden chariot temple",
-   "caption": "🌟 What a unique way to celebrate a birthday!\n\n🛕 Devotees and fans of actor Rajinikanth pulled a golden chariot to offer special prayers on the occasion of his birthday.\n\n🙏 Supporters gathered in large numbers to participate in the special worship rituals and pray for the actor's long life and good health.\n\nWould you join a celebration like this for your favorite star? 👇",
-   "tags": [
-    "Rajinikanth fans",
-    "Superstar Rajinikanth",
-    "Chennai news",
-    "Tamil Nadu culture",
-    "Rajini birthday"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg2ruMnzf5X": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797091251,
-   "code": "Dg2ruMnzf5X",
-   "rising": true,
-   "status": "skipped",
-   "reason": "out of coverage area"
-  },
   "Dg2n-VfgUAL": {
    "source": "timesofindia",
    "createdUtc": 1797093902,
@@ -463,22 +206,6 @@
    "createdUtc": 1797092102,
    "code": "Dg2tblckqvw",
    "rising": true,
-   "status": "skipped",
-   "reason": "out of coverage area"
-  },
-  "Dg2slhRkmcq": {
-   "source": "timesofindia",
-   "createdUtc": 1797091674,
-   "code": "Dg2slhRkmcq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "out of coverage area"
-  },
-  "Dg2qCkJhbGo": {
-   "source": "timesofindia",
-   "createdUtc": 1797090303,
-   "code": "Dg2qCkJhbGo",
-   "rising": false,
    "status": "skipped",
    "reason": "out of coverage area"
   },
@@ -497,13 +224,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2sKcKhT__": {
-   "source": "ndtv",
-   "createdUtc": 1797091534,
-   "code": "Dg2sKcKhT__",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg23yVGHzhs": {
    "source": "hindustantimes",
@@ -546,42 +266,6 @@
    "code": "Dg2eBXLn80u",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2rzgVBHwr": {
-   "source": "hindustantimes",
-   "createdUtc": 1797091311,
-   "code": "Dg2rzgVBHwr",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "niagara-falls-modi-canada",
-   "scene": "national",
-   "head": [
-    "PM Modi Welcomed In Toronto"
-   ],
-   "sub": "Indian diaspora greets Prime Minister with chants",
-   "photo": "crowd cheering outdoors",
-   "caption": "🛬 Prime Minister Narendra Modi received a warm welcome from the Indian diaspora in Toronto, Canada, on Saturday.\n\n📿 Members of the community gathered to greet him, with the arrival marked by traditional \"Hare Krishna, Hare Rama\" chants.\n\nDid you catch updates on this visit? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Toronto Canada",
-    "Indian diaspora",
-    "Chennai updates",
-    "Tamil Nadu global"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg2d_moH2UC": {
-   "source": "hindustantimes",
-   "createdUtc": 1797091202,
-   "code": "Dg2d_moH2UC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news, routine educational policy update from Delhi University"
   },
   "Dg2pPouC57f": {
    "source": "indianexpress",
@@ -800,14 +484,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
   },
-  "Dg2rXfbCIbZ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797091035,
-   "code": "Dg2rXfbCIbZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Personal matter and social media controversy, not meeting local news relevance or impact criteria"
-  },
   "Dg26ry1lC6w": {
    "source": "polimernews",
    "createdUtc": 1797099094,
@@ -877,22 +553,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2tMSYnVos": {
-   "source": "polimernews",
-   "createdUtc": 1797091992,
-   "code": "Dg2tMSYnVos",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2rqUHlboe": {
-   "source": "polimernews",
-   "createdUtc": 1797091220,
-   "code": "Dg2rqUHlboe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement exchange without direct daily impact or breaking urgency"
-  },
   "Dg2vuccIn4n": {
    "source": "sunnews",
    "createdUtc": 1797093397,
@@ -940,22 +600,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2s0NyoD0h": {
-   "source": "sunnews",
-   "createdUtc": 1797091799,
-   "code": "Dg2s0NyoD0h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2saTQIduZ": {
-   "source": "sunnews",
-   "createdUtc": 1797091657,
-   "code": "Dg2saTQIduZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg23GUXCfdT": {
    "source": "the_hindu",
    "createdUtc": 1797097270,
@@ -972,13 +616,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
-  },
-  "Dg2qz5piVK-": {
-   "source": "the_hindu",
-   "createdUtc": 1797090852,
-   "code": "Dg2qz5piVK-",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg24VCRs9mi": {
    "source": "puthiyathalaimurai",
@@ -23247,6 +22884,192 @@
    "code": "Dg-LoFlBfTL",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-awcllPow": {
+   "source": "news7tamil",
+   "createdUtc": 1797350809,
+   "code": "Dg-awcllPow",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-atxABgo4": {
+   "source": "news7tamil",
+   "createdUtc": 1797350741,
+   "code": "Dg-atxABgo4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-akuQBc18": {
+   "source": "news7tamil",
+   "createdUtc": 1797350667,
+   "code": "Dg-akuQBc18",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-aUIxBbP0": {
+   "source": "news7tamil",
+   "createdUtc": 1797350531,
+   "code": "Dg-aUIxBbP0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-aAecBnYF": {
+   "source": "news7tamil",
+   "createdUtc": 1797350369,
+   "code": "Dg-aAecBnYF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-Z5LUBy2W": {
+   "source": "news7tamil",
+   "createdUtc": 1797350348,
+   "code": "Dg-Z5LUBy2W",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dg-Y86wQE00": {
+   "source": "news7tamil",
+   "createdUtc": 1797349849,
+   "code": "Dg-Y86wQE00",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-XDiTBAfn": {
+   "source": "news7tamil",
+   "createdUtc": 1797348822,
+   "code": "Dg-XDiTBAfn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-PqGOBajV": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797345036,
+   "code": "Dg-PqGOBajV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-PetIBkVU": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344947,
+   "code": "Dg-PetIBkVU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-PRPqhSTp": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344889,
+   "code": "Dg-PRPqhSTp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-PLy_Baqt": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344786,
+   "code": "Dg-PLy_Baqt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-O7ZJhi0A": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344639,
+   "code": "Dg-O7ZJhi0A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-OZZohYwQ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344387,
+   "code": "Dg-OZZohYwQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-N8B9hCSe": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344186,
+   "code": "Dg-N8B9hCSe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-K7OwBfO2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797344067,
+   "code": "Dg-K7OwBfO2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-bRVphnAP": {
+   "source": "indiatoday",
+   "createdUtc": 1797350982,
+   "code": "Dg-bRVphnAP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dg-bA0CDVbv": {
+   "source": "indiatoday",
+   "createdUtc": 1797350896,
+   "code": "Dg-bA0CDVbv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "Dg-YFqKN08t": {
+   "source": "indiatoday",
+   "createdUtc": 1797349393,
+   "code": "Dg-YFqKN08t",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu scope"
+  },
+  "Dg-XCeZScfD": {
+   "source": "indiatoday",
+   "createdUtc": 1797348815,
+   "code": "Dg-XCeZScfD",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dg-WuVcjcNY": {
+   "source": "indiatoday",
+   "createdUtc": 1797348647,
+   "code": "Dg-WuVcjcNY",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-UXxYjds0": {
+   "source": "indiatoday",
+   "createdUtc": 1797347414,
+   "code": "Dg-UXxYjds0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-RgIwS-QE": {
+   "source": "indiatoday",
+   "createdUtc": 1797345912,
+   "code": "Dg-RgIwS-QE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-QEEeGIcY": {
+   "source": "indiatoday",
+   "createdUtc": 1797345155,
+   "code": "Dg-QEEeGIcY",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24449,5 +24272,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
