@@ -22336,7 +22336,7 @@
    "createdUtc": 1797298495,
    "code": "Dg83AjjEahE",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "vck-ravikumar-delimitation",
    "scene": "politics",
@@ -23343,6 +23343,14 @@
    "source": "thanthitv",
    "scene": "politics",
    "at": 1797300977
+  },
+  {
+   "id": "Dg83AjjEahE",
+   "mediaId": "18103769711420936",
+   "story": "vck-ravikumar-delimitation",
+   "source": "thanthitv",
+   "scene": "politics",
+   "at": 1797308121
   }
  ],
  "log": [
@@ -24291,6 +24299,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797300964/j1vwyaifhgq0ywstzf8a.jpg",
    "permalink": "https://www.instagram.com/p/Dg87yHKo5Jz/",
    "synced": true
+  },
+  {
+   "number": 87,
+   "at": 1797308121,
+   "headline": "Thirumavalavan Questions",
+   "caption": "🗣️ VCK leader Thirumavalavan raised questions over the effectiveness of having 39 MPs, asking what was achieved and what difference 59 would make.\n\n📍 The remarks were made regarding issues including CAA and the citizenship of Sri Lankan Tamils.\n\nDo you agree with this view? 👇\n\n[Thirumavalavan, VCK party, Tamil Nadu politics, Chennai current affairs, DMK news]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg83AjjEahE/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797308106/sw4aw6sikojhyhvv6drs.jpg",
+   "permalink": "https://www.instagram.com/p/Dg9JZ8ZDQpp/",
+   "synced": false
   }
  ],
  "cursor": 0
