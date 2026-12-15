@@ -52,13 +52,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg3a3HGBVJ0": {
-   "source": "timesnow",
-   "createdUtc": 1797115959,
-   "code": "Dg3a3HGBVJ0",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg3ieMIEoUz": {
    "source": "cnnnews18",
    "createdUtc": 1797119956,
@@ -70,13 +63,6 @@
    "source": "cnnnews18",
    "createdUtc": 1797118579,
    "code": "Dg3f51gibK1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3bUpWDqX7": {
-   "source": "cnnnews18",
-   "createdUtc": 1797116199,
-   "code": "Dg3bUpWDqX7",
    "rising": false,
    "status": "unjudged"
   },
@@ -23320,6 +23306,30 @@
    "code": "Dg-1L0NgU5j",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-TmieSMAO": {
+   "source": "indiatoday",
+   "createdUtc": 1797373803,
+   "code": "Dg-TmieSMAO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-_5kjmP1l": {
+   "source": "indiatoday",
+   "createdUtc": 1797370201,
+   "code": "Dg-_5kjmP1l",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-5DFtjeyL": {
+   "source": "indiatoday",
+   "createdUtc": 1797366601,
+   "code": "Dg-5DFtjeyL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
   }
  },
  "published": [
@@ -24522,5 +24532,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
