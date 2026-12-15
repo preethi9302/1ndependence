@@ -1,119 +1,5 @@
 {
  "posts": {
-  "Dg1PEcGpcMl": {
-   "source": "indianexpress",
-   "createdUtc": 1797085801,
-   "code": "Dg1PEcGpcMl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2iZfLBOS8": {
-   "source": "timesnow",
-   "createdUtc": 1797086332,
-   "code": "Dg2iZfLBOS8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2iZLSI943": {
-   "source": "timesnow",
-   "createdUtc": 1797086330,
-   "code": "Dg2iZLSI943",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2gRW9yZU-": {
-   "source": "timesnow",
-   "createdUtc": 1797086254,
-   "code": "Dg2gRW9yZU-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2hwcFlHnx": {
-   "source": "timesnow",
-   "createdUtc": 1797086043,
-   "code": "Dg2hwcFlHnx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2hRYwRVHU": {
-   "source": "timesnow",
-   "createdUtc": 1797085781,
-   "code": "Dg2hRYwRVHU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2hPFyhbLY": {
-   "source": "timesnow",
-   "createdUtc": 1797085738,
-   "code": "Dg2hPFyhbLY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2g7O_o-GU": {
-   "source": "timesnow",
-   "createdUtc": 1797085560,
-   "code": "Dg2g7O_o-GU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg2gMN7Pk0h": {
-   "source": "timesnow",
-   "createdUtc": 1797085234,
-   "code": "Dg2gMN7Pk0h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo or show clip"
-  },
-  "Dg2h5mdCAtB": {
-   "source": "cnnnews18",
-   "createdUtc": 1797086071,
-   "code": "Dg2h5mdCAtB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2hD4XiO1s": {
-   "source": "cnnnews18",
-   "createdUtc": 1797085631,
-   "code": "Dg2hD4XiO1s",
-   "rising": false,
-   "status": "failed",
-   "appeal": 3,
-   "story": "indian-army-snow-rescue",
-   "scene": "general",
-   "head": [
-    "Army Rescues Pregnant Woman"
-   ],
-   "sub": "Troops trek through snow in J&K's Baramulla.",
-   "photo": "snow covered mountains military",
-   "caption": "🏔️ Indian Army troops brave harsh weather and snow-covered terrain for a rescue!\n\n❄️ Soldiers from the Chinar Corps responded to an urgent distress call from the remote border village of Gagarhill in Jammu and Kashmir’s Baramulla district to help a pregnant woman in medical distress.\n\n🚶‍♂️ Braving deep snow, the troops trekked through tough conditions to safely carry the woman to a roadhead.\n\n🏥 The prompt evacuation ensured she reached the Primary Health Centre in Boniyar safely, earning heartfelt gratitude from her family.\n\nHave you seen community rescue efforts like this in your area? 👇",
-   "tags": [
-    "Jammu and Kashmir",
-    "Indian Army",
-    "Baramulla",
-    "Tamil Nadu news",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [],
-   "reason": "/home/runner/work/1ndependence/1ndependence/queue/Dg2hD4XiO1s.json: text is too long for the card; shorten the headline"
-  },
-  "Dg2gXL5CG-I": {
-   "source": "cnnnews18",
-   "createdUtc": 1797085265,
-   "code": "Dg2gXL5CG-I",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
   "Dg2l0IgE3fs": {
    "source": "polimernews",
    "createdUtc": 1797088162,
@@ -171,14 +57,6 @@
    "status": "skipped",
    "reason": "politics"
   },
-  "Dg2iY21D1QH": {
-   "source": "polimernews",
-   "createdUtc": 1797086367,
-   "code": "Dg2iY21D1QH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
   "Dg2kllXo0WU": {
    "source": "sunnews",
    "createdUtc": 1797087555,
@@ -220,54 +98,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797095741/cd8lfumzgtoow7yodkno.jpg",
    "publishingAt": 1797095680
   },
-  "Dg2iGoCIEpn": {
-   "source": "sunnews",
-   "createdUtc": 1797086182,
-   "code": "Dg2iGoCIEpn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A statement and political challenge between leaders without immediate policy effect"
-  },
-  "Dg2h4SqI-qv": {
-   "source": "sunnews",
-   "createdUtc": 1797086136,
-   "code": "Dg2h4SqI-qv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A political statement and criticism between party leaders"
-  },
-  "Dg2g4oIoeRz": {
-   "source": "sunnews",
-   "createdUtc": 1797085626,
-   "code": "Dg2g4oIoeRz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A birthday wish video for a film actor"
-  },
-  "Dg2gfOqoOln": {
-   "source": "sunnews",
-   "createdUtc": 1797085335,
-   "code": "Dg2gfOqoOln",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A political statement regarding past remarks"
-  },
-  "Dg2f1ODIoti": {
-   "source": "sunnews",
-   "createdUtc": 1797085118,
-   "code": "Dg2f1ODIoti",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A political challenge and statement regarding a legislative bill"
-  },
-  "Dg2g88oCTlE": {
-   "source": "the_hindu",
-   "createdUtc": 1797086135,
-   "code": "Dg2g88oCTlE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A discussion video and commentary on a past film censorship issue"
-  },
   "Dg2ohlHBgWK": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797089561,
@@ -308,90 +138,6 @@
    "status": "skipped",
    "reason": "Historical trivia piece about a party building lacks urgent or high-appeal news value."
   },
-  "Dg2i4tYpt9B": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797086591,
-   "code": "Dg2i4tYpt9B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague; the caption only quotes a statement about a bill without detailing the events."
-  },
-  "Dg2hfOiJpfu": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797085857,
-   "code": "Dg2hfOiJpfu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2hUXjzoTo": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797085782,
-   "code": "Dg2hUXjzoTo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2hvpdGu26": {
-   "source": "thanthitv",
-   "createdUtc": 1797085990,
-   "code": "Dg2hvpdGu26",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promotional interview teaser; falls under the skip rule for promos and show clips."
-  },
-  "Dg2heU6DFqZ": {
-   "source": "thanthitv",
-   "createdUtc": 1797085920,
-   "code": "Dg2heU6DFqZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
-  "Dg2hcqair34": {
-   "source": "thanthitv",
-   "createdUtc": 1797085873,
-   "code": "Dg2hcqair34",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "Dg2gkKHmgpv": {
-   "source": "thanthitv",
-   "createdUtc": 1797085372,
-   "code": "Dg2gkKHmgpv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dg2gNyGgepN": {
-   "source": "thanthitv",
-   "createdUtc": 1797085238,
-   "code": "Dg2gNyGgepN",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo Tiger Hunt"
-   ],
-   "sub": "Forest department plans reopening after tiger search.",
-   "photo": "zoo enclosure tiger forest",
-   "caption": "🐅 Full search operation underway in Vandalur!\n\n🌳 The forest department has initiated a major operation involving a tiger in Vandalur, with officials planning to reopen the facility soon following safety checks.\n\n📍 The measures are currently underway within the Vandalur area in Chennai, Tamil Nadu.\n\n🔍 Authorities deployed specialized teams to track and secure the animal, ensuring visitor safety before welcoming the public back.\n\n📈 Officials are reviewing security protocols and monitoring the area closely to determine the exact timeline for the reopening.\n\nHave you visited Vandalur zoo recently? 👇",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news today",
-    "Tamil Nadu forest department",
-    "Chennai tiger search",
-    "Vandalur updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "Dg2oRZwgcjU": {
    "source": "newindianexpress",
    "createdUtc": 1797089445,
@@ -407,22 +153,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Global affairs interview lacks direct local connection to Tamil Nadu."
-  },
-  "Dg2itB6BX5Z": {
-   "source": "newindianexpress",
-   "createdUtc": 1797086597,
-   "code": "Dg2itB6BX5Z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Delhi award ceremony lacks local relevance to Tamil Nadu."
-  },
-  "Dg2fwCzhzgc": {
-   "source": "newindianexpress",
-   "createdUtc": 1797084987,
-   "code": "Dg2fwCzhzgc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg2tPUljLPc": {
    "source": "newstamil24x7digital",
@@ -609,15 +339,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dg2h78ZmR9j": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797086129,
-   "code": "Dg2h78ZmR9j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udhayanidhi-tiruttani-speech"
   },
   "Dg2v6WJhU_I": {
    "source": "news7tamil",
@@ -999,14 +720,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and low appeal for local readers"
-  },
-  "Dg2fvoYkgad": {
-   "source": "timesofindia",
-   "createdUtc": 1797084902,
-   "code": "Dg2fvoYkgad",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery post, which is explicitly skipped under the rules"
   },
   "Dg2rwwlBTmJ": {
    "source": "ndtv",
@@ -22840,7 +22553,7 @@
    "createdUtc": 1797339664,
    "code": "Dg-FiNiEX0g",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "chennai-water-lorry-price-hike",
    "scene": "business",
@@ -22849,7 +22562,7 @@
    ],
    "sub": "Private water lorry prices rise due to scarcity.",
    "photo": "water tanker lorry street",
-   "caption": "💧 Private water lorry prices surge in Chennai due to water scarcity!\n\n🚛 Residents across Chennai are shocked as the cost of private tanker water goes up significantly.\n\n🏙️ The sudden price hike adds to daily struggles amid tightening water supplies in the city.\n\nHow is your area managing with water supply right now? 👇",
+   "caption": "💧 Private water lorry prices surge in Chennai due to water scarcity!\n\n🚛 Residents across Chennai are shocked as the cost of private tanker water goes up significantly.\n\n🏙️ The sudden price hike adds to daily struggles amid tightening water supplies in the city.\n\nHow is your area managing with water supply right now? 👇\n\n[Chennai news today, Tamil Nadu water scarcity, Water lorry price hike, Chennai water supply, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu water scarcity",
@@ -22861,7 +22574,12 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg-FiNiEX0g.jpg",
+   "photoPage": "https://www.flickr.com/photos/99460566@N06/29780409488",
+   "credit": "Photo: Lav Ulv · CC BY 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797345960/tradnbqgtmy07z3uwcgh.jpg",
+   "publishingAt": 1797345887
   },
   "Dg-DQanBtCq": {
    "source": "abpnadu",
@@ -23389,6 +23107,167 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-RQ6SgobS": {
+   "source": "polimernews",
+   "createdUtc": 1797345862,
+   "code": "Dg-RQ6SgobS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Q8k_AfuN": {
+   "source": "polimernews",
+   "createdUtc": 1797345640,
+   "code": "Dg-Q8k_AfuN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-QsCMDRkI": {
+   "source": "polimernews",
+   "createdUtc": 1797345548,
+   "code": "Dg-QsCMDRkI",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-QBuRBqOV": {
+   "source": "polimernews",
+   "createdUtc": 1797345140,
+   "code": "Dg-QBuRBqOV",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-Pklrmbb8": {
+   "source": "polimernews",
+   "createdUtc": 1797344930,
+   "code": "Dg-Pklrmbb8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-PR09FB47": {
+   "source": "polimernews",
+   "createdUtc": 1797344806,
+   "code": "Dg-PR09FB47",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-PIcbjh2S": {
+   "source": "polimernews",
+   "createdUtc": 1797344708,
+   "code": "Dg-PIcbjh2S",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Lv5sCkmH": {
+   "source": "polimernews",
+   "createdUtc": 1797342966,
+   "code": "Dg-Lv5sCkmH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-P18GBW-L": {
+   "source": "sunnews",
+   "createdUtc": 1797345053,
+   "code": "Dg-P18GBW-L",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-PGUlAQIS": {
+   "source": "sunnews",
+   "createdUtc": 1797344650,
+   "code": "Dg-PGUlAQIS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OLoMIpWj": {
+   "source": "sunnews",
+   "createdUtc": 1797344211,
+   "code": "Dg-OLoMIpWj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-N_VEIk--": {
+   "source": "sunnews",
+   "createdUtc": 1797344139,
+   "code": "Dg-N_VEIk--",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-MJ-2ErJd": {
+   "source": "sunnews",
+   "createdUtc": 1797343106,
+   "code": "Dg-MJ-2ErJd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-MA7zgVLF": {
+   "source": "sunnews",
+   "createdUtc": 1797343033,
+   "code": "Dg-MA7zgVLF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-LOzxoP17": {
+   "source": "sunnews",
+   "createdUtc": 1797342626,
+   "code": "Dg-LOzxoP17",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-KYlOAZo0": {
+   "source": "sunnews",
+   "createdUtc": 1797342178,
+   "code": "Dg-KYlOAZo0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OWIMiEG1": {
+   "source": "the_hindu",
+   "createdUtc": 1797344692,
+   "code": "Dg-OWIMiEG1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-NDyNCn-w": {
+   "source": "the_hindu",
+   "createdUtc": 1797343659,
+   "code": "Dg-NDyNCn-w",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Jul3iOgV": {
+   "source": "the_hindu",
+   "createdUtc": 1797341887,
+   "code": "Dg-Jul3iOgV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-H9raidzZ": {
+   "source": "the_hindu",
+   "createdUtc": 1797341579,
+   "code": "Dg-H9raidzZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-G4CdCdBS": {
+   "source": "the_hindu",
+   "createdUtc": 1797340482,
+   "code": "Dg-G4CdCdBS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-E1ijiKP2": {
+   "source": "the_hindu",
+   "createdUtc": 1797339320,
+   "code": "Dg-E1ijiKP2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-DUnUCyA8": {
+   "source": "the_hindu",
+   "createdUtc": 1797338565,
+   "code": "Dg-DUnUCyA8",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24580,5 +24459,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
