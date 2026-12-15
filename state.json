@@ -1,90 +1,5 @@
 {
  "posts": {
-  "Dg1T7B1h4i5": {
-   "source": "news7tamil",
-   "createdUtc": 1797045189,
-   "code": "Dg1T7B1h4i5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1TGtFhes-": {
-   "source": "news7tamil",
-   "createdUtc": 1797044761,
-   "code": "Dg1TGtFhes-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1RwaYBPqS": {
-   "source": "news7tamil",
-   "createdUtc": 1797044054,
-   "code": "Dg1RwaYBPqS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1QvC0BYJR": {
-   "source": "news7tamil",
-   "createdUtc": 1797043519,
-   "code": "Dg1QvC0BYJR",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "courtallam-ayyappa-devotees",
-   "scene": "general",
-   "head": [
-    "Ayyappa Devotees at Falls"
-   ],
-   "sub": "Devotees visiting Courtallam during Sabarimala season.",
-   "photo": "waterfall nature stream rocks",
-   "caption": "⛰️ Have you visited Courtallam during this Sabarimala season?\n\n🚶‍♂️ A large influx of Ayyappa devotees has been witnessed visiting the falls in Tenkasi district.\n\n📍 The spike in pilgrim numbers comes amid the ongoing Sabarimala pilgrimage season.\n\nHave you planned a trip to the falls recently? 👇",
-   "tags": [
-    "Courtallam falls",
-    "Sabarimala season",
-    "Tenkasi news",
-    "Tamil Nadu tourism",
-    "Chennai news updates"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg1S0rqhuFB": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797044702,
-   "code": "Dg1S0rqhuFB",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mettur-dam-water-level",
-   "scene": "weather",
-   "head": [
-    "Mettur Dam Level Drops"
-   ],
-   "sub": "Mettur dam water level is falling rapidly.",
-   "photo": "Mettur dam water reservoir river",
-   "caption": "⚠️ Are you worried about the falling water levels in Tamil Nadu?\n\n📉 The water level in the Mettur Dam has seen a noticeable decline, sparking concerns across the state.\n\n📍 The situation at the reservoir affects drinking water and farming needs in the delta districts.\n\n💧 Observers are watching the Cauvery water inflow closely as levels continue to fall.\n\nHave you noticed changes in your water supply? 👇",
-   "tags": [
-    "Mettur Dam water level",
-    "Tamil Nadu water crisis",
-    "Cauvery water issue",
-    "Tamil Nadu news today",
-    "Chennai water updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg1RktVBsky": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797044110,
-   "code": "Dg1RktVBsky",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg1Up9ikT1i": {
    "source": "indiatoday",
    "createdUtc": 1797045573,
@@ -94,20 +9,6 @@
    "reason": "Children",
    "story": "puducherry-child-death"
   },
-  "Dg1TwSJAvjF": {
-   "source": "indiatoday",
-   "createdUtc": 1797045100,
-   "code": "Dg1TwSJAvjF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1RTBRAjKh": {
-   "source": "indiatoday",
-   "createdUtc": 1797043812,
-   "code": "Dg1RTBRAjKh",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg1UZB1JVop": {
    "source": "abpnadu",
    "createdUtc": 1797045435,
@@ -116,88 +17,12 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg1TLDzEqz9": {
-   "source": "abpnadu",
-   "createdUtc": 1797044829,
-   "code": "Dg1TLDzEqz9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations",
-   "story": "pune-metro-man-death"
-  },
-  "Dg1S0n9pG3g": {
-   "source": "abpnadu",
-   "createdUtc": 1797044612,
-   "code": "Dg1S0n9pG3g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1SQN-mcJW": {
-   "source": "abpnadu",
-   "createdUtc": 1797044371,
-   "code": "Dg1SQN-mcJW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1XZO6TIvT": {
    "source": "jayaplusnews",
    "createdUtc": 1797047012,
    "code": "Dg1XZO6TIvT",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1T0Hczc6M": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797045165,
-   "code": "Dg1T0Hczc6M",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1TRbKzbuI": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797044851,
-   "code": "Dg1TRbKzbuI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1S-pjzduK": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797044697,
-   "code": "Dg1S-pjzduK",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1Sn27zlSr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797044511,
-   "code": "Dg1Sn27zlSr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1SL4qTl_G": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797044406,
-   "code": "Dg1SL4qTl_G",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1REQSzN7u": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797043694,
-   "code": "Dg1REQSzN7u",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1QrjxzGGW": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797043493,
-   "code": "Dg1QrjxzGGW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg1ZV3ABnnK": {
    "source": "timesofindia",
@@ -222,13 +47,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1ShAUEhn4": {
-   "source": "timesofindia",
-   "createdUtc": 1797044402,
-   "code": "Dg1ShAUEhn4",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg1WlnoMv21": {
    "source": "ndtv",
@@ -299,36 +117,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg1S6YOhd1U": {
-   "source": "timesnow",
-   "createdUtc": 1797044659,
-   "code": "Dg1S6YOhd1U",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1SD_hi3rH": {
-   "source": "timesnow",
-   "createdUtc": 1797044254,
-   "code": "Dg1SD_hi3rH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1QmvMJBIx": {
-   "source": "timesnow",
-   "createdUtc": 1797043512,
-   "code": "Dg1QmvMJBIx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg1QqrwzpBb": {
-   "source": "timesnow",
-   "createdUtc": 1797043511,
-   "code": "Dg1QqrwzpBb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "Dg1aFWzBVbx": {
    "source": "cnnnews18",
    "createdUtc": 1797048605,
@@ -380,13 +168,6 @@
    "createdUtc": 1797045869,
    "code": "Dg1VOJZIL4m",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1Tcr0sEtK": {
-   "source": "cnnnews18",
-   "createdUtc": 1797045029,
-   "code": "Dg1Tcr0sEtK",
-   "rising": false,
    "status": "unjudged"
   },
   "Dg1eQlxD4t8": {
@@ -23035,6 +22816,160 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9BdEkS8yQ": {
+   "source": "indiatoday",
+   "createdUtc": 1797303969,
+   "code": "Dg9BdEkS8yQ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8_xOPqeE-": {
+   "source": "indiatoday",
+   "createdUtc": 1797303058,
+   "code": "Dg8_xOPqeE-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg897Qky-FN": {
+   "source": "indiatoday",
+   "createdUtc": 1797302139,
+   "code": "Dg897Qky-FN",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg86YTLiE1P": {
+   "source": "indiatoday",
+   "createdUtc": 1797300232,
+   "code": "Dg86YTLiE1P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg81Hubypro": {
+   "source": "indiatoday",
+   "createdUtc": 1797297517,
+   "code": "Dg81Hubypro",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8zAbRyR0c": {
+   "source": "indiatoday",
+   "createdUtc": 1797296419,
+   "code": "Dg8zAbRyR0c",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8vr2rjdMH": {
+   "source": "indiatoday",
+   "createdUtc": 1797294603,
+   "code": "Dg8vr2rjdMH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8-lTKuGQR": {
+   "source": "abpnadu",
+   "createdUtc": 1797302439,
+   "code": "Dg8-lTKuGQR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg88EVSu3cY": {
+   "source": "abpnadu",
+   "createdUtc": 1797301120,
+   "code": "Dg88EVSu3cY",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg86ONzOgpr": {
+   "source": "abpnadu",
+   "createdUtc": 1797300152,
+   "code": "Dg86ONzOgpr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg84d68OF3d": {
+   "source": "abpnadu",
+   "createdUtc": 1797299232,
+   "code": "Dg84d68OF3d",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg83HLru0ha": {
+   "source": "abpnadu",
+   "createdUtc": 1797298522,
+   "code": "Dg83HLru0ha",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9B1OBzAWh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797304164,
+   "code": "Dg9B1OBzAWh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9B17EzQ2p": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797304148,
+   "code": "Dg9B17EzQ2p",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9BbpCz-JD": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797304047,
+   "code": "Dg9BbpCz-JD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9A54rTbdH": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797303737,
+   "code": "Dg9A54rTbdH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9BAhSTFZo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797303710,
+   "code": "Dg9BAhSTFZo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg9ARjQTAI8": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797303326,
+   "code": "Dg9ARjQTAI8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "Dg8_duZTbWh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797302946,
+   "code": "Dg8_duZTbWh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8_RiFzCom": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797302827,
+   "code": "Dg8_RiFzCom",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24155,5 +24090,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
