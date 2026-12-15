@@ -1,12 +1,5 @@
 {
  "posts": {
-  "Dg3LsmUCepp": {
-   "source": "timesnow",
-   "createdUtc": 1797108042,
-   "code": "Dg3LsmUCepp",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg3SPE_iIxb": {
    "source": "cnnnews18",
    "createdUtc": 1797111413,
@@ -23198,6 +23191,59 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg_X7rOH_BW": {
+   "source": "hindustantimes",
+   "createdUtc": 1797359461,
+   "code": "Dg_X7rOH_BW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-qbyJBWh7": {
+   "source": "hindustantimes",
+   "createdUtc": 1797359026,
+   "code": "Dg-qbyJBWh7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg-nzpdH57S": {
+   "source": "hindustantimes",
+   "createdUtc": 1797357608,
+   "code": "Dg-nzpdH57S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-4-6_JJvV": {
+   "source": "indianexpress",
+   "createdUtc": 1797366605,
+   "code": "Dg-4-6_JJvV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-yGgsEVa1": {
+   "source": "indianexpress",
+   "createdUtc": 1797363001,
+   "code": "Dg-yGgsEVa1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-rQ-tp8CP": {
+   "source": "indianexpress",
+   "createdUtc": 1797359404,
+   "code": "Dg-rQ-tp8CP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg-oTxplT_k": {
+   "source": "timesnow",
+   "createdUtc": 1797357867,
+   "code": "Dg-oTxplT_k",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24400,5 +24446,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
