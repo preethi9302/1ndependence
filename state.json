@@ -1,128 +1,5 @@
 {
  "posts": {
-  "Dg1ocbjR1D8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797056050,
-   "code": "Dg1ocbjR1D8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "Dg1oKt_kYmS": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797055893,
-   "code": "Dg1oKt_kYmS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story"
-  },
-  "Dg1oINzjATD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797055789,
-   "code": "Dg1oINzjATD",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "north-tamil-nadu-rainfall-december",
-   "scene": "weather",
-   "head": [
-    "No Rain in North TN"
-   ],
-   "sub": "IMD reports below normal rainfall in December.",
-   "photo": "dry cracked earth weather",
-   "caption": "🌧️ North Tamil Nadu is facing a dry spell as the northeast monsoon concludes!\n\n🌧️ The northeast monsoon extends until December 31 in Tamil Nadu, but officials from the India Meteorological Department report that there are no further chances of rain in Chennai and surrounding north Tamil Nadu regions.\n\n📊 Rainfall in north Tamil Nadu remained below average throughout December, with Chennai recording a meager 0.6 mm of rain according to IMD data.\n\nHave you noticed the dry weather in your area? 👇\n\n[Chennai weather, Tamil Nadu rain, IMD report, North Tamil Nadu, December weather]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Chennai weather",
-    "Tamil Nadu rain",
-    "IMD report",
-    "North Tamil Nadu",
-    "December weather"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg1oINzjATD.jpg",
-   "photoPage": "https://www.flickr.com/photos/28920179@N03/2713114319",
-   "credit": "Photo: designshard · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797059746/gexlbngm12rns67vhb63.jpg",
-   "publishingAt": 1797059682
-  },
-  "Dg1nYDbhDdl": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797055446,
-   "code": "Dg1nYDbhDdl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "not local"
-  },
-  "Dg1nU5lD4Eg": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797055384,
-   "code": "Dg1nU5lD4Eg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "Dg1mkiDgqzs": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797055005,
-   "code": "Dg1mkiDgqzs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "Dg1mPYhh1G5": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797054948,
-   "code": "Dg1mPYhh1G5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "Dg1mR6DDC_j": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797054833,
-   "code": "Dg1mR6DDC_j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg1oTVMgBAQ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797055903,
-   "code": "Dg1oTVMgBAQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg1oE-YHCRL": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797055793,
-   "code": "Dg1oE-YHCRL",
-   "rising": true,
-   "status": "skipped",
-   "reason": "not local"
-  },
-  "Dg1nhl_jnIb": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797055466,
-   "code": "Dg1nhl_jnIb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine"
-  },
-  "Dg1mIvOjDFE": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797054738,
-   "code": "Dg1mIvOjDFE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg1r6r4B1N6": {
    "source": "news7tamil",
    "createdUtc": 1797057770,
@@ -147,30 +24,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg1niskhIQo": {
-   "source": "news7tamil",
-   "createdUtc": 1797055475,
-   "code": "Dg1niskhIQo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1nKc8h0dX": {
-   "source": "news7tamil",
-   "createdUtc": 1797055277,
-   "code": "Dg1nKc8h0dX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1mrO3lH1K": {
-   "source": "news7tamil",
-   "createdUtc": 1797055021,
-   "code": "Dg1mrO3lH1K",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1qgWdhhZg": {
    "source": "sathiyamnews",
    "createdUtc": 1797057342,
@@ -186,65 +39,12 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg1ofaFhjQN": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797056054,
-   "code": "Dg1ofaFhjQN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1n_6thB0P": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797055717,
-   "code": "Dg1n_6thB0P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
-  },
-  "Dg1nvWzhsPM": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797055609,
-   "code": "Dg1nvWzhsPM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1mvNrBRU1": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797055087,
-   "code": "Dg1mvNrBRU1",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1mIDYhzmA": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797054756,
-   "code": "Dg1mIDYhzmA",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1lT5EBNk3": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797054418,
-   "code": "Dg1lT5EBNk3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg1pYToSzqf": {
    "source": "indiatoday",
    "createdUtc": 1797056479,
    "code": "Dg1pYToSzqf",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg1mRVlAlol": {
-   "source": "indiatoday",
-   "createdUtc": 1797054808,
-   "code": "Dg1mRVlAlol",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg1uuFyuM8B": {
    "source": "abpnadu",
@@ -382,14 +182,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1n6-VANH_": {
-   "source": "timesofindia",
-   "createdUtc": 1797055742,
-   "code": "Dg1n6-VANH_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery and diaspora event coverage"
   },
   "Dg1yBeAhtlf": {
    "source": "ndtv",
@@ -745,22 +537,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "vague"
-  },
-  "Dg1nSVnDUgh": {
-   "source": "the_hindu",
-   "createdUtc": 1797055341,
-   "code": "Dg1nSVnDUgh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "elections"
-  },
-  "Dg1lVCaC-No": {
-   "source": "the_hindu",
-   "createdUtc": 1797054432,
-   "code": "Dg1lVCaC-No",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results) are skipped, and international diplomacy events without local impact lack appeal."
   },
   "Dg15AVrJJq2": {
    "source": "puthiyathalaimurai",
@@ -23095,6 +22871,457 @@
    "rising": false,
    "status": "skipped",
    "reason": "Horoscope, astrology, promos, and show clips are skipped."
+  },
+  "Dg9Wq7EBPKP": {
+   "source": "news7tamil",
+   "createdUtc": 1797315066,
+   "code": "Dg9Wq7EBPKP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mnm-local-body-election"
+  },
+  "Dg9VsswBJYg": {
+   "source": "news7tamil",
+   "createdUtc": 1797314556,
+   "code": "Dg9VsswBJYg",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9VZBphaaw": {
+   "source": "news7tamil",
+   "createdUtc": 1797314396,
+   "code": "Dg9VZBphaaw",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "pamban-bridge-ayyappa-devotees",
+   "scene": "general",
+   "head": [
+    "Aravanai Payasam Limit"
+   ],
+   "sub": "Only 50 tins of Aravanai allowed per person.",
+   "photo": "temple prasad counter queue",
+   "caption": "🛕 A new restriction has been introduced for purchasing Aravanai Payasam at the Sabarimala Ayyappa Temple.\n\n📦 Authorities announced that only a maximum of 50 tins will be issued per person to manage demand.\n\n📍 The rule is being implemented at the Sabarimala temple counters in Kerala.\n\n❓ Are you planning a pilgrimage to Sabarimala this season? 👇",
+   "tags": [
+    "Sabarimala Ayyappa Temple",
+    "Aravanai Payasam",
+    "Kerala temple news",
+    "Chennai news today",
+    "Tamil Nadu pilgrims"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg9TSTPBZ0u": {
+   "source": "news7tamil",
+   "createdUtc": 1797313292,
+   "code": "Dg9TSTPBZ0u",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anand-tvk-madurai-meeting",
+   "scene": "politics",
+   "head": [
+    "TVK Minister Anand Acts"
+   ],
+   "sub": "Minister Anand steps into action amid dengue concerns.",
+   "photo": "medical team spraying",
+   "caption": "🦟 Minister Anand has stepped directly into the field amid health concerns.\n\n🏥 The TVK leader is actively monitoring measures to tackle dengue in the area.\n\n📍 The intervention follows rising local health alerts requiring immediate attention.\n\nHave health teams visited your neighborhood yet? 👇",
+   "tags": [
+    "Minister Anand",
+    "TVK party",
+    "Dengue prevention",
+    "Tamil Nadu politics",
+    "Chennai health"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg9TAB4CjHd": {
+   "source": "news7tamil",
+   "createdUtc": 1797313247,
+   "code": "Dg9TAB4CjHd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anand-tvk-madurai-meeting",
+   "scene": "politics",
+   "head": [
+    "TVK Anand Madurai Meet"
+   ],
+   "sub": "Told cadres not to worry about new entrants",
+   "photo": "political meeting crowd",
+   "caption": "📢 TVK leader Anand addressed party cadres in Madurai with an encouraging message.\n\n🤝 He told workers not to worry about new members joining the party.\n\nWhat are your thoughts on this meeting? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "TVK",
+    "Madurai",
+    "N Anand"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg9S_5_BvNp": {
+   "source": "news7tamil",
+   "createdUtc": 1797313141,
+   "code": "Dg9S_5_BvNp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9RthahSMd": {
+   "source": "news7tamil",
+   "createdUtc": 1797312466,
+   "code": "Dg9RthahSMd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Q6NXBLEt": {
+   "source": "news7tamil",
+   "createdUtc": 1797312046,
+   "code": "Dg9Q6NXBLEt",
+   "rising": true,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "rcb-goa-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "IPL 2027 Mini Auction"
+   ],
+   "sub": "The IPL 2027 mini auction takes place tomorrow in Goa.",
+   "photo": "cricket auction paddle",
+   "caption": "🏏 Are you ready for the upcoming IPL auction action? \n\n📋 The mini auction for the 2027 IPL tournament is scheduled to take place tomorrow, December 16, in Goa. Teams will bid for players to strengthen their squads for the upcoming season.\n\n📍 Goa\n\nWhat are your expectations for your favourite team in this auction? 👇\n\n[IPL mini auction, Goa news, Chennai sports, IPL 2027, Tamil Nadu cricket]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "IPL mini auction",
+    "Goa news",
+    "Chennai sports",
+    "IPL 2027",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg9Q6NXBLEt.jpg",
+   "photoPage": "https://www.flickr.com/photos/58820009@N05/9076068500",
+   "credit": "Photo: Eva Rinaldi Celebrity Photographer · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797315382/gapvibrnwvx3cunzzq3q.jpg",
+   "publishingAt": 1797315299
+  },
+  "Dg9W8-rhcp5": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797315251,
+   "code": "Dg9W8-rhcp5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anand-tvk-minister-speech",
+   "scene": "politics",
+   "head": [
+    "Karaikudi MLA Office"
+   ],
+   "sub": "Chettinad style MLA office opened in Karaikudi.",
+   "photo": "traditional office building architecture",
+   "caption": "🏛️ A grand new MLA office built in traditional Chettinad architectural style has been officially inaugurated in Karaikudi!\n\n🏢 The impressive building showcases regional heritage design and aims to serve the local public with improved facilities.\n\n📍 The grand opening took place in Karaikudi, drawing local crowds and dignitaries.\n\n❓ What do you think of this traditional office design? 👇",
+   "tags": [
+    "Karaikudi",
+    "Tamil Nadu politics",
+    "Chettinad architecture",
+    "Chennai news today",
+    "TN politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg9W6z6B_OR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797315197,
+   "code": "Dg9W6z6B_OR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: crime accusations"
+  },
+  "Dg9WK7EhPZC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797314965,
+   "code": "Dg9WK7EhPZC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "premalatha-dmk-bjp-alliance",
+   "scene": "politics",
+   "head": [
+    "AIADMK Key Meet"
+   ],
+   "sub": "EPS issues crucial directives in AIADMK meeting.",
+   "photo": "political party meeting hall",
+   "caption": "🗳️ Key AIADMK figures gathered for an important consultation meeting chaired by Edappadi K. Palaniswami in Chennai.\n\n📋 EPS issued key directives and strategies to party functionaries during the high-level gathering.\n\n📍 The meeting took place at the party headquarters in Royapettah, Chennai.\n\n❓ How will this impact upcoming political moves? 👇",
+   "tags": [
+    "AIADMK meeting",
+    "Edappadi Palaniswami",
+    "Chennai news",
+    "Tamil Nadu politics",
+    "AIADMK Royapettah"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg9VVsoBU17": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797314545,
+   "code": "Dg9VVsoBU17",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tn-senior-citizens-spiritual-tour",
+   "scene": "general",
+   "head": [
+    "Free Health Camp"
+   ],
+   "sub": "Free full medical checkup for TN govt employees.",
+   "photo": "medical health camp checkup",
+   "caption": "🩺 Tamil Nadu government employees received a surprise announcement regarding free full-body medical checkups.\n\n🏥 The special health camp initiative aims to ensure the well-being of secretariat and government staff.\n\n📍 The announcement was made at the Secretariat in Chennai.\n\n❓ Have you availed of such health camps before? 👇",
+   "tags": [
+    "Tamil Nadu Govt",
+    "Chennai Secretariat",
+    "Govt employees health camp",
+    "Chennai news today",
+    "Tamil Nadu health"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ]
+  },
+  "Dg9VlnKh36M": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797314500,
+   "code": "Dg9VlnKh36M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "Dg9UJFbhuFZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797313886,
+   "code": "Dg9UJFbhuFZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tiger Escape Probe"
+   ],
+   "sub": "Investigation begins into how the tiger escaped.",
+   "photo": "dense forest reserve area",
+   "caption": "🐅 An official investigation has commenced into how a tiger managed to escape from its enclosure.\n\n🔍 Forest department officials have started questioning and inspecting the premises to find lapses.\n\n📍 The incident involves the Tamil Nadu Forest Department facilities.\n\n❓ Did you follow updates on this search operation? 👇",
+   "tags": [
+    "Vandalur tiger escape",
+    "Tamil Nadu Forest Department",
+    "Chennai animal news",
+    "Chennai zoo update",
+    "Tamil Nadu wildlife"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg9UXvLBkWw": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797313862,
+   "code": "Dg9UXvLBkWw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Tiger Escape Probe"
+   ],
+   "sub": "5-member team probes Vandalur tiger escape.",
+   "photo": "forest wildlife enclosure",
+   "caption": "🐅 A five-member committee headed by Chief Conservator of Forests Rajkumar is investigating the tiger escape incident.\n\n📋 The special team is examining the circumstances and security lapses that led to the tiger getting out.\n\n📍 The inquiry is being conducted regarding the Vandalur zoo enclosure.\n\n❓ Have you visited the Vandalur zoo recently? 👇",
+   "tags": [
+    "Vandalur tiger",
+    "Forest Department inquiry",
+    "Chennai zoo news",
+    "Tamil Nadu wildlife",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg9TdjChUAx": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797313506,
+   "code": "Dg9TdjChUAx",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tamil-nadu-inflation-rank",
+   "scene": "business",
+   "head": [
+    "Sugar Price Control"
+   ],
+   "sub": "Central govt steps in to prevent sugar price hikes.",
+   "photo": "refined white sugar pile",
+   "caption": "🍬 The central government has initiated new measures to curb rising sugar prices and control inflation.\n\n📈 The intervention focuses on raw sugar availability and essential commodity price stability across markets.\n\n📍 The policy decisions impact markets nationwide.\n\n❓ Have you noticed higher prices on grocery essentials lately? 👇",
+   "tags": [
+    "Sugar price hike",
+    "Central government inflation",
+    "Essential commodities",
+    "Chennai news today",
+    "Tamil Nadu business"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg9WkHly9yP": {
+   "source": "indiatoday",
+   "createdUtc": 1797315040,
+   "code": "Dg9WkHly9yP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-miami-exhibition",
+   "scene": "national",
+   "head": [
+    "Trump G20 Gesture"
+   ],
+   "sub": "Trump signals server to step back during Xi speech.",
+   "photo": "international summit meeting room",
+   "caption": "🌍 US President Donald Trump was seen gesturing to a staffer carrying a tray of cups to step back during the G20 Leaders' Summit in Miami.\n\n🇨🇳 The action ensured that Chinese President Xi Jinping's address was not interrupted while he was speaking.\n\n📍 The incident was captured on video at the summit venue in Miami, USA.\n\n❓ Did you catch this moment from the G20 Summit? 👇",
+   "tags": [
+    "G20 Summit 2026",
+    "Donald Trump",
+    "Xi Jinping",
+    "Chennai news today",
+    "Tamil Nadu global news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9Vyunhm4j": {
+   "source": "indiatoday",
+   "createdUtc": 1797314604,
+   "code": "Dg9Vyunhm4j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg9UI4MDfFN": {
+   "source": "indiatoday",
+   "createdUtc": 1797313737,
+   "code": "Dg9UI4MDfFN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-sundar-pichai-g20",
+   "scene": "national",
+   "head": [
+    "G20 Leaders Dinner"
+   ],
+   "sub": "US President hosts world leaders at Mar-a-Lago.",
+   "photo": "luxury resort dinner hall",
+   "caption": "🍽️ World leaders gathered at US President Donald Trump's Mar-a-Lago club in Palm Beach for a special G20 dinner.\n\n🤝 Prime Minister Narendra Modi, French President Emmanuel Macron, and other international leaders attended the event hosted by Trump and First Lady Melania Trump.\n\n📍 The dinner took place in Palm Beach, Florida, on the sidelines of the G20 Summit.\n\n❓ Which global leader's presence surprised you the most? 👇",
+   "tags": [
+    "G20 Summit 2026",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai news today",
+    "Tamil Nadu global updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9TVr3S-Ia": {
+   "source": "indiatoday",
+   "createdUtc": 1797313321,
+   "code": "Dg9TVr3S-Ia",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "supreme-court-tn-dgp-contempt"
+  },
+  "Dg9TK1DBZ_B": {
+   "source": "indiatoday",
+   "createdUtc": 1797313229,
+   "code": "Dg9TK1DBZ_B",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9SNWCSTvs": {
+   "source": "indiatoday",
+   "createdUtc": 1797312760,
+   "code": "Dg9SNWCSTvs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-trump-xi-g20"
+  },
+  "Dg9N70bGJuK": {
+   "source": "indiatoday",
+   "createdUtc": 1797310485,
+   "code": "Dg9N70bGJuK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "Dg9Iu98mNFn": {
+   "source": "indiatoday",
+   "createdUtc": 1797307758,
+   "code": "Dg9Iu98mNFn",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "national",
+   "head": [
+    "PM Modi at G20 in Miami"
+   ],
+   "sub": "Shared pictures with global leaders",
+   "photo": "international summit meeting hall",
+   "caption": "🌍 Prime Minister Narendra Modi shared pictures of his interactions with world leaders at the G20 Summit in Miami.\n\n🤝 The photographs capture moments with Italian Prime Minister Giorgia Meloni, French President Emmanuel Macron, US President Donald Trump, and other global leaders.\n\n💬 PM Modi described the interactions as great conversations on social media.\n\nWhat do you think of these global meetings? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu national news",
+    "Narendra Modi",
+    "G20 Summit",
+    "Donald Trump"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
   }
  },
  "published": [
@@ -24234,5 +24461,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
