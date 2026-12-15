@@ -22930,7 +22930,7 @@
    "createdUtc": 1797298908,
    "code": "Dg832WuCJ6v",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "modi-trump-xi-g20",
    "scene": "politics",
@@ -23187,30 +23187,6 @@
  },
  "published": [
   {
-   "id": "Dg0DTabJeUF",
-   "mediaId": "18103093097105159",
-   "story": "sivakarthikeyan-phone-wish",
-   "source": "polimernews",
-   "scene": "cinema",
-   "at": 1797005762
-  },
-  {
-   "id": "Dg0PPj4p5Iz",
-   "mediaId": "18121761292812392",
-   "story": "chennai-extra-water",
-   "source": "puthiyathalaimurai",
-   "scene": "chennai",
-   "at": 1797018378
-  },
-  {
-   "id": "Dg0u-pJhJgM",
-   "mediaId": "17970704832249495",
-   "story": "tn-theater-screen-rules",
-   "source": "polimernews",
-   "scene": "cinema",
-   "at": 1797036350
-  },
-  {
    "id": "Dg1oINzjATD",
    "mediaId": "18117330698137392",
    "story": "north-tamil-nadu-rainfall-december",
@@ -23369,6 +23345,14 @@
    "source": "abpnadu",
    "scene": "business",
    "at": 1797261460
+  },
+  {
+   "id": "Dg832WuCJ6v",
+   "mediaId": "17900283189614929",
+   "story": "modi-trump-xi-g20",
+   "source": "thanthitv",
+   "scene": "politics",
+   "at": 1797300977
   }
  ],
  "log": [
@@ -24306,6 +24290,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797261447/a98qw9bicr0kdwjbajgc.jpg",
    "permalink": "https://www.instagram.com/p/Dg7waJ6lUm1/",
    "synced": true
+  },
+  {
+   "number": 86,
+   "at": 1797300977,
+   "headline": "Trump Supports Modi",
+   "caption": "🤝 US President Donald Trump stated that he will support PM Modi if he runs again in 2029.\n\n🇺🇸 The remarks came following discussions at the G20 events, highlighting ongoing international ties.\n\nWhat are your thoughts on this global political development? 👇\n\n[PM Modi, Donald Trump, India US relations, Tamil Nadu politics, Chennai news today]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg832WuCJ6v/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797300964/j1vwyaifhgq0ywstzf8a.jpg",
+   "permalink": "https://www.instagram.com/p/Dg87yHKo5Jz/",
+   "synced": false
   }
  ],
  "cursor": 8
