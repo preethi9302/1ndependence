@@ -1,101 +1,5 @@
 {
  "posts": {
-  "Dg2ARuipXdF": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797068475,
-   "code": "Dg2ARuipXdF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1_d1xCklP": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797068048,
-   "code": "Dg1_d1xCklP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rk-nagar-furniture-fire"
-  },
-  "Dg2AHx4hL6k": {
-   "source": "thenewsminute",
-   "createdUtc": 1797068363,
-   "code": "Dg2AHx4hL6k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1_EEmhu_U": {
-   "source": "thenewsminute",
-   "createdUtc": 1797067808,
-   "code": "Dg1_EEmhu_U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2ANgrhZOl": {
-   "source": "news7tamil",
-   "createdUtc": 1797068410,
-   "code": "Dg2ANgrhZOl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1_9wQhCte": {
-   "source": "news7tamil",
-   "createdUtc": 1797068281,
-   "code": "Dg1_9wQhCte",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1_1y_hlgd": {
-   "source": "news7tamil",
-   "createdUtc": 1797068215,
-   "code": "Dg1_1y_hlgd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1_M2GhoyX": {
-   "source": "news7tamil",
-   "createdUtc": 1797067880,
-   "code": "Dg1_M2GhoyX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1-kapBP72": {
-   "source": "news7tamil",
-   "createdUtc": 1797067549,
-   "code": "Dg1-kapBP72",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg198Hmh2h1": {
-   "source": "news7tamil",
-   "createdUtc": 1797067261,
-   "code": "Dg198Hmh2h1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg195giBVm7": {
-   "source": "news7tamil",
-   "createdUtc": 1797067197,
-   "code": "Dg195giBVm7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "too vague to tell what happened"
-  },
-  "Dg19V_ZBsx2": {
-   "source": "news7tamil",
-   "createdUtc": 1797066906,
-   "code": "Dg19V_ZBsx2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "too vague to tell what happened"
-  },
   "Dg2D1Keh-cf": {
    "source": "sathiyamnews",
    "createdUtc": 1797070382,
@@ -127,21 +31,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg1_OhmBEKf": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797067938,
-   "code": "Dg1_OhmBEKf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "One leader criticising another"
-  },
-  "Dg1-nnchyVl": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797067577,
-   "code": "Dg1-nnchyVl",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg2DamcSB7U": {
    "source": "indiatoday",
    "createdUtc": 1797070092,
@@ -157,14 +46,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg19g5FS_uV": {
-   "source": "indiatoday",
-   "createdUtc": 1797067130,
-   "code": "Dg19g5FS_uV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg2DzfdJSbT": {
    "source": "abpnadu",
@@ -311,14 +192,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg2AdyzBHi2": {
-   "source": "ndtv",
-   "createdUtc": 1797068613,
-   "code": "Dg2AdyzBHi2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "No connection to Chennai or Tamil Nadu and lacks sufficient everyday impact for local audiences"
-  },
   "Dg2CjwgnxOC": {
    "source": "hindustantimes",
    "createdUtc": 1797073202,
@@ -348,34 +221,6 @@
     "Tamil Nadu news",
     "Chennai updates",
     "river water sharing"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg19XVSH1of": {
-   "source": "hindustantimes",
-   "createdUtc": 1797067801,
-   "code": "Dg19XVSH1of",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-eu-fta-signing",
-   "scene": "business",
-   "head": [
-    "India-EU FTA To Be Signed"
-   ],
-   "sub": "PM Modi visiting Brussels on Dec 16 for the deal.",
-   "photo": "European Union flag",
-   "caption": "🤝 The India-EU Free Trade Agreement, known as the mother of all deals, will be signed next week during Prime Minister Narendra Modi’s visit to Brussels, European Commission President Ursula von der Leyen confirmed.\n\n✈️ PM Modi will travel to Brussels on December 16 as the final leg of his four-nation tour running from December 10 to December 17.\n\nAre you looking forward to this trade agreement? 👇",
-   "tags": [
-    "India EU FTA",
-    "PM Modi Brussels",
-    "Chennai business",
-    "Tamil Nadu economy",
-    "trade deal"
    ],
    "urgent": false,
    "flags": [
@@ -419,15 +264,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg19vF8i7FE": {
-   "source": "indianexpress",
-   "createdUtc": 1797067210,
-   "code": "Dg19vF8i7FE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "abhishek-banerjee-convoy-attack"
   },
   "Dg2Kx1vhoRi": {
    "source": "timesnow",
@@ -716,22 +552,6 @@
    "code": "Dg2CprLknUA",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2AT3XDTOo": {
-   "source": "the_hindu",
-   "createdUtc": 1797068460,
-   "code": "Dg2AT3XDTOo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1-n0lhfsP": {
-   "source": "the_hindu",
-   "createdUtc": 1797067575,
-   "code": "Dg1-n0lhfsP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2RkxXpny2": {
    "source": "puthiyathalaimurai",
@@ -23094,7 +22914,7 @@
    "createdUtc": 1797323154,
    "code": "Dg9mCJ3APOB",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "tneb-current-bill-reading",
    "scene": "business",
@@ -23103,7 +22923,7 @@
    ],
    "sub": "Study finds meters showing wrong readings.",
    "photo": "electricity meter box",
-   "caption": "⚡ A study has found that electricity meters are showing incorrect readings by multiple meters, raising concerns that power bills could surge significantly.\n\n📍 The findings emerged from a recent study on electricity meter readings.\n\n❓ Have you noticed unusual electricity bills lately? 👇",
+   "caption": "⚡ A study has found that electricity meters are showing incorrect readings by multiple meters, raising concerns that power bills could surge significantly.\n\n📍 The findings emerged from a recent study on electricity meter readings.\n\n❓ Have you noticed unusual electricity bills lately? 👇\n\n[Chennai news today, Tamil Nadu electricity, current bill, TNEB, power bill warning]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "Chennai news today",
     "Tamil Nadu electricity",
@@ -23116,7 +22936,12 @@
     "chennai",
     "dailyLife",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg9mCJ3APOB.jpg",
+   "photoPage": "https://stocksnap.io/photo/hydro-meter-8836E979FD",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797328115/ytd5dg7nvvbhtkzc9nrz.jpg",
+   "publishingAt": 1797328058
   },
   "Dg9l7lkgQYX": {
    "source": "thanthitv",
@@ -23524,6 +23349,174 @@
    "status": "skipped",
    "reason": "sensitive-topic",
    "story": "rahul-gandhi-dmk-mps"
+  },
+  "Dg9uzqihKbk": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797327724,
+   "code": "Dg9uzqihKbk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9uWJ9hPIg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797327547,
+   "code": "Dg9uWJ9hPIg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9tbJeh0Rv": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797327093,
+   "code": "Dg9tbJeh0Rv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9tKYsh4V-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797326859,
+   "code": "Dg9tKYsh4V-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9sMkqBkI-": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797326393,
+   "code": "Dg9sMkqBkI-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9ra-9BBRZ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797326064,
+   "code": "Dg9ra-9BBRZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9rLbLBMf9": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797325820,
+   "code": "Dg9rLbLBMf9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9qbUVBUWG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797325477,
+   "code": "Dg9qbUVBUWG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9uZsMmFru": {
+   "source": "indiatoday",
+   "createdUtc": 1797327506,
+   "code": "Dg9uZsMmFru",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9tHbeN2j1": {
+   "source": "indiatoday",
+   "createdUtc": 1797326870,
+   "code": "Dg9tHbeN2j1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9s7wPhKs-": {
+   "source": "indiatoday",
+   "createdUtc": 1797326737,
+   "code": "Dg9s7wPhKs-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9q86Ly-hD": {
+   "source": "indiatoday",
+   "createdUtc": 1797325788,
+   "code": "Dg9q86Ly-hD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9pDxISruE": {
+   "source": "indiatoday",
+   "createdUtc": 1797324733,
+   "code": "Dg9pDxISruE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9nQj9lkU9": {
+   "source": "indiatoday",
+   "createdUtc": 1797323762,
+   "code": "Dg9nQj9lkU9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9k6RHyFcZ": {
+   "source": "indiatoday",
+   "createdUtc": 1797322934,
+   "code": "Dg9k6RHyFcZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9jagFyATG": {
+   "source": "indiatoday",
+   "createdUtc": 1797321750,
+   "code": "Dg9jagFyATG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9us6Pjouj": {
+   "source": "abpnadu",
+   "createdUtc": 1797327754,
+   "code": "Dg9us6Pjouj",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9ucydBuTo": {
+   "source": "abpnadu",
+   "createdUtc": 1797327534,
+   "code": "Dg9ucydBuTo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9oaR1DOeZ": {
+   "source": "abpnadu",
+   "createdUtc": 1797324404,
+   "code": "Dg9oaR1DOeZ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9nxvqBnhm": {
+   "source": "abpnadu",
+   "createdUtc": 1797324035,
+   "code": "Dg9nxvqBnhm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9m5rhuXvO": {
+   "source": "abpnadu",
+   "createdUtc": 1797323577,
+   "code": "Dg9m5rhuXvO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9mHTfkUcL": {
+   "source": "abpnadu",
+   "createdUtc": 1797323193,
+   "code": "Dg9mHTfkUcL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9l8l6hpxN": {
+   "source": "abpnadu",
+   "createdUtc": 1797323075,
+   "code": "Dg9l8l6hpxN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9lJ-CEkv-": {
+   "source": "abpnadu",
+   "createdUtc": 1797322683,
+   "code": "Dg9lJ-CEkv-",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24693,5 +24686,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
