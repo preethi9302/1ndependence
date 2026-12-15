@@ -1,92 +1,5 @@
 {
  "posts": {
-  "Dg2ahVZy4Yo": {
-   "source": "indiatoday",
-   "createdUtc": 1797082285,
-   "code": "Dg2ahVZy4Yo",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2bGo4hhi-": {
-   "source": "abpnadu",
-   "createdUtc": 1797082510,
-   "code": "Dg2bGo4hhi-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2Y51gldDl": {
-   "source": "abpnadu",
-   "createdUtc": 1797081374,
-   "code": "Dg2Y51gldDl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2Y1fhGfUt": {
-   "source": "abpnadu",
-   "createdUtc": 1797081343,
-   "code": "Dg2Y1fhGfUt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "madurai-cop-scam"
-  },
-  "Dg2b37OTEUu": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797082915,
-   "code": "Dg2b37OTEUu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2bFffztm0": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797082502,
-   "code": "Dg2bFffztm0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2bCa4z769": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797082500,
-   "code": "Dg2bCa4z769",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2a7JWTkWG": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797082417,
-   "code": "Dg2a7JWTkWG",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2awbsTauT": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797082329,
-   "code": "Dg2awbsTauT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2ZbS9Tkao": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797081632,
-   "code": "Dg2ZbS9Tkao",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2Y-cjTpR5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797081396,
-   "code": "Dg2Y-cjTpR5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg2cTQRkmK-": {
    "source": "timesofindia",
    "createdUtc": 1797083102,
@@ -94,25 +7,11 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg2YzdIhXnp": {
-   "source": "timesofindia",
-   "createdUtc": 1797081305,
-   "code": "Dg2YzdIhXnp",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg2fw0EBTNM": {
    "source": "ndtv",
    "createdUtc": 1797084380,
    "code": "Dg2fw0EBTNM",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2ZkDuTIs4": {
-   "source": "ndtv",
-   "createdUtc": 1797081988,
-   "code": "Dg2ZkDuTIs4",
-   "rising": true,
    "status": "unjudged"
   },
   "Dg2JbDYTWKu": {
@@ -129,14 +28,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2ahrqEUk-": {
-   "source": "indianexpress",
-   "createdUtc": 1797082201,
-   "code": "Dg2ahrqEUk-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
   },
   "Dg2iZfLBOS8": {
    "source": "timesnow",
@@ -269,22 +160,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu"
-  },
-  "Dg2aUWTCh7-": {
-   "source": "cnnnews18",
-   "createdUtc": 1797082096,
-   "code": "Dg2aUWTCh7-",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2ZhHBhNAp": {
-   "source": "cnnnews18",
-   "createdUtc": 1797081700,
-   "code": "Dg2ZhHBhNAp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
   },
   "Dg2l0IgE3fs": {
    "source": "polimernews",
@@ -455,22 +330,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Protest and clashes involving a political leader in West Bengal"
-  },
-  "Dg2bjs7CJvz": {
-   "source": "the_hindu",
-   "createdUtc": 1797082867,
-   "code": "Dg2bjs7CJvz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "A political clash and attack on a vehicle in West Bengal"
-  },
-  "Dg2Z5ozCJUU": {
-   "source": "the_hindu",
-   "createdUtc": 1797082167,
-   "code": "Dg2Z5ozCJUU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A political speech and criticism regarding religious sites and leaders"
   },
   "Dg2ohlHBgWK": {
    "source": "puthiyathalaimurai",
@@ -676,70 +535,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2baZJBYTP": {
-   "source": "newindianexpress",
-   "createdUtc": 1797082673,
-   "code": "Dg2baZJBYTP",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "delimitation-2029-debate",
-   "scene": "politics",
-   "head": [
-    "Murmu Approves Women Bill"
-   ],
-   "sub": "Assent given to three laws for 33% women quota.",
-   "photo": "parliament building new delhi",
-   "caption": "🏛️ President gives assent to landmark women's reservation laws!\n\n📜 President Droupadi Murmu has given her official assent to three key legislations that pave the way for a 33 per cent reservation for women in the Lok Sabha and state Legislative Assemblies.\n\n📋 The approved measures include the Constitution (107th Amendment) Act, 2026, the Delimitation Act, 2026, and the Union Territories Laws (Amendment) Act, 2026.\n\n⚖️ These acts will officially come into force on specific dates that will be notified by the Centre following the upcoming delimitation exercise.\n\n📈 The legislation marks a significant step toward women's representation in legislative bodies across the country.\n\nWhat are your thoughts on this reservation rollout? 👇",
-   "tags": [
-    "Women reservation bill",
-    "Delimitation Act 2026",
-    "Tamil Nadu politics",
-    "Chennai political news",
-    "Indian parliament legislation"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg2Z0YMBo3i": {
-   "source": "newindianexpress",
-   "createdUtc": 1797081837,
-   "code": "Dg2Z0YMBo3i",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Rajinikanth Turns 76"
-   ],
-   "sub": "Fans celebrate superstar's birthday across TN.",
-   "photo": "birthday cake celebration",
-   "caption": "🎂 Superstar Rajinikanth celebrates his 76th birthday today!\n\n🌟 Fans across Tamil Nadu marked the milestone occasion with grand celebrations, special film screenings, and prayers at temples, honoring his remarkable journey from a bus conductor in Bengaluru to a cinematic icon.\n\n🎉 Devoted admirers gathered outside his Poes Garden residence in Chennai, cutting cakes, distributing sweets, and exchanging joyous birthday wishes.\n\n🎊 Similar celebratory events were organized by fan clubs in different parts of Tamil Nadu to mark the superstar's special day.\n\n📈 Well-wishers from the film fraternity and public figures continue to share congratulatory messages.\n\nHow are you celebrating the superstar's birthday? 👇",
-   "tags": [
-    "Rajinikanth birthday",
-    "Superstar Rajinikanth",
-    "Chennai fans celebration",
-    "Tamil Nadu cinema",
-    "Poes Garden Chennai"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg2Y3SHBtrS": {
-   "source": "newindianexpress",
-   "createdUtc": 1797081486,
-   "code": "Dg2Y3SHBtrS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2tPUljLPc": {
    "source": "newstamil24x7digital",
@@ -963,38 +758,6 @@
     "politics",
     "major"
    ]
-  },
-  "Dg2cEtjglCY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797083049,
-   "code": "Dg2cEtjglCY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "wishes, promos, show clips, memes"
-  },
-  "Dg2bgwDIJJj": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797082723,
-   "code": "Dg2bgwDIJJj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2brL9Ijbf": {
-   "source": "thenewsminute",
-   "createdUtc": 1797082807,
-   "code": "Dg2brL9Ijbf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2a9gfAwJD": {
-   "source": "thenewsminute",
-   "createdUtc": 1797082471,
-   "code": "Dg2a9gfAwJD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
   },
   "Dg2v6WJhU_I": {
    "source": "news7tamil",
@@ -23401,6 +23164,239 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-GER7F3ie": {
+   "source": "timesofindia",
+   "createdUtc": 1797339933,
+   "code": "Dg-GER7F3ie",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg-F54CgvOE": {
+   "source": "timesofindia",
+   "createdUtc": 1797339832,
+   "code": "Dg-F54CgvOE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg-Ass0A3DG": {
+   "source": "timesofindia",
+   "createdUtc": 1797339605,
+   "code": "Dg-Ass0A3DG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg95-NUAEKU": {
+   "source": "timesofindia",
+   "createdUtc": 1797337801,
+   "code": "Dg95-NUAEKU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-CD48Bmgd": {
+   "source": "timesofindia",
+   "createdUtc": 1797335953,
+   "code": "Dg-CD48Bmgd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg97RsYBq2l": {
+   "source": "timesofindia",
+   "createdUtc": 1797334204,
+   "code": "Dg97RsYBq2l",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg9vO2hBK30": {
+   "source": "timesofindia",
+   "createdUtc": 1797332402,
+   "code": "Dg9vO2hBK30",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "Dg-JIKHTv4G": {
+   "source": "ndtv",
+   "createdUtc": 1797341764,
+   "code": "Dg-JIKHTv4G",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg-HKZvE9D3": {
+   "source": "ndtv",
+   "createdUtc": 1797340488,
+   "code": "Dg-HKZvE9D3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chattisgarh-tribal-protest",
+   "scene": "politics",
+   "head": [
+    "Assembly Stormed in Raipur"
+   ],
+   "sub": "Tribal protesters vandalise Chhattisgarh Assembly.",
+   "photo": "state legislative assembly building India",
+   "caption": "⚠️ Protesters breach security during assembly session!\n\n🏛️ Tribal protesters under the banner of Sarva Adivasi Samaj stormed the Chhattisgarh Legislative Assembly in Nava Raipur.\n\n🪧 The demonstrators vandalised parts of the building while pressing for various demands during the winter session.\n\n💬 Should security be tightened at state assemblies? 👇",
+   "tags": [
+    "Chhattisgarh Assembly",
+    "Sarva Adivasi Samaj",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "tribal protest"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg-C6r6zfv9": {
+   "source": "ndtv",
+   "createdUtc": 1797338586,
+   "code": "Dg-C6r6zfv9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-BDIOk7eG": {
+   "source": "ndtv",
+   "createdUtc": 1797336994,
+   "code": "Dg-BDIOk7eG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg99gHVTSqR": {
+   "source": "ndtv",
+   "createdUtc": 1797335694,
+   "code": "Dg99gHVTSqR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg96kOoT6L9": {
+   "source": "ndtv",
+   "createdUtc": 1797334121,
+   "code": "Dg96kOoT6L9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg93cTanKIu": {
+   "source": "ndtv",
+   "createdUtc": 1797332246,
+   "code": "Dg93cTanKIu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "reason"
+  },
+  "Dg-I66QzVOz": {
+   "source": "hindustantimes",
+   "createdUtc": 1797341408,
+   "code": "Dg-I66QzVOz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "rahul-modi-india-us-trade"
+  },
+  "Dg-IEPzn8W0": {
+   "source": "hindustantimes",
+   "createdUtc": 1797340962,
+   "code": "Dg-IEPzn8W0",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "asansol-coal-mine-blast",
+   "scene": "general",
+   "head": [
+    "Methane Blast in Asansol"
+   ],
+   "sub": "Miners feared trapped after Chinakuri mine blast.",
+   "photo": "underground coal mine tunnel",
+   "caption": "⚠️ Underground miners trapped after a sudden disaster!\n\n⛏️ A methane blast at the Chinakuri No. 3 mine near Asansol in West Bengal destroyed the airflow needed to clear dangerous gases.\n\n👥 Many miners are feared trapped inside following the incident on Sunday.\n\n🚒 Rescuers are currently working to restore the airflow one block at a time.\n\n💬 Have you been following this rescue operation? 👇",
+   "tags": [
+    "Asansol coal mine",
+    "West Bengal news",
+    "Tamil Nadu news",
+    "Chennai breaking news",
+    "mine blast"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg-HfAghqtZ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797340660,
+   "code": "Dg-HfAghqtZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg9-pxQz1HD": {
+   "source": "hindustantimes",
+   "createdUtc": 1797339602,
+   "code": "Dg9-pxQz1HD",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "uttarkashi-gangotri-landslide",
+   "scene": "general",
+   "head": [
+    "Landslide on Gangotri Hwy"
+   ],
+   "sub": "Three injured as rocks fall near Bhairav Ghati.",
+   "photo": "mountain landslide road blockage India",
+   "caption": "⚠️ Falling rocks strike tourist vehicle in Uttarakhand!\n\n⛰️ A tourist vehicle was damaged after rocks suddenly fell from a hillside near Bhairav Ghati, beyond Kopang, on the Gangotri National Highway in Uttarkashi.\n\n🚑 Three people were injured in the sudden landslide incident.\n\n💬 Have you experienced travel disruptions in hilly regions recently? 👇",
+   "tags": [
+    "Uttarkashi landslide",
+    "Gangotri National Highway",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "mountain accident"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg931hdH25y": {
+   "source": "hindustantimes",
+   "createdUtc": 1797337801,
+   "code": "Dg931hdH25y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-BNswBNa5": {
+   "source": "hindustantimes",
+   "createdUtc": 1797337373,
+   "code": "Dg-BNswBNa5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9-mgCzET5": {
+   "source": "hindustantimes",
+   "createdUtc": 1797336030,
+   "code": "Dg9-mgCzET5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg97LE2n4dM": {
+   "source": "hindustantimes",
+   "createdUtc": 1797334201,
+   "code": "Dg97LE2n4dM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
   }
  },
  "published": [
@@ -24592,5 +24588,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
