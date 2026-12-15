@@ -1,51 +1,5 @@
 {
  "posts": {
-  "Dg1r6r4B1N6": {
-   "source": "news7tamil",
-   "createdUtc": 1797057770,
-   "code": "Dg1r6r4B1N6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1rqICIhwz": {
-   "source": "news7tamil",
-   "createdUtc": 1797057664,
-   "code": "Dg1rqICIhwz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1qmk8SxGl": {
-   "source": "news7tamil",
-   "createdUtc": 1797057116,
-   "code": "Dg1qmk8SxGl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1qgWdhhZg": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797057342,
-   "code": "Dg1qgWdhhZg",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1pSQ0hy0d": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797056416,
-   "code": "Dg1pSQ0hy0d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1pYToSzqf": {
-   "source": "indiatoday",
-   "createdUtc": 1797056479,
-   "code": "Dg1pYToSzqf",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg1uuFyuM8B": {
    "source": "abpnadu",
    "createdUtc": 1797059241,
@@ -85,30 +39,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague caption without enough context to tell what happened"
-  },
-  "Dg1qnzkutyA": {
-   "source": "abpnadu",
-   "createdUtc": 1797057092,
-   "code": "Dg1qnzkutyA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity birthday wish post"
-  },
-  "Dg1qhIrE9_C": {
-   "source": "abpnadu",
-   "createdUtc": 1797057057,
-   "code": "Dg1qhIrE9_C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity birthday celebration photo gallery"
-  },
-  "Dg1qa1QjSKW": {
-   "source": "abpnadu",
-   "createdUtc": 1797057009,
-   "code": "Dg1qa1QjSKW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague election promotional post without clear local event details"
   },
   "Dg1u8XyTu5P": {
    "source": "jayaplusnews",
@@ -175,14 +105,6 @@
    "status": "skipped",
    "reason": "Routine political statement from another state"
   },
-  "Dg1rYYHgCUq": {
-   "source": "timesofindia",
-   "createdUtc": 1797057555,
-   "code": "Dg1rYYHgCUq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg1yBeAhtlf": {
    "source": "ndtv",
    "createdUtc": 1797061021,
@@ -190,14 +112,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Cultural exhibition piece about a historical scroll at an art show."
-  },
-  "Dg14RrXhPdh": {
-   "source": "ndtv",
-   "createdUtc": 1797057002,
-   "code": "Dg14RrXhPdh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Tech industry report about WhatsApp and AI restrictions without a direct local impact."
   },
   "Dg1zHumHw4y": {
    "source": "hindustantimes",
@@ -215,22 +129,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "amit-shah-bihar-sugar-mills"
-  },
-  "Dg1oxs_n3bg": {
-   "source": "hindustantimes",
-   "createdUtc": 1797056102,
-   "code": "Dg1oxs_n3bg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Report on fake universities in Delhi continuing admissions."
-  },
-  "Dg1jrLTpHDE": {
-   "source": "indianexpress",
-   "createdUtc": 1797057002,
-   "code": "Dg1jrLTpHDE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sponsored health advisory video about blood sugar and waist circumference."
   },
   "Dg12IJQO-Ud": {
    "source": "timesnow",
@@ -354,14 +252,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Dull or procedural"
-  },
-  "Dg1qQVoCN2e": {
-   "source": "cnnnews18",
-   "createdUtc": 1797056897,
-   "code": "Dg1qQVoCN2e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg12RKxHEIa": {
    "source": "polimernews",
@@ -526,14 +416,6 @@
    "source": "the_hindu",
    "createdUtc": 1797061258,
    "code": "Dg1yWGtitL4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg1obc5iWRj": {
-   "source": "the_hindu",
-   "createdUtc": 1797056078,
-   "code": "Dg1obc5iWRj",
    "rising": false,
    "status": "skipped",
    "reason": "vague"
@@ -711,14 +593,6 @@
    "createdUtc": 1797060279,
    "code": "Dg1wfibhuoh",
    "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Not relevant to Chennai audience"
-  },
-  "Dg1rajJBZ11": {
-   "source": "newindianexpress",
-   "createdUtc": 1797057599,
-   "code": "Dg1rajJBZ11",
-   "rising": true,
    "status": "skipped",
    "reason": "Outside Tamil Nadu / Not relevant to Chennai audience"
   },
@@ -23322,6 +23196,186 @@
    "flags": [
     "major"
    ]
+  },
+  "Dg9ZT6_Oard": {
+   "source": "abpnadu",
+   "createdUtc": 1797316452,
+   "code": "Dg9ZT6_Oard",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9ZJNuDMQj": {
+   "source": "abpnadu",
+   "createdUtc": 1797316384,
+   "code": "Dg9ZJNuDMQj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9YTaiDFJ9": {
+   "source": "abpnadu",
+   "createdUtc": 1797315954,
+   "code": "Dg9YTaiDFJ9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9WzCVCUV1": {
+   "source": "abpnadu",
+   "createdUtc": 1797315157,
+   "code": "Dg9WzCVCUV1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9WxRFuaps": {
+   "source": "abpnadu",
+   "createdUtc": 1797315120,
+   "code": "Dg9WxRFuaps",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Wi4GiYle": {
+   "source": "abpnadu",
+   "createdUtc": 1797315019,
+   "code": "Dg9Wi4GiYle",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9WXw0khfZ": {
+   "source": "abpnadu",
+   "createdUtc": 1797314926,
+   "code": "Dg9WXw0khfZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9U8dkE9gb": {
+   "source": "abpnadu",
+   "createdUtc": 1797314160,
+   "code": "Dg9U8dkE9gb",
+   "rising": true,
+   "status": "skipped",
+   "reason": "International viral news with no local Chennai or Tamil Nadu relevance"
+  },
+  "Dg9aZdwz1w-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797317021,
+   "code": "Dg9aZdwz1w-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9aUJ0TFY-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797317019,
+   "code": "Dg9aUJ0TFY-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Politics internal dispute without major daily life impact or high appeal"
+  },
+  "Dg9ZSvmT2wS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797316498,
+   "code": "Dg9ZSvmT2wS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tambaram-bus-chain-snatching"
+  },
+  "Dg9XEdiTZFb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797315277,
+   "code": "Dg9XEdiTZFb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9W6sLTbD4": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797315197,
+   "code": "Dg9W6sLTbD4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9WSJRTEPX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797314889,
+   "code": "Dg9WSJRTEPX",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tambaram-bus-chain-snatching"
+  },
+  "Dg9UiUQz3vO": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797313949,
+   "code": "Dg9UiUQz3vO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9TIQkTAtp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797313212,
+   "code": "Dg9TIQkTAtp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Y33mEvVK": {
+   "source": "timesofindia",
+   "createdUtc": 1797316202,
+   "code": "Dg9Y33mEvVK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg9V2rjh-z6": {
+   "source": "timesofindia",
+   "createdUtc": 1797314587,
+   "code": "Dg9V2rjh-z6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-trump-xi-g20"
+  },
+  "Dg9HOYogMcp": {
+   "source": "timesofindia",
+   "createdUtc": 1797312601,
+   "code": "Dg9HOYogMcp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mumbai-concert-pickpockets"
+  },
+  "Dg9O8ojh30Z": {
+   "source": "timesofindia",
+   "createdUtc": 1797310962,
+   "code": "Dg9O8ojh30Z",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9A57tBtvy": {
+   "source": "timesofindia",
+   "createdUtc": 1797309001,
+   "code": "Dg9A57tBtvy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "black-panther-bandipur"
+  },
+  "Dg9GVShAk7O": {
+   "source": "timesofindia",
+   "createdUtc": 1797306501,
+   "code": "Dg9GVShAk7O",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "lonavala-murder-case"
   }
  },
  "published": [
@@ -24480,5 +24534,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
