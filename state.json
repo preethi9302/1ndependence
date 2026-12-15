@@ -1,85 +1,5 @@
 {
  "posts": {
-  "Dg26KzoM8an": {
-   "source": "timesnow",
-   "createdUtc": 1797098819,
-   "code": "Dg26KzoM8an",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-US Trade Deal"
-   ],
-   "sub": "U.S official hints at possible announcement at G20",
-   "photo": "US India flags trade meeting",
-   "caption": "🤝 Is a major trade breakthrough between India and the US coming soon?\n\n💼 A US official has expressed positive views on an India-US trade deal ahead of Prime Minister Narendra Modi's Miami visit for the G20 meeting.\n\n🌍 The official stated that both nations could announce the conclusion and completion of a trade deal during the summit, noting a good chance for an official announcement.\n\nWhat are your thoughts on this trade update? 👇",
-   "tags": [
-    "India US trade deal",
-    "Tamil Nadu business news",
-    "G20 Miami",
-    "Chennai business updates",
-    "US India relations"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg24hX-Iym8": {
-   "source": "timesnow",
-   "createdUtc": 1797097931,
-   "code": "Dg24hX-Iym8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg253BUPIC2": {
-   "source": "cnnnews18",
-   "createdUtc": 1797098674,
-   "code": "Dg253BUPIC2",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-US Trade Deal"
-   ],
-   "sub": "Negotiations closer than ever for G20 announcement",
-   "photo": "Washington US Capitol building",
-   "caption": "🤝 A major trade breakthrough between India and the US could be just around the corner!\n\n🇺🇸 US Ambassador to India Sergio Gor announced that negotiations are closer than ever, hinting at a potential announcement during the G20 Leaders' Summit in Miami.\n\n💬 Ambassador Gor also described US President Donald Trump as a \"big fan\" of Prime Minister Narendra Modi, highlighting strong optimism for bilateral ties.\n\nDo you think this deal will boost the economy? 👇",
-   "tags": [
-    "India US trade deal",
-    "Tamil Nadu business news",
-    "Sergio Gor",
-    "Chennai market news",
-    "Modi Trump meet"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg26ry1lC6w": {
-   "source": "polimernews",
-   "createdUtc": 1797099094,
-   "code": "Dg26ry1lC6w",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg24VCRs9mi": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797097860,
-   "code": "Dg24VCRs9mi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg3DyTvhyoP": {
    "source": "indiatoday",
    "createdUtc": 1797103806,
@@ -125,38 +45,6 @@
    "createdUtc": 1797099375,
    "code": "Dg27MsgKlC7",
    "rising": true,
-   "status": "skipped",
-   "reason": "Photo gallery post, not a substantial news story"
-  },
-  "Dg25eqEBNpf": {
-   "source": "timesofindia",
-   "createdUtc": 1797098568,
-   "code": "Dg25eqEBNpf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery post, not a substantial news story"
-  },
-  "Dg243xvpFtH": {
-   "source": "timesofindia",
-   "createdUtc": 1797098274,
-   "code": "Dg243xvpFtH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery post, not a substantial news story"
-  },
-  "Dg248eimchT": {
-   "source": "timesofindia",
-   "createdUtc": 1797098191,
-   "code": "Dg248eimchT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
-  },
-  "Dg230u0Pvl-": {
-   "source": "timesofindia",
-   "createdUtc": 1797097706,
-   "code": "Dg230u0Pvl-",
-   "rising": false,
    "status": "skipped",
    "reason": "Photo gallery post, not a substantial news story"
   },
@@ -22807,6 +22695,175 @@
    "code": "Dg-dUZXFDJ7",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-cr4lIbLm": {
+   "source": "sunnews",
+   "createdUtc": 1797351825,
+   "code": "Dg-cr4lIbLm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "Dg-cngpksQ-": {
+   "source": "sunnews",
+   "createdUtc": 1797351737,
+   "code": "Dg-cngpksQ-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-bH3Pob0x": {
+   "source": "sunnews",
+   "createdUtc": 1797351000,
+   "code": "Dg-bH3Pob0x",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "Dg-aesPI62f": {
+   "source": "sunnews",
+   "createdUtc": 1797350620,
+   "code": "Dg-aesPI62f",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-Z93yo1yV": {
+   "source": "sunnews",
+   "createdUtc": 1797350351,
+   "code": "Dg-Z93yo1yV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "pathirana-ipl-auction"
+  },
+  "Dg-YVERorCK": {
+   "source": "sunnews",
+   "createdUtc": 1797349493,
+   "code": "Dg-YVERorCK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-XdT8oAnk": {
+   "source": "sunnews",
+   "createdUtc": 1797349037,
+   "code": "Dg-XdT8oAnk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-V776I0RK": {
+   "source": "sunnews",
+   "createdUtc": 1797348315,
+   "code": "Dg-V776I0RK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg-kb6si__-": {
+   "source": "the_hindu",
+   "createdUtc": 1797355979,
+   "code": "Dg-kb6si__-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-g3xniTnK": {
+   "source": "the_hindu",
+   "createdUtc": 1797354066,
+   "code": "Dg-g3xniTnK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-enmDCm8H": {
+   "source": "the_hindu",
+   "createdUtc": 1797352919,
+   "code": "Dg-enmDCm8H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg-cwmMElBv": {
+   "source": "the_hindu",
+   "createdUtc": 1797351811,
+   "code": "Dg-cwmMElBv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "Dg-ZWfaCtCr": {
+   "source": "the_hindu",
+   "createdUtc": 1797350341,
+   "code": "Dg-ZWfaCtCr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-jb5Zp6KZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797355315,
+   "code": "Dg-jb5Zp6KZ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-jDImJ-j1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797355113,
+   "code": "Dg-jDImJ-j1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-i5l9pR3v": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797355109,
+   "code": "Dg-i5l9pR3v",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "perambalur-drug-seizure"
+  },
+  "Dg-hbhdt9A3": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797354292,
+   "code": "Dg-hbhdt9A3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-g30bhWHX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797353969,
+   "code": "Dg-g30bhWHX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-gcSNiCUh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797353903,
+   "code": "Dg-gcSNiCUh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-gj78JiDc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797353878,
+   "code": "Dg-gj78JiDc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg-gi6NNVzZ": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797353832,
+   "code": "Dg-gi6NNVzZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24009,5 +24066,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
