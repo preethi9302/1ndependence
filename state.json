@@ -1,116 +1,5 @@
 {
  "posts": {
-  "Dg2D1Keh-cf": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797070382,
-   "code": "Dg2D1Keh-cf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2CZ6bhsxQ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797069561,
-   "code": "Dg2CZ6bhsxQ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2CBE8hCKp": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797069389,
-   "code": "Dg2CBE8hCKp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
-  "Dg2A65XBJAh": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797068952,
-   "code": "Dg2A65XBJAh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2DamcSB7U": {
-   "source": "indiatoday",
-   "createdUtc": 1797070092,
-   "code": "Dg2DamcSB7U",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2CzwoEWVi": {
-   "source": "indiatoday",
-   "createdUtc": 1797069722,
-   "code": "Dg2CzwoEWVi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg2DzfdJSbT": {
-   "source": "abpnadu",
-   "createdUtc": 1797070294,
-   "code": "Dg2DzfdJSbT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2DQGkpNXe": {
-   "source": "abpnadu",
-   "createdUtc": 1797070004,
-   "code": "Dg2DQGkpNXe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2DELROhx8": {
-   "source": "abpnadu",
-   "createdUtc": 1797069908,
-   "code": "Dg2DELROhx8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "world-oldest-person-passes-away"
-  },
-  "Dg2C9frjtLO": {
-   "source": "abpnadu",
-   "createdUtc": 1797069878,
-   "code": "Dg2C9frjtLO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2CdMDpA9P": {
-   "source": "abpnadu",
-   "createdUtc": 1797069587,
-   "code": "Dg2CdMDpA9P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2CG9qgqAb": {
-   "source": "abpnadu",
-   "createdUtc": 1797069516,
-   "code": "Dg2CG9qgqAb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2BbCrOzh9": {
-   "source": "abpnadu",
-   "createdUtc": 1797069047,
-   "code": "Dg2BbCrOzh9",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2BQhmGYDO": {
-   "source": "abpnadu",
-   "createdUtc": 1797068980,
-   "code": "Dg2BQhmGYDO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "One leader criticising another"
-  },
   "Dg2HFk9TvCQ": {
    "source": "jayaplusnews",
    "createdUtc": 1797072017,
@@ -135,54 +24,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2CTgFzqbb": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797069510,
-   "code": "Dg2CTgFzqbb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2CAvwzpGU": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797069394,
-   "code": "Dg2CAvwzpGU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2BhGIzbYo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797069124,
-   "code": "Dg2BhGIzbYo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2BkJ4zDgR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797069121,
-   "code": "Dg2BkJ4zDgR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2A3nFzZdE": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797068756,
-   "code": "Dg2A3nFzZdE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg15KpaAI0a": {
-   "source": "timesofindia",
-   "createdUtc": 1797068703,
-   "code": "Dg15KpaAI0a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dg2GvoST-5s": {
    "source": "ndtv",
@@ -546,13 +387,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "abhishek-banerjee-convoy-attack"
   },
-  "Dg2CprLknUA": {
-   "source": "the_hindu",
-   "createdUtc": 1797069688,
-   "code": "Dg2CprLknUA",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg2RkxXpny2": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797077516,
@@ -840,14 +674,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive wildlife attack incident outside Tamil Nadu"
-  },
-  "Dg2Cf2dMwH8": {
-   "source": "newindianexpress",
-   "createdUtc": 1797069609,
-   "code": "Dg2Cf2dMwH8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Maharashtra politics outside Tamil Nadu scope"
   },
   "Dg2VBgjD_ED": {
    "source": "newstamil24x7digital",
@@ -23517,6 +23343,179 @@
    "code": "Dg9lJ-CEkv-",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg9yYS8TsdX": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797329595,
+   "code": "Dg9yYS8TsdX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9xkd0TszW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797329171,
+   "code": "Dg9xkd0TszW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg9u-XvzPkx": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797327811,
+   "code": "Dg9u-XvzPkx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9uLhNzs5J": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797327394,
+   "code": "Dg9uLhNzs5J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9tFYOz5Gj": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797326819,
+   "code": "Dg9tFYOz5Gj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9sT3ITh92": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797326562,
+   "code": "Dg9sT3ITh92",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg9sc3cz5Rn": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797326487,
+   "code": "Dg9sc3cz5Rn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9rx-OTohf": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797326136,
+   "code": "Dg9rx-OTohf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9w9X5Bb2g": {
+   "source": "timesofindia",
+   "createdUtc": 1797328812,
+   "code": "Dg9w9X5Bb2g",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9teGzks3Z": {
+   "source": "timesofindia",
+   "createdUtc": 1797327002,
+   "code": "Dg9teGzks3Z",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9qHK-h22D": {
+   "source": "timesofindia",
+   "createdUtc": 1797325206,
+   "code": "Dg9qHK-h22D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9k7CKEoHP": {
+   "source": "timesofindia",
+   "createdUtc": 1797322502,
+   "code": "Dg9k7CKEoHP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9kW5KDyYk": {
+   "source": "timesofindia",
+   "createdUtc": 1797322269,
+   "code": "Dg9kW5KDyYk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9kW1OD4D3": {
+   "source": "timesofindia",
+   "createdUtc": 1797322265,
+   "code": "Dg9kW1OD4D3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9Y8ayhJvy": {
+   "source": "timesofindia",
+   "createdUtc": 1797319801,
+   "code": "Dg9Y8ayhJvy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9eEdSkofu": {
+   "source": "timesofindia",
+   "createdUtc": 1797318944,
+   "code": "Dg9eEdSkofu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg9tnagE4B8": {
+   "source": "ndtv",
+   "createdUtc": 1797327095,
+   "code": "Dg9tnagE4B8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensistive-topic"
+  },
+  "Dg9q4xwBq3N": {
+   "source": "ndtv",
+   "createdUtc": 1797325703,
+   "code": "Dg9q4xwBq3N",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9oUyjDvmG": {
+   "source": "ndtv",
+   "createdUtc": 1797324321,
+   "code": "Dg9oUyjDvmG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9modqBraJ": {
+   "source": "ndtv",
+   "createdUtc": 1797323403,
+   "code": "Dg9modqBraJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9j2OguBRo": {
+   "source": "ndtv",
+   "createdUtc": 1797322043,
+   "code": "Dg9j2OguBRo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9j6zlnIa4": {
+   "source": "ndtv",
+   "createdUtc": 1797322011,
+   "code": "Dg9j6zlnIa4",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9fwKRhecL": {
+   "source": "ndtv",
+   "createdUtc": 1797320447,
+   "code": "Dg9fwKRhecL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "modi-miami-exhibition"
   }
  },
  "published": [
@@ -24697,5 +24696,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
