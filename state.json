@@ -37,15 +37,6 @@
    "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
    "story": "modi-canada-visit"
   },
-  "Dg3OFxsEi6R": {
-   "source": "cnnnews18",
-   "createdUtc": 1797109239,
-   "code": "Dg3OFxsEi6R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
-   "story": "modi-canada-visit"
-  },
   "Dg3SxzQAbYs": {
    "source": "polimernews",
    "createdUtc": 1797111737,
@@ -59,13 +50,6 @@
    "createdUtc": 1797111000,
    "code": "Dg3RaA_FIMB",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dg3OPbXj2ke": {
-   "source": "polimernews",
-   "createdUtc": 1797109339,
-   "code": "Dg3OPbXj2ke",
-   "rising": false,
    "status": "unjudged"
   },
   "Dg3YaH1kb6u": {
@@ -23244,6 +23228,133 @@
    "code": "Dg-oTxplT_k",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-42VuNdw3": {
+   "source": "cnnnews18",
+   "createdUtc": 1797366542,
+   "code": "Dg-42VuNdw3",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-4Xe-krr5": {
+   "source": "cnnnews18",
+   "createdUtc": 1797366286,
+   "code": "Dg-4Xe-krr5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-3-DqhFre": {
+   "source": "cnnnews18",
+   "createdUtc": 1797366118,
+   "code": "Dg-3-DqhFre",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-2LHBko6e": {
+   "source": "cnnnews18",
+   "createdUtc": 1797365136,
+   "code": "Dg-2LHBko6e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-1UlJEngx": {
+   "source": "cnnnews18",
+   "createdUtc": 1797364689,
+   "code": "Dg-1UlJEngx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-y8CYEins": {
+   "source": "cnnnews18",
+   "createdUtc": 1797363439,
+   "code": "Dg-y8CYEins",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-w4adkmOV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797362361,
+   "code": "Dg-w4adkmOV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-v1D0kkbh": {
+   "source": "cnnnews18",
+   "createdUtc": 1797361809,
+   "code": "Dg-v1D0kkbh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, and low local relevance."
+  },
+  "Dg-8Hd8sMz9": {
+   "source": "polimernews",
+   "createdUtc": 1797368292,
+   "code": "Dg-8Hd8sMz9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tasmac-overcharging-minister-vignesh",
+   "scene": "politics",
+   "head": [
+    "Minister Vignesh On Tasmac"
+   ],
+   "sub": "Action promised over Rs 10 extra charge in shops.",
+   "photo": "wine shop counter",
+   "caption": "⚠️ Are you being charged extra at TASMAC shops in your area? \n\n📋 Minister Vignesh stated that he personally witnessed customers being charged 10 rupees extra at TASMAC outlets across Chennai and other areas. \n\n🔍 Authorities have been monitoring this issue for the past three days and are compiling a list of shops violating the rules. \n\n⚖️ The minister assured that genuine grievances will be addressed and strict action will be taken if malpractice is confirmed.\n\nHave you noticed extra charges at your local shop? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "TASMAC",
+    "Minister Vignesh",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg-zdp_OUe8": {
+   "source": "polimernews",
+   "createdUtc": 1797363745,
+   "code": "Dg-zdp_OUe8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "manimuthar-falls-tourists-ban",
+   "scene": "weather",
+   "head": [
+    "Manimuthar Falls Ban"
+   ],
+   "sub": "Entry barred for tourists due to high water flow.",
+   "photo": "waterfall in forest",
+   "caption": "⚠️ Planning a trip to Manimuthar Falls? Tourists are currently barred from bathing.\n\n🌊 The Forest Department announced a complete ban on tourists entering the water following a sudden increase in water inflow at the popular attraction in Tirunelveli district.\n\n🚫 Authorities are monitoring the situation closely and safety measures remain in place until water levels recede.\n\nHave you ever visited this waterfall? 👇",
+   "tags": [
+    "Manimuthar Falls",
+    "Tirunelveli news",
+    "Tamil Nadu weather",
+    "Forest Department",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg-sYnPPaBf": {
+   "source": "polimernews",
+   "createdUtc": 1797360033,
+   "code": "Dg-sYnPPaBf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "caption too vague"
   }
  },
  "published": [
@@ -24446,5 +24557,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
