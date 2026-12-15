@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg3fPpBBoiJ": {
-   "source": "indiatoday",
-   "createdUtc": 1797118206,
-   "code": "Dg3fPpBBoiJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "Dg2Uneii5iy": {
    "source": "indianexpress",
    "createdUtc": 1797121802,
@@ -15,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Consumer commission medical negligence case in Delhi, unrelated to Chennai or Tamil Nadu."
-  },
-  "Dg2TO_ZiCzi": {
-   "source": "indianexpress",
-   "createdUtc": 1797118203,
-   "code": "Dg2TO_ZiCzi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Drug seizure at Bengaluru International Airport, unrelated to Chennai or Tamil Nadu."
   },
   "Dg3neUfhPNz": {
    "source": "timesnow",
@@ -57,13 +41,6 @@
    "createdUtc": 1797119956,
    "code": "Dg3ieMIEoUz",
    "rising": true,
-   "status": "unjudged"
-  },
-  "Dg3f51gibK1": {
-   "source": "cnnnews18",
-   "createdUtc": 1797118579,
-   "code": "Dg3f51gibK1",
-   "rising": false,
    "status": "unjudged"
   },
   "Dg3pYGpCsnn": {
@@ -23330,6 +23307,22 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "Dg_NqHlBPFE": {
+   "source": "ndtv",
+   "createdUtc": 1797377404,
+   "code": "Dg_NqHlBPFE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, routine business regulatory update"
+  },
+  "Dg-_4DsBUoo": {
+   "source": "ndtv",
+   "createdUtc": 1797370204,
+   "code": "Dg-_4DsBUoo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, political exchange from Maharashtra"
   }
  },
  "published": [
@@ -24532,5 +24525,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
