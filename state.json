@@ -22990,7 +22990,7 @@
    "createdUtc": 1797312046,
    "code": "Dg9Q6NXBLEt",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "rcb-goa-ipl-auction",
    "scene": "cricket",
@@ -23500,6 +23500,14 @@
    "source": "thanthitv",
    "scene": "politics",
    "at": 1797308121
+  },
+  {
+   "id": "Dg9Q6NXBLEt",
+   "mediaId": "18113292107620901",
+   "story": "rcb-goa-ipl-auction",
+   "source": "news7tamil",
+   "scene": "cricket",
+   "at": 1797315397
   }
  ],
  "log": [
@@ -24459,6 +24467,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797308106/sw4aw6sikojhyhvv6drs.jpg",
    "permalink": "https://www.instagram.com/p/Dg9JZ8ZDQpp/",
    "synced": true
+  },
+  {
+   "number": 88,
+   "at": 1797315397,
+   "headline": "IPL 2027 Mini Auction",
+   "caption": "🏏 Are you ready for the upcoming IPL auction action? \n\n📋 The mini auction for the 2027 IPL tournament is scheduled to take place tomorrow, December 16, in Goa. Teams will bid for players to strengthen their squads for the upcoming season.\n\n📍 Goa\n\nWhat are your expectations for your favourite team in this auction? 👇\n\n[IPL mini auction, Goa news, Chennai sports, IPL 2027, Tamil Nadu cricket]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "News7 Tamil",
+   "sourceUrl": "https://www.instagram.com/p/Dg9Q6NXBLEt/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797315382/gapvibrnwvx3cunzzq3q.jpg",
+   "permalink": "https://www.instagram.com/p/Dg9XSMTF1tJ/",
+   "synced": false
   }
  ],
  "cursor": 12
