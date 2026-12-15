@@ -1,177 +1,5 @@
 {
  "posts": {
-  "Dg1zHumHw4y": {
-   "source": "hindustantimes",
-   "createdUtc": 1797061501,
-   "code": "Dg1zHumHw4y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece about 19th-century history and liberalism, not a news event."
-  },
-  "Dg12IJQO-Ud": {
-   "source": "timesnow",
-   "createdUtc": 1797063187,
-   "code": "Dg12IJQO-Ud",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg12BO6p_oP": {
-   "source": "timesnow",
-   "createdUtc": 1797063077,
-   "code": "Dg12BO6p_oP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "maharashtra-acid-leak"
-  },
-  "Dg11ju7hHRc": {
-   "source": "timesnow",
-   "createdUtc": 1797062890,
-   "code": "Dg11ju7hHRc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg10ephI2TC": {
-   "source": "timesnow",
-   "createdUtc": 1797062307,
-   "code": "Dg10ephI2TC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg1zek3oNyU": {
-   "source": "timesnow",
-   "createdUtc": 1797061786,
-   "code": "Dg1zek3oNyU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg1zMk0ubPX": {
-   "source": "timesnow",
-   "createdUtc": 1797061605,
-   "code": "Dg1zMk0ubPX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg1y-MlBgcv": {
-   "source": "timesnow",
-   "createdUtc": 1797061524,
-   "code": "Dg1y-MlBgcv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg1y-uei4Hj": {
-   "source": "timesnow",
-   "createdUtc": 1797061496,
-   "code": "Dg1y-uei4Hj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "niagara-falls-modi-canada"
-  },
-  "Dg11truiONv": {
-   "source": "cnnnews18",
-   "createdUtc": 1797062905,
-   "code": "Dg11truiONv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope and lacks direct daily impact on local residents."
-  },
-  "Dg11THZxSxB": {
-   "source": "cnnnews18",
-   "createdUtc": 1797062722,
-   "code": "Dg11THZxSxB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg12RKxHEIa": {
-   "source": "polimernews",
-   "createdUtc": 1797063227,
-   "code": "Dg12RKxHEIa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: children, religion or caste conflict, elections (including results), and general promos/wishes do not meet appeal standards."
-  },
-  "Dg12OP1hWo0": {
-   "source": "polimernews",
-   "createdUtc": 1797063175,
-   "code": "Dg12OP1hWo0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "world-oldest-person-passes-away"
-  },
-  "Dg11wonuxKQ": {
-   "source": "polimernews",
-   "createdUtc": 1797063014,
-   "code": "Dg11wonuxKQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chennai-airport-railway-drug-check"
-  },
-  "Dg11gUhvJHZ": {
-   "source": "polimernews",
-   "createdUtc": 1797062878,
-   "code": "Dg11gUhvJHZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and reactions fall into appeal 1."
-  },
-  "Dg11GTJEva7": {
-   "source": "polimernews",
-   "createdUtc": 1797062619,
-   "code": "Dg11GTJEva7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "coimbatore-kanja-raid-hostels"
-  },
-  "Dg1z6xLBqGM": {
-   "source": "polimernews",
-   "createdUtc": 1797062074,
-   "code": "Dg1z6xLBqGM",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "cuddalore-veeranam-protest",
-   "scene": "general",
-   "head": [
-    "Farmers Block Road"
-   ],
-   "sub": "Demand water from Veeranam Lake.",
-   "photo": "dry agricultural land farmers road",
-   "caption": "🌾 Crops are drying up in Cuddalore!\n\n🚜 Farmers in Cuddalore have launched a road blockade protest for the second consecutive day demanding the release of water from the Veeranam Lake to save their crops.\n\n📍 The protest is taking place in Cuddalore district as local farmers struggle to protect their wilting agricultural fields.\n\n💧 Authorities have not yet announced a release date from the reservoir, leaving farmers anxious about their livelihood.\n\nHave you seen similar protests in your area? 👇\n\n[Cuddalore news, Tamil Nadu farmers, Veeranam lake, Tamil Nadu news, Cuddalore protest]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Cuddalore news",
-    "Tamil Nadu farmers",
-    "Veeranam lake",
-    "Tamil Nadu news",
-    "Cuddalore protest"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ],
-   "proof": null,
-   "photoPage": "https://www.flickr.com/photos/41284017@N08/27716541755",
-   "credit": "",
-   "publishingAt": 1797066913
-  },
-  "Dg1zSWsDOwW": {
-   "source": "polimernews",
-   "createdUtc": 1797061671,
-   "code": "Dg1zSWsDOwW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg15GMTomrI": {
    "source": "sunnews",
    "createdUtc": 1797064780,
@@ -191,37 +19,6 @@
    "source": "sunnews",
    "createdUtc": 1797064245,
    "code": "Dg14Qw7IgV9",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg12CEpIMO4": {
-   "source": "sunnews",
-   "createdUtc": 1797063116,
-   "code": "Dg12CEpIMO4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg11egsoP73": {
-   "source": "sunnews",
-   "createdUtc": 1797062787,
-   "code": "Dg11egsoP73",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
-  },
-  "Dg10QFGIEYS": {
-   "source": "sunnews",
-   "createdUtc": 1797062142,
-   "code": "Dg10QFGIEYS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg10QQ5iaP9": {
-   "source": "the_hindu",
-   "createdUtc": 1797062175,
-   "code": "Dg10QQ5iaP9",
    "rising": true,
    "status": "unjudged"
   },
@@ -385,13 +182,6 @@
    "flags": [
     "chennai"
    ]
-  },
-  "Dg11-goBIxK": {
-   "source": "newindianexpress",
-   "createdUtc": 1797063173,
-   "code": "Dg11-goBIxK",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg175frDCRL": {
    "source": "newstamil24x7digital",
@@ -764,13 +554,6 @@
    "source": "indiatoday",
    "createdUtc": 1797063788,
    "code": "Dg13ZdnkeX4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1zaV7idzF": {
-   "source": "indiatoday",
-   "createdUtc": 1797061733,
-   "code": "Dg1zaV7idzF",
    "rising": false,
    "status": "unjudged"
   },
@@ -22748,7 +22531,7 @@
    "createdUtc": 1797314545,
    "code": "Dg9VVsoBU17",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "tn-senior-citizens-spiritual-tour",
    "scene": "general",
@@ -22757,7 +22540,7 @@
    ],
    "sub": "Free full medical checkup for TN govt employees.",
    "photo": "medical health camp checkup",
-   "caption": "🩺 Tamil Nadu government employees received a surprise announcement regarding free full-body medical checkups.\n\n🏥 The special health camp initiative aims to ensure the well-being of secretariat and government staff.\n\n📍 The announcement was made at the Secretariat in Chennai.\n\n❓ Have you availed of such health camps before? 👇",
+   "caption": "🩺 Tamil Nadu government employees received a surprise announcement regarding free full-body medical checkups.\n\n🏥 The special health camp initiative aims to ensure the well-being of secretariat and government staff.\n\n📍 The announcement was made at the Secretariat in Chennai.\n\n❓ Have you availed of such health camps before? 👇\n\n[Tamil Nadu Govt, Chennai Secretariat, Govt employees health camp, Chennai news today, Tamil Nadu health]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "Tamil Nadu Govt",
     "Chennai Secretariat",
@@ -22769,7 +22552,12 @@
    "flags": [
     "chennai",
     "dailyLife"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg9VVsoBU17.jpg",
+   "photoPage": "https://www.flickr.com/photos/67163702@N07/28888312517",
+   "credit": "Photo: MONUSCO · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797322575/b9b2wzvdxif9diih8aik.jpg",
+   "publishingAt": 1797322487
   },
   "Dg9VlnKh36M": {
    "source": "sathiyamnews",
@@ -23593,6 +23381,166 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9kQXho-cU": {
+   "source": "sunnews",
+   "createdUtc": 1797322191,
+   "code": "Dg9kQXho-cU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and election results are skipped per guidelines."
+  },
+  "Dg9kNVbo4uq": {
+   "source": "sunnews",
+   "createdUtc": 1797322167,
+   "code": "Dg9kNVbo4uq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Elections and election results are skipped per guidelines."
+  },
+  "Dg9jYZ2IIgA": {
+   "source": "sunnews",
+   "createdUtc": 1797321809,
+   "code": "Dg9jYZ2IIgA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and political candidate conflicts without major policy changes are skipped."
+  },
+  "Dg9i_8TodBN": {
+   "source": "sunnews",
+   "createdUtc": 1797321532,
+   "code": "Dg9i_8TodBN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9h9a_oAKU": {
+   "source": "sunnews",
+   "createdUtc": 1797321063,
+   "code": "Dg9h9a_oAKU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9h9nNoraR": {
+   "source": "sunnews",
+   "createdUtc": 1797321033,
+   "code": "Dg9h9nNoraR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9h5J-D336": {
+   "source": "sunnews",
+   "createdUtc": 1797320948,
+   "code": "Dg9h5J-D336",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mnm-local-body-election"
+  },
+  "Dg9hazXj2tO": {
+   "source": "sunnews",
+   "createdUtc": 1797320700,
+   "code": "Dg9hazXj2tO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9jBNmirs-": {
+   "source": "the_hindu",
+   "createdUtc": 1797321818,
+   "code": "Dg9jBNmirs-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9haTsjS_P": {
+   "source": "the_hindu",
+   "createdUtc": 1797320696,
+   "code": "Dg9haTsjS_P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg9Xvq9CvSL": {
+   "source": "the_hindu",
+   "createdUtc": 1797316053,
+   "code": "Dg9Xvq9CvSL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9VOKrktrD": {
+   "source": "the_hindu",
+   "createdUtc": 1797314305,
+   "code": "Dg9VOKrktrD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9kn89Bs1C": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797322419,
+   "code": "Dg9kn89Bs1C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and election results are skipped per guidelines."
+  },
+  "Dg9kBjKBnVw": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797322083,
+   "code": "Dg9kBjKBnVw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Elections and election results are skipped per guidelines."
+  },
+  "Dg9j3B_h_nf": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797322005,
+   "code": "Dg9j3B_h_nf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9jwtLpbzb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797321931,
+   "code": "Dg9jwtLpbzb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9jnSdziJO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797321878,
+   "code": "Dg9jnSdziJO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anand-tvk-minister-speech"
+  },
+  "Dg9jlnxh8m6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797321850,
+   "code": "Dg9jlnxh8m6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9jhd2pdZY": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797321806,
+   "code": "Dg9jhd2pdZY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mnm-local-body-election"
+  },
+  "Dg9jPjcx7kr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797321671,
+   "code": "Dg9jPjcx7kr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
   }
  },
  "published": [
@@ -24751,5 +24699,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
