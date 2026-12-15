@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dg2ohlHBgWK": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797089561,
-   "code": "Dg2ohlHBgWK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Uttarakhand news lacks connection to daily life in Chennai or Tamil Nadu and falls below the appeal threshold."
-  },
-  "Dg2oMwjhN_h": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797089376,
-   "code": "Dg2oMwjhN_h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Too vague; the caption only mentions a question about a Norway event without explaining what happened."
-  },
-  "Dg2oRZwgcjU": {
-   "source": "newindianexpress",
-   "createdUtc": 1797089445,
-   "code": "Dg2oRZwgcjU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Canada diaspora event lacks sufficient local relevance to Tamil Nadu or Chennai."
-  },
   "Dg2tPUljLPc": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797092036,
@@ -290,22 +266,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "chamoli-wedding-vehicle-accident"
   },
-  "Dg2pAkDCtqP": {
-   "source": "indiatoday",
-   "createdUtc": 1797089870,
-   "code": "Dg2pAkDCtqP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and attacks"
-  },
-  "Dg2nF4biG9j": {
-   "source": "indiatoday",
-   "createdUtc": 1797088824,
-   "code": "Dg2nF4biG9j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg2ynwhCuTm": {
    "source": "abpnadu",
    "createdUtc": 1797094910,
@@ -522,15 +482,6 @@
    "status": "skipped",
    "reason": "out of coverage area"
   },
-  "Dg2mkt6hGWa": {
-   "source": "timesofindia",
-   "createdUtc": 1797088506,
-   "code": "Dg2mkt6hGWa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "abhishek-banerjee-convoy-attack"
-  },
   "Dg2rwwlBTmJ": {
    "source": "ndtv",
    "createdUtc": 1797096602,
@@ -632,14 +583,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, routine educational policy update from Delhi University"
   },
-  "Dg2Y1eHH8kd": {
-   "source": "hindustantimes",
-   "createdUtc": 1797088501,
-   "code": "Dg2Y1eHH8kd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime investigation outside Chennai or Tamil Nadu without local relevance"
-  },
   "Dg2pPouC57f": {
    "source": "indianexpress",
    "createdUtc": 1797096603,
@@ -653,14 +596,6 @@
    "code": "Dg2vNL3EfPa",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2oQD7EdTI": {
-   "source": "indianexpress",
-   "createdUtc": 1797089400,
-   "code": "Dg2oQD7EdTI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine interview and political statements without direct impact on Tamil Nadu or everyday life"
   },
   "Dg26KzoM8an": {
    "source": "timesnow",
@@ -872,23 +807,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Personal matter and social media controversy, not meeting local news relevance or impact criteria"
-  },
-  "Dg2odPQiDO7": {
-   "source": "cnnnews18",
-   "createdUtc": 1797089509,
-   "code": "Dg2odPQiDO7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime-related legal update, skipped under sensitive crime and court case restrictions"
-  },
-  "Dg2n3TXh7tb": {
-   "source": "cnnnews18",
-   "createdUtc": 1797089202,
-   "code": "Dg2n3TXh7tb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mp-stage-collapse"
   },
   "Dg26ry1lC6w": {
    "source": "polimernews",
@@ -23203,6 +23121,132 @@
    "code": "Dg-JY00hbqu",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-XwdAEbPd": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797349246,
+   "code": "Dg-XwdAEbPd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-XkdhBxU7": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797349156,
+   "code": "Dg-XkdhBxU7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-XJgeyvJW": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797349116,
+   "code": "Dg-XJgeyvJW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-XO95iB9L": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797349062,
+   "code": "Dg-XO95iB9L",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-WWiZmBBg": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797348756,
+   "code": "Dg-WWiZmBBg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-WcA_ho0K": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797348600,
+   "code": "Dg-WcA_ho0K",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-Vcl8BAoP": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797348073,
+   "code": "Dg-Vcl8BAoP",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-VOGfSSMN": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797347980,
+   "code": "Dg-VOGfSSMN",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-XweEgWgs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797349189,
+   "code": "Dg-XweEgWgs",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-VpGWAT3w": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797348081,
+   "code": "Dg-VpGWAT3w",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-SklcCLsf": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797346513,
+   "code": "Dg-SklcCLsf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Ri8KgX1I": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797346003,
+   "code": "Dg-Ri8KgX1I",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-RInngV4X": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797345717,
+   "code": "Dg-RInngV4X",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-QyDXgSZS": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797345533,
+   "code": "Dg-QyDXgSZS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Ql7GAXRE": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797345433,
+   "code": "Dg-Ql7GAXRE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-P7nDkaMr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797345114,
+   "code": "Dg-P7nDkaMr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-TQDIIDhL": {
+   "source": "thenewsminute",
+   "createdUtc": 1797346804,
+   "code": "Dg-TQDIIDhL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-LoFlBfTL": {
+   "source": "thenewsminute",
+   "createdUtc": 1797342830,
+   "code": "Dg-LoFlBfTL",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24405,5 +24449,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
