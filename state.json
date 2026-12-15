@@ -1,22 +1,5 @@
 {
  "posts": {
-  "Dg288ugB9_t": {
-   "source": "ndtv",
-   "createdUtc": 1797105601,
-   "code": "Dg288ugB9_t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
-  },
-  "Dg3HzrOCTqf": {
-   "source": "indianexpress",
-   "createdUtc": 1797106023,
-   "code": "Dg3HzrOCTqf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
-  },
   "Dg3LsmUCepp": {
    "source": "timesnow",
    "createdUtc": 1797108042,
@@ -70,15 +53,6 @@
    "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
    "story": "modi-canada-visit"
   },
-  "Dg3GVtDFDXA": {
-   "source": "cnnnews18",
-   "createdUtc": 1797105176,
-   "code": "Dg3GVtDFDXA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
-  },
   "Dg3SxzQAbYs": {
    "source": "polimernews",
    "createdUtc": 1797111737,
@@ -99,13 +73,6 @@
    "createdUtc": 1797109339,
    "code": "Dg3OPbXj2ke",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3IWMOhS8D": {
-   "source": "polimernews",
-   "createdUtc": 1797106296,
-   "code": "Dg3IWMOhS8D",
-   "rising": true,
    "status": "unjudged"
   },
   "Dg3YaH1kb6u": {
@@ -23143,6 +23110,94 @@
    "rising": false,
    "status": "skipped",
    "reason": "Promos, show clips, or questions without news substance"
+  },
+  "Dg-sf7pmwYp": {
+   "source": "timesofindia",
+   "createdUtc": 1797360096,
+   "code": "Dg-sf7pmwYp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg-r3wAgY8w": {
+   "source": "timesofindia",
+   "createdUtc": 1797359774,
+   "code": "Dg-r3wAgY8w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg-kcTcEm2u": {
+   "source": "timesofindia",
+   "createdUtc": 1797355801,
+   "code": "Dg-kcTcEm2u",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-yGa6k3NF": {
+   "source": "ndtv",
+   "createdUtc": 1797363001,
+   "code": "Dg-yGa6k3NF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg-w9v1M47i": {
+   "source": "ndtv",
+   "createdUtc": 1797362658,
+   "code": "Dg-w9v1M47i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, or channel news"
+  },
+  "Dg-us_qEznW": {
+   "source": "ndtv",
+   "createdUtc": 1797361202,
+   "code": "Dg-us_qEznW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Promos, show clips, or entertainment gossip"
+  },
+  "Dg-p6PcBXZp": {
+   "source": "ndtv",
+   "createdUtc": 1797359906,
+   "code": "Dg-p6PcBXZp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg-qqUQzsMB": {
+   "source": "ndtv",
+   "createdUtc": 1797359182,
+   "code": "Dg-qqUQzsMB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations or incidents outside Chennai/Tamil Nadu"
+  },
+  "Dg-pOxCM5S0": {
+   "source": "ndtv",
+   "createdUtc": 1797358460,
+   "code": "Dg-pOxCM5S0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, or channel news"
+  },
+  "Dg-nK9cMU8k": {
+   "source": "ndtv",
+   "createdUtc": 1797357324,
+   "code": "Dg-nK9cMU8k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, or interviews"
+  },
+  "Dg-l9EWguS7": {
+   "source": "ndtv",
+   "createdUtc": 1797356671,
+   "code": "Dg-l9EWguS7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -24345,5 +24400,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
