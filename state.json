@@ -23040,7 +23040,7 @@
    "createdUtc": 1797335490,
    "code": "Dg99lJUHIWe",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "chennai-music-academy-vijay",
    "scene": "cinema",
@@ -23280,14 +23280,6 @@
  },
  "published": [
   {
-   "id": "Dg1t7-ezxW6",
-   "mediaId": "17999317578060193",
-   "story": "uttarakhand-gangotri-snowfall",
-   "source": "hindustantimes",
-   "scene": "weather",
-   "at": 1797074162
-  },
-  {
    "id": "Dg2TxAMDF7J",
    "mediaId": "18458323423125301",
    "story": "shubman-gill-world-cups",
@@ -23462,6 +23454,14 @@
    "source": "thanthitv",
    "scene": "business",
    "at": 1797328126
+  },
+  {
+   "id": "Dg99lJUHIWe",
+   "mediaId": "18108963392010483",
+   "story": "chennai-music-academy-vijay",
+   "source": "news18tamilnadu",
+   "scene": "cinema",
+   "at": 1797338779
   }
  ],
  "log": [
@@ -24454,6 +24454,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797328115/ytd5dg7nvvbhtkzc9nrz.jpg",
    "permalink": "https://www.instagram.com/p/Dg9vkZ1lP-w/",
    "synced": true
+  },
+  {
+   "number": 91,
+   "at": 1797338779,
+   "headline": "Vijay at Music Academy",
+   "caption": "🎵 Did you know the Chennai Music Academy is celebrating its 100th year?\n\n🏢 Chief Minister Vijay arrived in Chennai to inaugurate the grand 100th-year conference and music festival of the institution.\n\n🎉 The event marks a major milestone for the cultural landmark, drawing prominent artists and dignitaries to the city.\n\nHave you attended a concert at the Music Academy yet? 👇\n\n[Chennai news today, Tamil Nadu news, Music Academy Chennai, CM Vijay, Chennai music festival]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "News18 Tamil Nadu",
+   "sourceUrl": "https://www.instagram.com/p/Dg99lJUHIWe/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797338766/ga0b2ivqhl0eguwmeowd.jpg",
+   "permalink": "https://www.instagram.com/p/Dg-D4qWF1h9/",
+   "synced": false
   }
  ],
  "cursor": 11
