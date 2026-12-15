@@ -1,94 +1,5 @@
 {
  "posts": {
-  "Dg2OVHKJfxW": {
-   "source": "cnnnews18",
-   "createdUtc": 1797075811,
-   "code": "Dg2OVHKJfxW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2NFUOgcdO": {
-   "source": "cnnnews18",
-   "createdUtc": 1797075230,
-   "code": "Dg2NFUOgcdO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or generic explanatory pieces"
-  },
-  "Dg2L_SMiOgm": {
-   "source": "cnnnews18",
-   "createdUtc": 1797074583,
-   "code": "Dg2L_SMiOgm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2Lo_nMQcw": {
-   "source": "cnnnews18",
-   "createdUtc": 1797074444,
-   "code": "Dg2Lo_nMQcw",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2Nt1lmgEa": {
-   "source": "polimernews",
-   "createdUtc": 1797075490,
-   "code": "Dg2Nt1lmgEa",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2MUv-DYVf": {
-   "source": "polimernews",
-   "createdUtc": 1797074787,
-   "code": "Dg2MUv-DYVf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2NsFjolIM": {
-   "source": "sunnews",
-   "createdUtc": 1797075479,
-   "code": "Dg2NsFjolIM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or sports scores outside local relevance"
-  },
-  "Dg2NScFoibJ": {
-   "source": "sunnews",
-   "createdUtc": 1797075269,
-   "code": "Dg2NScFoibJ",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2NDZOyMmp": {
-   "source": "sunnews",
-   "createdUtc": 1797075173,
-   "code": "Dg2NDZOyMmp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2M26Qo163": {
-   "source": "sunnews",
-   "createdUtc": 1797075043,
-   "code": "Dg2M26Qo163",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2LDRzIvU3": {
-   "source": "sunnews",
-   "createdUtc": 1797074173,
-   "code": "Dg2LDRzIvU3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2OK88CRl5": {
-   "source": "the_hindu",
-   "createdUtc": 1797075828,
-   "code": "Dg2OK88CRl5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg2RkxXpny2": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797077516,
@@ -344,13 +255,6 @@
    "source": "newindianexpress",
    "createdUtc": 1797077127,
    "code": "Dg2Qv6ahggt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2MzE_tUPJ": {
-   "source": "newindianexpress",
-   "createdUtc": 1797075009,
-   "code": "Dg2MzE_tUPJ",
    "rising": false,
    "status": "unjudged"
   },
@@ -951,14 +855,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and outside our core local focus."
   },
-  "Dg2AdPPAhhl": {
-   "source": "timesofindia",
-   "createdUtc": 1797075003,
-   "code": "Dg2AdPPAhhl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related."
-  },
   "Dg2fw0EBTNM": {
    "source": "ndtv",
    "createdUtc": 1797084380,
@@ -979,14 +875,6 @@
    "code": "Dg2SdCKJy5T",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2NfVvzC8V": {
-   "source": "ndtv",
-   "createdUtc": 1797075487,
-   "code": "Dg2NfVvzC8V",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related."
   },
   "Dg2JbDYTWKu": {
    "source": "hindustantimes",
@@ -23510,6 +23398,159 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg96IZmjWNk": {
+   "source": "the_hindu",
+   "createdUtc": 1797333656,
+   "code": "Dg96IZmjWNk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "CRPF caste reporting directive is a national administrative matter without direct Chennai connection"
+  },
+  "Dg94VsEi7W7": {
+   "source": "the_hindu",
+   "createdUtc": 1797332796,
+   "code": "Dg94VsEi7W7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9vQejCT8t": {
+   "source": "the_hindu",
+   "createdUtc": 1797328001,
+   "code": "Dg9vQejCT8t",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9tBuGjfZm": {
+   "source": "the_hindu",
+   "createdUtc": 1797326786,
+   "code": "Dg9tBuGjfZm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg98UMUpYNj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797334930,
+   "code": "Dg98UMUpYNj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dindigul water protest is too minor for main regional feed"
+  },
+  "Dg98Pxph-3S": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797334807,
+   "code": "Dg98Pxph-3S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Animal feature, no direct news appeal"
+  },
+  "Dg97wGzhpnL": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797334541,
+   "code": "Dg97wGzhpnL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "General aviation news without direct Tamil Nadu or major national impact"
+  },
+  "Dg960dSlajT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797334044,
+   "code": "Dg960dSlajT",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague medical achievement caption without specific details"
+  },
+  "Dg96GXEJRbb": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797333705,
+   "code": "Dg96GXEJRbb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Chhattisgarh assembly secretariat protest is outside Tamil Nadu"
+  },
+  "Dg942QgprNA": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797332987,
+   "code": "Dg942QgprNA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dg94tFYJAGT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797332959,
+   "code": "Dg94tFYJAGT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "droupadi-murmu-rameswaram-visit"
+  },
+  "Dg93kQSpQBu": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797332314,
+   "code": "Dg93kQSpQBu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
+  },
+  "Dg97fvqAS4N": {
+   "source": "thanthitv",
+   "createdUtc": 1797334373,
+   "code": "Dg97fvqAS4N",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Chhattisgarh assembly protest is outside Tamil Nadu and daily life scope"
+  },
+  "Dg966u-AYG1": {
+   "source": "thanthitv",
+   "createdUtc": 1797334069,
+   "code": "Dg966u-AYG1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg96kxzCCJM": {
+   "source": "thanthitv",
+   "createdUtc": 1797333923,
+   "code": "Dg96kxzCCJM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg96MxXk9bB": {
+   "source": "thanthitv",
+   "createdUtc": 1797333731,
+   "code": "Dg96MxXk9bB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mrk-panneerselvam-tvk-vijay"
+  },
+  "Dg95_JYgexR": {
+   "source": "thanthitv",
+   "createdUtc": 1797333581,
+   "code": "Dg95_JYgexR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg95ybtmX9c": {
+   "source": "thanthitv",
+   "createdUtc": 1797333545,
+   "code": "Dg95ybtmX9c",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9542MAXfo": {
+   "source": "thanthitv",
+   "createdUtc": 1797333530,
+   "code": "Dg9542MAXfo",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg94hqSgfZU": {
+   "source": "thanthitv",
+   "createdUtc": 1797332815,
+   "code": "Dg94hqSgfZU",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24690,5 +24731,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
