@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dg1ZV3ABnnK": {
-   "source": "timesofindia",
-   "createdUtc": 1797048004,
-   "code": "Dg1ZV3ABnnK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
-  "Dg1ak0oH8W9": {
-   "source": "hindustantimes",
-   "createdUtc": 1797048663,
-   "code": "Dg1ak0oH8W9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
-  "Dg1ZTPDz15h": {
-   "source": "hindustantimes",
-   "createdUtc": 1797048007,
-   "code": "Dg1ZTPDz15h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
   "Dg1eJEDiwrd": {
    "source": "indianexpress",
    "createdUtc": 1797050552,
@@ -43,35 +19,6 @@
    "source": "timesnow",
    "createdUtc": 1797049924,
    "code": "Dg1c9BUFsQ_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1Z90NwfFo": {
-   "source": "timesnow",
-   "createdUtc": 1797048394,
-   "code": "Dg1Z90NwfFo",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1aFWzBVbx": {
-   "source": "cnnnews18",
-   "createdUtc": 1797048605,
-   "code": "Dg1aFWzBVbx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "opinion"
-  },
-  "Dg1Zzobp3cc": {
-   "source": "cnnnews18",
-   "createdUtc": 1797048419,
-   "code": "Dg1Zzobp3cc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1Yq3Qh3G1": {
-   "source": "cnnnews18",
-   "createdUtc": 1797047719,
-   "code": "Dg1Yq3Qh3G1",
    "rising": false,
    "status": "unjudged"
   },
@@ -118,21 +65,6 @@
    "code": "Dg1bYzoFwED",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1awMHl8g3": {
-   "source": "polimernews",
-   "createdUtc": 1797048770,
-   "code": "Dg1awMHl8g3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1ZZ5WjTuc": {
-   "source": "polimernews",
-   "createdUtc": 1797048089,
-   "code": "Dg1ZZ5WjTuc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
   },
   "Dg1hlBUIifG": {
    "source": "sunnews",
@@ -182,14 +114,6 @@
    "code": "Dg1bqoMIW55",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1Zv4hoiQO": {
-   "source": "sunnews",
-   "createdUtc": 1797048247,
-   "code": "Dg1Zv4hoiQO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
   },
   "Dg1fHn_jTQc": {
    "source": "the_hindu",
@@ -348,22 +272,6 @@
    "code": "Dg1eBD_BarY",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1ZY2FByHn": {
-   "source": "newindianexpress",
-   "createdUtc": 1797048077,
-   "code": "Dg1ZY2FByHn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1Xs6-BH0m": {
-   "source": "newindianexpress",
-   "createdUtc": 1797047173,
-   "code": "Dg1Xs6-BH0m",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics or not relevant enough to Chennai/Tamil Nadu daily life, national diaspora news without local impact."
   },
   "Dg1ocbjR1D8": {
    "source": "newstamil24x7digital",
@@ -22428,7 +22336,7 @@
    "createdUtc": 1797298495,
    "code": "Dg83AjjEahE",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 2,
    "story": "vck-ravikumar-delimitation",
    "scene": "politics",
@@ -22437,7 +22345,7 @@
    ],
    "sub": "VCK leader asks what 39 MPs achieved for the state.",
    "photo": "Thirumavalavan press meet",
-   "caption": "🗣️ VCK leader Thirumavalavan raised questions over the effectiveness of having 39 MPs, asking what was achieved and what difference 59 would make.\n\n📍 The remarks were made regarding issues including CAA and the citizenship of Sri Lankan Tamils.\n\nDo you agree with this view? 👇",
+   "caption": "🗣️ VCK leader Thirumavalavan raised questions over the effectiveness of having 39 MPs, asking what was achieved and what difference 59 would make.\n\n📍 The remarks were made regarding issues including CAA and the citizenship of Sri Lankan Tamils.\n\nDo you agree with this view? 👇\n\n[Thirumavalavan, VCK party, Tamil Nadu politics, Chennai current affairs, DMK news]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
    "tags": [
     "Thirumavalavan",
     "VCK party",
@@ -22448,7 +22356,12 @@
    "urgent": false,
    "flags": [
     "politics"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg83AjjEahE.jpg",
+   "photoPage": "",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797308106/sw4aw6sikojhyhvv6drs.jpg",
+   "publishingAt": 1797308087
   },
   "Dg82304COiK": {
    "source": "thanthitv",
@@ -23130,6 +23043,136 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "india-us-trade-deal"
+  },
+  "Dg89eHWkWrc": {
+   "source": "indianexpress",
+   "createdUtc": 1797305402,
+   "code": "Dg89eHWkWrc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "Dg9LKU-EvuJ": {
+   "source": "indianexpress",
+   "createdUtc": 1797301802,
+   "code": "Dg9LKU-EvuJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Appeals below 2 (routine political statement / statement)"
+  },
+  "Dg7Z-dBCl9r": {
+   "source": "indianexpress",
+   "createdUtc": 1797298202,
+   "code": "Dg7Z-dBCl9r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Appeals below 2 (routine local shopping event)"
+  },
+  "Dg9IVVVHlG7": {
+   "source": "timesnow",
+   "createdUtc": 1797307578,
+   "code": "Dg9IVVVHlG7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9GbnuFhqL": {
+   "source": "timesnow",
+   "createdUtc": 1797306551,
+   "code": "Dg9GbnuFhqL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9E-65lp6_": {
+   "source": "timesnow",
+   "createdUtc": 1797305791,
+   "code": "Dg9E-65lp6_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9DntkOVdp": {
+   "source": "timesnow",
+   "createdUtc": 1797305102,
+   "code": "Dg9DntkOVdp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9CtuSlNOD": {
+   "source": "timesnow",
+   "createdUtc": 1797304602,
+   "code": "Dg9CtuSlNOD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9B6ITI6LS": {
+   "source": "timesnow",
+   "createdUtc": 1797304227,
+   "code": "Dg9B6ITI6LS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9AZ-8RAm-": {
+   "source": "timesnow",
+   "createdUtc": 1797303411,
+   "code": "Dg9AZ-8RAm-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-trump-xi-g20"
+  },
+  "Dg8_BtthVpT": {
+   "source": "timesnow",
+   "createdUtc": 1797302670,
+   "code": "Dg8_BtthVpT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9GjTPjByL": {
+   "source": "cnnnews18",
+   "createdUtc": 1797306614,
+   "code": "Dg9GjTPjByL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9Fh7BCYn1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797306078,
+   "code": "Dg9Fh7BCYn1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Dl0DiG0R": {
+   "source": "cnnnews18",
+   "createdUtc": 1797305061,
+   "code": "Dg9Dl0DiG0R",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9B_HGj3cV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797304258,
+   "code": "Dg9B_HGj3cV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9AUQ4DvYG": {
+   "source": "cnnnews18",
+   "createdUtc": 1797303345,
+   "code": "Dg9AUQ4DvYG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8-vV1mVPU": {
+   "source": "cnnnews18",
+   "createdUtc": 1797302518,
+   "code": "Dg8-vV1mVPU",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24250,5 +24293,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
