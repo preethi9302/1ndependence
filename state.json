@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg3DyTvhyoP": {
-   "source": "indiatoday",
-   "createdUtc": 1797103806,
-   "code": "Dg3DyTvhyoP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Uttar Pradesh state assembly news does not affect Chennai or Tamil Nadu and falls below the appeal threshold for local readers."
-  },
   "Dg288ugB9_t": {
    "source": "ndtv",
    "createdUtc": 1797105601,
@@ -29,13 +21,6 @@
    "source": "timesnow",
    "createdUtc": 1797108042,
    "code": "Dg3LsmUCepp",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3CqCpoy3S": {
-   "source": "timesnow",
-   "createdUtc": 1797103245,
-   "code": "Dg3CqCpoy3S",
    "rising": false,
    "status": "unjudged"
   },
@@ -93,15 +78,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
-  },
-  "Dg3CcfoiF3f": {
-   "source": "cnnnews18",
-   "createdUtc": 1797103168,
-   "code": "Dg3CcfoiF3f",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
-   "story": "modi-canada-visit"
   },
   "Dg3SxzQAbYs": {
    "source": "polimernews",
@@ -23086,6 +23062,87 @@
    "code": "Dg-byHXhb-K",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg-yHVrBtTk": {
+   "source": "indiatoday",
+   "createdUtc": 1797363006,
+   "code": "Dg-yHVrBtTk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, promos, wishes, or celebrity spotting"
+  },
+  "Dg-vLZUyR_2": {
+   "source": "indiatoday",
+   "createdUtc": 1797362129,
+   "code": "Dg-vLZUyR_2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-rKamywKW": {
+   "source": "indiatoday",
+   "createdUtc": 1797359403,
+   "code": "Dg-rKamywKW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations or police investigations without a major Chennai/TN impact"
+  },
+  "Dg-pxrXy2vY": {
+   "source": "indiatoday",
+   "createdUtc": 1797358640,
+   "code": "Dg-pxrXy2vY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, routine development update"
+  },
+  "Dg-phieSOfF": {
+   "source": "indiatoday",
+   "createdUtc": 1797358544,
+   "code": "Dg-phieSOfF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news, international politics"
+  },
+  "Dg-pGXFSHn_": {
+   "source": "indiatoday",
+   "createdUtc": 1797358356,
+   "code": "Dg-pGXFSHn_",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-nNCIDQCX": {
+   "source": "indiatoday",
+   "createdUtc": 1797357272,
+   "code": "Dg-nNCIDQCX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries or religious celebrations outside Tamil Nadu"
+  },
+  "Dg-l7oBmKrK": {
+   "source": "indiatoday",
+   "createdUtc": 1797356620,
+   "code": "Dg-l7oBmKrK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Show clips, celebrity personal interviews, promos"
+  },
+  "Dg-is-Eo4KW": {
+   "source": "abpnadu",
+   "createdUtc": 1797355034,
+   "code": "Dg-is-Eo4KW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nithya-raman-los-angeles-mayor"
+  },
+  "Dg-gQashpyB": {
+   "source": "abpnadu",
+   "createdUtc": 1797353646,
+   "code": "Dg-gQashpyB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, or questions without news substance"
   }
  },
  "published": [
@@ -24288,5 +24345,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
