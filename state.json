@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dg1Up9ikT1i": {
-   "source": "indiatoday",
-   "createdUtc": 1797045573,
-   "code": "Dg1Up9ikT1i",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Children",
-   "story": "puducherry-child-death"
-  },
-  "Dg1UZB1JVop": {
-   "source": "abpnadu",
-   "createdUtc": 1797045435,
-   "code": "Dg1UZB1JVop",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1XZO6TIvT": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797047012,
-   "code": "Dg1XZO6TIvT",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg1ZV3ABnnK": {
    "source": "timesofindia",
    "createdUtc": 1797048004,
@@ -31,30 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "niagara-falls-modi-canada"
-  },
-  "Dg1V5p_kphs": {
-   "source": "timesofindia",
-   "createdUtc": 1797046201,
-   "code": "Dg1V5p_kphs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
-  "Dg1UM_IBp2R": {
-   "source": "timesofindia",
-   "createdUtc": 1797045306,
-   "code": "Dg1UM_IBp2R",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1WlnoMv21": {
-   "source": "ndtv",
-   "createdUtc": 1797046629,
-   "code": "Dg1WlnoMv21",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg1ak0oH8W9": {
    "source": "hindustantimes",
@@ -72,14 +24,6 @@
    "status": "skipped",
    "reason": "niagara-falls-modi-canada"
   },
-  "Dg1QFqHstQI": {
-   "source": "hindustantimes",
-   "createdUtc": 1797045304,
-   "code": "Dg1QFqHstQI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1eJEDiwrd": {
    "source": "indianexpress",
    "createdUtc": 1797050552,
@@ -94,14 +38,6 @@
    "code": "DgzwJ79Cq0y",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg1V61MJ33s": {
-   "source": "indianexpress",
-   "createdUtc": 1797046206,
-   "code": "Dg1V61MJ33s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg1c9BUFsQ_": {
    "source": "timesnow",
@@ -137,37 +73,6 @@
    "createdUtc": 1797047719,
    "code": "Dg1Yq3Qh3G1",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1XTncP9w4": {
-   "source": "cnnnews18",
-   "createdUtc": 1797046986,
-   "code": "Dg1XTncP9w4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mp-stage-collapse"
-  },
-  "Dg1W0R3oGai": {
-   "source": "cnnnews18",
-   "createdUtc": 1797046706,
-   "code": "Dg1W0R3oGai",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1WA2lBTEF": {
-   "source": "cnnnews18",
-   "createdUtc": 1797046288,
-   "code": "Dg1WA2lBTEF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg1VOJZIL4m": {
-   "source": "cnnnews18",
-   "createdUtc": 1797045869,
-   "code": "Dg1VOJZIL4m",
-   "rising": true,
    "status": "unjudged"
   },
   "Dg1eQlxD4t8": {
@@ -293,14 +198,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: children"
-  },
-  "Dg1VWVfkiJP": {
-   "source": "the_hindu",
-   "createdUtc": 1797045936,
-   "code": "Dg1VWVfkiJP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict"
   },
   "Dg1lI7XpmFT": {
    "source": "puthiyathalaimurai",
@@ -22970,6 +22867,269 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9FGgkEhWC": {
+   "source": "timesofindia",
+   "createdUtc": 1797305854,
+   "code": "Dg9FGgkEhWC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9Asdokgn3": {
+   "source": "timesofindia",
+   "createdUtc": 1797303543,
+   "code": "Dg9Asdokgn3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg89q4IS0I3": {
+   "source": "timesofindia",
+   "createdUtc": 1797302066,
+   "code": "Dg89q4IS0I3",
+   "rising": true,
+   "status": "skipped",
+   "reason": "temple tradition post"
+  },
+  "Dg7ZxbxA4G3": {
+   "source": "timesofindia",
+   "createdUtc": 1797300003,
+   "code": "Dg7ZxbxA4G3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "delhi-kalindi-kunj-accident",
+   "scene": "general",
+   "head": [
+    "Dogs Stop Flight"
+   ],
+   "sub": "Air India Express flight aborts landing approach.",
+   "photo": "airplane landing runway airport",
+   "caption": "🐕 Two dogs on the runway forced an Air India Express flight to abort its landing approach.\n\n✈️ Flight IX1391 from Delhi to Srinagar was about a mile away from landing when air traffic control alerted the pilot about the animals on the runway.\n\n🛑 The pilot immediately aborted the approach before reaching Srinagar airport to ensure flight safety.\n\nHave you ever heard of a flight delay due to animals? 👇",
+   "tags": [
+    "Air India Express",
+    "Srinagar airport news",
+    "Chennai flight updates",
+    "Tamil Nadu aviation",
+    "flight safety alert"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg9ERwqhFJU": {
+   "source": "ndtv",
+   "createdUtc": 1797305405,
+   "code": "Dg9ERwqhFJU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9AobHDvP2": {
+   "source": "ndtv",
+   "createdUtc": 1797303510,
+   "code": "Dg9AobHDvP2",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg89Y35hxur": {
+   "source": "ndtv",
+   "createdUtc": 1797303001,
+   "code": "Dg89Y35hxur",
+   "rising": false,
+   "status": "skipped",
+   "reason": "feature story"
+  },
+  "Dg82hIDh5j-": {
+   "source": "ndtv",
+   "createdUtc": 1797301803,
+   "code": "Dg82hIDh5j-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg82h6VhLvx": {
+   "source": "ndtv",
+   "createdUtc": 1797300302,
+   "code": "Dg82h6VhLvx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9ETFChlZR": {
+   "source": "ndtv",
+   "createdUtc": 1797298201,
+   "code": "Dg9ETFChlZR",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-miami-exhibition",
+   "scene": "national",
+   "head": [
+    "G20 Miami Venue"
+   ],
+   "sub": "Trump defends hosting G20 summit at luxury resort.",
+   "photo": "luxury golf resort Miami",
+   "caption": "⛳ US President Donald Trump is facing questions over hosting the G20 Summit at his luxury golf resort in Miami.\n\n🌴 Defending the choice during the G20 plenary session, Trump described Trump National Doral Miami as a convenient and successful location near the international airport.\n\n✈️ World leaders gathered at the property for the international meeting.\n\nWhat do you think of this venue choice? 👇",
+   "tags": [
+    "Donald Trump G20",
+    "Miami G20 summit",
+    "Chennai world news",
+    "Tamil Nadu updates",
+    "Trump Doral resort"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg8xZEsB3R5": {
+   "source": "ndtv",
+   "createdUtc": 1797295504,
+   "code": "Dg8xZEsB3R5",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "Trump Praises India"
+   ],
+   "sub": "US President highlights affection and strategic ties.",
+   "photo": "American and Indian flags",
+   "caption": "🇺🇸 US President Donald Trump expressed great affection for India following the announcement of the interim trade agreement.\n\n💬 Responding to media questions about strategic ties, Trump stated that such trade agreements deepen bilateral relations and strengthen America's affection for India.\n\n🤝 The remarks came during the G20 Summit in Miami.\n\nHow will this impact future partnerships? 👇",
+   "tags": [
+    "India US trade deal",
+    "Donald Trump interview",
+    "Chennai economic news",
+    "Tamil Nadu foreign policy",
+    "G20 Miami summit"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9CkGrH7kO": {
+   "source": "hindustantimes",
+   "createdUtc": 1797304502,
+   "code": "Dg9CkGrH7kO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "opinion piece"
+  },
+  "Dg9BfExnwhG": {
+   "source": "hindustantimes",
+   "createdUtc": 1797303958,
+   "code": "Dg9BfExnwhG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "history article"
+  },
+  "Dg89SndHzxR": {
+   "source": "hindustantimes",
+   "createdUtc": 1797301758,
+   "code": "Dg89SndHzxR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "news roundup list"
+  },
+  "Dg88C9XR4K9": {
+   "source": "hindustantimes",
+   "createdUtc": 1797301151,
+   "code": "Dg88C9XR4K9",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "Piyush Goyal calls bilateral trade pact historic.",
+   "photo": "cargo ship ocean port",
+   "caption": "🤝 A historic bilateral trade agreement between India and the US has been concluded.\n\n🇮🇳 Union Minister of Commerce and Industry Piyush Goyal stated that the agreement marks a moment that will be remembered for its contribution to Viksit Bharat 2047.\n\n🇺🇸 He added that the deal demonstrates India's position as an emerging superpower and reflects the commitment of 140 crore Indians to improve citizen lives.\n\nWhat are your thoughts on this trade pact? 👇",
+   "tags": [
+    "India US trade deal",
+    "Piyush Goyal news",
+    "Tamil Nadu business",
+    "Chennai trade news",
+    "Viksit Bharat 2047"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg8564En-BZ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797299991,
+   "code": "Dg8564En-BZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "PM Modi and US President Trump conclude negotiations.",
+   "photo": "handshake business meeting",
+   "caption": "🤝 India and the US have successfully concluded negotiations on a Bilateral Trade Agreement.\n\n🇺🇸 The agreement was finalized in Miami in the presence of Prime Minister Narendra Modi and US President Donald Trump.\n\n📈 Prime Minister Modi stated on social media that the deal will boost farmers, fishermen, MSMEs, and startups while enhancing exports and creating jobs.\n\nHow will this trade deal impact local businesses? 👇",
+   "tags": [
+    "India US trade deal",
+    "Narendra Modi news",
+    "Donald Trump Miami",
+    "Chennai business updates",
+    "Tamil Nadu exports"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg7UvcUnwgS": {
+   "source": "hindustantimes",
+   "createdUtc": 1797299101,
+   "code": "Dg7UvcUnwgS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg832wSuk3z": {
+   "source": "hindustantimes",
+   "createdUtc": 1797298934,
+   "code": "Dg832wSuk3z",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "PM Modi Hails Deal"
+   ],
+   "sub": "Prime Minister calls India-US trade pact historic.",
+   "photo": "prime minister speech podium",
+   "caption": "🇮🇳 Prime Minister Narendra Modi has hailed the newly concluded India-US trade deal as historic.\n\n💼 Speaking on the agreement, he assured guarantees for new ventures and highlighted its immense significance for bilateral trade and business ties.\n\n🤝 The pact is expected to strengthen economic cooperation between the two nations.\n\nWill this agreement boost investments in our state? 👇",
+   "tags": [
+    "India US trade deal",
+    "Narendra Modi speech",
+    "Chennai economy news",
+    "Tamil Nadu business",
+    "bilateral trade pact"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg82ONGB_Ju": {
+   "source": "hindustantimes",
+   "createdUtc": 1797298081,
+   "code": "Dg82ONGB_Ju",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "india-us-trade-deal"
   }
  },
  "published": [
@@ -24090,5 +24250,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
