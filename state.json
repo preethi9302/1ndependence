@@ -1,89 +1,5 @@
 {
  "posts": {
-  "Dg2v6WJhU_I": {
-   "source": "news7tamil",
-   "createdUtc": 1797093418,
-   "code": "Dg2v6WJhU_I",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Holiday"
-   ],
-   "sub": "Vandalur Zoo remains closed tomorrow.",
-   "photo": "zoo entrance gate",
-   "caption": "🐅 Will Vandalur Zoo remain closed tomorrow too?\n\n🦁 The park holiday has been extended, according to the latest update.\n\n📍 Vandalur, Chennai, Tamil Nadu.\n\nHave you planned a visit to the zoo this week? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Zoo leave",
-    "Tiger escape Chennai"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg2vqHABCUf": {
-   "source": "news7tamil",
-   "createdUtc": 1797093285,
-   "code": "Dg2vqHABCUf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2vXf3BFMy": {
-   "source": "news7tamil",
-   "createdUtc": 1797093133,
-   "code": "Dg2vXf3BFMy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2ugn-CFzq": {
-   "source": "news7tamil",
-   "createdUtc": 1797092730,
-   "code": "Dg2ugn-CFzq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2uibVhLMS": {
-   "source": "news7tamil",
-   "createdUtc": 1797092698,
-   "code": "Dg2uibVhLMS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2thx3hhFg": {
-   "source": "news7tamil",
-   "createdUtc": 1797092168,
-   "code": "Dg2thx3hhFg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2unyAyANY": {
-   "source": "indiatoday",
-   "createdUtc": 1797092792,
-   "code": "Dg2unyAyANY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2tdKPytR-": {
-   "source": "indiatoday",
-   "createdUtc": 1797092133,
-   "code": "Dg2tdKPytR-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic / border security conflict"
-  },
   "Dg2ynwhCuTm": {
    "source": "abpnadu",
    "createdUtc": 1797094910,
@@ -100,98 +16,6 @@
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
   },
-  "Dg2vzoipOSk": {
-   "source": "abpnadu",
-   "createdUtc": 1797093363,
-   "code": "Dg2vzoipOSk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened."
-  },
-  "Dg2u4YjlPUg": {
-   "source": "abpnadu",
-   "createdUtc": 1797092929,
-   "code": "Dg2u4YjlPUg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2uQ6sJAhp": {
-   "source": "abpnadu",
-   "createdUtc": 1797092555,
-   "code": "Dg2uQ6sJAhp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
-  },
-  "Dg2tdBOCavw": {
-   "source": "abpnadu",
-   "createdUtc": 1797092167,
-   "code": "Dg2tdBOCavw",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Rajini's 76th Birthday"
-   ],
-   "sub": "Fans celebrate Superstar Rajinikanth's birthday",
-   "photo": "birthday celebration cake",
-   "caption": "🎉 How are you celebrating the Superstar's special day today?\n\n🎂 Celebrations are underway as actor Rajinikanth marks his 76th birthday with immense enthusiasm from fans across Tamil Nadu.\n\n🎊 Supporters have gathered to celebrate the milestone event with various festivities, wishing the iconic actor a wonderful year ahead.\n\nHave you seen any birthday banners in your area? 👇",
-   "tags": [
-    "Rajinikanth birthday",
-    "Superstar Rajinikanth",
-    "Chennai cinema",
-    "Tamil Nadu news",
-    "Kollywood updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg2vYhbzThd": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797093232,
-   "code": "Dg2vYhbzThd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "dindigul-temple-harmony"
-  },
-  "Dg2vg2qTiJq": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797093212,
-   "code": "Dg2vg2qTiJq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once."
-  },
-  "Dg2u86rTa2b": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797092917,
-   "code": "Dg2u86rTa2b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
-  },
-  "Dg2uKMQT6yL": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797092576,
-   "code": "Dg2uKMQT6yL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2tw_vzTGZ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797092407,
-   "code": "Dg2tw_vzTGZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
   "Dg2n-VfgUAL": {
    "source": "timesofindia",
    "createdUtc": 1797093902,
@@ -200,14 +24,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "jharkhand-crime-incident"
-  },
-  "Dg2tblckqvw": {
-   "source": "timesofindia",
-   "createdUtc": 1797092102,
-   "code": "Dg2tblckqvw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "out of coverage area"
   },
   "Dg2rwwlBTmJ": {
    "source": "ndtv",
@@ -271,13 +87,6 @@
    "source": "indianexpress",
    "createdUtc": 1797096603,
    "code": "Dg2pPouC57f",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2vNL3EfPa": {
-   "source": "indianexpress",
-   "createdUtc": 1797093001,
-   "code": "Dg2vNL3EfPa",
    "rising": false,
    "status": "unjudged"
   },
@@ -396,13 +205,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "ak203-rifle-amethi"
   },
-  "Dg2tGRdSXGN": {
-   "source": "timesnow",
-   "createdUtc": 1797092109,
-   "code": "Dg2tGRdSXGN",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg253BUPIC2": {
    "source": "cnnnews18",
    "createdUtc": 1797098674,
@@ -475,15 +277,6 @@
     "major"
    ]
   },
-  "Dg2vtivvN0_": {
-   "source": "cnnnews18",
-   "createdUtc": 1797093356,
-   "code": "Dg2vtivvN0_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
-  },
   "Dg26ry1lC6w": {
    "source": "polimernews",
    "createdUtc": 1797099094,
@@ -541,61 +334,6 @@
    "source": "polimernews",
    "createdUtc": 1797094031,
    "code": "Dg2w-JrE6BA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2vyROjCKc": {
-   "source": "polimernews",
-   "createdUtc": 1797093389,
-   "code": "Dg2vyROjCKc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2vuccIn4n": {
-   "source": "sunnews",
-   "createdUtc": 1797093397,
-   "code": "Dg2vuccIn4n",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2vH-Oo2ap": {
-   "source": "sunnews",
-   "createdUtc": 1797093058,
-   "code": "Dg2vH-Oo2ap",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2u0Gfo-fI": {
-   "source": "sunnews",
-   "createdUtc": 1797092846,
-   "code": "Dg2u0Gfo-fI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2uwFYIsnV": {
-   "source": "sunnews",
-   "createdUtc": 1797092813,
-   "code": "Dg2uwFYIsnV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2tqOAoTQE": {
-   "source": "sunnews",
-   "createdUtc": 1797092280,
-   "code": "Dg2tqOAoTQE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2tNx5orll": {
-   "source": "sunnews",
-   "createdUtc": 1797092099,
-   "code": "Dg2tNx5orll",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -680,84 +418,11 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2vlnZBIQx": {
-   "source": "newindianexpress",
-   "createdUtc": 1797093260,
-   "code": "Dg2vlnZBIQx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "abhishek-banerjee-convoy-attack"
-  },
-  "Dg2vW_1hU0G": {
-   "source": "newindianexpress",
-   "createdUtc": 1797093151,
-   "code": "Dg2vW_1hU0G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rohtas-leopard-capture"
-  },
   "Dg2xlZIDz4B": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797094356,
    "code": "Dg2xlZIDz4B",
    "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2wmvkjrXF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093850,
-   "code": "Dg2wmvkjrXF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2we-3D3KI": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093748,
-   "code": "Dg2we-3D3KI",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2wSzopTuu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093659,
-   "code": "Dg2wSzopTuu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2wByHAXwP": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093544,
-   "code": "Dg2wByHAXwP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2wEIPEdBu": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093531,
-   "code": "Dg2wEIPEdBu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2vlivjPBU": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093253,
-   "code": "Dg2vlivjPBU",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2u9-Zl00d": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797093080,
-   "code": "Dg2u9-Zl00d",
-   "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -23070,6 +22735,160 @@
    "code": "Dg-QEEeGIcY",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-eRsDlAN2": {
+   "source": "abpnadu",
+   "createdUtc": 1797352732,
+   "code": "Dg-eRsDlAN2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dGhZBQgT": {
+   "source": "abpnadu",
+   "createdUtc": 1797351991,
+   "code": "Dg-dGhZBQgT",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-c5_mFPXy": {
+   "source": "abpnadu",
+   "createdUtc": 1797351927,
+   "code": "Dg-c5_mFPXy",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-cRVQird3": {
+   "source": "abpnadu",
+   "createdUtc": 1797351703,
+   "code": "Dg-cRVQird3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-bAxUBM1_": {
+   "source": "abpnadu",
+   "createdUtc": 1797350897,
+   "code": "Dg-bAxUBM1_",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-ZsPnDlDE": {
+   "source": "abpnadu",
+   "createdUtc": 1797350241,
+   "code": "Dg-ZsPnDlDE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Yl4Que14": {
+   "source": "abpnadu",
+   "createdUtc": 1797349722,
+   "code": "Dg-Yl4Que14",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-YmPuBWo5": {
+   "source": "abpnadu",
+   "createdUtc": 1797349629,
+   "code": "Dg-YmPuBWo5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-eVMXTAKb": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797352828,
+   "code": "Dg-eVMXTAKb",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-d-e_zIf-": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797352522,
+   "code": "Dg-d-e_zIf-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-d-K3TRt9": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797352518,
+   "code": "Dg-d-K3TRt9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dsdnTbTo": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797352459,
+   "code": "Dg-dsdnTbTo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-brzXzD-j": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797351251,
+   "code": "Dg-brzXzD-j",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-a52azmYD": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797350842,
+   "code": "Dg-a52azmYD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-aea7TKZg": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797350617,
+   "code": "Dg-aea7TKZg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Z9GWTegt": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797350344,
+   "code": "Dg-Z9GWTegt",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-di_fEi-_": {
+   "source": "timesofindia",
+   "createdUtc": 1797352201,
+   "code": "Dg-di_fEi-_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dVWAAHgZ": {
+   "source": "timesofindia",
+   "createdUtc": 1797352137,
+   "code": "Dg-dVWAAHgZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-aKx-hlmd": {
+   "source": "timesofindia",
+   "createdUtc": 1797350418,
+   "code": "Dg-aKx-hlmd",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-U7SvEty6": {
+   "source": "timesofindia",
+   "createdUtc": 1797347701,
+   "code": "Dg-U7SvEty6",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-Pxe3kiLk": {
+   "source": "timesofindia",
+   "createdUtc": 1797345003,
+   "code": "Dg-Pxe3kiLk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-L_3JyNDe": {
+   "source": "timesofindia",
+   "createdUtc": 1797343108,
+   "code": "Dg-L_3JyNDe",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24272,5 +24091,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
