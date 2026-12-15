@@ -1,71 +1,5 @@
 {
  "posts": {
-  "Dg1eJEDiwrd": {
-   "source": "indianexpress",
-   "createdUtc": 1797050552,
-   "code": "Dg1eJEDiwrd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "DgzwJ79Cq0y": {
-   "source": "indianexpress",
-   "createdUtc": 1797049802,
-   "code": "DgzwJ79Cq0y",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1c9BUFsQ_": {
-   "source": "timesnow",
-   "createdUtc": 1797049924,
-   "code": "Dg1c9BUFsQ_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1eQlxD4t8": {
-   "source": "polimernews",
-   "createdUtc": 1797050662,
-   "code": "Dg1eQlxD4t8",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1dz0bFzuI": {
-   "source": "polimernews",
-   "createdUtc": 1797050373,
-   "code": "Dg1dz0bFzuI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations, children"
-  },
-  "Dg1c5Zdihqa": {
-   "source": "polimernews",
-   "createdUtc": 1797049933,
-   "code": "Dg1c5Zdihqa",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1cecajSy-": {
-   "source": "polimernews",
-   "createdUtc": 1797049709,
-   "code": "Dg1cecajSy-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1bofvuysF": {
-   "source": "polimernews",
-   "createdUtc": 1797049321,
-   "code": "Dg1bofvuysF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1bYzoFwED": {
-   "source": "polimernews",
-   "createdUtc": 1797049103,
-   "code": "Dg1bYzoFwED",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg1hlBUIifG": {
    "source": "sunnews",
    "createdUtc": 1797052438,
@@ -84,34 +18,6 @@
    "source": "sunnews",
    "createdUtc": 1797051568,
    "code": "Dg1gFRwoqgf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1dsGcIvRB": {
-   "source": "sunnews",
-   "createdUtc": 1797050313,
-   "code": "Dg1dsGcIvRB",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1dW1LIGYq": {
-   "source": "sunnews",
-   "createdUtc": 1797050138,
-   "code": "Dg1dW1LIGYq",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1cq6IoFzu": {
-   "source": "sunnews",
-   "createdUtc": 1797049779,
-   "code": "Dg1cq6IoFzu",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1bqoMIW55": {
-   "source": "sunnews",
-   "createdUtc": 1797049339,
-   "code": "Dg1bqoMIW55",
    "rising": false,
    "status": "unjudged"
   },
@@ -263,13 +169,6 @@
    "source": "newindianexpress",
    "createdUtc": 1797051609,
    "code": "Dg1gKtLBhF6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1eBD_BarY": {
-   "source": "newindianexpress",
-   "createdUtc": 1797050571,
-   "code": "Dg1eBD_BarY",
    "rising": false,
    "status": "unjudged"
   },
@@ -626,14 +525,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "Dg1dwFlgv4C": {
-   "source": "indiatoday",
-   "createdUtc": 1797050342,
-   "code": "Dg1dwFlgv4C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
   "Dg1uuFyuM8B": {
    "source": "abpnadu",
    "createdUtc": 1797059241,
@@ -795,33 +686,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo gallery of snowfall"
-  },
-  "Dg1cvYEhCAh": {
-   "source": "timesofindia",
-   "createdUtc": 1797049805,
-   "code": "Dg1cvYEhCAh",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "niagara-falls-modi-canada",
-   "scene": "general",
-   "head": [
-    "PM Modi's WhatsApp Joke"
-   ],
-   "sub": "PM Modi shared a WhatsApp joke with the Indian diaspora",
-   "photo": "Toronto cityscape Canadian flag",
-   "caption": "😄 PM Modi shares a light-hearted WhatsApp joke in Toronto!\n\n🇨🇦 During his address to the Indian diaspora in Toronto, Prime Minister Narendra Modi shared a light-hearted WhatsApp joke.\n\n⏰ He mentioned that Indians living abroad always have one extra time zone to keep track of, which is IST.\n\nWhat time zone do you track the most? 👇",
-   "tags": [
-    "PM Modi",
-    "Toronto",
-    "Canada visit",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dg1yBeAhtlf": {
    "source": "ndtv",
@@ -23173,6 +23037,131 @@
    "code": "Dg8-vV1mVPU",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg9MQ3PGcO_": {
+   "source": "polimernews",
+   "createdUtc": 1797309640,
+   "code": "Dg9MQ3PGcO_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg9Lv2rlEy6": {
+   "source": "polimernews",
+   "createdUtc": 1797309398,
+   "code": "Dg9Lv2rlEy6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Ls0AB3Ns": {
+   "source": "polimernews",
+   "createdUtc": 1797309393,
+   "code": "Dg9Ls0AB3Ns",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg9LWYalyx-": {
+   "source": "polimernews",
+   "createdUtc": 1797309130,
+   "code": "Dg9LWYalyx-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg9LIVfkUU7": {
+   "source": "polimernews",
+   "createdUtc": 1797309037,
+   "code": "Dg9LIVfkUU7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9KPwABF9u": {
+   "source": "polimernews",
+   "createdUtc": 1797308603,
+   "code": "Dg9KPwABF9u",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nithya-raman-los-angeles-mayor"
+  },
+  "Dg9H6HvmDGS": {
+   "source": "polimernews",
+   "createdUtc": 1797307362,
+   "code": "Dg9H6HvmDGS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tambaram-bus-chain-snatching"
+  },
+  "Dg9HeaQiPV0": {
+   "source": "polimernews",
+   "createdUtc": 1797307131,
+   "code": "Dg9HeaQiPV0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9Lzp-oN8C": {
+   "source": "sunnews",
+   "createdUtc": 1797309374,
+   "code": "Dg9Lzp-oN8C",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9IZRJIsgB": {
+   "source": "sunnews",
+   "createdUtc": 1797307585,
+   "code": "Dg9IZRJIsgB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9IJPgIdvk": {
+   "source": "sunnews",
+   "createdUtc": 1797307525,
+   "code": "Dg9IJPgIdvk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg9Hiq6o9qi": {
+   "source": "sunnews",
+   "createdUtc": 1797307137,
+   "code": "Dg9Hiq6o9qi",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9FhWuIHd0": {
+   "source": "sunnews",
+   "createdUtc": 1797306078,
+   "code": "Dg9FhWuIHd0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9EvmYoqxo": {
+   "source": "sunnews",
+   "createdUtc": 1797305670,
+   "code": "Dg9EvmYoqxo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9DfwjIY1A": {
+   "source": "sunnews",
+   "createdUtc": 1797305060,
+   "code": "Dg9DfwjIY1A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9CXiNogaR": {
+   "source": "sunnews",
+   "createdUtc": 1797304424,
+   "code": "Dg9CXiNogaR",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24312,5 +24301,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
