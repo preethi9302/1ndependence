@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Uttar Pradesh state assembly news does not affect Chennai or Tamil Nadu and falls below the appeal threshold for local readers."
   },
-  "Dg2_cRTy44p": {
-   "source": "indiatoday",
-   "createdUtc": 1797101672,
-   "code": "Dg2_cRTy44p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic statements and roundtable discussions lack direct daily impact on Chennai readers and fall below the local interest threshold."
-  },
   "Dg288ugB9_t": {
    "source": "ndtv",
    "createdUtc": 1797105601,
@@ -23,21 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
-  },
-  "Dg2_5mKtUjY": {
-   "source": "ndtv",
-   "createdUtc": 1797101900,
-   "code": "Dg2_5mKtUjY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, outside regional scope"
-  },
-  "Dg2_HXzvevI": {
-   "source": "ndtv",
-   "createdUtc": 1797101427,
-   "code": "Dg2_HXzvevI",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dg3HzrOCTqf": {
    "source": "indianexpress",
@@ -59,20 +36,6 @@
    "source": "timesnow",
    "createdUtc": 1797103245,
    "code": "Dg3CqCpoy3S",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3ATaUyVNY": {
-   "source": "timesnow",
-   "createdUtc": 1797102135,
-   "code": "Dg3ATaUyVNY",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2_QyOI2le": {
-   "source": "timesnow",
-   "createdUtc": 1797101465,
-   "code": "Dg2_QyOI2le",
    "rising": false,
    "status": "unjudged"
   },
@@ -140,15 +103,6 @@
    "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
    "story": "modi-canada-visit"
   },
-  "Dg3ACrWkZXk": {
-   "source": "cnnnews18",
-   "createdUtc": 1797101902,
-   "code": "Dg3ACrWkZXk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story about PM Modi's visit to Canada already covered by another post.",
-   "story": "modi-canada-visit"
-  },
   "Dg3SxzQAbYs": {
    "source": "polimernews",
    "createdUtc": 1797111737,
@@ -177,31 +131,6 @@
    "code": "Dg3IWMOhS8D",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg2-8riDwOY": {
-   "source": "polimernews",
-   "createdUtc": 1797101335,
-   "code": "Dg2-8riDwOY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "chengalpattu-school-food-market",
-   "scene": "general",
-   "head": [
-    "School Food Event"
-   ],
-   "sub": "Students market homemade food in Chengalpattu.",
-   "photo": "school children food exhibition",
-   "caption": "🍽️ Ever bought food made by school students?\n\n🎓 Private school students in Chengalpattu organized a special event to market food items they prepared themselves.\n\n👨‍🏫 Teachers, parents, and members of the public enthusiastically purchased and tasted the dishes prepared by the young students.\n\nWould you try food made by school students? 👇",
-   "tags": [
-    "Chengalpattu school news",
-    "Tamil Nadu school events",
-    "student food marketing",
-    "Chengalpattu local news",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dg3YaH1kb6u": {
    "source": "news18tamilnadu",
@@ -23002,6 +22931,161 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-kZ0PCE1V": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797355859,
+   "code": "Dg-kZ0PCE1V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-kCL1Chtl": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797355660,
+   "code": "Dg-kCL1Chtl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-i89tGW_X": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797355086,
+   "code": "Dg-i89tGW_X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-irm2FEfZ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797354942,
+   "code": "Dg-irm2FEfZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-icj5CQ0_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797354817,
+   "code": "Dg-icj5CQ0_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-hMoogSXv": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797354139,
+   "code": "Dg-hMoogSXv",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-g_sWIEls": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797354085,
+   "code": "Dg-g_sWIEls",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "politics",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "Historic trade agreement announced by leaders.",
+   "photo": "international trade agreement handshake",
+   "caption": "🤝 A historic global economic agreement has just been signed!\n\n🇺🇸🇮🇳 India and the United States have finalized a landmark trade deal, marking a major milestone in bilateral relations.\n\n🌍 The agreement is expected to significantly boost economic ties and trade opportunities between the two nations.\n\nWhat do you think this deal means for local businesses? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Modi Trump trade",
+    "Chennai economics",
+    "international news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg-gcoIAMJz": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797353769,
+   "code": "Dg-gcoIAMJz",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "porbandar-loyal-dog",
+   "scene": "general",
+   "head": [
+    "Loyal Dog Runs 7km"
+   ],
+   "sub": "Pet follows funeral vehicle in Porbandar, Gujarat.",
+   "photo": "loyal dog waiting street",
+   "caption": "🐕 A heartbreaking display of pure animal loyalty!\n\n📍 In Porbandar, Gujarat, a dog ran behind the funeral vehicle of its late owner Ashok for 7 kilometers to attend the final rites.\n\n❤️ The devoted pet stayed till the very end of the ceremony.\n\nHave you ever witnessed such incredible loyalty? 👇",
+   "tags": [
+    "Porbandar loyal dog",
+    "Tamil Nadu viral",
+    "dog love story",
+    "Chennai pet lovers",
+    "emotional animal news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg-eTVgB1Ji": {
+   "source": "news7tamil",
+   "createdUtc": 1797352621,
+   "code": "Dg-eTVgB1Ji",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-eCVLhMPN": {
+   "source": "news7tamil",
+   "createdUtc": 1797352482,
+   "code": "Dg-eCVLhMPN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-dsi3BveO": {
+   "source": "news7tamil",
+   "createdUtc": 1797352304,
+   "code": "Dg-dsi3BveO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-dXHMBk8Z": {
+   "source": "news7tamil",
+   "createdUtc": 1797352128,
+   "code": "Dg-dXHMBk8Z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cpROBvIt": {
+   "source": "news7tamil",
+   "createdUtc": 1797351752,
+   "code": "Dg-cpROBvIt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cYUeheCW": {
+   "source": "news7tamil",
+   "createdUtc": 1797351613,
+   "code": "Dg-cYUeheCW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-byHXhb-K": {
+   "source": "news7tamil",
+   "createdUtc": 1797351344,
+   "code": "Dg-byHXhb-K",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24204,5 +24288,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
