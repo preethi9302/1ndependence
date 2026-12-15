@@ -1,26 +1,5 @@
 {
  "posts": {
-  "Dg2cTQRkmK-": {
-   "source": "timesofindia",
-   "createdUtc": 1797083102,
-   "code": "Dg2cTQRkmK-",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2fw0EBTNM": {
-   "source": "ndtv",
-   "createdUtc": 1797084380,
-   "code": "Dg2fw0EBTNM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2JbDYTWKu": {
-   "source": "hindustantimes",
-   "createdUtc": 1797083102,
-   "code": "Dg2JbDYTWKu",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg1PEcGpcMl": {
    "source": "indianexpress",
    "createdUtc": 1797085801,
@@ -131,32 +110,6 @@
    "source": "cnnnews18",
    "createdUtc": 1797085265,
    "code": "Dg2gXL5CG-I",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu"
-  },
-  "Dg2d5TGBDBb": {
-   "source": "cnnnews18",
-   "createdUtc": 1797084073,
-   "code": "Dg2d5TGBDBb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "hyderabad-student-squats-death"
-  },
-  "Dg2dqH_CLkR": {
-   "source": "cnnnews18",
-   "createdUtc": 1797083847,
-   "code": "Dg2dqH_CLkR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg2cU44hcwu": {
-   "source": "cnnnews18",
-   "createdUtc": 1797083175,
-   "code": "Dg2cU44hcwu",
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu"
@@ -307,14 +260,6 @@
    "status": "skipped",
    "reason": "A political challenge and statement regarding a legislative bill"
   },
-  "Dg2dSVzo_mV": {
-   "source": "sunnews",
-   "createdUtc": 1797083657,
-   "code": "Dg2dSVzo_mV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "A political statement regarding a legislative bill"
-  },
   "Dg2g88oCTlE": {
    "source": "the_hindu",
    "createdUtc": 1797086135,
@@ -322,14 +267,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "A discussion video and commentary on a past film censorship issue"
-  },
-  "Dg2ejYHCJbM": {
-   "source": "the_hindu",
-   "createdUtc": 1797084435,
-   "code": "Dg2ejYHCJbM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Protest and clashes involving a political leader in West Bengal"
   },
   "Dg2ohlHBgWK": {
    "source": "puthiyathalaimurai",
@@ -455,47 +392,6 @@
     "chennai"
    ]
   },
-  "Dg2fgEYmvaj": {
-   "source": "thanthitv",
-   "createdUtc": 1797084814,
-   "code": "Dg2fgEYmvaj",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "dhanush-om-movie-reaction",
-   "scene": "cinema",
-   "head": [
-    "Con Babu Teaser Out"
-   ],
-   "sub": "Natty stars in Con Babu teaser penned by H. Vinoth.",
-   "photo": "film reel cinema clapperboard",
-   "caption": "🎬 Tiger hunt begins in the new Con Babu teaser!\n\n🎥 The teaser for the upcoming film 'Con Babu' has officially been released, featuring actor Natty in the lead role with a story and production by H. Vinoth and directed by Brahma.\n\n🔥 Natty's striking dialogue \"Pulivettai Aarambam\" from the teaser has grabbed the attention of film enthusiasts across the state.\n\n⭐ The project brings together prominent names in Tamil cinema, generating significant excitement among fans.\n\n📈 Further details regarding the audio launch and theatrical release date are expected to be announced by the makers soon.\n\nAre you excited to watch Natty in this film? 👇",
-   "tags": [
-    "Con Babu teaser",
-    "Natty Natarajan",
-    "Tamil cinema news",
-    "Chennai entertainment",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg2eugSBKKO": {
-   "source": "thanthitv",
-   "createdUtc": 1797084452,
-   "code": "Dg2eugSBKKO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings"
-  },
-  "Dg2d81UCSp5": {
-   "source": "thanthitv",
-   "createdUtc": 1797084109,
-   "code": "Dg2d81UCSp5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg2oRZwgcjU": {
    "source": "newindianexpress",
    "createdUtc": 1797089445,
@@ -524,14 +420,6 @@
    "source": "newindianexpress",
    "createdUtc": 1797084987,
    "code": "Dg2fwCzhzgc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2fkMdBWth": {
-   "source": "newindianexpress",
-   "createdUtc": 1797084860,
-   "code": "Dg2fkMdBWth",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -731,34 +619,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "udhayanidhi-tiruttani-speech"
   },
-  "Dg2ddBQFKE8": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797083779,
-   "code": "Dg2ddBQFKE8",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "delimitation-2029-debate",
-   "scene": "politics",
-   "head": [
-    "Udhayanidhi on Delimitation"
-   ],
-   "sub": "Says fair delimitation is DMK's core demand",
-   "photo": "microphone speech podium",
-   "caption": "⚠️ Fair constituency delimitation is DMK's prime demand, asserts Udhayanidhi Stalin\n\n📌 Addressing the public gathering in Tiruttani, the DMK leader spoke in detail about the ongoing delimitation bill discussions.\n\n🏛️ He emphasized that fair delimitation remains a necessary and just requirement for the state.\n\n💬 Do you think delimitation will impact southern states? 👇",
-   "tags": [
-    "Delimitation Bill",
-    "Udhayanidhi Stalin",
-    "DMK news",
-    "Tamil Nadu politics",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "Dg2v6WJhU_I": {
    "source": "news7tamil",
    "createdUtc": 1797093418,
@@ -839,38 +699,6 @@
    "source": "news7tamil",
    "createdUtc": 1797091546,
    "code": "Dg2sVyChpJ4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2e-2kBLwn": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797084865,
-   "code": "Dg2e-2kBLwn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2d118hWBG": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797084002,
-   "code": "Dg2d118hWBG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2dPECheeJ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797083673,
-   "code": "Dg2dPECheeJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2cIUUBpxS": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797083090,
-   "code": "Dg2cIUUBpxS",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -23397,6 +23225,170 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "skip"
+  },
+  "Dg-CohTJF5G": {
+   "source": "indianexpress",
+   "createdUtc": 1797338101,
+   "code": "Dg-CohTJF5G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg99vvDiyq4": {
+   "source": "indianexpress",
+   "createdUtc": 1797335655,
+   "code": "Dg99vvDiyq4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-M-PISmMI": {
+   "source": "timesnow",
+   "createdUtc": 1797343538,
+   "code": "Dg-M-PISmMI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chattisgarh-tribal-protest"
+  },
+  "Dg-M6TltxLp": {
+   "source": "timesnow",
+   "createdUtc": 1797343502,
+   "code": "Dg-M6TltxLp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-KjKVyN0s": {
+   "source": "timesnow",
+   "createdUtc": 1797342267,
+   "code": "Dg-KjKVyN0s",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-I5hDSKEE": {
+   "source": "timesnow",
+   "createdUtc": 1797341402,
+   "code": "Dg-I5hDSKEE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-IstKhZQL": {
+   "source": "timesnow",
+   "createdUtc": 1797341321,
+   "code": "Dg-IstKhZQL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-Ir-8qXAm": {
+   "source": "timesnow",
+   "createdUtc": 1797341288,
+   "code": "Dg-Ir-8qXAm",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-GrRMhcA5": {
+   "source": "timesnow",
+   "createdUtc": 1797340337,
+   "code": "Dg-GrRMhcA5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-GOVIBFBV": {
+   "source": "timesnow",
+   "createdUtc": 1797339996,
+   "code": "Dg-GOVIBFBV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-MDj4CJiL": {
+   "source": "cnnnews18",
+   "createdUtc": 1797343054,
+   "code": "Dg-MDj4CJiL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-KsPYtCB1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797342519,
+   "code": "Dg-KsPYtCB1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-KDmxCKgs": {
+   "source": "cnnnews18",
+   "createdUtc": 1797342006,
+   "code": "Dg-KDmxCKgs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-JWQTCCvZ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797341634,
+   "code": "Dg-JWQTCCvZ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "uttarkashi-gangotri-landslide",
+   "scene": "general",
+   "head": [
+    "Uttarkashi Rockfall"
+   ],
+   "sub": "Rocks fall on tourist vehicle near Bhairav Ghati",
+   "photo": "mountain landslide road",
+   "caption": "⚠️ Three injured in a sudden rockfall on Gangotri National Highway!\n\n⛰️ Rocks fell from a hillside near Bhairav Ghati in Uttarakhand’s Uttarkashi district, damaging a vehicle carrying tourists.\n\n🚑 Three people sustained injuries in the incident.\n\nHave you encountered such road hazards during travel? 👇",
+   "tags": [
+    "Uttarkashi news",
+    "Gangotri highway",
+    "Uttarakhand rockfall",
+    "Chennai traffic",
+    "Tamil Nadu travel"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg-IxwBuu9f": {
+   "source": "cnnnews18",
+   "createdUtc": 1797341338,
+   "code": "Dg-IxwBuu9f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-HvKJCPCL": {
+   "source": "cnnnews18",
+   "createdUtc": 1797340790,
+   "code": "Dg-HvKJCPCL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-Fucuh-IN": {
+   "source": "cnnnews18",
+   "createdUtc": 1797339936,
+   "code": "Dg-Fucuh-IN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg-E7LziB_8": {
+   "source": "cnnnews18",
+   "createdUtc": 1797339315,
+   "code": "Dg-E7LziB_8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
   }
  },
  "published": [
@@ -24588,5 +24580,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
