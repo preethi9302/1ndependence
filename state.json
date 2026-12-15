@@ -1,47 +1,5 @@
 {
  "posts": {
-  "Dg2rwwlBTmJ": {
-   "source": "ndtv",
-   "createdUtc": 1797096602,
-   "code": "Dg2rwwlBTmJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened"
-  },
-  "Dg23yVGHzhs": {
-   "source": "hindustantimes",
-   "createdUtc": 1797096602,
-   "code": "Dg23yVGHzhs",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Still Free"
-   ],
-   "sub": "Escaped zoo tiger eludes forest officials for 8 days",
-   "photo": "dense forest trees",
-   "caption": "🐅 The 12-year-old tiger that escaped from Chennai's Vandalur Zoo remained elusive for the eighth consecutive day on Saturday, with officials believing that it may be surviving on smaller prey such as rabbits and other small animals.\n\n🌲 Identified as GFD-22/T37, the male tiger was spotted six to seven times on automatic cameras installed at different locations inside the centre between 10.15 pm on Friday and 5 am on Saturday. However, forest officials have not been able to get a safe opportunity to administer a second tranquiliser dose, despite the animal being spotted at close range.\n\nWould you visit the zoo once it reopens? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Escaped Tiger",
-    "Tamil Nadu wildlife",
-    "Chennai animals"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg2pPouC57f": {
-   "source": "indianexpress",
-   "createdUtc": 1797096603,
-   "code": "Dg2pPouC57f",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg26KzoM8an": {
    "source": "timesnow",
    "createdUtc": 1797098819,
@@ -78,68 +36,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg23mndI4kk": {
-   "source": "timesnow",
-   "createdUtc": 1797097450,
-   "code": "Dg23mndI4kk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "national",
-   "head": [
-    "PM Modi in Ottawa"
-   ],
-   "sub": "Arrives in Canadian capital after Toronto leg",
-   "photo": "Ottawa Parliament Hill Canada",
-   "caption": "✈️ Prime Minister Narendra Modi has arrived in Ottawa for the next phase of his official visit to Canada!\n\n🇨🇦 After concluding the Toronto leg of his trip, PM Modi was received at the airport by Canadian Finance Minister François-Philippe Champagne.\n\n🤝 The visit highlights ongoing diplomatic engagement and strengthening bilateral ties between India and Canada.\n\nHave you been following this international visit? 👇",
-   "tags": [
-    "PM Modi Canada visit",
-    "Tamil Nadu international news",
-    "Ottawa news",
-    "Chennai global updates",
-    "India Canada relations"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg22wgUo1Qq": {
-   "source": "timesnow",
-   "createdUtc": 1797097007,
-   "code": "Dg22wgUo1Qq",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "national",
-   "head": [
-    "PM Modi in Ottawa"
-   ],
-   "sub": "Welcomed by Canadian Finance Minister",
-   "photo": "Ottawa airport terminal Canada",
-   "caption": "✈️ Prime Minister Narendra Modi reached Ottawa following the Toronto leg of his official visit to Canada!\n\n🇨🇦 He was received at the airport in the Canadian capital by Canadian Finance Minister François-Philippe Champagne.\n\n🤝 This marks the continuation of his official tour aimed at boosting diplomatic engagement between India and Canada.\n\nWhat do you think of these diplomatic ties? 👇",
-   "tags": [
-    "PM Modi Canada visit",
-    "Tamil Nadu global news",
-    "Ottawa update",
-    "Chennai world news",
-    "India Canada relations"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg22CURtmV1": {
-   "source": "timesnow",
-   "createdUtc": 1797096628,
-   "code": "Dg22CURtmV1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg253BUPIC2": {
    "source": "cnnnews18",
    "createdUtc": 1797098674,
@@ -168,14 +64,6 @@
     "major"
    ]
   },
-  "Dg23aXqiLQq": {
-   "source": "cnnnews18",
-   "createdUtc": 1797097350,
-   "code": "Dg23aXqiLQq",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg26ry1lC6w": {
    "source": "polimernews",
    "createdUtc": 1797099094,
@@ -184,71 +72,11 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg22QQFs_oO": {
-   "source": "polimernews",
-   "createdUtc": 1797096796,
-   "code": "Dg22QQFs_oO",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "delimitation-2029-debate",
-   "scene": "politics",
-   "head": [
-    "Delimitation & 33% Quota"
-   ],
-   "sub": "Bills become law after President's approval",
-   "photo": "New Delhi Parliament building",
-   "caption": "📜 Major legislative updates have officially become law in the country!\n\n🏛️ The delimitation exercise and the 33% women's reservation bills have received approval from the President of the Republic.\n\n⚖️ Following this presidential assent, both bills have now officially become acts of law.\n\nWhat are your thoughts on this major development? 👇",
-   "tags": [
-    "Delimitation Bill",
-    "Tamil Nadu politics",
-    "Women Reservation",
-    "Chennai political news",
-    "President approval"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "politics",
-    "major"
-   ]
-  },
-  "Dg23GUXCfdT": {
-   "source": "the_hindu",
-   "createdUtc": 1797097270,
-   "code": "Dg23GUXCfdT",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg24VCRs9mi": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797097860,
    "code": "Dg24VCRs9mi",
    "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg22HoYN04Y": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797096711,
-   "code": "Dg22HoYN04Y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg20R4gJwGR": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797095711,
-   "code": "Dg20R4gJwGR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg211k8hyo7": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797096568,
-   "code": "Dg211k8hyo7",
-   "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -291,30 +119,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Airport renaming decisions in Uttar Pradesh do not affect daily life or infrastructure in Chennai or Tamil Nadu."
-  },
-  "Dg23SXty7wD": {
-   "source": "indiatoday",
-   "createdUtc": 1797097324,
-   "code": "Dg23SXty7wD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National political criticism between parties regarding historical figures does not directly impact daily life in Chennai or Tamil Nadu."
-  },
-  "Dg219YctTBn": {
-   "source": "indiatoday",
-   "createdUtc": 1797096611,
-   "code": "Dg219YctTBn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Prime Minister international visits to Canada do not directly impact daily life or policy changes in Chennai or Tamil Nadu."
-  },
-  "Dg21pbWjbLu": {
-   "source": "indiatoday",
-   "createdUtc": 1797096424,
-   "code": "Dg21pbWjbLu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International corporate investigations involving US chip smuggling and Chinese firms lack local relevance for Chennai readers."
   },
   "Dg27MsgKlC7": {
    "source": "timesofindia",
@@ -22835,6 +22639,174 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-l3QPNWEz": {
+   "source": "timesnow",
+   "createdUtc": 1797356584,
+   "code": "Dg-l3QPNWEz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-lEhLhbkZ": {
+   "source": "timesnow",
+   "createdUtc": 1797356242,
+   "code": "Dg-lEhLhbkZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-k89jFOI3": {
+   "source": "timesnow",
+   "createdUtc": 1797356107,
+   "code": "Dg-k89jFOI3",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-ksCaqFUc": {
+   "source": "timesnow",
+   "createdUtc": 1797356011,
+   "code": "Dg-ksCaqFUc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-kc7hJjEb": {
+   "source": "timesnow",
+   "createdUtc": 1797355845,
+   "code": "Dg-kc7hJjEb",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-it0Ns72D": {
+   "source": "timesnow",
+   "createdUtc": 1797354919,
+   "code": "Dg-it0Ns72D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-iI6chy3X": {
+   "source": "timesnow",
+   "createdUtc": 1797354670,
+   "code": "Dg-iI6chy3X",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-iHZlqQL7": {
+   "source": "timesnow",
+   "createdUtc": 1797354650,
+   "code": "Dg-iHZlqQL7",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-hT6Ih7sH": {
+   "source": "cnnnews18",
+   "createdUtc": 1797354202,
+   "code": "Dg-hT6Ih7sH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-fjvJCGyz": {
+   "source": "cnnnews18",
+   "createdUtc": 1797353279,
+   "code": "Dg-fjvJCGyz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-eSeDCJwT": {
+   "source": "cnnnews18",
+   "createdUtc": 1797352613,
+   "code": "Dg-eSeDCJwT",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-b_W0CJGC": {
+   "source": "cnnnews18",
+   "createdUtc": 1797351408,
+   "code": "Dg-b_W0CJGC",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-ZfJwBUmE": {
+   "source": "cnnnews18",
+   "createdUtc": 1797350218,
+   "code": "Dg-ZfJwBUmE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-YvzMiLSb": {
+   "source": "cnnnews18",
+   "createdUtc": 1797349708,
+   "code": "Dg-YvzMiLSb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-WV1LiE6W": {
+   "source": "cnnnews18",
+   "createdUtc": 1797348446,
+   "code": "Dg-WV1LiE6W",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-VCftBd5B": {
+   "source": "cnnnews18",
+   "createdUtc": 1797347767,
+   "code": "Dg-VCftBd5B",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-kswfmcw5": {
+   "source": "polimernews",
+   "createdUtc": 1797356001,
+   "code": "Dg-kswfmcw5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-gM4xgUXH": {
+   "source": "polimernews",
+   "createdUtc": 1797353617,
+   "code": "Dg-gM4xgUXH",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-f8DJETCH": {
+   "source": "polimernews",
+   "createdUtc": 1797353504,
+   "code": "Dg-f8DJETCH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-f0mpAZIU": {
+   "source": "polimernews",
+   "createdUtc": 1797353467,
+   "code": "Dg-f0mpAZIU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-fNa0mfMk": {
+   "source": "polimernews",
+   "createdUtc": 1797353234,
+   "code": "Dg-fNa0mfMk",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dzL1gl-O": {
+   "source": "polimernews",
+   "createdUtc": 1797352397,
+   "code": "Dg-dzL1gl-O",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-djO9ga7D": {
+   "source": "polimernews",
+   "createdUtc": 1797352227,
+   "code": "Dg-djO9ga7D",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dUZXFDJ7": {
+   "source": "polimernews",
+   "createdUtc": 1797352143,
+   "code": "Dg-dUZXFDJ7",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24037,5 +24009,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
