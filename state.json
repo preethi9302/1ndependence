@@ -1,67 +1,5 @@
 {
  "posts": {
-  "Dg19JKHmnC7": {
-   "source": "thanthitv",
-   "createdUtc": 1797066800,
-   "code": "Dg19JKHmnC7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "junagadh-woman-crime"
-  },
-  "Dg186zcAE89": {
-   "source": "thanthitv",
-   "createdUtc": 1797066705,
-   "code": "Dg186zcAE89",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg18a_4jKhb": {
-   "source": "thanthitv",
-   "createdUtc": 1797066449,
-   "code": "Dg18a_4jKhb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "junagadh-woman-crime"
-  },
-  "Dg18ExQGqUK": {
-   "source": "thanthitv",
-   "createdUtc": 1797066240,
-   "code": "Dg18ExQGqUK",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg175frDCRL": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797066211,
-   "code": "Dg175frDCRL",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg17lTNFj5A": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797066040,
-   "code": "Dg17lTNFj5A",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg17i--kQsQ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797066001,
-   "code": "Dg17i--kQsQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "police-bribery-viral-video"
-  },
-  "Dg17GCWFUuw": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797065759,
-   "code": "Dg17GCWFUuw",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg2ARuipXdF": {
    "source": "news18tamilnadu",
    "createdUtc": 1797068475,
@@ -77,56 +15,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "rk-nagar-furniture-fire"
-  },
-  "Dg18JgNFAo4": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797066278,
-   "code": "Dg18JgNFAo4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "birthday wish"
-  },
-  "Dg178Vvzs8O": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797066199,
-   "code": "Dg178Vvzs8O",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic: death",
-   "story": "karur-temple-fire-death"
-  },
-  "Dg17q_gFI5a": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797066029,
-   "code": "Dg17q_gFI5a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "routine promo announcement (appeal below 2)"
-  },
-  "Dg16mvujBj3": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797065470,
-   "code": "Dg16mvujBj3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: crime accusations",
-   "story": "dmk-mla-markandeyan-arrest-stay"
-  },
-  "Dg16V2riUIp": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797065356,
-   "code": "Dg16V2riUIp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine political criticism (appeal below 2)"
-  },
-  "Dg16WM5lYRQ": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797065334,
-   "code": "Dg16WM5lYRQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "birthday wish"
   },
   "Dg2AHx4hL6k": {
    "source": "thenewsminute",
@@ -254,22 +142,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg18ydghwxV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797066792,
-   "code": "Dg18ydghwxV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Notices, minor events"
-  },
-  "Dg18-6NhxFe": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797066719,
-   "code": "Dg18-6NhxFe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
-  },
   "Dg2DamcSB7U": {
    "source": "indiatoday",
    "createdUtc": 1797070092,
@@ -290,14 +162,6 @@
    "source": "indiatoday",
    "createdUtc": 1797067130,
    "code": "Dg19g5FS_uV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg17oPfgq96": {
-   "source": "indiatoday",
-   "createdUtc": 1797066006,
-   "code": "Dg17oPfgq96",
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -439,30 +303,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "Dg173dsy7A-": {
-   "source": "timesofindia",
-   "createdUtc": 1797066257,
-   "code": "Dg173dsy7A-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "No connection to Chennai or Tamil Nadu and lacks sufficient everyday impact for local audiences"
-  },
-  "Dg17IdDFE1T": {
-   "source": "timesofindia",
-   "createdUtc": 1797065769,
-   "code": "Dg17IdDFE1T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political visit with no direct connection to Chennai or Tamil Nadu"
-  },
-  "Dg16_w6AVQX": {
-   "source": "timesofindia",
-   "createdUtc": 1797065729,
-   "code": "Dg16_w6AVQX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "State-level political speech outside Tamil Nadu with no local impact"
-  },
   "Dg2GvoST-5s": {
    "source": "ndtv",
    "createdUtc": 1797071867,
@@ -542,58 +382,6 @@
     "politics",
     "major"
    ]
-  },
-  "Dg18g4dn2Pa": {
-   "source": "hindustantimes",
-   "createdUtc": 1797066470,
-   "code": "Dg18g4dn2Pa",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "benjamin-netanyahu-inquiry",
-   "scene": "general",
-   "head": [
-    "Netanyahu Faces Inquiry"
-   ],
-   "sub": "New Israeli PM moves to probe October 7 failures.",
-   "photo": "government building exterior",
-   "caption": "⚖️ Benjamin Netanyahu, voted out as Israel's prime minister on Thursday, may now have to answer for security failures before the Hamas attack of October 7, 2023.\n\n🔍 His successor, Gadi Eisenkot, is moving to set up a state commission of inquiry into the attack, which marked the deadliest day in Israel's history.\n\nWhat are your thoughts on this investigation? 👇",
-   "tags": [
-    "Benjamin Netanyahu inquiry",
-    "Israel politics",
-    "Chennai news",
-    "Tamil Nadu updates",
-    "world news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg19bJxHy9C": {
-   "source": "hindustantimes",
-   "createdUtc": 1797066000,
-   "code": "Dg19bJxHy9C",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "thomas-begay-navajo-code",
-   "scene": "general",
-   "head": [
-    "Navajo Code Talker Story"
-   ],
-   "sub": "Thomas Begay used native language for secret codes.",
-   "photo": "historic archive book",
-   "caption": "📜 As a boy at a government boarding school, Thomas Begay was not allowed to speak Navajo, the language he grew up with. As a young Marine on Iwo Jima, he later used it to help send secret messages that Japanese forces could not decipher.\n\n🇺🇸 This unique piece of history highlights the vital role of code talkers during wartime operations.\n\nDid you know about this historical fact? 👇",
-   "tags": [
-    "Thomas Begay Navajo",
-    "code talkers history",
-    "Chennai news",
-    "Tamil Nadu updates",
-    "world history"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dg2DU7CCge9": {
    "source": "indianexpress",
@@ -23599,6 +23387,143 @@
     "chennai",
     "politics"
    ]
+  },
+  "Dg9rStdHSsm": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797325915,
+   "code": "Dg9rStdHSsm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9qFnagXY7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797325246,
+   "code": "Dg9qFnagXY7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9p63kFOZR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797325194,
+   "code": "Dg9p63kFOZR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9puOeGQQp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797325079,
+   "code": "Dg9puOeGQQp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9pg51ASkV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797324945,
+   "code": "Dg9pg51ASkV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9pW3CgdbW": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797324863,
+   "code": "Dg9pW3CgdbW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9pSLCAWEh": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797324824,
+   "code": "Dg9pSLCAWEh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ahmedabad-air-india-crash"
+  },
+  "Dg9pBTlgb13": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797324686,
+   "code": "Dg9pBTlgb13",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "tvk-purushothaman-expulsion"
+  },
+  "Dg9lsE0NA_d": {
+   "source": "thenewsminute",
+   "createdUtc": 1797322942,
+   "code": "Dg9lsE0NA_d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "makkal-kaavalan-santhosh-kumar"
+  },
+  "Dg9qsURhcgl": {
+   "source": "news7tamil",
+   "createdUtc": 1797325563,
+   "code": "Dg9qsURhcgl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9pYJAiSjy": {
+   "source": "news7tamil",
+   "createdUtc": 1797324909,
+   "code": "Dg9pYJAiSjy",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9pMM5H4JB": {
+   "source": "news7tamil",
+   "createdUtc": 1797324805,
+   "code": "Dg9pMM5H4JB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9okHol0T6": {
+   "source": "news7tamil",
+   "createdUtc": 1797324585,
+   "code": "Dg9okHol0T6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9oUXNy19X": {
+   "source": "news7tamil",
+   "createdUtc": 1797324335,
+   "code": "Dg9oUXNy19X",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "secretariat-medical-camp-arunraj"
+  },
+  "Dg9oOuUMEV2": {
+   "source": "news7tamil",
+   "createdUtc": 1797324298,
+   "code": "Dg9oOuUMEV2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "madurai-indira-gandhi-attack"
+  },
+  "Dg9n6osyK4a": {
+   "source": "news7tamil",
+   "createdUtc": 1797324137,
+   "code": "Dg9n6osyK4a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "dmk-congress-alliance-debate"
+  },
+  "Dg9n2Fni5_E": {
+   "source": "news7tamil",
+   "createdUtc": 1797324107,
+   "code": "Dg9n2Fni5_E",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "rahul-gandhi-dmk-mps"
   }
  },
  "published": [
@@ -24768,5 +24693,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
