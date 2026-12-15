@@ -16,38 +16,6 @@
    "status": "skipped",
    "reason": "International diplomatic statements and roundtable discussions lack direct daily impact on Chennai readers and fall below the local interest threshold."
   },
-  "Dg289YmyRhK": {
-   "source": "indiatoday",
-   "createdUtc": 1797100368,
-   "code": "Dg289YmyRhK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Overseas diaspora discrimination reports do not directly affect daily life in Chennai or Tamil Nadu and lack sufficient local relevance."
-  },
-  "Dg284M9I-m4": {
-   "source": "indiatoday",
-   "createdUtc": 1797100215,
-   "code": "Dg284M9I-m4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Personal social media controversy involving a political family in Bihar lacks sufficient public interest and local relevance for Chennai readers."
-  },
-  "Dg28GmsSlpU": {
-   "source": "indiatoday",
-   "createdUtc": 1797099813,
-   "code": "Dg28GmsSlpU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Airport renaming decisions in Uttar Pradesh do not affect daily life or infrastructure in Chennai or Tamil Nadu."
-  },
-  "Dg27MsgKlC7": {
-   "source": "timesofindia",
-   "createdUtc": 1797099375,
-   "code": "Dg27MsgKlC7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo gallery post, not a substantial news story"
-  },
   "Dg288ugB9_t": {
    "source": "ndtv",
    "createdUtc": 1797105601,
@@ -71,21 +39,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg28jrIOmZZ": {
-   "source": "ndtv",
-   "createdUtc": 1797100138,
-   "code": "Dg28jrIOmZZ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2ymVon4F1": {
-   "source": "hindustantimes",
-   "createdUtc": 1797099301,
-   "code": "Dg2ymVon4F1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg3HzrOCTqf": {
    "source": "indianexpress",
    "createdUtc": 1797106023,
@@ -94,14 +47,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "serbia-factory-explosion"
-  },
-  "Dg2833RkTWT": {
-   "source": "indianexpress",
-   "createdUtc": 1797100201,
-   "code": "Dg2833RkTWT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg3LsmUCepp": {
    "source": "timesnow",
@@ -129,13 +74,6 @@
    "createdUtc": 1797101465,
    "code": "Dg2_QyOI2le",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dg28uAMo_HV": {
-   "source": "timesnow",
-   "createdUtc": 1797100132,
-   "code": "Dg28uAMo_HV",
-   "rising": true,
    "status": "unjudged"
   },
   "Dg3SPE_iIxb": {
@@ -22864,6 +22802,206 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-nw3EAZ3G": {
+   "source": "thanthitv",
+   "createdUtc": 1797357581,
+   "code": "Dg-nw3EAZ3G",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-e1o3gUJL": {
+   "source": "thanthitv",
+   "createdUtc": 1797352902,
+   "code": "Dg-e1o3gUJL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-eB7Cgc0t": {
+   "source": "thanthitv",
+   "createdUtc": 1797352478,
+   "code": "Dg-eB7Cgc0t",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-dogriePR": {
+   "source": "thanthitv",
+   "createdUtc": 1797352307,
+   "code": "Dg-dogriePR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-ct9dEQdk": {
+   "source": "thanthitv",
+   "createdUtc": 1797351857,
+   "code": "Dg-ct9dEQdk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cUqPgVjH": {
+   "source": "thanthitv",
+   "createdUtc": 1797351583,
+   "code": "Dg-cUqPgVjH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cPoLgWHl": {
+   "source": "thanthitv",
+   "createdUtc": 1797351541,
+   "code": "Dg-cPoLgWHl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-cJC9gcHq": {
+   "source": "thanthitv",
+   "createdUtc": 1797351488,
+   "code": "Dg-cJC9gcHq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg-r8pXkhQL": {
+   "source": "newindianexpress",
+   "createdUtc": 1797359801,
+   "code": "Dg-r8pXkhQL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-ljTFgS51": {
+   "source": "newindianexpress",
+   "createdUtc": 1797356448,
+   "code": "Dg-ljTFgS51",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg-hmguEaeG": {
+   "source": "newindianexpress",
+   "createdUtc": 1797354372,
+   "code": "Dg-hmguEaeG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-hNZIkrWr": {
+   "source": "newindianexpress",
+   "createdUtc": 1797354183,
+   "code": "Dg-hNZIkrWr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-tvk-threat-arrest"
+  },
+  "Dg-gbwlh790": {
+   "source": "newindianexpress",
+   "createdUtc": 1797353740,
+   "code": "Dg-gbwlh790",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "Dg-fP7shOcF": {
+   "source": "newindianexpress",
+   "createdUtc": 1797353119,
+   "code": "Dg-fP7shOcF",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chattisgarh-tribal-protest"
+  },
+  "Dg-Y_a8hEPd": {
+   "source": "newindianexpress",
+   "createdUtc": 1797349838,
+   "code": "Dg-Y_a8hEPd",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg-eKS2jjfO": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352579,
+   "code": "Dg-eKS2jjfO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-d6pbHHGF": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352458,
+   "code": "Dg-d6pbHHGF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-dgJdBZsn": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352402,
+   "code": "Dg-dgJdBZsn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-d0h4F7zg": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352373,
+   "code": "Dg-d0h4F7zg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "meta-france-antitrust-fine",
+   "scene": "business",
+   "head": [
+    "France Fines Meta ₹2,700 Cr"
+   ],
+   "sub": "France competition authority slaps hefty fine",
+   "photo": "social media app phone",
+   "caption": "⚠️ France has hit Meta with a massive penalty!\n\n💸 The French competition authority has imposed a fine of 295 million dollars, which amounts to approximately ₹2,700 crore, on Meta.\n\n🌐 The antitrust case against the tech giant led to this major financial penalty in France.\n\nWhat are your thoughts on this huge penalty? 👇",
+   "tags": [
+    "Meta fine",
+    "France tech news",
+    "Meta antitrust case",
+    "Chennai business news",
+    "Tamil Nadu tech updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg-dp7DjZT_": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352314,
+   "code": "Dg-dp7DjZT_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-dUD0jjyx": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352140,
+   "code": "Dg-dUD0jjyx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-dMt4l1Ru": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797352049,
+   "code": "Dg-dMt4l1Ru",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cWmnFGEy": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797351635,
+   "code": "Dg-cWmnFGEy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24066,5 +24204,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
