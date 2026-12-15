@@ -70,22 +70,6 @@
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
   },
-  "Dg0_bExDz48": {
-   "source": "cnnnews18",
-   "createdUtc": 1797034441,
-   "code": "Dg0_bExDz48",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg09ATyDT5k": {
-   "source": "cnnnews18",
-   "createdUtc": 1797033173,
-   "code": "Dg09ATyDT5k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "Dg1JSdnlR7u": {
    "source": "polimernews",
    "createdUtc": 1797039639,
@@ -23359,6 +23343,48 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8tyTzhBsq": {
+   "source": "ndtv",
+   "createdUtc": 1797293670,
+   "code": "Dg8tyTzhBsq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8lZpuEwQ8": {
+   "source": "ndtv",
+   "createdUtc": 1797289203,
+   "code": "Dg8lZpuEwQ8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "india-us-trade-deal"
+  },
+  "Dg8gK8DE0is": {
+   "source": "ndtv",
+   "createdUtc": 1797286491,
+   "code": "Dg8gK8DE0is",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "india-us-trade-deal"
+  },
+  "Dg8cLBThUrK": {
+   "source": "ndtv",
+   "createdUtc": 1797284440,
+   "code": "Dg8cLBThUrK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once",
+   "story": "india-us-trade-deal"
+  },
+  "Dg8bGuXhVoS": {
+   "source": "ndtv",
+   "createdUtc": 1797283804,
+   "code": "Dg8bGuXhVoS",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: religion or caste conflict / political controversy"
   }
  },
  "published": [
@@ -24484,5 +24510,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
