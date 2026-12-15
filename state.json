@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg1yBeAhtlf": {
-   "source": "ndtv",
-   "createdUtc": 1797061021,
-   "code": "Dg1yBeAhtlf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Cultural exhibition piece about a historical scroll at an art show."
-  },
   "Dg1zHumHw4y": {
    "source": "hindustantimes",
    "createdUtc": 1797061501,
@@ -98,31 +90,6 @@
    "status": "skipped",
    "reason": "promo"
   },
-  "Dg1ygUdBNoM": {
-   "source": "cnnnews18",
-   "createdUtc": 1797061296,
-   "code": "Dg1ygUdBNoM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "International news outside Tamil Nadu/Chennai daily life scope."
-  },
-  "Dg1xwXMBltv": {
-   "source": "cnnnews18",
-   "createdUtc": 1797060833,
-   "code": "Dg1xwXMBltv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "maharashtra-acid-leak"
-  },
-  "Dg1xFBdhzBH": {
-   "source": "cnnnews18",
-   "createdUtc": 1797060632,
-   "code": "Dg1xFBdhzBH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "Dg12RKxHEIa": {
    "source": "polimernews",
    "createdUtc": 1797063227,
@@ -205,14 +172,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg1yaKElApG": {
-   "source": "polimernews",
-   "createdUtc": 1797061210,
-   "code": "Dg1yaKElApG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg15GMTomrI": {
    "source": "sunnews",
    "createdUtc": 1797064780,
@@ -259,36 +218,12 @@
    "status": "skipped",
    "reason": "vague"
   },
-  "Dg1yx5NIJ-l": {
-   "source": "sunnews",
-   "createdUtc": 1797061371,
-   "code": "Dg1yx5NIJ-l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
-  },
-  "Dg1ypSeoTbe": {
-   "source": "sunnews",
-   "createdUtc": 1797061301,
-   "code": "Dg1ypSeoTbe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "wishes"
-  },
   "Dg10QQ5iaP9": {
    "source": "the_hindu",
    "createdUtc": 1797062175,
    "code": "Dg10QQ5iaP9",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg1yWGtitL4": {
-   "source": "the_hindu",
-   "createdUtc": 1797061258,
-   "code": "Dg1yWGtitL4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
   },
   "Dg15AVrJJq2": {
    "source": "puthiyathalaimurai",
@@ -457,14 +392,6 @@
    "code": "Dg11-goBIxK",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1wfibhuoh": {
-   "source": "newindianexpress",
-   "createdUtc": 1797060279,
-   "code": "Dg1wfibhuoh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Not relevant to Chennai audience"
   },
   "Dg175frDCRL": {
    "source": "newstamil24x7digital",
@@ -846,14 +773,6 @@
    "code": "Dg1zaV7idzF",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg1xtKgSgOU": {
-   "source": "indiatoday",
-   "createdUtc": 1797060806,
-   "code": "Dg1xtKgSgOU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "duplicate"
   },
   "Dg2DzfdJSbT": {
    "source": "abpnadu",
@@ -23481,6 +23400,199 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9hS_yh0gQ": {
+   "source": "timesnow",
+   "createdUtc": 1797320636,
+   "code": "Dg9hS_yh0gQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai news"
+  },
+  "Dg9hGs1hKAR": {
+   "source": "timesnow",
+   "createdUtc": 1797320536,
+   "code": "Dg9hGs1hKAR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai news"
+  },
+  "Dg9g3SmTLJN": {
+   "source": "timesnow",
+   "createdUtc": 1797320433,
+   "code": "Dg9g3SmTLJN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/Summit event"
+  },
+  "Dg9fvEOB4SK": {
+   "source": "timesnow",
+   "createdUtc": 1797319818,
+   "code": "Dg9fvEOB4SK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo/Summit event"
+  },
+  "Dg9e4l4BWqt": {
+   "source": "timesnow",
+   "createdUtc": 1797319372,
+   "code": "Dg9e4l4BWqt",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Celebrity autobiography gossip"
+  },
+  "Dg9eY99TcGw": {
+   "source": "timesnow",
+   "createdUtc": 1797319167,
+   "code": "Dg9eY99TcGw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9eJa3zsJH": {
+   "source": "timesnow",
+   "createdUtc": 1797319014,
+   "code": "Dg9eJa3zsJH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9dWMmBZaW": {
+   "source": "timesnow",
+   "createdUtc": 1797318566,
+   "code": "Dg9dWMmBZaW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9f_KcFciM": {
+   "source": "cnnnews18",
+   "createdUtc": 1797319949,
+   "code": "Dg9f_KcFciM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic / Child safety"
+  },
+  "Dg9edozu3nO": {
+   "source": "cnnnews18",
+   "createdUtc": 1797319174,
+   "code": "Dg9edozu3nO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9d40Oh8e-": {
+   "source": "cnnnews18",
+   "createdUtc": 1797318892,
+   "code": "Dg9d40Oh8e-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo or show clip"
+  },
+  "Dg9YF44nwPA": {
+   "source": "cnnnews18",
+   "createdUtc": 1797315811,
+   "code": "Dg9YF44nwPA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9XRmPgpd_": {
+   "source": "cnnnews18",
+   "createdUtc": 1797315422,
+   "code": "Dg9XRmPgpd_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
+  },
+  "Dg9W-n-CEwk": {
+   "source": "cnnnews18",
+   "createdUtc": 1797315226,
+   "code": "Dg9W-n-CEwk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "Dg9VmfVlu9C": {
+   "source": "cnnnews18",
+   "createdUtc": 1797314504,
+   "code": "Dg9VmfVlu9C",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9Tlwnn9jf": {
+   "source": "cnnnews18",
+   "createdUtc": 1797313450,
+   "code": "Dg9Tlwnn9jf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9hQCvkaM7": {
+   "source": "polimernews",
+   "createdUtc": 1797320637,
+   "code": "Dg9hQCvkaM7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political reaction"
+  },
+  "Dg9hNHUlUkz": {
+   "source": "polimernews",
+   "createdUtc": 1797320620,
+   "code": "Dg9hNHUlUkz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9gXHEmQJW": {
+   "source": "polimernews",
+   "createdUtc": 1797320238,
+   "code": "Dg9gXHEmQJW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-ai-traffic-cameras"
+  },
+  "Dg9fSS8E9EA": {
+   "source": "polimernews",
+   "createdUtc": 1797319614,
+   "code": "Dg9fSS8E9EA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political meeting"
+  },
+  "Dg9dWZYAT7_": {
+   "source": "polimernews",
+   "createdUtc": 1797318606,
+   "code": "Dg9dWZYAT7_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9dNSIkSa1": {
+   "source": "polimernews",
+   "createdUtc": 1797318529,
+   "code": "Dg9dNSIkSa1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Already handled or similar to existing posts"
+  },
+  "Dg9cX18nIw8": {
+   "source": "polimernews",
+   "createdUtc": 1797318079,
+   "code": "Dg9cX18nIw8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague or sensitive local incident"
+  },
+  "Dg9cFqiFxlJ": {
+   "source": "polimernews",
+   "createdUtc": 1797317906,
+   "code": "Dg9cFqiFxlJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24639,5 +24751,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
