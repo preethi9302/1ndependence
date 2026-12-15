@@ -1,88 +1,5 @@
 {
  "posts": {
-  "Dg15GMTomrI": {
-   "source": "sunnews",
-   "createdUtc": 1797064780,
-   "code": "Dg15GMTomrI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg14me-oK7F": {
-   "source": "sunnews",
-   "createdUtc": 1797064470,
-   "code": "Dg14me-oK7F",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg14Qw7IgV9": {
-   "source": "sunnews",
-   "createdUtc": 1797064245,
-   "code": "Dg14Qw7IgV9",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg15AVrJJq2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797064633,
-   "code": "Dg15AVrJJq2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg14gBQplH4": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797064370,
-   "code": "Dg14gBQplH4",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg14EkpJjyz": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797064199,
-   "code": "Dg14EkpJjyz",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg13ov2JbXa": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797063963,
-   "code": "Dg13ov2JbXa",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg13audps1U": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797063857,
-   "code": "Dg13audps1U",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg13OK8Js47": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797063698,
-   "code": "Dg13OK8Js47",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg13FPgp9c0": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797063626,
-   "code": "Dg13FPgp9c0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg12oB8PyiU": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797063412,
-   "code": "Dg12oB8PyiU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
   "Dg19JKHmnC7": {
    "source": "thanthitv",
    "createdUtc": 1797066800,
@@ -115,74 +32,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg15gDxmnZE": {
-   "source": "thanthitv",
-   "createdUtc": 1797064891,
-   "code": "Dg15gDxmnZE",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg15KklPPYn": {
-   "source": "thanthitv",
-   "createdUtc": 1797064718,
-   "code": "Dg15KklPPYn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg15Bh1nD9M": {
-   "source": "thanthitv",
-   "createdUtc": 1797064678,
-   "code": "Dg15Bh1nD9M",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Hunt"
-   ],
-   "sub": "Drones and kumki elephants deployed to trace tiger.",
-   "photo": "vandalur zoo forest",
-   "caption": "🐅 Drones and trained elephants deployed in Vandalur!\n\n🚁 Authorities have launched a major operation using drones and kumki elephants to trace and capture the tiger that escaped from the Vandalur zoological park rehabilitation centre.\n\n📍 The search is actively underway inside the Vandalur area in Chennai, Tamil Nadu, with forest and zoo officials working on the ground.\n\n🔍 Officials are utilizing specialized tracking methods to locate the animal safely and secure the surrounding perimeter.\n\nWhat measures do you think authorities should take? 👇",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news today",
-    "Tamil Nadu",
-    "Tiger escape",
-    "Vandalur tiger"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg135dBmkIr": {
-   "source": "thanthitv",
-   "createdUtc": 1797064051,
-   "code": "Dg135dBmkIr",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Report"
-   ],
-   "sub": "Central Zoo Authority submits inquiry report.",
-   "photo": "zoo wildlife inquiry",
-   "caption": "📋 Inquiry report submitted over Vandalur tiger escape!\n\n🐅 The Central Zoo Authority conducted an on-site investigation regarding the incident where a tiger escaped from the Vandalur zoological park rehabilitation centre.\n\n📍 Officials carried out a thorough inspection of the park and rehabilitation centre in Tamil Nadu before submitting their detailed inquiry report.\n\n🏛️ The findings have been officially submitted to the Union Minister of Environment, Forest and Climate Change and the Ministry of Home Affairs.\n\nDid you follow updates on this search? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tamil Nadu news",
-    "Chennai",
-    "Tiger escape",
-    "Zoo Authority"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "Dg175frDCRL": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797066211,
@@ -212,95 +61,6 @@
    "code": "Dg17GCWFUuw",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg14nozBf-2": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797064551,
-   "code": "Dg14nozBf-2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Politics content not meeting high appeal threshold or restricted category"
-  },
-  "Dg14HRmjMU-": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797064168,
-   "code": "Dg14HRmjMU-",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "makkal-kaavalan-thirumavalavan",
-   "scene": "cinema",
-   "head": [
-    "H Vinoth Hails Victory"
-   ],
-   "sub": "Ambedkar name restored in Makkal Kaavalan.",
-   "photo": "film censor board",
-   "caption": "🎬 Ambedkar's name restored after a tough fight!\n\n✊ Director H. Vinoth has expressed his happiness after Ambedkar's name and photograph were successfully restored and used in the film 'Makkal Kaavalan' starring Vijay.\n\n📍 The update comes amid discussions regarding censor board procedures and the handling of film edits in Tamil Nadu.\n\n⚠️ Director H. Vinoth noted that Ambedkar's name and photo were previously removed from Vijay's film 'Jananayagan' as well, emphasizing that proper personnel should be appointed in the censor board.\n\nHave you watched this film yet? 👇",
-   "tags": [
-    "Makkal Kaavalan",
-    "Chennai cinema",
-    "Tamil Nadu",
-    "H Vinoth",
-    "CM Vijay"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg13YAljGoX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797063798,
-   "code": "Dg13YAljGoX",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Sivakarthikeyan's Wish"
-   ],
-   "sub": "Actor wishes Rajinikanth on his birthday.",
-   "photo": "birthday celebration",
-   "caption": "🎂 Sivakarthikeyan shares a heartfelt birthday wish!\n\n❤️ Actor Sivakarthikeyan took to social media to wish superstar Rajinikanth on his birthday with a special message reading, 'Then, now, and forever, I am your fan! Happy birthday Thalaivaaa'.\n\n🌟 The warm greeting was shared to celebrate the veteran actor's birthday on December 12, 2026, drawing immense attention from fans across Tamil Nadu.\n\nHave you sent your wishes to the superstar? 👇",
-   "tags": [
-    "Rajinikanth Birthday",
-    "Sivakarthikeyan",
-    "Chennai cinema",
-    "Tamil Nadu",
-    "Kollywood"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg13EMXDLUU": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797063633,
-   "code": "Dg13EMXDLUU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "bcci-denies-gambhir-warning",
-   "scene": "cricket",
-   "head": [
-    "Gambhir's Temper Scrutinized"
-   ],
-   "sub": "Former pacer speaks on Gautam Gambhir's temper.",
-   "photo": "cricket coach training",
-   "caption": "🏏 Did Gautam Gambhir's temper raise doubts?\n\n🗣️ Former Indian fast bowler Balwinder Singh Sandhu shared his views on Indian team head coach Gautam Gambhir, noting that he has a tendency to get angry over small things.\n\n🔍 According to the former pacer, doubts were raised when Gambhir took charge as head coach over whether he possessed the patience and temperament required to manage the national team.\n\nWhat are your thoughts on team India's coaching staff? 👇",
-   "tags": [
-    "Gautam Gambhir",
-    "Indian Cricket",
-    "Tamil Nadu sports",
-    "BCCI",
-    "Chennai sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dg2ARuipXdF": {
    "source": "news18tamilnadu",
@@ -542,21 +302,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg144TcSMap": {
-   "source": "indiatoday",
-   "createdUtc": 1797064587,
-   "code": "Dg144TcSMap",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promotional gallery without concrete news"
-  },
-  "Dg13ZdnkeX4": {
-   "source": "indiatoday",
-   "createdUtc": 1797063788,
-   "code": "Dg13ZdnkeX4",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg2DzfdJSbT": {
    "source": "abpnadu",
    "createdUtc": 1797070294,
@@ -718,14 +463,6 @@
    "status": "skipped",
    "reason": "State-level political speech outside Tamil Nadu with no local impact"
   },
-  "Dg1ztoAgzOj": {
-   "source": "timesofindia",
-   "createdUtc": 1797063902,
-   "code": "Dg1ztoAgzOj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Restaurant licence dispute in Mumbai with no connection to Chennai or Tamil Nadu"
-  },
   "Dg2GvoST-5s": {
    "source": "ndtv",
    "createdUtc": 1797071867,
@@ -741,14 +478,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "No connection to Chennai or Tamil Nadu and lacks sufficient everyday impact for local audiences"
-  },
-  "Dg15IwDhrb_": {
-   "source": "ndtv",
-   "createdUtc": 1797064740,
-   "code": "Dg15IwDhrb_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Entertainment controversy outside Tamil Nadu without local relevance"
   },
   "Dg2CjwgnxOC": {
    "source": "hindustantimes",
@@ -866,38 +595,6 @@
    "urgent": false,
    "flags": []
   },
-  "Dg1t7-ezxW6": {
-   "source": "hindustantimes",
-   "createdUtc": 1797064202,
-   "code": "Dg1t7-ezxW6",
-   "rising": true,
-   "status": "published",
-   "appeal": 2,
-   "story": "uttarakhand-gangotri-snowfall",
-   "scene": "weather",
-   "head": [
-    "Heavy Snowfall In Gangotri"
-   ],
-   "sub": "Uttarkashi district hit by sharp drop in temperature.",
-   "photo": "snow covered mountain",
-   "caption": "❄️ Heavy snowfall has been reported at Gangotri Dham in Uttarkashi district of Uttarakhand as weather conditions shift across the state.\n\n🌡️ Continuous rainfall in the hill regions has led to a sharp drop in temperatures, intensifying the cold wave across the area.\n\nAre you following the changing weather updates? 👇\n\n[Gangotri snowfall, Uttarakhand weather, Chennai weather, Tamil Nadu climate, hill station cold]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Gangotri snowfall",
-    "Uttarakhand weather",
-    "Chennai weather",
-    "Tamil Nadu climate",
-    "hill station cold"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg1t7-ezxW6.jpg",
-   "photoPage": "https://www.rawpixel.com/image/8726119/snow-covered-mountains",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797074150/xiptpdzdif62g1wwqotr.jpg",
-   "publishingAt": 1797074082
-  },
   "Dg2DU7CCge9": {
    "source": "indianexpress",
    "createdUtc": 1797073203,
@@ -943,14 +640,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "abhishek-banerjee-convoy-attack"
-  },
-  "Dg12tQ0ibu-": {
-   "source": "indianexpress",
-   "createdUtc": 1797063528,
-   "code": "Dg12tQ0ibu-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2Kx1vhoRi": {
    "source": "timesnow",
@@ -23541,6 +23230,375 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "skip"
+  },
+  "Dg9n5dFACbC": {
+   "source": "thanthitv",
+   "createdUtc": 1797324124,
+   "code": "Dg9n5dFACbC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Modi-Trump relations and 2029 election remarks are speculative and lack local Chennai impact or urgent action."
+  },
+  "Dg9npgHFga-": {
+   "source": "thanthitv",
+   "createdUtc": 1797324001,
+   "code": "Dg9npgHFga-",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "vanniarasu-answers-kallakurichi",
+   "scene": "politics",
+   "head": [
+    "Vanniarasu Answers Queries"
+   ],
+   "sub": "Minister responds to questions during official visit.",
+   "photo": "Kallakurichi district town street",
+   "caption": "🗣️ Who holds official responsibilities in travel?\n\n📌 Minister Vanniarasu addressed questions in Kallakurichi regarding John Arockiasamy and Vishnu Reddy accompanying the Chief Minister on an official tour, clarifying whether they hold official posts.\n\n📍 The statements were made during a media interaction in Kallakurichi district.\n\n❓ What are your thoughts on official delegations? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Vanniarasu news",
+    "Kallakurichi update",
+    "CM Vijay visit",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg9niUTga4-": {
+   "source": "thanthitv",
+   "createdUtc": 1797323908,
+   "code": "Dg9niUTga4-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Viral video of Watermelon Star at AIIMS Delhi has no direct connection to Chennai or Tamil Nadu daily life."
+  },
+  "Dg9m977CVyB": {
+   "source": "thanthitv",
+   "createdUtc": 1797323649,
+   "code": "Dg9m977CVyB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "vanniarasu-nainar-nagendran-clash"
+  },
+  "Dg9m88WgVUj": {
+   "source": "thanthitv",
+   "createdUtc": 1797323601,
+   "code": "Dg9m88WgVUj",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "gemveeramani-high-court-query"
+  },
+  "Dg9m4YSAmQU": {
+   "source": "thanthitv",
+   "createdUtc": 1797323597,
+   "code": "Dg9m4YSAmQU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "vck-ravikumar-delimitation"
+  },
+  "Dg9mCJ3APOB": {
+   "source": "thanthitv",
+   "createdUtc": 1797323154,
+   "code": "Dg9mCJ3APOB",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tneb-current-bill-reading",
+   "scene": "business",
+   "head": [
+    "Current Bill Flaw Found"
+   ],
+   "sub": "Study finds meters showing wrong readings.",
+   "photo": "electricity meter box",
+   "caption": "⚡ A study has found that electricity meters are showing incorrect readings by multiple meters, raising concerns that power bills could surge significantly.\n\n📍 The findings emerged from a recent study on electricity meter readings.\n\n❓ Have you noticed unusual electricity bills lately? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu electricity",
+    "current bill",
+    "TNEB",
+    "power bill warning"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg9l7lkgQYX": {
+   "source": "thanthitv",
+   "createdUtc": 1797323066,
+   "code": "Dg9l7lkgQYX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "markandeyan-anticipatory-bail"
+  },
+  "Dg9iLPihLlv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797321111,
+   "code": "Dg9iLPihLlv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "modi-trump-xi-g20"
+  },
+  "Dg9hzZXhNmy": {
+   "source": "newindianexpress",
+   "createdUtc": 1797320925,
+   "code": "Dg9hzZXhNmy",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Modi Welcomed By Trump"
+   ],
+   "sub": "US President gives PM Modi special Oval Office tour.",
+   "photo": "diplomatic meeting handshake",
+   "caption": "🤝 US President Donald Trump gave Prime Minister Narendra Modi a special welcome at Trump National Doral in Florida, taking him inside a replica of the Oval Office built for the G20 Summit.\n\n📍 The meeting took place in Florida, USA, ahead of an interim trade agreement.\n\n❓ What do you think of this diplomatic gesture? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Modi Trump G20",
+    "India US trade deal",
+    "Narendra Modi"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9gpuPhNx3": {
+   "source": "newindianexpress",
+   "createdUtc": 1797320312,
+   "code": "Dg9gpuPhNx3",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Trump Praises Modi"
+   ],
+   "sub": "US President calls Modi central casting for a movie.",
+   "photo": "prime minister speaking",
+   "caption": "🌟 US President Donald Trump praised Prime Minister Narendra Modi during the India-US trade agreement signing ceremony at the G20 Summit.\n\n📍 The event took place in Doral, Florida, USA.\n\n❓ How do you view this praise? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Modi",
+    "Trump",
+    "India US trade deal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9gbephPAD": {
+   "source": "newindianexpress",
+   "createdUtc": 1797320195,
+   "code": "Dg9gbephPAD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "trump-dozing-g20-summit"
+  },
+  "Dg9bqtuhIbE": {
+   "source": "newindianexpress",
+   "createdUtc": 1797317876,
+   "code": "Dg9bqtuhIbE",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "Farmers Warn On GM Food"
+   ],
+   "sub": "Association warns against US GM food imports.",
+   "photo": "farmers protest meeting",
+   "caption": "⚠️ National South Indian Rivers Interlinking Farmers Association state president Ayyakannu has warned that the proposed India-US trade agreement could lead to imports of genetically modified food products posing health risks.\n\n📍 The warning was issued regarding potential imports from the United States.\n\n❓ Are you concerned about imported food products? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu farmers",
+    "India US trade deal",
+    "GM food warning",
+    "Ayyakannu"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg9oE0aAN7s": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797324226,
+   "code": "Dg9oE0aAN7s",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9nwrEk7Sj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797324059,
+   "code": "Dg9nwrEk7Sj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "secretariat-medical-camp-arunraj",
+   "scene": "general",
+   "head": [
+    "Secretariat Medical Camp"
+   ],
+   "sub": "Minister Arunraj explains the special health camp.",
+   "photo": "Chennai government secretariat building",
+   "caption": "🏥 Special medical camp held at the Secretariat!\n\n📋 Minister Arunraj has provided a detailed explanation regarding the special medical camp organized at the Secretariat in Chennai.\n\n📍 The camp took place at the main Secretariat premises, focusing on health services for officials and visitors.\n\n❓ Have you visited a government medical camp recently? 👇",
+   "tags": [
+    "Chennai health camp",
+    "Tamil Nadu government",
+    "Minister Arunraj",
+    "Secretariat Chennai",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg9nxrGhwLq": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797324037,
+   "code": "Dg9nxrGhwLq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "anbumani-kamakhya-temple",
+   "scene": "general",
+   "head": [
+    "Anbumani Visits Temple"
+   ],
+   "sub": "PMK leader visits Kamakhya Temple in Assam.",
+   "photo": "ancient Hindu temple",
+   "caption": "🙏 PMK leader Anbumani Ramadoss offered prayers at the famous Maa Kamakhya Devi Temple.\n\n📍 The temple is located on the Nilachal Hills in Guwahati, Assam.\n\n📅 The visit took place on 15 December 2026.\n\n❓ Have you ever visited this temple? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Anbumani Ramadoss",
+    "Kamakhya Temple",
+    "Assam"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg9nf5OkfJp": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797323913,
+   "code": "Dg9nf5OkfJp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "lower-bhavani-canal-water-release",
+   "scene": "general",
+   "head": [
+    "Lower Bhavani Canal Water"
+   ],
+   "sub": "500 cusecs released for second crop irrigation.",
+   "photo": "Bhavanisagar dam water flow",
+   "caption": "🌊 Water released for second crop irrigation!\n\n🌾 Erode District Collector has officially opened the Lower Bhavani Canal, releasing 500 cusecs of water to support local farmers for the second season cultivation.\n\n📍 The water release took place at the Bhavanisagar Dam canal system in Erode district.\n\n❓ Are you an agriculturist benefiting from this release? 👇",
+   "tags": [
+    "Tamil Nadu agriculture",
+    "Erode district news",
+    "Lower Bhavani canal",
+    "Bhavanisagar dam",
+    "Tamil Nadu water release"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "Dg9nIc6u_LG": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797323699,
+   "code": "Dg9nIc6u_LG",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Personal money dispute between celebrity reality show participants does not meet local appeal criteria."
+  },
+  "Dg9nFsRkdwz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797323697,
+   "code": "Dg9nFsRkdwz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Car accident captured on CCTV in Kerala is outside Chennai and Tamil Nadu."
+  },
+  "Dg9nAyWgi8B": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797323672,
+   "code": "Dg9nAyWgi8B",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "kanimozhi-tvk-rowdy-remark",
+   "scene": "politics",
+   "head": [
+    "Kanimozhi Slams TVK"
+   ],
+   "sub": "MP Kanimozhi calls TVK a haven for rowdies.",
+   "photo": "politician speaking at mic",
+   "caption": "🗣️ DMK MP Kanimozhi has stated that it has been proven once again that TVK is a haven for rowdies.\n\n📍 The remark was made in a recent political news report in Tamil Nadu.\n\n❓ What do you think of this political statement? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "MP Kanimozhi",
+    "DMK",
+    "TVK"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg9m0dPgVcz": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797323593,
+   "code": "Dg9m0dPgVcz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "nainar-nagendran-congress",
+   "scene": "politics",
+   "head": [
+    "Nainar Slams Congress"
+   ],
+   "sub": "BJP leader Nainar Nagendran criticises Congress.",
+   "photo": "politician addressing press",
+   "caption": "🗣️ BJP leader Nainar Nagendran has remarked that given the current situation, gathering even 50 people for a Congress event is a big deal.\n\n📍 The statement was made during a political interaction in Tamil Nadu.\n\n❓ Do you agree with this remark? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Nainar Nagendran",
+    "Congress",
+    "BJP"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
   }
  },
  "published": [
@@ -24710,5 +24768,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
