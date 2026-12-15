@@ -22531,7 +22531,7 @@
    "createdUtc": 1797314545,
    "code": "Dg9VVsoBU17",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tn-senior-citizens-spiritual-tour",
    "scene": "general",
@@ -23545,14 +23545,6 @@
  },
  "published": [
   {
-   "id": "Dg1oINzjATD",
-   "mediaId": "18117330698137392",
-   "story": "north-tamil-nadu-rainfall-december",
-   "source": "newstamil24x7digital",
-   "scene": "weather",
-   "at": 1797059757
-  },
-  {
    "id": "Dg1z6xLBqGM",
    "mediaId": "17925154986465044",
    "story": "cuddalore-veeranam-protest",
@@ -23727,6 +23719,14 @@
    "source": "news7tamil",
    "scene": "cricket",
    "at": 1797315397
+  },
+  {
+   "id": "Dg9VVsoBU17",
+   "mediaId": "18107192693171920",
+   "story": "tn-senior-citizens-spiritual-tour",
+   "source": "sathiyamnews",
+   "scene": "general",
+   "at": 1797322589
   }
  ],
  "log": [
@@ -24697,6 +24697,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797315382/gapvibrnwvx3cunzzq3q.jpg",
    "permalink": "https://www.instagram.com/p/Dg9XSMTF1tJ/",
    "synced": true
+  },
+  {
+   "number": 89,
+   "at": 1797322589,
+   "headline": "Free Health Camp",
+   "caption": "🩺 Tamil Nadu government employees received a surprise announcement regarding free full-body medical checkups.\n\n🏥 The special health camp initiative aims to ensure the well-being of secretariat and government staff.\n\n📍 The announcement was made at the Secretariat in Chennai.\n\n❓ Have you availed of such health camps before? 👇\n\n[Tamil Nadu Govt, Chennai Secretariat, Govt employees health camp, Chennai news today, Tamil Nadu health]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Sathiyam TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg9VVsoBU17/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797322575/b9b2wzvdxif9diih8aik.jpg",
+   "permalink": "https://www.instagram.com/p/Dg9lALRjih_/",
+   "synced": false
   }
  ],
  "cursor": 4
