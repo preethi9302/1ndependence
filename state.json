@@ -1,30 +1,5 @@
 {
  "posts": {
-  "Dg2ynwhCuTm": {
-   "source": "abpnadu",
-   "createdUtc": 1797094910,
-   "code": "Dg2ynwhCuTm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, wishes, promos, or memes are skipped."
-  },
-  "Dg2xQNXjsaP": {
-   "source": "abpnadu",
-   "createdUtc": 1797094218,
-   "code": "Dg2xQNXjsaP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another are routine (appeal 1)."
-  },
-  "Dg2n-VfgUAL": {
-   "source": "timesofindia",
-   "createdUtc": 1797093902,
-   "code": "Dg2n-VfgUAL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "jharkhand-crime-incident"
-  },
   "Dg2rwwlBTmJ": {
    "source": "ndtv",
    "createdUtc": 1797096602,
@@ -32,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Too vague to tell what happened"
-  },
-  "Dg2yFTVB77p": {
-   "source": "ndtv",
-   "createdUtc": 1797094503,
-   "code": "Dg2yFTVB77p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg23yVGHzhs": {
    "source": "hindustantimes",
@@ -67,21 +34,6 @@
    "flags": [
     "chennai"
    ]
-  },
-  "Dg2y1TZHzaV": {
-   "source": "hindustantimes",
-   "createdUtc": 1797094949,
-   "code": "Dg2y1TZHzaV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2eBXLn80u": {
-   "source": "hindustantimes",
-   "createdUtc": 1797093902,
-   "code": "Dg2eBXLn80u",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg2pPouC57f": {
    "source": "indianexpress",
@@ -188,23 +140,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg2x1wayUS_": {
-   "source": "timesnow",
-   "createdUtc": 1797094488,
-   "code": "Dg2x1wayUS_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results) / health emergency"
-  },
-  "Dg2xWCPI03n": {
-   "source": "timesnow",
-   "createdUtc": 1797094168,
-   "code": "Dg2xWCPI03n",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "ak203-rifle-amethi"
-  },
   "Dg253BUPIC2": {
    "source": "cnnnews18",
    "createdUtc": 1797098674,
@@ -240,42 +175,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2z7GCuPE7": {
-   "source": "cnnnews18",
-   "createdUtc": 1797095565,
-   "code": "Dg2z7GCuPE7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2zzthvJNn": {
-   "source": "cnnnews18",
-   "createdUtc": 1797095485,
-   "code": "Dg2zzthvJNn",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "national",
-   "head": [
-    "PM Modi Arrives in Ottawa"
-   ],
-   "sub": "Welcomed by Canada’s Finance Minister in Ottawa.",
-   "photo": "Ottawa airport Canadian flag",
-   "caption": "✈️ Prime Minister Narendra Modi has arrived in Ottawa after concluding the Toronto leg of his official Canada visit.\n\n🇨🇦 Canada’s Finance Minister François-Philippe Champagne welcomed him at the airport as the Prime Minister continued his engagements in the country.\n\nWhat are your thoughts on this diplomatic visit? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu politics",
-    "PM Modi Canada",
-    "Ottawa visit",
-    "India Canada relations"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dg26ry1lC6w": {
    "source": "polimernews",
@@ -314,30 +213,6 @@
     "major"
    ]
   },
-  "Dg2zDBSMCBe": {
-   "source": "polimernews",
-   "createdUtc": 1797095256,
-   "code": "Dg2zDBSMCBe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2xzC1kUZi": {
-   "source": "polimernews",
-   "createdUtc": 1797094437,
-   "code": "Dg2xzC1kUZi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2w-JrE6BA": {
-   "source": "polimernews",
-   "createdUtc": 1797094031,
-   "code": "Dg2w-JrE6BA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg23GUXCfdT": {
    "source": "the_hindu",
    "createdUtc": 1797097270,
@@ -345,15 +220,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2xxj7C8CX": {
-   "source": "the_hindu",
-   "createdUtc": 1797094494,
-   "code": "Dg2xxj7C8CX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
   },
   "Dg24VCRs9mi": {
    "source": "puthiyathalaimurai",
@@ -378,54 +244,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg20AY0Bab9": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797095566,
-   "code": "Dg20AY0Bab9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2zzeYQUgR": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797095475,
-   "code": "Dg2zzeYQUgR",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2zzFYO4GN": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797095469,
-   "code": "Dg2zzFYO4GN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2x-PphT-R": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797094499,
-   "code": "Dg2x-PphT-R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2xqR0I2M7": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797094356,
-   "code": "Dg2xqR0I2M7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2xlZIDz4B": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797094356,
-   "code": "Dg2xlZIDz4B",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg211k8hyo7": {
    "source": "news18tamilnadu",
    "createdUtc": 1797096568,
@@ -433,38 +251,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2zQsxCTq7": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797095174,
-   "code": "Dg2zQsxCTq7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2zJWkiipr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797095151,
-   "code": "Dg2zJWkiipr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2y5jACTpr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797094986,
-   "code": "Dg2y5jACTpr",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2yFN2HUj-": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797094597,
-   "code": "Dg2yFN2HUj-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delimitation-2029-debate"
   },
   "Dg3DyTvhyoP": {
    "source": "indiatoday",
@@ -22889,6 +22675,166 @@
    "code": "Dg-L_3JyNDe",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-hhuvJvTU": {
+   "source": "ndtv",
+   "createdUtc": 1797354412,
+   "code": "Dg-hhuvJvTU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg-gNBAk8cG": {
+   "source": "ndtv",
+   "createdUtc": 1797353617,
+   "code": "Dg-gNBAk8cG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "wishes, promos, show clips, memes"
+  },
+  "Dg-djgigI82": {
+   "source": "ndtv",
+   "createdUtc": 1797352438,
+   "code": "Dg-djgigI82",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-cFWmBE77": {
+   "source": "ndtv",
+   "createdUtc": 1797351529,
+   "code": "Dg-cFWmBE77",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-aPA8O1nw": {
+   "source": "ndtv",
+   "createdUtc": 1797350491,
+   "code": "Dg-aPA8O1nw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg-WttpHEb5": {
+   "source": "ndtv",
+   "createdUtc": 1797348603,
+   "code": "Dg-WttpHEb5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-TPBxBh7a": {
+   "source": "ndtv",
+   "createdUtc": 1797346914,
+   "code": "Dg-TPBxBh7a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-TNm0h4q0": {
+   "source": "ndtv",
+   "createdUtc": 1797346814,
+   "code": "Dg-TNm0h4q0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-h9XCH9aL": {
+   "source": "hindustantimes",
+   "createdUtc": 1797354537,
+   "code": "Dg-h9XCH9aL",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg-MY5IH6FN": {
+   "source": "hindustantimes",
+   "createdUtc": 1797354002,
+   "code": "Dg-MY5IH6FN",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg97QjRn7yO": {
+   "source": "hindustantimes",
+   "createdUtc": 1797352203,
+   "code": "Dg97QjRn7yO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9AncZu6nz": {
+   "source": "hindustantimes",
+   "createdUtc": 1797350401,
+   "code": "Dg9AncZu6nz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9-odoHxwb": {
+   "source": "hindustantimes",
+   "createdUtc": 1797348601,
+   "code": "Dg9-odoHxwb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-TOsOzyJ6": {
+   "source": "hindustantimes",
+   "createdUtc": 1797346816,
+   "code": "Dg-TOsOzyJ6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-TAZshO0H": {
+   "source": "hindustantimes",
+   "createdUtc": 1797346795,
+   "code": "Dg-TAZshO0H",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-PyrJMIOP": {
+   "source": "hindustantimes",
+   "createdUtc": 1797345016,
+   "code": "Dg-PyrJMIOP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg-dkC6pYc-": {
+   "source": "indianexpress",
+   "createdUtc": 1797352204,
+   "code": "Dg-dkC6pYc-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-Wq3Bp4Hf": {
+   "source": "indianexpress",
+   "createdUtc": 1797348611,
+   "code": "Dg-Wq3Bp4Hf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg-TNr5Ed9S": {
+   "source": "indianexpress",
+   "createdUtc": 1797346806,
+   "code": "Dg-TNr5Ed9S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg-CKxNiC1w": {
+   "source": "indianexpress",
+   "createdUtc": 1797345002,
+   "code": "Dg-CKxNiC1w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -24091,5 +24037,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
