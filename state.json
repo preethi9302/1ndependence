@@ -17,15 +17,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
   },
-  "DgzrILeiU3k": {
-   "source": "indianexpress",
-   "createdUtc": 1797035401,
-   "code": "DgzrILeiU3k",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
   "Dg1F7Wuk0Qj": {
    "source": "cnnnews18",
    "createdUtc": 1797037877,
@@ -58,14 +49,6 @@
    "source": "cnnnews18",
    "createdUtc": 1797036638,
    "code": "Dg1DjZOgvcy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dg1CSDYjyup": {
-   "source": "cnnnews18",
-   "createdUtc": 1797035940,
-   "code": "Dg1CSDYjyup",
    "rising": false,
    "status": "skipped",
    "reason": "Statements, reactions, meetings, one leader criticising another"
@@ -23385,6 +23368,29 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic: religion or caste conflict / political controversy"
+  },
+  "Dg8vsXIp_X2": {
+   "source": "indianexpress",
+   "createdUtc": 1797294606,
+   "code": "Dg8vsXIp_X2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statement by a judge, low appeal"
+  },
+  "Dg8oyDEpO1S": {
+   "source": "indianexpress",
+   "createdUtc": 1797291004,
+   "code": "Dg8oyDEpO1S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "News from Maharashtra, not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg8jMobiN9a": {
+   "source": "indianexpress",
+   "createdUtc": 1797288109,
+   "code": "Dg8jMobiN9a",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24510,5 +24516,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
