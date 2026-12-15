@@ -1,58 +1,5 @@
 {
  "posts": {
-  "Dg1FewZhytS": {
-   "source": "hindustantimes",
-   "createdUtc": 1797037673,
-   "code": "Dg1FewZhytS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: foreign politics and international leader visits are not relevant to Chennai daily life and fall outside local focus."
-  },
-  "Dg1Etj1TPUi": {
-   "source": "hindustantimes",
-   "createdUtc": 1797037207,
-   "code": "Dg1Etj1TPUi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg1F7Wuk0Qj": {
-   "source": "cnnnews18",
-   "createdUtc": 1797037877,
-   "code": "Dg1F7Wuk0Qj",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-eu-fta-signing",
-   "scene": "national",
-   "head": [
-    "Modi Welcomed In Canada"
-   ],
-   "sub": "PM Modi greeted by diaspora and leaders in Toronto",
-   "photo": "large stadium gathering",
-   "caption": "🇨🇦 Prime Minister Narendra Modi received a massive welcome abroad!\n\n🏟️ PM Modi arrived to a rapturous welcome from the Indian diaspora at the Rogers Centre in Toronto.\n\n🤝 Over 30,000 people gathered at the venue, alongside notable figures including Saskatchewan Premier Scott Moe, former Canadian PM Stephen Harper, and Foreign Minister S Jaishankar.\n\n🌐 Did you catch highlights of this visit? 👇",
-   "tags": [
-    "PM Modi Canada",
-    "Indian diaspora Toronto",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "Modi foreign visit"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg1DjZOgvcy": {
-   "source": "cnnnews18",
-   "createdUtc": 1797036638,
-   "code": "Dg1DjZOgvcy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
   "Dg1JSdnlR7u": {
    "source": "polimernews",
    "createdUtc": 1797039639,
@@ -121,14 +68,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg1DuMxCpaJ": {
-   "source": "polimernews",
-   "createdUtc": 1797036696,
-   "code": "Dg1DuMxCpaJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg1JcJGonn9": {
    "source": "sunnews",
    "createdUtc": 1797039696,
@@ -183,68 +122,6 @@
     "breaking",
     "major"
    ]
-  },
-  "Dg1GSPmoCcW": {
-   "source": "sunnews",
-   "createdUtc": 1797038043,
-   "code": "Dg1GSPmoCcW",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Tiger Search Struggles"
-   ],
-   "sub": "Forest officials face difficulties on 8th day",
-   "photo": "dense forest search",
-   "caption": "🐅 Capturing the elusive big cat is proving to be a massive challenge!\n\n🌲 Forest department personnel are struggling to locate and catch the tiger on the 8th day of the search operation near Vandalur.\n\n🔍 Teams are deploying various strategies to track the animal as efforts continue around the clock.\n\n⚠️ What do you think is delaying the capture? 👇",
-   "tags": [
-    "Vandalur tiger search",
-    "Chennai animal rescue",
-    "Tamil Nadu news",
-    "Tiger T37 updates",
-    "Chennai news today"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg1GCujoO37": {
-   "source": "sunnews",
-   "createdUtc": 1797037916,
-   "code": "Dg1GCujoO37",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dg1FtXQITfX": {
-   "source": "sunnews",
-   "createdUtc": 1797037859,
-   "code": "Dg1FtXQITfX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
-  },
-  "Dg1EKGbI-DI": {
-   "source": "sunnews",
-   "createdUtc": 1797036928,
-   "code": "Dg1EKGbI-DI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
-  },
-  "Dg1DIOAoQIL": {
-   "source": "sunnews",
-   "createdUtc": 1797036389,
-   "code": "Dg1DIOAoQIL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Notices, minor events"
   },
   "Dg1MwgTpqzy": {
    "source": "puthiyathalaimurai",
@@ -685,51 +562,6 @@
    "code": "Dg1Ho3hEpTd",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg1EfmfCCzH": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797037101,
-   "code": "Dg1EfmfCCzH",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Search Day 8"
-   ],
-   "sub": "Operations continue to trace the escaped animal.",
-   "photo": "dense forest search",
-   "caption": "🐅 Search enters the eighth day in Vandalur!\n\n🌲 The search operation to locate and capture the tiger that escaped in Vandalur has entered its eighth consecutive day.\n\n✨ Have you been following updates on this search? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai wildlife",
-    "Vandalur zoo",
-    "Chennai news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ]
-  },
-  "Dg1DrfwCGUW": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797036674,
-   "code": "Dg1DrfwCGUW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened / Promo link."
-  },
-  "Dg1DZfwiMc6": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797036526,
-   "code": "Dg1DZfwiMc6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague to tell what happened."
   },
   "Dg1T7B1h4i5": {
    "source": "news7tamil",
@@ -23391,6 +23223,152 @@
    "code": "Dg8jMobiN9a",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg8xFXdDtC0": {
+   "source": "cnnnews18",
+   "createdUtc": 1797295358,
+   "code": "Dg8xFXdDtC0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8ultdisvD": {
+   "source": "cnnnews18",
+   "createdUtc": 1797294050,
+   "code": "Dg8ultdisvD",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8sfLgiMFM": {
+   "source": "cnnnews18",
+   "createdUtc": 1797292948,
+   "code": "Dg8sfLgiMFM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8pinPhrvS": {
+   "source": "cnnnews18",
+   "createdUtc": 1797291473,
+   "code": "Dg8pinPhrvS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused, low local relevance"
+  },
+  "Dg8o1dvAUQu": {
+   "source": "cnnnews18",
+   "createdUtc": 1797291061,
+   "code": "Dg8o1dvAUQu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused, low local relevance"
+  },
+  "Dg8jZPniEEf": {
+   "source": "cnnnews18",
+   "createdUtc": 1797288181,
+   "code": "Dg8jZPniEEf",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "politics",
+   "head": [
+    "Trump Endorses PM Modi"
+   ],
+   "sub": "US President backs Modi for a fourth term",
+   "photo": "shaking hands political meeting",
+   "caption": "🤝 US President Donald Trump has endorsed Prime Minister Narendra Modi for a fourth term!\n\n🇺🇸 The announcement came moments after both leaders signed a major $500 billion interim trade deal between India and the United States.\n\n💬 When asked if he would endorse PM Modi in 2029, Trump stated, \"If he runs again, I endorse him,\" before shaking hands with the Prime Minister.\n\n🇮🇳 PM Modi did not answer whether he would run in 2029, quipping instead that questions meant for India were being asked in the US.\n\nWhat do you think about this major trade agreement? 👇",
+   "tags": [
+    "India US trade deal",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai news today",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg8jGlrFMG-": {
+   "source": "cnnnews18",
+   "createdUtc": 1797288028,
+   "code": "Dg8jGlrFMG-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused, low local relevance"
+  },
+  "Dg8z5OOgWl0": {
+   "source": "polimernews",
+   "createdUtc": 1797296870,
+   "code": "Dg8z5OOgWl0",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg8vAMOled0": {
+   "source": "polimernews",
+   "createdUtc": 1797294393,
+   "code": "Dg8vAMOled0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg8mU1JCrjA": {
+   "source": "polimernews",
+   "createdUtc": 1797289742,
+   "code": "Dg8mU1JCrjA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anand-tvk-minister-speech"
+  },
+  "Dg8ks1oHN8b": {
+   "source": "polimernews",
+   "createdUtc": 1797288893,
+   "code": "Dg8ks1oHN8b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption too vague to tell what happened"
+  },
+  "Dg80Y1DolP2": {
+   "source": "sunnews",
+   "createdUtc": 1797297096,
+   "code": "Dg80Y1DolP2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8zOXRoeDW": {
+   "source": "sunnews",
+   "createdUtc": 1797296574,
+   "code": "Dg8zOXRoeDW",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8zSc6Ie7n": {
+   "source": "sunnews",
+   "createdUtc": 1797296518,
+   "code": "Dg8zSc6Ie7n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg8yew5o0My": {
+   "source": "sunnews",
+   "createdUtc": 1797296095,
+   "code": "Dg8yew5o0My",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg8wjREoERd": {
+   "source": "sunnews",
+   "createdUtc": 1797295083,
+   "code": "Dg8wjREoERd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24516,5 +24494,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
