@@ -22914,7 +22914,7 @@
    "createdUtc": 1797323154,
    "code": "Dg9mCJ3APOB",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tneb-current-bill-reading",
    "scene": "business",
@@ -23521,14 +23521,6 @@
  },
  "published": [
   {
-   "id": "Dg1z6xLBqGM",
-   "mediaId": "17925154986465044",
-   "story": "cuddalore-veeranam-protest",
-   "source": "polimernews",
-   "scene": "general",
-   "at": 1797066996
-  },
-  {
    "id": "Dg1t7-ezxW6",
    "mediaId": "17999317578060193",
    "story": "uttarakhand-gangotri-snowfall",
@@ -23703,6 +23695,14 @@
    "source": "sathiyamnews",
    "scene": "general",
    "at": 1797322589
+  },
+  {
+   "id": "Dg9mCJ3APOB",
+   "mediaId": "18149326954596436",
+   "story": "tneb-current-bill-reading",
+   "source": "thanthitv",
+   "scene": "business",
+   "at": 1797328126
   }
  ],
  "log": [
@@ -24684,6 +24684,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797322575/b9b2wzvdxif9diih8aik.jpg",
    "permalink": "https://www.instagram.com/p/Dg9lALRjih_/",
    "synced": true
+  },
+  {
+   "number": 90,
+   "at": 1797328126,
+   "headline": "Current Bill Flaw Found",
+   "caption": "⚡ A study has found that electricity meters are showing incorrect readings by multiple meters, raising concerns that power bills could surge significantly.\n\n📍 The findings emerged from a recent study on electricity meter readings.\n\n❓ Have you noticed unusual electricity bills lately? 👇\n\n[Chennai news today, Tamil Nadu electricity, current bill, TNEB, power bill warning]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/Dg9mCJ3APOB/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797328115/ytd5dg7nvvbhtkzc9nrz.jpg",
+   "permalink": "https://www.instagram.com/p/Dg9vkZ1lP-w/",
+   "synced": false
   }
  ],
  "cursor": 13
