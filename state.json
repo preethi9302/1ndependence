@@ -1,141 +1,5 @@
 {
  "posts": {
-  "Dg1lI7XpmFT": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797054218,
-   "code": "Dg1lI7XpmFT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1k091pJm1": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797054194,
-   "code": "Dg1k091pJm1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "manickam-tagore-dmk-bjp"
-  },
-  "Dg1kubmhSEc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797054015,
-   "code": "Dg1kubmhSEc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "villupuram-mla-election-case"
-  },
-  "Dg1kpmDp7i1": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797053963,
-   "code": "Dg1kpmDp7i1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1ki2fJUSl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797053906,
-   "code": "Dg1ki2fJUSl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "salem-harassment-search"
-  },
-  "Dg1joEcJGKz": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797053469,
-   "code": "Dg1joEcJGKz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1iPKapBmQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797052696,
-   "code": "Dg1iPKapBmQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1iM4Uw5B8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797052691,
-   "code": "Dg1iM4Uw5B8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1kqYlmg0_": {
-   "source": "thanthitv",
-   "createdUtc": 1797053966,
-   "code": "Dg1kqYlmg0_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg1ki8FCXsD": {
-   "source": "thanthitv",
-   "createdUtc": 1797053928,
-   "code": "Dg1ki8FCXsD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1kZT7mtm9": {
-   "source": "thanthitv",
-   "createdUtc": 1797053826,
-   "code": "Dg1kZT7mtm9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "hyderabad-student-squats-death"
-  },
-  "Dg1kIxTg1-D": {
-   "source": "thanthitv",
-   "createdUtc": 1797053693,
-   "code": "Dg1kIxTg1-D",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1jh05mvwO": {
-   "source": "thanthitv",
-   "createdUtc": 1797053371,
-   "code": "Dg1jh05mvwO",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg1jNOzjZPY": {
-   "source": "thanthitv",
-   "createdUtc": 1797053235,
-   "code": "Dg1jNOzjZPY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1jPbagjSz": {
-   "source": "thanthitv",
-   "createdUtc": 1797053223,
-   "code": "Dg1jPbagjSz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1jDDihCY4": {
-   "source": "thanthitv",
-   "createdUtc": 1797053121,
-   "code": "Dg1jDDihCY4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1jl2YQa0m": {
-   "source": "newindianexpress",
-   "createdUtc": 1797053404,
-   "code": "Dg1jl2YQa0m",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg1ocbjR1D8": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797056050,
@@ -259,58 +123,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg1lHaMARUx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797054229,
-   "code": "Dg1lHaMARUx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1kgIMkS1R": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797053903,
-   "code": "Dg1kgIMkS1R",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "d-gukesh-chess-championship",
-   "scene": "general",
-   "head": [
-    "D Gukesh Shows Great Heart"
-   ],
-   "sub": "Grandmaster wins hearts after chess loss",
-   "photo": "chess board and pieces",
-   "caption": "♟️ Indian Grandmaster D Gukesh wins hearts online with his humility after losing the 2026 World Chess Championship.\n\n🤝 Despite the heartbreak of losing his title, Gukesh showed great affection and respect towards Uzbekistan player Javokhir Sindarov's family.\n\n📸 Images of the moment have gone viral on the internet, drawing widespread appreciation from fans.\n\nWhat do you think of this gesture? 👇",
-   "tags": [
-    "D Gukesh",
-    "World Chess Championship",
-    "Chess news",
-    "Chennai news today",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg1j27vTZGy": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797053652,
-   "code": "Dg1j27vTZGy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1je9GiF98": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797053371,
-   "code": "Dg1je9GiF98",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
-  },
   "Dg1r6r4B1N6": {
    "source": "news7tamil",
    "createdUtc": 1797057770,
@@ -358,22 +170,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1jIpkB8tf": {
-   "source": "news7tamil",
-   "createdUtc": 1797053165,
-   "code": "Dg1jIpkB8tf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1h7SuBtma": {
-   "source": "news7tamil",
-   "createdUtc": 1797052532,
-   "code": "Dg1h7SuBtma",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg1qgWdhhZg": {
    "source": "sathiyamnews",
@@ -447,37 +243,6 @@
    "createdUtc": 1797054808,
    "code": "Dg1mRVlAlol",
    "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1lOuLyeVV": {
-   "source": "indiatoday",
-   "createdUtc": 1797054265,
-   "code": "Dg1lOuLyeVV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)"
-  },
-  "Dg1koGrEdk-": {
-   "source": "indiatoday",
-   "createdUtc": 1797053946,
-   "code": "Dg1koGrEdk-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)"
-  },
-  "Dg1jUEYSBzM": {
-   "source": "indiatoday",
-   "createdUtc": 1797053261,
-   "code": "Dg1jUEYSBzM",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1i2SWyB45": {
-   "source": "indiatoday",
-   "createdUtc": 1797053017,
-   "code": "Dg1i2SWyB45",
-   "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
@@ -626,15 +391,6 @@
    "status": "skipped",
    "reason": "Photo gallery and diaspora event coverage"
   },
-  "Dg1j1-dACTo": {
-   "source": "timesofindia",
-   "createdUtc": 1797053538,
-   "code": "Dg1j1-dACTo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "maharashtra-acid-leak"
-  },
   "Dg1yBeAhtlf": {
    "source": "ndtv",
    "createdUtc": 1797061021,
@@ -650,14 +406,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Tech industry report about WhatsApp and AI restrictions without a direct local impact."
-  },
-  "Dg1d9JXh3Pp": {
-   "source": "ndtv",
-   "createdUtc": 1797053696,
-   "code": "Dg1d9JXh3Pp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Public health awareness initiative about diabetes and eye care."
   },
   "Dg1zHumHw4y": {
    "source": "hindustantimes",
@@ -684,22 +432,6 @@
    "status": "skipped",
    "reason": "Report on fake universities in Delhi continuing admissions."
   },
-  "Dg1QVcnhO2a": {
-   "source": "hindustantimes",
-   "createdUtc": 1797053404,
-   "code": "Dg1QVcnhO2a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece about land excavation and forest boundaries."
-  },
-  "Dg1iELNhTgp": {
-   "source": "hindustantimes",
-   "createdUtc": 1797052651,
-   "code": "Dg1iELNhTgp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Columnist writing about film roundtable scheduling and production chaos."
-  },
   "Dg1jrLTpHDE": {
    "source": "indianexpress",
    "createdUtc": 1797057002,
@@ -707,14 +439,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sponsored health advisory video about blood sugar and waist circumference."
-  },
-  "Dg1jZ1iit_p": {
-   "source": "indianexpress",
-   "createdUtc": 1797053388,
-   "code": "Dg1jZ1iit_p",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International diplomatic statements regarding India-Canada trade targets."
   },
   "Dg12IJQO-Ud": {
    "source": "timesnow",
@@ -23245,6 +22969,132 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9Th_HS3Ku": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797313422,
+   "code": "Dg9Th_HS3Ku",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9TVLmDe9A": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797313372,
+   "code": "Dg9TVLmDe9A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9StN8E0od": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797313095,
+   "code": "Dg9StN8E0od",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9SWksP7yf": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797312861,
+   "code": "Dg9SWksP7yf",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9RkuTE6nR": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797312420,
+   "code": "Dg9RkuTE6nR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9RYoHM0Xv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797312393,
+   "code": "Dg9RYoHM0Xv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg9RE9dDa5y": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797312158,
+   "code": "Dg9RE9dDa5y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg9Qs7KDsgv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797312037,
+   "code": "Dg9Qs7KDsgv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg9Th85FIRw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797313449,
+   "code": "Dg9Th85FIRw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9SQOlAJ-3": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797312772,
+   "code": "Dg9SQOlAJ-3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9SCt3D0lO": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797312668,
+   "code": "Dg9SCt3D0lO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9SEVrjojY": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797312652,
+   "code": "Dg9SEVrjojY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg9R3c1kxpw": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797312580,
+   "code": "Dg9R3c1kxpw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive-topic"
+  },
+  "Dg9QyE1Dnka": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797312007,
+   "code": "Dg9QyE1Dnka",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "kanchipuram-auto-accident-student"
+  },
+  "Dg9QlefjgD5": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797311913,
+   "code": "Dg9QlefjgD5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Horoscope, astrology, promos, and show clips are skipped."
+  },
+  "Dg9QE5uDIoR": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797311608,
+   "code": "Dg9QE5uDIoR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Horoscope, astrology, promos, and show clips are skipped."
   }
  },
  "published": [
@@ -24384,5 +24234,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
