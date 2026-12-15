@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg3YaH1kb6u": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797114679,
-   "code": "Dg3YaH1kb6u",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg3fPpBBoiJ": {
    "source": "indiatoday",
    "createdUtc": 1797118206,
@@ -15,14 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dg3YWd2jUAv": {
-   "source": "indiatoday",
-   "createdUtc": 1797114602,
-   "code": "Dg3YWd2jUAv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg2Uneii5iy": {
    "source": "indianexpress",
@@ -24538,5 +24522,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
