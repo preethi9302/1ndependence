@@ -1,103 +1,5 @@
 {
  "posts": {
-  "Dg2l0IgE3fs": {
-   "source": "polimernews",
-   "createdUtc": 1797088162,
-   "code": "Dg2l0IgE3fs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
-  "Dg2lnoLhltG": {
-   "source": "polimernews",
-   "createdUtc": 1797088116,
-   "code": "Dg2lnoLhltG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "salem-harassment-search"
-  },
-  "Dg2lMJQlYqW": {
-   "source": "polimernews",
-   "createdUtc": 1797087849,
-   "code": "Dg2lMJQlYqW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
-  "Dg2kh6nAMsy": {
-   "source": "polimernews",
-   "createdUtc": 1797087517,
-   "code": "Dg2kh6nAMsy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "censor"
-  },
-  "Dg2kFZeAObw": {
-   "source": "polimernews",
-   "createdUtc": 1797087255,
-   "code": "Dg2kFZeAObw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "Dg2jsPFHQw0": {
-   "source": "polimernews",
-   "createdUtc": 1797087011,
-   "code": "Dg2jsPFHQw0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "dull or procedural"
-  },
-  "Dg2jb-qinTb": {
-   "source": "polimernews",
-   "createdUtc": 1797086951,
-   "code": "Dg2jb-qinTb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
-  "Dg2kllXo0WU": {
-   "source": "sunnews",
-   "createdUtc": 1797087555,
-   "code": "Dg2kllXo0WU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "politics"
-  },
-  "Dg2jg93I7eg": {
-   "source": "sunnews",
-   "createdUtc": 1797087058,
-   "code": "Dg2jg93I7eg",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "bbl-tickets-chennai",
-   "scene": "cricket",
-   "head": [
-    "BBL Opener in Chennai"
-   ],
-   "sub": "Fans react to the first match of the 2026-27 BBL series",
-   "photo": "Chepauk cricket stadium Chennai",
-   "caption": "🏏 Chennai cricket fans are thrilled as excitement builds for the upcoming tournament.\n\n🏟️ Fans in Chepauk noted that Chennai crowds always support good cricket when asked about the opening match of the 2026-27 BBL series.\n\n🏆 The upcoming matches have created immense anticipation among local sports enthusiasts.\n\nWill you be watching the BBL matches live from the stadium? 👇\n\n[Chennai cricket, Tamil Nadu, BBL 2027, Chepauk stadium, Chennai sports]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Chennai cricket",
-    "Tamil Nadu",
-    "BBL 2027",
-    "Chepauk stadium",
-    "Chennai sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg2jg93I7eg.jpg",
-   "photoPage": "https://www.flickr.com/photos/17381269@N00/258237637",
-   "credit": "Photo: Srini G · CC BY-SA 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797095741/cd8lfumzgtoow7yodkno.jpg",
-   "publishingAt": 1797095680
-  },
   "Dg2ohlHBgWK": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797089561,
@@ -114,30 +16,6 @@
    "status": "skipped",
    "reason": "Too vague; the caption only mentions a question about a Norway event without explaining what happened."
   },
-  "Dg2lr3QtZTm": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797088068,
-   "code": "Dg2lr3QtZTm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Too vague; the caption only states criticism without detailing the context or facts."
-  },
-  "Dg2k3_GwJ8d": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797087678,
-   "code": "Dg2k3_GwJ8d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Karnataka assembly legislation is outside Tamil Nadu and fails the local appeal threshold."
-  },
-  "Dg2jIgcOP1P": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797086749,
-   "code": "Dg2jIgcOP1P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Historical trivia piece about a party building lacks urgent or high-appeal news value."
-  },
   "Dg2oRZwgcjU": {
    "source": "newindianexpress",
    "createdUtc": 1797089445,
@@ -145,14 +23,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Canada diaspora event lacks sufficient local relevance to Tamil Nadu or Chennai."
-  },
-  "Dg2mTCfhxIs": {
-   "source": "newindianexpress",
-   "createdUtc": 1797088403,
-   "code": "Dg2mTCfhxIs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Global affairs interview lacks direct local connection to Tamil Nadu."
   },
   "Dg2tPUljLPc": {
    "source": "newstamil24x7digital",
@@ -304,42 +174,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg2maAsjav4": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797088474,
-   "code": "Dg2maAsjav4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Manikandan Greets Rajini"
-   ],
-   "sub": "Actor praises superstar's lasting excitement.",
-   "photo": "cinema film reels",
-   "caption": "⭐ Actor Manikandan has extended warm birthday wishes to superstar Rajinikanth, stating that the excitement surrounding him has never faded from past to present!\n\n🎂 The heartfelt wish came as fans and celebrities celebrated the iconic actor's special day.\n\nAre you a fan of Rajinikanth movies? 👇",
-   "tags": [
-    "Superstar Rajinikanth",
-    "Chennai cinema",
-    "Tamil Nadu movies",
-    "Manikandan actor",
-    "Chennai entertainment"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg2jajzz2OP": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797086894,
-   "code": "Dg2jajzz2OP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "crime accusations"
-  },
   "Dg2v6WJhU_I": {
    "source": "news7tamil",
    "createdUtc": 1797093418,
@@ -471,22 +305,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2mdYvSNq8": {
-   "source": "indiatoday",
-   "createdUtc": 1797088464,
-   "code": "Dg2mdYvSNq8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "International news without local relevance"
-  },
-  "Dg2kyIqSg3z": {
-   "source": "indiatoday",
-   "createdUtc": 1797087634,
-   "code": "Dg2kyIqSg3z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Interview / personal reflection without direct local impact"
   },
   "Dg2ynwhCuTm": {
    "source": "abpnadu",
@@ -713,14 +531,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "abhishek-banerjee-convoy-attack"
   },
-  "Dg2jMIAhuOC": {
-   "source": "timesofindia",
-   "createdUtc": 1797086705,
-   "code": "Dg2jMIAhuOC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and low appeal for local readers"
-  },
   "Dg2rwwlBTmJ": {
    "source": "ndtv",
    "createdUtc": 1797096602,
@@ -743,14 +553,6 @@
    "code": "Dg2sKcKhT__",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2kIOsOVni": {
-   "source": "ndtv",
-   "createdUtc": 1797087320,
-   "code": "Dg2kIOsOVni",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity sighting without impact on Chennai or daily life"
   },
   "Dg23yVGHzhs": {
    "source": "hindustantimes",
@@ -23268,6 +23070,139 @@
    "code": "Dg-DUnUCyA8",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg-UYlpBOsT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797347422,
+   "code": "Dg-UYlpBOsT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-TiqXpMLr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797347043,
+   "code": "Dg-TiqXpMLr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-SFEfJb2Y": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797346295,
+   "code": "Dg-SFEfJb2Y",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Ra7eJdlX": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797345910,
+   "code": "Dg-Ra7eJdlX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-O5gFBpr8": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797344547,
+   "code": "Dg-O5gFBpr8",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OzdSqOJ_": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797344539,
+   "code": "Dg-OzdSqOJ_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OjJaJBI1": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797344365,
+   "code": "Dg-OjJaJBI1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OSO-Ospm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797344238,
+   "code": "Dg-OSO-Ospm",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-UneYgAhq": {
+   "source": "thanthitv",
+   "createdUtc": 1797347577,
+   "code": "Dg-UneYgAhq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Ul7QgTr-": {
+   "source": "thanthitv",
+   "createdUtc": 1797347530,
+   "code": "Dg-Ul7QgTr-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-UZCjiCdC": {
+   "source": "thanthitv",
+   "createdUtc": 1797347450,
+   "code": "Dg-UZCjiCdC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-Tp27k171": {
+   "source": "thanthitv",
+   "createdUtc": 1797347091,
+   "code": "Dg-Tp27k171",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-TZUrATfV": {
+   "source": "thanthitv",
+   "createdUtc": 1797346940,
+   "code": "Dg-TZUrATfV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-SwWkDpCm": {
+   "source": "thanthitv",
+   "createdUtc": 1797346601,
+   "code": "Dg-SwWkDpCm",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-SQqQka0O": {
+   "source": "thanthitv",
+   "createdUtc": 1797346342,
+   "code": "Dg-SQqQka0O",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-RGBJjILW": {
+   "source": "thanthitv",
+   "createdUtc": 1797345728,
+   "code": "Dg-RGBJjILW",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg-TayeDcgd": {
+   "source": "newindianexpress",
+   "createdUtc": 1797346974,
+   "code": "Dg-TayeDcgd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-OP5DkQVW": {
+   "source": "newindianexpress",
+   "createdUtc": 1797344259,
+   "code": "Dg-OP5DkQVW",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-JY00hbqu": {
+   "source": "newindianexpress",
+   "createdUtc": 1797341658,
+   "code": "Dg-JY00hbqu",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24470,5 +24405,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
