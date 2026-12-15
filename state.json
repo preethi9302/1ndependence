@@ -1,121 +1,5 @@
 {
  "posts": {
-  "Dg1O_k2p_am": {
-   "source": "newindianexpress",
-   "createdUtc": 1797042605,
-   "code": "Dg1O_k2p_am",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Does not affect Tamil Nadu and lacks local connection"
-  },
-  "Dg1QA1Vmbbr": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797043178,
-   "code": "Dg1QA1Vmbbr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: international conflict or political changes abroad without direct Chennai/Tamil Nadu link"
-  },
-  "Dg1P-iBjOIL": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797043129,
-   "code": "Dg1P-iBjOIL",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "niagara-falls-modi-canada",
-   "scene": "national",
-   "head": [
-    "Niagara Falls in Tricolour"
-   ],
-   "sub": "Lit up in Indian colours for PM Modi's Canada visit.",
-   "photo": "Niagara Falls illuminated",
-   "caption": "🇮🇳 Niagara Falls glows in the Indian tricolour!\n\n🌊 The famous Niagara Falls in Canada was illuminated in the colours of the Indian national flag to welcome Prime Minister Narendra Modi during his visit to Canada on 12 December 2026.\n\n✨ Have you ever seen Niagara Falls lit up like this? 👇",
-   "tags": [
-    "PM Modi",
-    "Niagara Falls",
-    "Canada visit",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg1PPiTjfUF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797042764,
-   "code": "Dg1PPiTjfUF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg1ORxthbro": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797042262,
-   "code": "Dg1ORxthbro",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "dhanush-om-movie-reaction",
-   "scene": "cinema",
-   "head": [
-    "Dhanush Thanks Fans for OM"
-   ],
-   "sub": "Reacts to questions about Vada Chennai 2.",
-   "photo": "cinema film projector",
-   "caption": "🎬 Dhanush thanks fans for the success of OM!\n\n🙏 Actor Dhanush has expressed his gratitude to fans following the successful release of the movie 'OM'.\n\n💬 His reaction to a question about 'Vada Chennai 2' and 'Pudhupettai 2' has also been going viral.\n\n✨ Are you excited for Vada Chennai 2? 👇",
-   "tags": [
-    "Dhanush",
-    "OM movie",
-    "Vada Chennai 2",
-    "Chennai cinema",
-    "Tamil Nadu movies"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg1Nkd8jJ0T": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797041878,
-   "code": "Dg1Nkd8jJ0T",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tn-women-goat-farming-scheme",
-   "scene": "general",
-   "head": [
-    "Goat Farming Scheme Deadline"
-   ],
-   "sub": "Last date to apply for women is December 17.",
-   "photo": "goat farm rural",
-   "caption": "🐐 Last chance to apply for the women welfare scheme!\n\n📋 December 17 is the final date to apply for the Vetri Women Goat Farming Scheme and the free milch cow distribution scheme in Tamil Nadu.\n\n👩 Women and transgender persons aged between 18 and 60 can submit their applications online through tnahschemes.tn.gov.in.\n\n✨ Will you be applying for this scheme? 👇",
-   "tags": [
-    "Tamil Nadu welfare scheme",
-    "Goat farming scheme",
-    "Chennai women",
-    "TN govt schemes",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ]
-  },
-  "Dg1O-wroaJ6": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797042598,
-   "code": "Dg1O-wroaJ6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths and violence in international conflict"
-  },
   "Dg1T7B1h4i5": {
    "source": "news7tamil",
    "createdUtc": 1797045189,
@@ -165,22 +49,6 @@
    "urgent": false,
    "flags": []
   },
-  "Dg1PWomhSW9": {
-   "source": "news7tamil",
-   "createdUtc": 1797042794,
-   "code": "Dg1PWomhSW9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1OYSrIoAw": {
-   "source": "news7tamil",
-   "createdUtc": 1797042284,
-   "code": "Dg1OYSrIoAw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg1S0rqhuFB": {
    "source": "sathiyamnews",
    "createdUtc": 1797044702,
@@ -217,41 +85,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg1P5QzhzIR": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797043150,
-   "code": "Dg1P5QzhzIR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Politics without an appeal rating of 2 or 3 (routine criticism)"
-  },
-  "Dg1NlqfBCXU": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797041915,
-   "code": "Dg1NlqfBCXU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sekar-babu-tvk-attack",
-   "scene": "politics",
-   "head": [
-    "Sekar Babu Attacks TVK"
-   ],
-   "sub": "Minister PK Sekar Babu criticizes Vijay's party.",
-   "photo": "political leader press meet",
-   "caption": "🎭 What is behind the growing political friction in Tamil Nadu?\n\n⚡ Minister PK Sekar Babu has launched a scathing attack on TVK, calling it a masked party.\n\n📍 The remarks add to the heated exchanges between political parties in the state.\n\nHow do you see this political rivalry shaping up? 👇",
-   "tags": [
-    "PK Sekar Babu",
-    "TVK Vijay",
-    "Tamil Nadu politics",
-    "DMK news",
-    "Chennai political updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
   "Dg1Up9ikT1i": {
    "source": "indiatoday",
    "createdUtc": 1797045573,
@@ -272,20 +105,6 @@
    "source": "indiatoday",
    "createdUtc": 1797043812,
    "code": "Dg1RTBRAjKh",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1PrGXSryC": {
-   "source": "indiatoday",
-   "createdUtc": 1797043000,
-   "code": "Dg1PrGXSryC",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg1Nq_6yw2Y": {
-   "source": "indiatoday",
-   "createdUtc": 1797041996,
-   "code": "Dg1Nq_6yw2Y",
    "rising": false,
    "status": "unjudged"
   },
@@ -419,14 +238,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg1PnH5hs7D": {
-   "source": "ndtv",
-   "createdUtc": 1797042979,
-   "code": "Dg1PnH5hs7D",
-   "rising": false,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
   "Dg1ak0oH8W9": {
    "source": "hindustantimes",
    "createdUtc": 1797048663,
@@ -451,29 +262,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg1PEzeBFeK": {
-   "source": "hindustantimes",
-   "createdUtc": 1797042719,
-   "code": "Dg1PEzeBFeK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "niagara-falls-modi-canada"
-  },
-  "Dg1PCJJEkY5": {
-   "source": "hindustantimes",
-   "createdUtc": 1797042601,
-   "code": "Dg1PCJJEkY5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg1N0tsOWtO": {
-   "source": "hindustantimes",
-   "createdUtc": 1797042369,
-   "code": "Dg1N0tsOWtO",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg1eJEDiwrd": {
    "source": "indianexpress",
    "createdUtc": 1797050552,
@@ -496,15 +284,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1PC0KpgGx": {
-   "source": "indianexpress",
-   "createdUtc": 1797042604,
-   "code": "Dg1PC0KpgGx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delimitation-2029-debate"
   },
   "Dg1c9BUFsQ_": {
    "source": "timesnow",
@@ -546,42 +325,6 @@
    "source": "timesnow",
    "createdUtc": 1797043511,
    "code": "Dg1QqrwzpBb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg1QM0dSSKW": {
-   "source": "timesnow",
-   "createdUtc": 1797043249,
-   "code": "Dg1QM0dSSKW",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "delhi-very-poor-aqi",
-   "scene": "weather",
-   "head": [
-    "Delhi AQI Hits 'Very Poor'"
-   ],
-   "sub": "Delhi's overall AQI rose to 315 on Saturday.",
-   "photo": "smog over city skyline",
-   "caption": "🌫️ Delhi's air quality worsens significantly!\n\nDelhi's air quality deteriorated to the 'very poor' category on Saturday, with the overall AQI rising to 315 from 265 a day earlier.\n\n📍 Sonia Vihar and Sirifort recorded the worst readings at 381, and levels are expected to remain 'very poor' over the next few days despite recent rainfall.\n\nHow is the air quality in your city? 👇",
-   "tags": [
-    "Delhi AQI",
-    "Delhi pollution",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "weather update"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg1Oif6h_LC": {
-   "source": "timesnow",
-   "createdUtc": 1797042366,
-   "code": "Dg1Oif6h_LC",
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
@@ -23183,6 +22926,115 @@
    "code": "Dg8y0odiFW4",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg8-XRmIgNV": {
+   "source": "news7tamil",
+   "createdUtc": 1797302323,
+   "code": "Dg8-XRmIgNV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine statements and political meetings do not meet the appeal threshold."
+  },
+  "Dg89hqKoi5B": {
+   "source": "news7tamil",
+   "createdUtc": 1797301884,
+   "code": "Dg89hqKoi5B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg88_J6Igqc": {
+   "source": "news7tamil",
+   "createdUtc": 1797301601,
+   "code": "Dg88_J6Igqc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Promotional cinema content and trailers are skipped."
+  },
+  "Dg85CYQIGTT": {
+   "source": "news7tamil",
+   "createdUtc": 1797299530,
+   "code": "Dg85CYQIGTT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg84eA-I8Ip": {
+   "source": "news7tamil",
+   "createdUtc": 1797299232,
+   "code": "Dg84eA-I8Ip",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg83cOmIopV": {
+   "source": "news7tamil",
+   "createdUtc": 1797298691,
+   "code": "Dg83cOmIopV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg82jBGohM-": {
+   "source": "news7tamil",
+   "createdUtc": 1797298225,
+   "code": "Dg82jBGohM-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg8zBapIpqp": {
+   "source": "news7tamil",
+   "createdUtc": 1797296376,
+   "code": "Dg8zBapIpqp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg8-IxsB3JA": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797302251,
+   "code": "Dg8-IxsB3JA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg89O2shBxh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797301796,
+   "code": "Dg89O2shBxh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "nagore-roof-collapse-child"
+  },
+  "Dg88NpehCXN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797301287,
+   "code": "Dg88NpehCXN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg87bR1Bo9I": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797300866,
+   "code": "Dg87bR1Bo9I",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Caption is too vague about what action was taken and lacks specific details."
+  },
+  "Dg83l7WB6iM": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797298946,
+   "code": "Dg83l7WB6iM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg819riB1M_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797298165,
+   "code": "Dg819riB1M_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24303,5 +24155,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
