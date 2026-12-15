@@ -1,38 +1,5 @@
 {
  "posts": {
-  "Dg2HFk9TvCQ": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797072017,
-   "code": "Dg2HFk9TvCQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "serbia-factory-explosion"
-  },
-  "Dg2FL4eTkI2": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797071043,
-   "code": "Dg2FL4eTkI2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2E6jYzldX": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797070878,
-   "code": "Dg2E6jYzldX",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2GvoST-5s": {
-   "source": "ndtv",
-   "createdUtc": 1797071867,
-   "code": "Dg2GvoST-5s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg2CjwgnxOC": {
    "source": "hindustantimes",
    "createdUtc": 1797073202,
@@ -40,34 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "International politics regarding Israel, not relevant to Chennai."
-  },
-  "Dg2A2BhHyGJ": {
-   "source": "hindustantimes",
-   "createdUtc": 1797070502,
-   "code": "Dg2A2BhHyGJ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-bangladesh-ganga-water-treaty",
-   "scene": "general",
-   "head": [
-    "Ganga Water Treaty Ends"
-   ],
-   "sub": "30-year pact expires without immediate renewal.",
-   "photo": "river water flow",
-   "caption": "🌊 The 30-year India-Bangladesh Ganga Water Treaty has expired at midnight on Friday without a renewal or replacement arrangement.\n\n💧 The Indian government stated that such a lapse is not unprecedented. New Delhi indicated that any new pact must factor in increased water needs of Bihar, Jharkhand, Uttar Pradesh, and West Bengal, requirements of the Farakka Super Thermal Power Station and Kolkata port, and climate change impacts.\n\nWhat are your thoughts on this water sharing update? 👇",
-   "tags": [
-    "India Bangladesh water",
-    "Ganga Water Treaty",
-    "Tamil Nadu news",
-    "Chennai updates",
-    "river water sharing"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dg2DU7CCge9": {
    "source": "indianexpress",
@@ -97,14 +36,6 @@
     "dailyLife",
     "major"
    ]
-  },
-  "Dg2E5zOkQU5": {
-   "source": "indianexpress",
-   "createdUtc": 1797070868,
-   "code": "Dg2E5zOkQU5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2Kx1vhoRi": {
    "source": "timesnow",
@@ -162,14 +93,6 @@
    "status": "skipped",
    "reason": "Corporate executive interview, no direct local event."
   },
-  "Dg2GyoFSE5a": {
-   "source": "timesnow",
-   "createdUtc": 1797071887,
-   "code": "Dg2GyoFSE5a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Corporate clean energy interview, no direct news event."
-  },
   "Dg2OVHKJfxW": {
    "source": "cnnnews18",
    "createdUtc": 1797075811,
@@ -214,23 +137,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2GRJSFQRd": {
-   "source": "cnnnews18",
-   "createdUtc": 1797071584,
-   "code": "Dg2GRJSFQRd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2F5Y9mXh-": {
-   "source": "cnnnews18",
-   "createdUtc": 1797071389,
-   "code": "Dg2F5Y9mXh-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "abhishek-banerjee-convoy-attack"
   },
   "Dg2Nt1lmgEa": {
    "source": "polimernews",
@@ -283,14 +189,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg2HdD2Eei8": {
-   "source": "polimernews",
-   "createdUtc": 1797072244,
-   "code": "Dg2HdD2Eei8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2NsFjolIM": {
    "source": "sunnews",
@@ -377,15 +275,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2GCXjCLtC": {
-   "source": "the_hindu",
-   "createdUtc": 1797071549,
-   "code": "Dg2GCXjCLtC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "abhishek-banerjee-convoy-attack"
   },
   "Dg2RkxXpny2": {
    "source": "puthiyathalaimurai",
@@ -659,22 +548,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg2F7RWF_xQ": {
-   "source": "newindianexpress",
-   "createdUtc": 1797071406,
-   "code": "Dg2F7RWF_xQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations and out of Tamil Nadu/Chennai scope"
-  },
-  "Dg2E0tQhQAk": {
-   "source": "newindianexpress",
-   "createdUtc": 1797070906,
-   "code": "Dg2E0tQhQAk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive wildlife attack incident outside Tamil Nadu"
-  },
   "Dg2VBgjD_ED": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797079359,
@@ -896,14 +769,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "gem-granites-veeramani-case"
-  },
-  "Dg2GDkMhHQD": {
-   "source": "thenewsminute",
-   "createdUtc": 1797071522,
-   "code": "Dg2GDkMhHQD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg2X3N7hW5s": {
    "source": "news7tamil",
@@ -23516,6 +23381,132 @@
    "status": "skipped",
    "reason": "sensitive-topic",
    "story": "modi-miami-exhibition"
+  },
+  "Dg9cgd6Bwur": {
+   "source": "hindustantimes",
+   "createdUtc": 1797330603,
+   "code": "Dg9cgd6Bwur",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9zzZhBIE1": {
+   "source": "hindustantimes",
+   "createdUtc": 1797330378,
+   "code": "Dg9zzZhBIE1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9w5EAnx8x": {
+   "source": "hindustantimes",
+   "createdUtc": 1797328807,
+   "code": "Dg9w5EAnx8x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9t0ziny1K": {
+   "source": "hindustantimes",
+   "createdUtc": 1797327204,
+   "code": "Dg9t0ziny1K",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9sLtIH21j": {
+   "source": "hindustantimes",
+   "createdUtc": 1797326343,
+   "code": "Dg9sLtIH21j",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9rbq0vF8x": {
+   "source": "hindustantimes",
+   "createdUtc": 1797325954,
+   "code": "Dg9rbq0vF8x",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9qBC5TdhZ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797325207,
+   "code": "Dg9qBC5TdhZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9mlHYn4pV": {
+   "source": "hindustantimes",
+   "createdUtc": 1797323401,
+   "code": "Dg9mlHYn4pV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg90Y3JgN7P": {
+   "source": "indianexpress",
+   "createdUtc": 1797330602,
+   "code": "Dg90Y3JgN7P",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9i5W7Citb": {
+   "source": "indianexpress",
+   "createdUtc": 1797321532,
+   "code": "Dg9i5W7Citb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg91aZDhVHO": {
+   "source": "timesnow",
+   "createdUtc": 1797331182,
+   "code": "Dg91aZDhVHO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg91Cc1HJO5": {
+   "source": "timesnow",
+   "createdUtc": 1797331013,
+   "code": "Dg91Cc1HJO5",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg90eDChUOq": {
+   "source": "timesnow",
+   "createdUtc": 1797330709,
+   "code": "Dg90eDChUOq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg90bIzhQr2": {
+   "source": "timesnow",
+   "createdUtc": 1797330684,
+   "code": "Dg90bIzhQr2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg90OyJP-2P": {
+   "source": "timesnow",
+   "createdUtc": 1797330596,
+   "code": "Dg90OyJP-2P",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9yGEXS0qD": {
+   "source": "timesnow",
+   "createdUtc": 1797329443,
+   "code": "Dg9yGEXS0qD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg9x2FVsKRL": {
+   "source": "timesnow",
+   "createdUtc": 1797329363,
+   "code": "Dg9x2FVsKRL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9xLIcxAjn": {
+   "source": "timesnow",
+   "createdUtc": 1797328986,
+   "code": "Dg9xLIcxAjn",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24696,5 +24687,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
