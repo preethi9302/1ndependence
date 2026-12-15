@@ -1,110 +1,5 @@
 {
  "posts": {
-  "Dg1uuFyuM8B": {
-   "source": "abpnadu",
-   "createdUtc": 1797059241,
-   "code": "Dg1uuFyuM8B",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1ulOmiupz": {
-   "source": "abpnadu",
-   "createdUtc": 1797059188,
-   "code": "Dg1ulOmiupz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1t4RLDqm_": {
-   "source": "abpnadu",
-   "createdUtc": 1797058822,
-   "code": "Dg1t4RLDqm_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1tKUxJB_e": {
-   "source": "abpnadu",
-   "createdUtc": 1797058422,
-   "code": "Dg1tKUxJB_e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1tFf8OHnl": {
-   "source": "abpnadu",
-   "createdUtc": 1797058385,
-   "code": "Dg1tFf8OHnl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption without enough context to tell what happened"
-  },
-  "Dg1u8XyTu5P": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797059359,
-   "code": "Dg1u8XyTu5P",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1uw-WTuKr": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797059265,
-   "code": "Dg1uw-WTuKr",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "salem-harassment-search"
-  },
-  "Dg1uOeVTL0_": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797059057,
-   "code": "Dg1uOeVTL0_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1t6xPzdFt": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797058863,
-   "code": "Dg1t6xPzdFt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1tuwoTP9o": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797058795,
-   "code": "Dg1tuwoTP9o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg1tfqOzIMn": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797058599,
-   "code": "Dg1tfqOzIMn",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1tHbBz_qg": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797058400,
-   "code": "Dg1tHbBz_qg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism statement without specific new action"
-  },
-  "Dg1sVQdTWe_": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797057989,
-   "code": "Dg1sVQdTWe_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement from another state"
-  },
   "Dg1yBeAhtlf": {
    "source": "ndtv",
    "createdUtc": 1797061021,
@@ -120,15 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece about 19th-century history and liberalism, not a news event."
-  },
-  "Dg1t5foHzDb": {
-   "source": "hindustantimes",
-   "createdUtc": 1797058801,
-   "code": "Dg1t5foHzDb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "amit-shah-bihar-sugar-mills"
   },
   "Dg12IJQO-Ud": {
    "source": "timesnow",
@@ -236,22 +122,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime accusations"
-  },
-  "Dg1t1HDErPw": {
-   "source": "cnnnews18",
-   "createdUtc": 1797058771,
-   "code": "Dg1t1HDErPw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg1sdTqlfCM": {
-   "source": "cnnnews18",
-   "createdUtc": 1797058052,
-   "code": "Dg1sdTqlfCM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
   },
   "Dg12RKxHEIa": {
    "source": "polimernews",
@@ -23376,6 +23246,241 @@
    "status": "skipped",
    "reason": "sensitive-topic",
    "story": "lonavala-murder-case"
+  },
+  "Dg9duwNnCkL": {
+   "source": "ndtv",
+   "createdUtc": 1797318750,
+   "code": "Dg9duwNnCkL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9Y4VMhnu_": {
+   "source": "ndtv",
+   "createdUtc": 1797316204,
+   "code": "Dg9Y4VMhnu_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "A minor incident outside Chennai without broad local impact or high appeal."
+  },
+  "Dg9RzgtHKCZ": {
+   "source": "ndtv",
+   "createdUtc": 1797312514,
+   "code": "Dg9RzgtHKCZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9M5sRBsYC": {
+   "source": "ndtv",
+   "createdUtc": 1797310201,
+   "code": "Dg9M5sRBsYC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9Qo8WMer3": {
+   "source": "hindustantimes",
+   "createdUtc": 1797318003,
+   "code": "Dg9Qo8WMer3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu focused, and international news does not meet the high appeal threshold for local daily life."
+  },
+  "Dg9arifpcCd": {
+   "source": "hindustantimes",
+   "createdUtc": 1797317222,
+   "code": "Dg9arifpcCd",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "india-us-trade-deal",
+   "scene": "politics",
+   "head": [
+    "Piyush Goyal on Trade Deal"
+   ],
+   "sub": "Hopes Parliament functions to debate 10 trade deals",
+   "photo": "parliament building new delhi",
+   "caption": "🏛️ Union Commerce Minister Piyush Goyal responded when asked about sitting down with Rahul Gandhi or his team to explain the trade agreement details.\n\n🗣️ He stated that he hopes Parliament is allowed to function for a considered debate and discussion on 10 trade deals concluded by the Modi government covering 39 developed nations with high per capita GDPs.\n\nDid you follow the recent trade discussions? 👇",
+   "tags": [
+    "Piyush Goyal",
+    "Rahul Gandhi",
+    "India US trade agreement",
+    "Tamil Nadu politics",
+    "Chennai political news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg9P--6snxG": {
+   "source": "hindustantimes",
+   "createdUtc": 1797316204,
+   "code": "Dg9P--6snxG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Supreme Court Delimitation"
+   ],
+   "sub": "Petition challenges Delimitation Act, 2026",
+   "photo": "supreme court of india",
+   "caption": "⚖️ A petition has been filed in the Supreme Court against the Delimitation Act, 2026, questioning the mandatory increase in seats in Parliament and state assemblies.\n\n📋 The challenge focuses on provisions linked to implementing one-third reservation for women in legislative bodies, following presidential assent given to three related legislations.\n\nWhat are your views on this legal challenge? 👇",
+   "tags": [
+    "Supreme Court",
+    "Delimitation Act",
+    "Womens Reservation",
+    "Chennai legal news",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9XR3TBPcj": {
+   "source": "hindustantimes",
+   "createdUtc": 1797315565,
+   "code": "Dg9XR3TBPcj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "asansol-coal-mine-blast",
+   "scene": "general",
+   "head": [
+    "Asansol Coal Mine Blast"
+   ],
+   "sub": "Rescue team reports severe damage and toxic gases",
+   "photo": "coal mine rescue operation",
+   "caption": "🚨 Following the explosion at the Chinakuri No. 3 coal mine in Asansol, West Bengal, the Bankola Area Rescue team reported severe devastation.\n\n💨 Rescue Captain Keshav Chandra Banerjee stated that the area is filled with toxic gases and the ventilation system has collapsed, making operations difficult as teams work to clear debris.\n\nHave you been following this rescue operation? 👇",
+   "tags": [
+    "Asansol blast",
+    "West Bengal mine accident",
+    "rescue operation",
+    "Tamil Nadu news",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg9VTDbAkKg": {
+   "source": "hindustantimes",
+   "createdUtc": 1797314387,
+   "code": "Dg9VTDbAkKg",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "G20 Leaders Summit 2026"
+   ],
+   "sub": "World leaders gather for family photograph in Florida",
+   "photo": "g20 summit leaders meeting",
+   "caption": "🌍 World leaders gathered at Trump National Doral Miami in Florida for the G20 Leaders’ Summit 2026 family photograph on Monday.\n\n📸 US President Donald Trump stood alongside Chinese President Xi Jinping and Indian Prime Minister Narendra Modi during the summit session.\n\nHave you been following the G20 updates? 👇",
+   "tags": [
+    "G20 Summit 2026",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai global news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9TsoWn6-b": {
+   "source": "hindustantimes",
+   "createdUtc": 1797313502,
+   "code": "Dg9TsoWn6-b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg9AR_thN0P": {
+   "source": "hindustantimes",
+   "createdUtc": 1797312603,
+   "code": "Dg9AR_thN0P",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Opinion piece/commentary rather than a hard news report."
+  },
+  "Dg9NK5sn39I": {
+   "source": "hindustantimes",
+   "createdUtc": 1797310132,
+   "code": "Dg9NK5sn39I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9WwAoRsYH": {
+   "source": "indianexpress",
+   "createdUtc": 1797315178,
+   "code": "Dg9WwAoRsYH",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "politics",
+   "head": [
+    "Modi and Trump Tour"
+   ],
+   "sub": "US President Trump gives PM Modi tour of Oval Office",
+   "photo": "white house oval office",
+   "caption": "🤝 PM Modi and US President Donald Trump exchanged a light-hearted moment ahead of the signing of the India-US trade deal.\n\n🇺🇸 President Trump took PM Modi and a group of reporters on a tour of an Oval Office replica built at his Trump National Doral Club.\n\nWhat do you think of this diplomatic meeting? 👇",
+   "tags": [
+    "Modi Trump",
+    "India US relations",
+    "Tamil Nadu political updates",
+    "Chennai international news",
+    "G20 Summit"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg7ZzxMisHu": {
+   "source": "indianexpress",
+   "createdUtc": 1797312601,
+   "code": "Dg7ZzxMisHu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9RqJxikMV": {
+   "source": "indianexpress",
+   "createdUtc": 1797312442,
+   "code": "Dg9RqJxikMV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "Dg9N_tQCEWs": {
+   "source": "indianexpress",
+   "createdUtc": 1797310522,
+   "code": "Dg9N_tQCEWs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9EUr2EcWO": {
+   "source": "indianexpress",
+   "createdUtc": 1797309001,
+   "code": "Dg9EUr2EcWO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
   }
  },
  "published": [
@@ -24534,5 +24639,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
