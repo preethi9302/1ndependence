@@ -1,229 +1,5 @@
 {
  "posts": {
-  "Dg2RkxXpny2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797077516,
-   "code": "Dg2RkxXpny2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine judicial observation without enough daily life impact or urgency"
-  },
-  "Dg2RMV9Ivm_": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797077469,
-   "code": "Dg2RMV9Ivm_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by Dg2RaWJuWvy"
-  },
-  "Dg2P48zNRH8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076647,
-   "code": "Dg2P48zNRH8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General advisory without local news value"
-  },
-  "Dg2Pct5OtDc": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076419,
-   "code": "Dg2Pct5OtDc",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "kanimozhi-rajinikanth-birthday",
-   "scene": "cinema",
-   "head": [
-    "Fan's Well-Wishes for Rajini"
-   ],
-   "sub": "A fan performs well-wisher yoga in well water.",
-   "photo": "man doing yoga well water",
-   "caption": "🧘‍♂️ A dedicated fan of superstar Rajinikanth went to unique lengths to celebrate the actor's birthday.\n\n💧 The fan performed yoga inside well water to pray for Rajinikanth's long life and good health.\n\nHave you seen unique birthday celebrations like this? 👇",
-   "tags": [
-    "Rajinikanth birthday",
-    "Chennai cinema news",
-    "Superstar Rajini",
-    "Tamil Nadu fans",
-    "Rajinikanth yoga"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg2PT-9Jiw8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076329,
-   "code": "Dg2PT-9Jiw8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2O963TOdy": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076160,
-   "code": "Dg2O963TOdy",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "makkal-kaavalan-thirumavalavan",
-   "scene": "general",
-   "head": [
-    "Actor Karthi Flags Off Bus"
-   ],
-   "sub": "Agaram Foundation arranges a special bus for students.",
-   "photo": "bus flagged off street",
-   "caption": "🚌 Actor Karthi has flagged off a special bus service arranged by the Agaram Foundation for female students staying at a social justice hostel.\n\n🏢 The initiative aims to help students commute easily as they come to Chennai to pursue their education.\n\nHave you seen this transport initiative in your area? 👇",
-   "tags": [
-    "Actor Karthi",
-    "Chennai education",
-    "Agaram Foundation",
-    "Tamil Nadu student bus",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg2O3g-TzJZ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076127,
-   "code": "Dg2O3g-TzJZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2OzSdpKtA": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797076061,
-   "code": "Dg2OzSdpKtA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg2RxmwgH0c": {
-   "source": "thanthitv",
-   "createdUtc": 1797077620,
-   "code": "Dg2RxmwgH0c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story covered by Dg2RaWJuWvy"
-  },
-  "Dg2RaWJuWvy": {
-   "source": "thanthitv",
-   "createdUtc": 1797077519,
-   "code": "Dg2RaWJuWvy",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2QhbSt68u": {
-   "source": "thanthitv",
-   "createdUtc": 1797076963,
-   "code": "Dg2QhbSt68u",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Duplicate story covered by Dg2RaWJuWvy"
-  },
-  "Dg2P95bPZ5Z": {
-   "source": "thanthitv",
-   "createdUtc": 1797076722,
-   "code": "Dg2P95bPZ5Z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
-  "Dg2P5uBFebK": {
-   "source": "thanthitv",
-   "createdUtc": 1797076672,
-   "code": "Dg2P5uBFebK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, and interviews are skipped"
-  },
-  "Dg2PpTGDXBl": {
-   "source": "thanthitv",
-   "createdUtc": 1797076535,
-   "code": "Dg2PpTGDXBl",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "kallakurichi-school-crime",
-   "scene": "politics",
-   "head": [
-    "Kallakurichi TVK MLA Bail"
-   ],
-   "sub": "Madras High Court issues important order.",
-   "photo": "Madras High Court building Chennai",
-   "caption": "⚖️ Madras High Court issues order on Kallakurichi TVK MLA bail plea!\n\n📋 The High Court has passed an important order regarding the bail petition filed by the Kallakurichi TVK MLA in Chennai.\n\nHave you been following this case? 👇",
-   "tags": [
-    "Kallakurichi",
-    "Chennai news",
-    "Madras High Court",
-    "TVK MLA",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dg2PhQfuXMy": {
-   "source": "thanthitv",
-   "createdUtc": 1797076532,
-   "code": "Dg2PhQfuXMy",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Search On For Vandalur Tiger"
-   ],
-   "sub": "Minister Vanniyarasu gives update on rescue ops.",
-   "photo": "Vandalur zoo forest area entrance",
-   "caption": "🐅 Minister gives update on escaped Vandalur zoo tiger!\n\n🔍 Minister Vanniyarasu stated that forest department officials and the district administration are taking full-fledged steps to safely capture the tiger that escaped from the Vandalur Biological Park.\n\nHave you heard any updates in your area? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Vandalur zoo",
-    "Tamil Nadu wildlife",
-    "Forest Department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg2OqE-BBCP": {
-   "source": "thanthitv",
-   "createdUtc": 1797075986,
-   "code": "Dg2OqE-BBCP",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Stalin on Vandalur Tiger"
-   ],
-   "sub": "Chief Minister MK Stalin responds to tiger politics.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 Chief Minister MK Stalin has questioned the opposition over the ongoing debate surrounding the Vandalur tiger incident.\n\n🗣️ Addressing criticisms, he remarked, \"If they play politics with a tiger, what are we to do?\"\n\nWhat are your thoughts on this wildlife issue? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "MK Stalin news",
-    "Tamil Nadu politics",
-    "Chennai wildlife",
-    "TN politics update"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
   "Dg2UKPaBYkP": {
    "source": "newindianexpress",
    "createdUtc": 1797078884,
@@ -250,13 +26,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "Dg2Qv6ahggt": {
-   "source": "newindianexpress",
-   "createdUtc": 1797077127,
-   "code": "Dg2Qv6ahggt",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg2VBgjD_ED": {
    "source": "newstamil24x7digital",
@@ -442,27 +211,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg2Ra2soEI5": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797077431,
-   "code": "Dg2Ra2soEI5",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2RFkRIHkg": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797077257,
-   "code": "Dg2RFkRIHkg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2PuEwgKJD": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797076566,
-   "code": "Dg2PuEwgKJD",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg2UZeINF31": {
    "source": "thenewsminute",
    "createdUtc": 1797079053,
@@ -600,13 +348,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg2RAbnBCjt": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797077307,
-   "code": "Dg2RAbnBCjt",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg2ahVZy4Yo": {
    "source": "indiatoday",
    "createdUtc": 1797082285,
@@ -644,30 +385,6 @@
    "createdUtc": 1797077839,
    "code": "Dg2SMU9ScwZ",
    "rising": false,
-   "status": "unjudged"
-  },
-  "Dg2ROJdEWHO": {
-   "source": "indiatoday",
-   "createdUtc": 1797077327,
-   "code": "Dg2ROJdEWHO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg2Qi09AlI0": {
-   "source": "indiatoday",
-   "createdUtc": 1797076972,
-   "code": "Dg2Qi09AlI0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg2PJQ3ApOw": {
-   "source": "indiatoday",
-   "createdUtc": 1797076238,
-   "code": "Dg2PJQ3ApOw",
-   "rising": true,
    "status": "unjudged"
   },
   "Dg2bGo4hhi-": {
@@ -840,21 +557,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg2RJ__g41n": {
-   "source": "timesofindia",
-   "createdUtc": 1797077297,
-   "code": "Dg2RJ__g41n",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg2P6ttgKFc": {
-   "source": "timesofindia",
-   "createdUtc": 1797076687,
-   "code": "Dg2P6ttgKFc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, and outside our core local focus."
-  },
   "Dg2fw0EBTNM": {
    "source": "ndtv",
    "createdUtc": 1797084380,
@@ -896,14 +598,6 @@
    "code": "Dg2SNP4xDhT",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg2Oh6LHwY3": {
-   "source": "hindustantimes",
-   "createdUtc": 1797075902,
-   "code": "Dg2Oh6LHwY3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related."
   },
   "Dg1PEcGpcMl": {
    "source": "indianexpress",
@@ -23551,6 +23245,247 @@
    "code": "Dg94hqSgfZU",
    "rising": false,
    "status": "unjudged"
+  },
+  "Dg99ovoiUwv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797335533,
+   "code": "Dg99ovoiUwv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / India local news (Uttar Pradesh)."
+  },
+  "Dg98OgHhhxH": {
+   "source": "newindianexpress",
+   "createdUtc": 1797334758,
+   "code": "Dg98OgHhhxH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9zIaPB3ZI": {
+   "source": "newindianexpress",
+   "createdUtc": 1797329989,
+   "code": "Dg9zIaPB3ZI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9vehmhUjY": {
+   "source": "newindianexpress",
+   "createdUtc": 1797328073,
+   "code": "Dg9vehmhUjY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal Signed"
+   ],
+   "sub": "Interim bilateral trade agreement announced at G20.",
+   "photo": "USA and India flags",
+   "caption": "🤝 India and the United States have officially announced a major trade agreement!\n\n🌍 Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement confirming the substantial conclusion of negotiations on an interim bilateral trade agreement.\n\n📍 The agreement was finalised during a bilateral meeting between Prime Minister Narendra Modi and US President Donald Trump on the sidelines of the G20 Summit in Miami.\n\nHow will this impact local businesses? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai economic news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg9teOAhB4v": {
+   "source": "newindianexpress",
+   "createdUtc": 1797327032,
+   "code": "Dg9teOAhB4v",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "modi-miami-exhibition"
+  },
+  "Dg9tHZ0hwmB": {
+   "source": "newindianexpress",
+   "createdUtc": 1797326857,
+   "code": "Dg9tHZ0hwmB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg9s3K5hLqO": {
+   "source": "newindianexpress",
+   "createdUtc": 1797326734,
+   "code": "Dg9s3K5hLqO",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg9_VhEjq4F": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797336513,
+   "code": "Dg9_VhEjq4F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / India local news (Chhattisgarh)."
+  },
+  "Dg9_euaP4Al": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797336510,
+   "code": "Dg9_euaP4Al",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg9_h1Ll4_f": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797336506,
+   "code": "Dg9_h1Ll4_f",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or talk show announcements."
+  },
+  "Dg9_JQbFyGr": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797336306,
+   "code": "Dg9_JQbFyGr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Show clips, promos, or talk show announcements."
+  },
+  "Dg9-cIiE6oa": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797336060,
+   "code": "Dg9-cIiE6oa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / India local news (Chhattisgarh)."
+  },
+  "Dg99wjkyLGH": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797335772,
+   "code": "Dg99wjkyLGH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tiruppur-kalipalayam-bus-facility"
+  },
+  "Dg99teflR9x": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797335570,
+   "code": "Dg99teflR9x",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg99pYBDRY2": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797335504,
+   "code": "Dg99pYBDRY2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg9_-MHoacq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797336719,
+   "code": "Dg9_-MHoacq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "The caption is too vague to tell what happened."
+  },
+  "Dg9_YPdlV2n": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797336429,
+   "code": "Dg9_YPdlV2n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg99lJUHIWe": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797335490,
+   "code": "Dg99lJUHIWe",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-music-academy-vijay",
+   "scene": "cinema",
+   "head": [
+    "Vijay at Music Academy"
+   ],
+   "sub": "Inaugurating the 100th year festival in Chennai.",
+   "photo": "Chennai Music Academy stage",
+   "caption": "🎵 Did you know the Chennai Music Academy is celebrating its 100th year?\n\n🏢 Chief Minister Vijay arrived in Chennai to inaugurate the grand 100th-year conference and music festival of the institution.\n\n🎉 The event marks a major milestone for the cultural landmark, drawing prominent artists and dignitaries to the city.\n\nHave you attended a concert at the Music Academy yet? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Music Academy Chennai",
+    "CM Vijay",
+    "Chennai music festival"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg99OSKFUQt": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797335301,
+   "code": "Dg99OSKFUQt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg98YKlIThV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797334835,
+   "code": "Dg98YKlIThV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg98Ja2lJY9": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797334713,
+   "code": "Dg98Ja2lJY9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg98Be_knok": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797334673,
+   "code": "Dg98Be_knok",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-tiger-search",
+   "scene": "general",
+   "head": [
+    "Kumki Elephants Return"
+   ],
+   "sub": "Given fruit treats upon returning to Mudumalai.",
+   "photo": "elephant eating fruits",
+   "caption": "🐘 Remember the Kumki elephants that helped in the Vandalur tiger search?\n\n🌳 Siri and Bomman, the elephants who assisted operations, have safely returned to the Mudumalai camp.\n\n🍉 Forest department officials and caretakers welcomed them back with a special treat of fresh fruits.\n\nHave you visited the Mudumalai elephant camp? 👇",
+   "tags": [
+    "Tamil Nadu news",
+    "Chennai wildlife",
+    "Mudumalai elephants",
+    "Vandalur tiger",
+    "Tamil Nadu forest"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg97T4mDRyV": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797334275,
+   "code": "Dg97T4mDRyV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -24731,5 +24666,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
