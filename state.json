@@ -1,133 +1,5 @@
 {
  "posts": {
-  "Dg4Z9bzpyOX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797149021,
-   "code": "Dg4Z9bzpyOX",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4Zp-KuzpF": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148880,
-   "code": "Dg4Zp-KuzpF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4Ze3Dq6m-": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148794,
-   "code": "Dg4Ze3Dq6m-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
-  "Dg4ZTbHhld1": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148690,
-   "code": "Dg4ZTbHhld1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4ZIc1xV_o": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148601,
-   "code": "Dg4ZIc1xV_o",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4Y-kthUHy": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148518,
-   "code": "Dg4Y-kthUHy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4Y2MvpDdh": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148475,
-   "code": "Dg4Y2MvpDdh",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4YwWjTscE": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797148408,
-   "code": "Dg4YwWjTscE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4a1A3HDDt": {
-   "source": "thanthitv",
-   "createdUtc": 1797149504,
-   "code": "Dg4a1A3HDDt",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4al76GQp3": {
-   "source": "thanthitv",
-   "createdUtc": 1797149388,
-   "code": "Dg4al76GQp3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4apFMGq06": {
-   "source": "thanthitv",
-   "createdUtc": 1797149375,
-   "code": "Dg4apFMGq06",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delimitation-2029-debate"
-  },
-  "Dg4adNDDQwM": {
-   "source": "thanthitv",
-   "createdUtc": 1797149315,
-   "code": "Dg4adNDDQwM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vanniyarasu-nainar-nagendran-defamation"
-  },
-  "Dg4aMCsmjFD": {
-   "source": "thanthitv",
-   "createdUtc": 1797149137,
-   "code": "Dg4aMCsmjFD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "namakkal-sniffer-dog-raid"
-  },
-  "Dg4aBaSD1iO": {
-   "source": "thanthitv",
-   "createdUtc": 1797149088,
-   "code": "Dg4aBaSD1iO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4Zlg5lDa0": {
-   "source": "thanthitv",
-   "createdUtc": 1797148843,
-   "code": "Dg4Zlg5lDa0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4ZNYjGvK1": {
-   "source": "thanthitv",
-   "createdUtc": 1797148624,
-   "code": "Dg4ZNYjGvK1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive-topic"
-  },
   "Dg4c0qtzqn7": {
    "source": "newindianexpress",
    "createdUtc": 1797150521,
@@ -230,54 +102,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg4a0LxiF3G": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797149505,
-   "code": "Dg4a0LxiF3G",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dg4ZchjnV7o": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797148781,
-   "code": "Dg4ZchjnV7o",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mettupalayam-elephant-camp",
-   "scene": "general",
-   "head": [
-    "Mettupalayam Elephant Camp"
-   ],
-   "sub": "Rejuvenation camp for temple elephants begins",
-   "photo": "elephant in forest green",
-   "caption": "🐘 The rejuvenation camp for temple elephants begins tomorrow in Mettupalayam!\n\n🚛 Elephants from various parts of the state are being transported to the camp venue via lorries to participate in the special wellness program.\n\n🌿 Have you ever visited this annual elephant camp? 👇",
-   "tags": [
-    "Mettupalayam temple elephants",
-    "Tamil Nadu wildlife",
-    "Elephant rejuvenation camp",
-    "Tamil Nadu news",
-    "Chennai animal welfare"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg4ZaT8jOGu": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797148730,
-   "code": "Dg4ZaT8jOGu",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4ZUYRjfx_": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797148702,
-   "code": "Dg4ZUYRjfx_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
   "Dg4dn6KN-ox": {
    "source": "thenewsminute",
    "createdUtc": 1797151169,
@@ -374,31 +198,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4Z4rOhk9O": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797149254,
-   "code": "Dg4Z4rOhk9O",
-   "rising": true,
-   "status": "skipped",
-   "reason": "caption too vague to tell what happened"
-  },
-  "Dg4Z9EyBbUe": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797149070,
-   "code": "Dg4Z9EyBbUe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine political statement"
-  },
-  "Dg4X2U-B0FV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797148190,
-   "code": "Dg4X2U-B0FV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: religion or caste conflict",
-   "story": "thiruparankundram-urs-festival"
-  },
   "Dg4kS8oyJUD": {
    "source": "indiatoday",
    "createdUtc": 1797154439,
@@ -453,43 +252,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4bMCKDWz7": {
-   "source": "indiatoday",
-   "createdUtc": 1797149661,
-   "code": "Dg4bMCKDWz7",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Recaptured Tiger T-37"
-   ],
-   "sub": "T-37 to stay in Vandalur Zoo rehab, not display.",
-   "photo": "tiger in forest enclosure",
-   "caption": "🐅 Recaptured tiger T-37 will not be put on public display at Chennai's Arignar Anna Zoological Park and will spend the rest of its life at the zoo's Rescue and Rehabilitation Centre! \n\n🌳 A senior Forest Department official confirmed the decision following the animal's safe capture after an intense search operation.\n\n📍 The 12-year-old male tiger was brought in after being captured alive on Sunday following an eight-day search operation in the region.\n\n📜 Officials stated that Central Zoo Authority guidelines strictly prohibit conflict animals from being exhibited in public zoos.\n\nHave you been following this wildlife rescue operation? 👇",
-   "tags": [
-    "Tiger T-37",
-    "Chennai zoo",
-    "Vandalur Zoo",
-    "Tamil Nadu wildlife",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg4YV3kSKcI": {
-   "source": "indiatoday",
-   "createdUtc": 1797148172,
-   "code": "Dg4YV3kSKcI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: communal riots and crime accusations",
-   "story": "delhi-riots-bail-hearing"
   },
   "Dg4kUIfJvRH": {
    "source": "abpnadu",
@@ -601,22 +363,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4aqr-zZWH": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797149440,
-   "code": "Dg4aqr-zZWH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine film appreciation statement below appeal threshold"
-  },
-  "Dg4aQ7zz7CI": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797149268,
-   "code": "Dg4aQ7zz7CI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine birthday thank-you message"
-  },
   "Dg4k9KHg1Bk": {
    "source": "timesofindia",
    "createdUtc": 1797156603,
@@ -645,14 +391,6 @@
    "source": "timesofindia",
    "createdUtc": 1797151195,
    "code": "Dg4eHT6Er5g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4arCOAiyo": {
-   "source": "timesofindia",
-   "createdUtc": 1797149463,
-   "code": "Dg4arCOAiyo",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -702,23 +440,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4Zpfknyev": {
-   "source": "hindustantimes",
-   "createdUtc": 1797148801,
-   "code": "Dg4Zpfknyev",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dg4Ymcdv922": {
-   "source": "hindustantimes",
-   "createdUtc": 1797148308,
-   "code": "Dg4Ymcdv922",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened",
-   "story": "chennai-water-shortage"
   },
   "Dg4qxvqJ6RA": {
    "source": "indianexpress",
@@ -22710,6 +22431,141 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DhAIzOwB63m": {
+   "source": "newindianexpress",
+   "createdUtc": 1797408459,
+   "code": "DhAIzOwB63m",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAHgSzB9sA": {
+   "source": "newindianexpress",
+   "createdUtc": 1797407828,
+   "code": "DhAHgSzB9sA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DhAGlPtBbQK": {
+   "source": "newindianexpress",
+   "createdUtc": 1797407316,
+   "code": "DhAGlPtBbQK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAGT4KBFZv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797407163,
+   "code": "DhAGT4KBFZv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAGBwTBq9I": {
+   "source": "newindianexpress",
+   "createdUtc": 1797407029,
+   "code": "DhAGBwTBq9I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAExf_BYMB": {
+   "source": "newindianexpress",
+   "createdUtc": 1797406348,
+   "code": "DhAExf_BYMB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_2ifvh_Zv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797398885,
+   "code": "Dg_2ifvh_Zv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAJjAAiSam": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797408848,
+   "code": "DhAJjAAiSam",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-water-shortage-warning",
+   "scene": "general",
+   "head": [
+    "Water Scarcity Actions"
+   ],
+   "sub": "Minister N. Anand explains government steps.",
+   "photo": "water tank lorry street",
+   "caption": "💧 Steps taken to prevent drinking water shortages! \n\n🚰 Tamil Nadu Minister N. Anand has provided an explanation regarding the government actions being taken to tackle drinking water scarcity.\n\n💬 Have you faced water supply issues in your area? 👇",
+   "tags": [
+    "Chennai water scarcity",
+    "Tamil Nadu news",
+    "N Anand",
+    "Water scarcity",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "politics",
+    "breaking"
+   ]
+  },
+  "DhAIP2OEXx2": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797408186,
+   "code": "DhAIP2OEXx2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAICGFCYZs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797408081,
+   "code": "DhAICGFCYZs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DhAHv1JEr7t": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797407942,
+   "code": "DhAHv1JEr7t",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAHx8fiSxu": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797407922,
+   "code": "DhAHx8fiSxu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAG6ZbDCH6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797407488,
+   "code": "DhAG6ZbDCH6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAF42DCae-": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797406930,
+   "code": "DhAF42DCae-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
+  },
+  "DhAFpN2DIzi": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797406826,
+   "code": "DhAFpN2DIzi",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23948,5 +23804,5 @@
    "synced": true
   }
  ],
- "cursor": 5
+ "cursor": 8
 }
