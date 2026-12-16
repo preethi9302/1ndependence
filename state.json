@@ -21589,7 +21589,7 @@
    "createdUtc": 1797406977,
    "code": "DhAF9-8pLOT",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tushar-deshpande-csk-ipl",
    "scene": "cricket",
@@ -22877,6 +22877,14 @@
    "source": "thanthitv",
    "scene": "weather",
    "at": 1797407184
+  },
+  {
+   "id": "DhAF9-8pLOT",
+   "mediaId": "18443518411199555",
+   "story": "tushar-deshpande-csk-ipl",
+   "source": "puthiyathalaimurai",
+   "scene": "cricket",
+   "at": 1797414411
   }
  ],
  "log": [
@@ -23935,6 +23943,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797407169/tjqgnrckcltukq9wochq.jpg",
    "permalink": "https://www.instagram.com/p/DhAGWk0ICgw/",
    "synced": true
+  },
+  {
+   "number": 97,
+   "at": 1797414411,
+   "headline": "CSK Picks Tushar Deshpande",
+   "caption": "💛 Tushar Deshpande has been secured by Chennai Super Kings for Rs 3.20 crore at the IPL auction.\n\n🎯 The fast bowler returns to the Yellow Army for the upcoming tournament.\n\n🏏 The franchise made the winning bid during the auction event.\n\n👇 Are you happy to see him back in CSK? 💛\n\n[CSK, Tushar Deshpande, IPL 2027, Chennai news today, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "Puthiya Thalaimurai",
+   "sourceUrl": "https://www.instagram.com/p/DhAF9-8pLOT/",
+   "proofUrl": "",
+   "permalink": "https://www.instagram.com/p/DhAUI6JjRU4/",
+   "synced": false
   }
  ],
  "cursor": 17
