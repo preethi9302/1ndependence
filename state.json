@@ -22607,7 +22607,7 @@
    "createdUtc": 1797426836,
    "code": "DhArySHCuXm",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "tenkasi-achankovil-ayyappan-jewelry",
    "scene": "general",
@@ -22649,22 +22649,6 @@
   }
  },
  "published": [
-  {
-   "id": "Dg4oTimFM6O",
-   "mediaId": "18040242215906322",
-   "story": "mettupalayam-elephant-camp",
-   "source": "polimernews",
-   "scene": "general",
-   "at": 1797162356
-  },
-  {
-   "id": "Dg41igtmPNc",
-   "mediaId": "18145274536624317",
-   "story": "virat-kohli-century-anushka",
-   "source": "indiatoday",
-   "scene": "cricket",
-   "at": 1797169555
-  },
   {
    "id": "Dg5BY8bowt_",
    "mediaId": "17978142669193939",
@@ -22832,6 +22816,14 @@
    "source": "indiatoday",
    "scene": "business",
    "at": 1797421553
+  },
+  {
+   "id": "DhArySHCuXm",
+   "mediaId": "17990962980003427",
+   "story": "tenkasi-achankovil-ayyappan-jewelry",
+   "source": "polimernews",
+   "scene": "general",
+   "at": 1797428801
   }
  ],
  "log": [
@@ -23912,6 +23904,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797421541/rrih3yztmlnaguejxpu5.jpg",
    "permalink": "https://www.instagram.com/p/DhAhw6voPha/",
    "synced": true
+  },
+  {
+   "number": 99,
+   "at": 1797428801,
+   "headline": "Ayyappan Jewels Welcomed",
+   "caption": "🛕 Grand reception for Achankovil Ayyappan temple jewelry box!\n\nThousands of devotees gathered in Tenkasi to witness and welcome the sacred jewelry box of the Achankovil Ayyappan Temple.\n\n🙏 Devotees thronged the streets in large numbers to have 'Swami Darshan' as the procession passed through the district.\n\nDid you witness this festival procession? 👇\n\n[Tenkasi news, Achankovil Ayyappan temple, Tamil Nadu temple festivals, Chennai devotional news, Tenkasi local updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Polimer News",
+   "sourceUrl": "https://www.instagram.com/p/DhArySHCuXm/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797428778/swkbq7c5fcft6zm4pbxl.jpg",
+   "permalink": "https://www.instagram.com/p/DhAvkecmRia/",
+   "synced": false
   }
  ],
  "cursor": 1
