@@ -22320,7 +22320,7 @@
    "createdUtc": 1797401284,
    "code": "Dg_69MATkjc",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "manimuthar-falls-tourists-ban",
    "scene": "weather",
@@ -22538,14 +22538,6 @@
  },
  "published": [
   {
-   "id": "Dg3-Zyxs8pG",
-   "mediaId": "18243088159317548",
-   "story": "india-us-trade-deal",
-   "source": "cnnnews18",
-   "scene": "business",
-   "at": 1797139018
-  },
-  {
    "id": "Dg4XV-boTq7",
    "mediaId": "18112364759254373",
    "story": "chennai-water-shortage",
@@ -22712,6 +22704,14 @@
    "source": "timesnow",
    "scene": "cricket",
    "at": 1797394588
+  },
+  {
+   "id": "Dg_69MATkjc",
+   "mediaId": "17979851984943176",
+   "story": "manimuthar-falls-tourists-ban",
+   "source": "jayaplusnews",
+   "scene": "weather",
+   "at": 1797401787
   }
  ],
  "log": [
@@ -23748,6 +23748,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797394576/gcnwqrsmdasgckuvmdsu.jpg",
    "permalink": "https://www.instagram.com/p/Dg_uVaDDcYN/",
    "synced": true
+  },
+  {
+   "number": 95,
+   "at": 1797401787,
+   "headline": "Manimutharu Falls Closed",
+   "caption": "⚠️ Tourists planning a visit to Manimutharu Falls need to take note of a sudden closure.\n\n🌊 Heavy water flow and flooding have been reported at the falls, prompting authorities to issue a ban on tourists bathing in the area.\n\n🚫 The restriction has been put in place to ensure safety due to high water levels.\n\nHave you ever visited this waterfall? 👇\n\n[Manimutharu falls, Tamil Nadu tourism, Waterfall flooding, Chennai weather news, Tourist safety alert]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "source": "Jaya Plus",
+   "sourceUrl": "https://www.instagram.com/p/Dg_69MATkjc/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797401769/kj4hl4qrn4senegdxigw.jpg",
+   "permalink": "https://www.instagram.com/p/Dg_8DZ2kTCo/",
+   "synced": false
   }
  ],
  "cursor": 16
