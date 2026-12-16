@@ -21772,7 +21772,7 @@
    "createdUtc": 1797389193,
    "code": "Dg_kDr2MHi3",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "bcci-ipl-psl-ban",
    "scene": "cricket",
@@ -22362,14 +22362,6 @@
  },
  "published": [
   {
-   "id": "Dg30a7JBVUd",
-   "mediaId": "18252535510315075",
-   "story": "chengalpattu-school-food-market",
-   "source": "sathiyamnews",
-   "scene": "chennai",
-   "at": 1797131795
-  },
-  {
    "id": "Dg3-Zyxs8pG",
    "mediaId": "18243088159317548",
    "story": "india-us-trade-deal",
@@ -22536,6 +22528,14 @@
    "source": "news7tamil",
    "scene": "cricket",
    "at": 1797387348
+  },
+  {
+   "id": "Dg_kDr2MHi3",
+   "mediaId": "18200333125363494",
+   "story": "bcci-ipl-psl-ban",
+   "source": "timesnow",
+   "scene": "cricket",
+   "at": 1797394588
   }
  ],
  "log": [
@@ -23561,6 +23561,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797387333/hgl23jak4nqurysqce7o.jpg",
    "permalink": "https://www.instagram.com/p/Dg_ghRcGqoi/",
    "synced": true
+  },
+  {
+   "number": 94,
+   "at": 1797394588,
+   "headline": "BCCI Eyes IPL Ban",
+   "caption": "🏏 The BCCI is reportedly weighing lifetime bans for players who pull out of the IPL at the last minute to join rival tournaments like the Pakistan Super League.\n\n🚫 Under the proposed rules, affected cricketers could also face bans from post-retirement coaching and commentary roles following recent overseas withdrawals.\n\nWhat do you think of this rule? 👇\n\n[BCCI IPL news, Tamil Nadu cricket, Chennai sports, IPL Pakistan Super League, Cricket regulations]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "Times Now",
+   "sourceUrl": "https://www.instagram.com/p/Dg_kDr2MHi3/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797394576/gcnwqrsmdasgckuvmdsu.jpg",
+   "permalink": "https://www.instagram.com/p/Dg_uVaDDcYN/",
+   "synced": false
   }
  ],
  "cursor": 4
