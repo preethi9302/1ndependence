@@ -1,90 +1,5 @@
 {
  "posts": {
-  "Dg45k4wBogK": {
-   "source": "news7tamil",
-   "createdUtc": 1797165594,
-   "code": "Dg45k4wBogK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg45gheobmb": {
-   "source": "news7tamil",
-   "createdUtc": 1797165594,
-   "code": "Dg45gheobmb",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg45EmUhdZ3": {
-   "source": "news7tamil",
-   "createdUtc": 1797165330,
-   "code": "Dg45EmUhdZ3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg44rV4Bo6h": {
-   "source": "news7tamil",
-   "createdUtc": 1797165123,
-   "code": "Dg44rV4Bo6h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg44j7QMKaR": {
-   "source": "news7tamil",
-   "createdUtc": 1797165081,
-   "code": "Dg44j7QMKaR",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg43Zd2Qnr-": {
-   "source": "news7tamil",
-   "createdUtc": 1797164572,
-   "code": "Dg43Zd2Qnr-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg43e7Eh3qa": {
-   "source": "news7tamil",
-   "createdUtc": 1797164497,
-   "code": "Dg43e7Eh3qa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg43Bh9BpDy": {
-   "source": "news7tamil",
-   "createdUtc": 1797164256,
-   "code": "Dg43Bh9BpDy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg45qqcBXx9": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797165831,
-   "code": "Dg45qqcBXx9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg43Dtbh38p": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797164354,
-   "code": "Dg43Dtbh38p",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg43N52DXHG": {
-   "source": "indiatoday",
-   "createdUtc": 1797164356,
-   "code": "Dg43N52DXHG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg49ZgPGZ1j": {
    "source": "abpnadu",
    "createdUtc": 1797167636,
@@ -100,38 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "children"
-  },
-  "Dg45sOtJ1MZ": {
-   "source": "abpnadu",
-   "createdUtc": 1797165655,
-   "code": "Dg45sOtJ1MZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rural-evm-tamil-nadu"
-  },
-  "Dg44RFLlV95": {
-   "source": "abpnadu",
-   "createdUtc": 1797164947,
-   "code": "Dg44RFLlV95",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg43hHTDu2s": {
-   "source": "abpnadu",
-   "createdUtc": 1797164535,
-   "code": "Dg43hHTDu2s",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dg421pFEoSP": {
-   "source": "abpnadu",
-   "createdUtc": 1797164194,
-   "code": "Dg421pFEoSP",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
   },
   "Dg47ibHTkdg": {
    "source": "jayaplusnews",
@@ -149,38 +32,6 @@
    "status": "skipped",
    "reason": "show clips"
   },
-  "Dg455JYTaQX": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797165727,
-   "code": "Dg455JYTaQX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg45cvqztM5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797165576,
-   "code": "Dg45cvqztM5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg45HxAT371": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797165358,
-   "code": "Dg45HxAT371",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg43fVazPCR": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797164502,
-   "code": "Dg43fVazPCR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
   "Dg476L1EppS": {
    "source": "timesofindia",
    "createdUtc": 1797166802,
@@ -188,14 +39,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg43p3oyuUn": {
-   "source": "timesofindia",
-   "createdUtc": 1797164638,
-   "code": "Dg43p3oyuUn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
   },
   "Dg4_V_ehH_C": {
    "source": "ndtv",
@@ -213,14 +56,6 @@
    "status": "skipped",
    "reason": "Sports match stats, no direct Chennai or Tamil Nadu angle"
   },
-  "Dg44gb6BWdp": {
-   "source": "ndtv",
-   "createdUtc": 1797165004,
-   "code": "Dg44gb6BWdp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Cultural video report without local Chennai or Tamil Nadu significance"
-  },
   "Dg4sd7En89a": {
    "source": "hindustantimes",
    "createdUtc": 1797167702,
@@ -228,22 +63,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo gallery / nostalgia promo post"
-  },
-  "Dg44iY4zo-a": {
-   "source": "hindustantimes",
-   "createdUtc": 1797165007,
-   "code": "Dg44iY4zo-a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Viral video clip / social media buzz"
-  },
-  "Dg44dxRJ6fZ": {
-   "source": "indianexpress",
-   "createdUtc": 1797165004,
-   "code": "Dg44dxRJ6fZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Diplomatic photo caption without sufficient local context"
   },
   "Dg5C1KJI3Za": {
    "source": "timesnow",
@@ -261,13 +80,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, low local appeal"
   },
-  "Dg45Go0SDFH": {
-   "source": "timesnow",
-   "createdUtc": 1797165348,
-   "code": "Dg45Go0SDFH",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg49XGeIEM9": {
    "source": "cnnnews18",
    "createdUtc": 1797167577,
@@ -275,21 +87,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, low local appeal"
-  },
-  "Dg45tXfhS_z": {
-   "source": "cnnnews18",
-   "createdUtc": 1797165704,
-   "code": "Dg45tXfhS_z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections"
-  },
-  "Dg45PKqiP2x": {
-   "source": "cnnnews18",
-   "createdUtc": 1797165415,
-   "code": "Dg45PKqiP2x",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg5C4ksDkIB": {
    "source": "polimernews",
@@ -616,21 +413,6 @@
    "code": "Dg5GXaxh3EA",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg43gMiB3Tn": {
-   "source": "newindianexpress",
-   "createdUtc": 1797164521,
-   "code": "Dg43gMiB3Tn",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg43PV5hcLo": {
-   "source": "newindianexpress",
-   "createdUtc": 1797164384,
-   "code": "Dg43PV5hcLo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
   },
   "Dg5KF7xjFmo": {
    "source": "newstamil24x7digital",
@@ -22470,6 +22252,225 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic: crime / shooting incident"
+  },
+  "DhAnawUgSua": {
+   "source": "abpnadu",
+   "createdUtc": 1797424548,
+   "code": "DhAnawUgSua",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAnZK9EfRn": {
+   "source": "abpnadu",
+   "createdUtc": 1797424534,
+   "code": "DhAnZK9EfRn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAnGlYDJ7l": {
+   "source": "abpnadu",
+   "createdUtc": 1797424369,
+   "code": "DhAnGlYDJ7l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmwfCGaLn": {
+   "source": "abpnadu",
+   "createdUtc": 1797424222,
+   "code": "DhAmwfCGaLn",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmSLjkeui": {
+   "source": "abpnadu",
+   "createdUtc": 1797423937,
+   "code": "DhAmSLjkeui",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmOiQlMTY": {
+   "source": "abpnadu",
+   "createdUtc": 1797423906,
+   "code": "DhAmOiQlMTY",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAl0JqAN4j": {
+   "source": "abpnadu",
+   "createdUtc": 1797423728,
+   "code": "DhAl0JqAN4j",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhAlkd-GaUD": {
+   "source": "abpnadu",
+   "createdUtc": 1797423573,
+   "code": "DhAlkd-GaUD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAoRTfzIrC": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797424927,
+   "code": "DhAoRTfzIrC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAnjMWT7sM": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797424609,
+   "code": "DhAnjMWT7sM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmgrsznCh": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797424065,
+   "code": "DhAmgrsznCh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmhu1zvce": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797424045,
+   "code": "DhAmhu1zvce",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmcNuT2oQ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797424042,
+   "code": "DhAmcNuT2oQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAmJV3TrBW": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797423845,
+   "code": "DhAmJV3TrBW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DhAlmqZTpEF": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797423561,
+   "code": "DhAlmqZTpEF",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-hc-cm-vijay-election-case",
+   "scene": "politics",
+   "head": [
+    "Arul Vignesh Bail"
+   ],
+   "sub": "Madras High Court issues key observations on bail.",
+   "photo": "Madras High Court building Chennai",
+   "caption": "⚖️ Madras High Court delivers crucial observations on bail!\n\n🏛️ The High Court has shared significant legal remarks regarding the bail plea of Arul Vignesh associated with TVK.\n\n📋 The proceedings drew attention as the court examined the details surrounding the case in Chennai.\n\n💬 Have you been following this legal case? 👇",
+   "tags": [
+    "Chennai news today",
+    "Tamil Nadu politics",
+    "Arul Vignesh",
+    "Madras High Court",
+    "TVK MLA"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DhAlK4rzlRI": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797423333,
+   "code": "DhAlK4rzlRI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DhAhSs9ko7O": {
+   "source": "timesofindia",
+   "createdUtc": 1797421297,
+   "code": "DhAhSs9ko7O",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "national",
+   "head": [
+    "PM Modi In Brussels"
+   ],
+   "sub": "Prime Minister Narendra Modi arrives in Brussels.",
+   "photo": "European Union flag and buildings Brussels",
+   "caption": "🌍 PM Narendra Modi arrives in Brussels for key diplomatic visit!\n\n🤝 Prime Minister Narendra Modi has reached Brussels, Belgium, where he was received by Deputy Prime Minister and Foreign Affairs Minister Maxime Prévot.\n\n📈 The high-level visit aims to strengthen India-EU relations and open up new avenues of cooperation across various sectors.\n\n💬 How will this partnership impact international trade? 👇",
+   "tags": [
+    "PM Modi",
+    "India EU ties",
+    "Brussels visit",
+    "Chennai news today",
+    "Tamil Nadu business"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhAd7uoA84j": {
+   "source": "timesofindia",
+   "createdUtc": 1797419608,
+   "code": "DhAd7uoA84j",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "national",
+   "head": [
+    "Traditional Welcome"
+   ],
+   "sub": "PM Modi receives traditional welcome in Brussels.",
+   "photo": "welcome ceremony flags event",
+   "caption": "🎶 Prime Minister Narendra Modi receives traditional welcome in Brussels!\n\n🇪🇺 PM Modi was greeted with the rendition of 'Swagatam Shubh Swagatam', a popular Hindi welcome song, upon his arrival in the European capital.\n\n🤝 The visit highlights ongoing diplomatic efforts to strengthen India-EU relations.\n\n💬 What are your expectations from this international visit? 👇",
+   "tags": [
+    "PM Modi",
+    "Brussels Belgium",
+    "India EU relations",
+    "Chennai news today",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_9p9NkpHN": {
+   "source": "timesofindia",
+   "createdUtc": 1797417001,
+   "code": "Dg_9p9NkpHN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "religion or caste conflict",
+   "story": "sensitive-topic"
+  },
+  "DhAVuMeBoZI": {
+   "source": "timesofindia",
+   "createdUtc": 1797415205,
+   "code": "DhAVuMeBoZI",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime accusations"
   }
  },
  "published": [
@@ -23738,5 +23739,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
