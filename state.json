@@ -1,21 +1,5 @@
 {
  "posts": {
-  "Dg4_V_ehH_C": {
-   "source": "ndtv",
-   "createdUtc": 1797168604,
-   "code": "Dg4_V_ehH_C",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu daily life, regional entertainment news outside target scope"
-  },
-  "Dg4sd7En89a": {
-   "source": "hindustantimes",
-   "createdUtc": 1797167702,
-   "code": "Dg4sd7En89a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo gallery / nostalgia promo post"
-  },
   "Dg5C1KJI3Za": {
    "source": "timesnow",
    "createdUtc": 1797170445,
@@ -104,42 +88,6 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797176751/jhtseh1nhn6lndpedhut.jpg",
    "publishingAt": 1797176700
   },
-  "Dg5AQjZBz5k": {
-   "source": "sunnews",
-   "createdUtc": 1797169127,
-   "code": "Dg5AQjZBz5k",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vijay-norway-sleep-explanation",
-   "scene": "politics",
-   "head": [
-    "Minister Defends Vijay"
-   ],
-   "sub": "Fatigue led to sleep at Nobel event, says Raj Mohan.",
-   "photo": "official event stage lights",
-   "caption": "😴 Was it just travel fatigue?\n\n📍 Minister Raj Mohan has stepped forward to offer an explanation regarding Chief Minister Vijay appearing to doze off at the Nobel Prize event.\n\n🗣️ According to the minister, exhaustion from continuous travel caused him to briefly fall asleep during the ceremony.\n\nHave you ever struggled with extreme travel fatigue? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "Norway event",
-    "Vijay news",
-    "Chennai politics",
-    "TN government"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg4_q1cIlUy": {
-   "source": "sunnews",
-   "createdUtc": 1797168873,
-   "code": "Dg4_q1cIlUy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "chrompet-christmas-rally"
-  },
   "Dg5GJhcp4fX": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797172188,
@@ -194,33 +142,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Sensitive topic"
-  },
-  "Dg5A2p1QnI5": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797169425,
-   "code": "Dg5A2p1QnI5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "udhayanidhi-norway-trip-query",
-   "scene": "politics",
-   "head": [
-    "Udhayanidhi Questions Trip"
-   ],
-   "sub": "Stall over Norway tour details questioned.",
-   "photo": "political meeting podium microphones",
-   "caption": "❓ Why hide Norway trip details?\n\n📍 Udhayanidhi has raised sharp questions regarding the government's transparency over the Chief Minister's recent trip to Norway.\n\n🗣️ Speaking out, he questioned why the details surrounding the visit are being kept under wraps by the administration.\n\nWhat are your thoughts on this political debate? 👇",
-   "tags": [
-    "Udhayanidhi Stalini",
-    "Tamil Nadu politics",
-    "Norway tour",
-    "Chennai news",
-    "TN political updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dg5LE-rmgSV": {
    "source": "thanthitv",
@@ -454,22 +375,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4-h7rB8HB": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797168273,
-   "code": "Dg4-h7rB8HB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg49X4Ahi6t": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797167685,
-   "code": "Dg49X4Ahi6t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5QZXqGAtP": {
    "source": "indiatoday",
    "createdUtc": 1797177557,
@@ -579,15 +484,6 @@
    "flags": [
     "major"
    ]
-  },
-  "Dg5ASGvjfT7": {
-   "source": "indiatoday",
-   "createdUtc": 1797169109,
-   "code": "Dg5ASGvjfT7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udaipur-internet-suspension"
   },
   "Dg5RocHj_y6": {
    "source": "abpnadu",
@@ -22493,6 +22389,263 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "DhAtxMBMYck": {
+   "source": "timesnow",
+   "createdUtc": 1797427838,
+   "code": "DhAtxMBMYck",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhArbl7Sza_": {
+   "source": "timesnow",
+   "createdUtc": 1797426612,
+   "code": "DhArbl7Sza_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAojythFLj": {
+   "source": "timesnow",
+   "createdUtc": 1797425107,
+   "code": "DhAojythFLj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "DhAlw7KP1Nv": {
+   "source": "timesnow",
+   "createdUtc": 1797423641,
+   "code": "DhAlw7KP1Nv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "DhAlG8RKPHe": {
+   "source": "timesnow",
+   "createdUtc": 1797423335,
+   "code": "DhAlG8RKPHe",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAki3dTknl": {
+   "source": "timesnow",
+   "createdUtc": 1797423004,
+   "code": "DhAki3dTknl",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chattisgarh-tribal-protest"
+  },
+  "DhAjJYmylU9": {
+   "source": "timesnow",
+   "createdUtc": 1797422327,
+   "code": "DhAjJYmylU9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAjIqKhxrx": {
+   "source": "timesnow",
+   "createdUtc": 1797422295,
+   "code": "DhAjIqKhxrx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAs2esDFFU": {
+   "source": "cnnnews18",
+   "createdUtc": 1797427452,
+   "code": "DhAs2esDFFU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU FTA Progress"
+   ],
+   "sub": "Top diplomat highlights strategic defence ties",
+   "photo": "handshake meeting room",
+   "caption": "🤝 India and EU strengthen strategic and defence ties!\n\nAhead of signing the India-EU Free Trade Agreement, EU's top diplomat Kaja Kallas highlighted the growing partnership, stating that European and Indo-Pacific security are interconnected.\n\n⚓ She revealed that a key document between the EU's Operation Atalanta and the Indian Navy will soon be signed, praising India's role in the region.\n\nWhat are your expectations from this trade pact? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "India EU FTA",
+    "Chennai business news",
+    "Tamil Nadu global trade",
+    "Kaja Kallas"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhArIrIj_tB": {
+   "source": "cnnnews18",
+   "createdUtc": 1797426496,
+   "code": "DhArIrIj_tB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "uttar-pradesh-yogi-bareilly-warning"
+  },
+  "DhAoAdEB8ay": {
+   "source": "cnnnews18",
+   "createdUtc": 1797424906,
+   "code": "DhAoAdEB8ay",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAkNpFCGqN": {
+   "source": "cnnnews18",
+   "createdUtc": 1797422828,
+   "code": "DhAkNpFCGqN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAeon1hzSk": {
+   "source": "cnnnews18",
+   "createdUtc": 1797419956,
+   "code": "DhAeon1hzSk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DhAcYFHiIcR": {
+   "source": "cnnnews18",
+   "createdUtc": 1797418719,
+   "code": "DhAcYFHiIcR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DhAvLa0knTB": {
+   "source": "polimernews",
+   "createdUtc": 1797428602,
+   "code": "DhAvLa0knTB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "ambasamudram-byelection-mansoor-ali-khan"
+  },
+  "DhAt20pmYR_": {
+   "source": "polimernews",
+   "createdUtc": 1797427929,
+   "code": "DhAt20pmYR_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "aadhav-arjuna-dmk-stalin-question"
+  },
+  "DhAtt8lgXnw": {
+   "source": "polimernews",
+   "createdUtc": 1797427836,
+   "code": "DhAtt8lgXnw",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "telangana-embryo-selling-scam"
+  },
+  "DhAtkilmJBN": {
+   "source": "polimernews",
+   "createdUtc": 1797427735,
+   "code": "DhAtkilmJBN",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "tnhb-cm-land-noc-clarification",
+   "scene": "general",
+   "head": [
+    "TNHB Clarifies NOC"
+   ],
+   "sub": "Explanation issued over construction NOC on CM land",
+   "photo": "government office building",
+   "caption": "🏢 Tamil Nadu Housing Board issues clarification on NOC!\n\nThe Tamil Nadu Housing Board (TNHB) has released an official explanation regarding the issuance of the No Objection Certificate (NOC) for construction on the Chief Minister's land.\n\n📋 The statement comes following discussions and inquiries over the clearance process.\n\nDid you follow this property story? 👇",
+   "tags": [
+    "TNHB clarification",
+    "Chennai housing board",
+    "Tamil Nadu news",
+    "Chennai property updates",
+    "CM land NOC"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DhArwVklWie": {
+   "source": "polimernews",
+   "createdUtc": 1797426856,
+   "code": "DhArwVklWie",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-hc-cm-vijay-election-case",
+   "scene": "politics",
+   "head": [
+    "DMK Questions Porur Land"
+   ],
+   "sub": "Parandhaman raises questions over CMDA approvals",
+   "photo": "Chennai city traffic",
+   "caption": "❓ DMK questions timeline of Porur land case!\n\nDMK's Parandhaman questioned why Minister Venkatramanan wrote a letter to CMDA for planning approval in 2021 if an NOC had already been issued in 2021 regarding the Porur land issue involving Vijay.\n\n🏛️ He also questioned why the CMDA rejected it in 2025 and how these documents surfaced now, directing multiple queries at ministers Aadhav and Nirmal Kumar.\n\nWhat are your thoughts on this ongoing controversy? 👇",
+   "tags": [
+    "Chennai land controversy",
+    "DMK Parandhaman",
+    "CM Vijay property",
+    "Chennai news today",
+    "Tamil Nadu political news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DhArySHCuXm": {
+   "source": "polimernews",
+   "createdUtc": 1797426836,
+   "code": "DhArySHCuXm",
+   "rising": true,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "tenkasi-achankovil-ayyappan-jewelry",
+   "scene": "general",
+   "head": [
+    "Ayyappan Jewels Welcomed"
+   ],
+   "sub": "Grand reception in Tenkasi for Achankovil box",
+   "photo": "temple festival procession",
+   "caption": "🛕 Grand reception for Achankovil Ayyappan temple jewelry box!\n\nThousands of devotees gathered in Tenkasi to witness and welcome the sacred jewelry box of the Achankovil Ayyappan Temple.\n\n🙏 Devotees thronged the streets in large numbers to have 'Swami Darshan' as the procession passed through the district.\n\nDid you witness this festival procession? 👇\n\n[Tenkasi news, Achankovil Ayyappan temple, Tamil Nadu temple festivals, Chennai devotional news, Tenkasi local updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Tenkasi news",
+    "Achankovil Ayyappan temple",
+    "Tamil Nadu temple festivals",
+    "Chennai devotional news",
+    "Tenkasi local updates"
+   ],
+   "urgent": false,
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DhArySHCuXm.jpg",
+   "photoPage": "https://commons.wikimedia.org/w/index.php?curid=148958801",
+   "credit": "Photo: Vinayaraj · CC BY-SA 4.0 · Wikimedia Commons",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797428778/swkbq7c5fcft6zm4pbxl.jpg",
+   "publishingAt": 1797428711
+  },
+  "DhAqZazDR4p": {
+   "source": "polimernews",
+   "createdUtc": 1797426138,
+   "code": "DhAqZazDR4p",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAqaWtGMnj": {
+   "source": "polimernews",
+   "createdUtc": 1797426079,
+   "code": "DhAqaWtGMnj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -23761,5 +23914,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
