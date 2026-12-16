@@ -22,27 +22,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg3jxhIQgr6": {
-   "source": "timesnow",
-   "createdUtc": 1797120608,
-   "code": "Dg3jxhIQgr6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3h_8ro2TY": {
-   "source": "timesnow",
-   "createdUtc": 1797119678,
-   "code": "Dg3h_8ro2TY",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg3ieMIEoUz": {
-   "source": "cnnnews18",
-   "createdUtc": 1797119956,
-   "code": "Dg3ieMIEoUz",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg3pYGpCsnn": {
    "source": "polimernews",
    "createdUtc": 1797123548,
@@ -23323,6 +23302,30 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news, political exchange from Maharashtra"
+  },
+  "Dg_NnRNESj1": {
+   "source": "indianexpress",
+   "createdUtc": 1797377403,
+   "code": "Dg_NnRNESj1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and does not affect daily life in the state."
+  },
+  "Dg-B764iZ7N": {
+   "source": "indianexpress",
+   "createdUtc": 1797373801,
+   "code": "Dg-B764iZ7N",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and does not affect daily life in the state."
+  },
+  "Dg99dpKC_aU": {
+   "source": "indianexpress",
+   "createdUtc": 1797370200,
+   "code": "Dg99dpKC_aU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related, and does not affect daily life in the state."
   }
  },
  "published": [
@@ -24525,5 +24528,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
