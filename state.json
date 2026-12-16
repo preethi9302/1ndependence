@@ -1,35 +1,5 @@
 {
  "posts": {
-  "Dg5ZisdDbtH": {
-   "source": "cnnnews18",
-   "createdUtc": 1797182352,
-   "code": "Dg5ZisdDbtH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Karnataka news does not affect daily life in Tamil Nadu"
-  },
-  "Dg5cRJyP8G8": {
-   "source": "sunnews",
-   "createdUtc": 1797183805,
-   "code": "Dg5cRJyP8G8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5d3ZaCbQN": {
-   "source": "the_hindu",
-   "createdUtc": 1797184666,
-   "code": "Dg5d3ZaCbQN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "serbia factory explosion is outside Tamil Nadu"
-  },
-  "Dg5coNIiwnZ": {
-   "source": "the_hindu",
-   "createdUtc": 1797184055,
-   "code": "Dg5coNIiwnZ",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg5olu0hV8M": {
    "source": "indiatoday",
    "createdUtc": 1797190206,
@@ -62,104 +32,10 @@
    "status": "skipped",
    "reason": "Old, pinned or already handled posts, or unrelated to Chennai/Tamil Nadu daily life"
   },
-  "Dg5dm5Ey7r2": {
-   "source": "indiatoday",
-   "createdUtc": 1797184486,
-   "code": "Dg5dm5Ey7r2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts, or unrelated to Chennai/Tamil Nadu daily life"
-  },
-  "Dg5dFf-GJp_": {
-   "source": "indiatoday",
-   "createdUtc": 1797184210,
-   "code": "Dg5dFf-GJp_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5cuDySV8I": {
-   "source": "indiatoday",
-   "createdUtc": 1797184059,
-   "code": "Dg5cuDySV8I",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5cRlkyMQZ": {
-   "source": "indiatoday",
-   "createdUtc": 1797183824,
-   "code": "Dg5cRlkyMQZ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5WHplTk5Q": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797182688,
-   "code": "Dg5WHplTk5Q",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg5ghTAB52C": {
    "source": "timesofindia",
    "createdUtc": 1797186061,
    "code": "Dg5ghTAB52C",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5fhfwzXG7": {
-   "source": "timesofindia",
-   "createdUtc": 1797185550,
-   "code": "Dg5fhfwzXG7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5ebM5Ji8a": {
-   "source": "timesofindia",
-   "createdUtc": 1797184951,
-   "code": "Dg5ebM5Ji8a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5a4WRkkTt": {
-   "source": "timesofindia",
-   "createdUtc": 1797184802,
-   "code": "Dg5a4WRkkTt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5dFoCOasE": {
-   "source": "timesofindia",
-   "createdUtc": 1797184255,
-   "code": "Dg5dFoCOasE",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5cugGDKc0": {
-   "source": "timesofindia",
-   "createdUtc": 1797184059,
-   "code": "Dg5cugGDKc0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg5coECjYtm": {
-   "source": "timesofindia",
-   "createdUtc": 1797184034,
-   "code": "Dg5coECjYtm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg5b8ZChSjX": {
-   "source": "timesofindia",
-   "createdUtc": 1797183656,
-   "code": "Dg5b8ZChSjX",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -197,14 +73,6 @@
    "source": "hindustantimes",
    "createdUtc": 1797186661,
    "code": "Dg5h3N6nytK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5CwYHnz9G": {
-   "source": "hindustantimes",
-   "createdUtc": 1797183901,
-   "code": "Dg5CwYHnz9G",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -253,14 +121,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg5eSJ0Bwvx": {
-   "source": "timesnow",
-   "createdUtc": 1797184838,
-   "code": "Dg5eSJ0Bwvx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg5q7DkmfVk": {
    "source": "cnnnews18",
    "createdUtc": 1797191490,
@@ -296,22 +156,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "sensitive"
-  },
-  "Dg5fwE5Eogo": {
-   "source": "cnnnews18",
-   "createdUtc": 1797185608,
-   "code": "Dg5fwE5Eogo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5ekZSEspq": {
-   "source": "cnnnews18",
-   "createdUtc": 1797184988,
-   "code": "Dg5ekZSEspq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime"
   },
   "Dg59KKlGIab": {
    "source": "indiatoday",
@@ -22463,6 +22307,322 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DhA-9ZMCKeW": {
+   "source": "the_hindu",
+   "createdUtc": 1797436946,
+   "code": "DhA-9ZMCKeW",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pathirana-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "Pathirana's IPL Salary Cap"
+   ],
+   "sub": "Why he earned Rs 18 crore despite Rs 28 crore bid",
+   "photo": "cricket player in action",
+   "caption": "🏏 Wondering why Matheesha Pathirana received less than his auction price?\n\n💰 Matheesha Pathirana was bought for ₹28 crore by Mumbai Indians but earned ₹18 crore due to the IPL's overseas player salary cap.\n\n📋 The report also highlights Ben Stokes' ₹14 crore deal with Kolkata Knight Riders, discussions around the IPL welfare fund, and leadership possibilities.\n\n📊 Salary caps continue to play a crucial role in overseas player retention and auction dynamics.\n\nAre you happy with your favorite team's squad? 👇",
+   "tags": [
+    "IPL auction",
+    "Matheesha Pathirana",
+    "Chennai Super Kings",
+    "Tamil Nadu sports",
+    "IPL news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhA5Xdti0Lo": {
+   "source": "the_hindu",
+   "createdUtc": 1797434193,
+   "code": "DhA5Xdti0Lo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "liam-livingstone-ipl-retirement",
+   "scene": "cricket",
+   "head": [
+    "BCCI Warning on IPL Exits"
+   ],
+   "sub": "Strict action warned for players retiring from IPL",
+   "photo": "cricket bat and ball",
+   "caption": "⚠️ The BCCI has issued a stern warning regarding players retiring from the IPL!\n\n🏏 Board of Control for Cricket in India (BCCI) secretary Devajit Saikia stated that stringent action will be taken against cricketers Marco Jansen, Mitchell Marsh, and Liam Livingstone.\n\n🚪 These players announced their retirement from the Indian Premier League after agreeing to be released or traded for the IPL Auction.\n\n🗣️ The stand was clarified during a detailed discussion on the sidelines of the IPL 2027 Auction.\n\nWhat do you think of this decision? 👇",
+   "tags": [
+    "BCCI",
+    "IPL auction",
+    "Liam Livingstone",
+    "Chennai Super Kings",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhBIokxpdlM": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797441926,
+   "code": "DhBIokxpdlM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBIb-NpZpr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797441823,
+   "code": "DhBIb-NpZpr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBIFy3JFYP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797441679,
+   "code": "DhBIFy3JFYP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Sasikala on Delimitation"
+   ],
+   "sub": "Supports delimitation bill for 59 seats",
+   "photo": "Indian Parliament building New Delhi",
+   "caption": "📢 Will the delimitation bill bring 59 seats to Tamil Nadu?\n\n💬 V.K. Sasikala has stated in Tiruvarur that she supports the delimitation bill, noting it will give Tamil Nadu 59 seats and 33% reservation for women.\n\n🗳️ She expressed that this is a positive move for the state's political representation.\n\nWhat are your thoughts on this bill? 👇",
+   "tags": [
+    "Sasikala",
+    "Delimitation Bill",
+    "Tiruvarur news",
+    "Tamil Nadu politics",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DhBG-uBpSPG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797441203,
+   "code": "DhBG-uBpSPG",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-mla-cars",
+   "scene": "politics",
+   "head": [
+    "Sasikala Questions Cars"
+   ],
+   "sub": "Questions necessity of cars for MLAs",
+   "photo": "Tamil Nadu Legislative Assembly Chennai",
+   "caption": "🚗 Are cars necessary for MLAs during a financial crisis?\n\n💰 V.K. Sasikala has questioned the Tamil Nadu government, asking if providing cars alongside salaries is essential when the state is struggling with financial difficulties.\n\n📉 She raised concerns over government spending during tight economic conditions.\n\nDo you agree with this view? 👇",
+   "tags": [
+    "Sasikala",
+    "Tamil Nadu government",
+    "TN politics",
+    "Chennai news today",
+    "Tamil Nadu seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DhBG8wBnIVm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797441176,
+   "code": "DhBG8wBnIVm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBGR12JcLH": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797440692,
+   "code": "DhBGR12JcLH",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBF-phJ-zm": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797440576,
+   "code": "DhBF-phJ-zm",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBEXKBJGHV": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797439788,
+   "code": "DhBEXKBJGHV",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "skip",
+   "scene": "politics",
+   "head": [
+    "RS Bharathi Challenge"
+   ],
+   "sub": "Challenges Congress over effigies",
+   "photo": "DMK headquarters Chennai",
+   "caption": "🔥 Will Congress find out who was behind the protest?\n\n🎯 DMK organizing secretary R.S. Bharathi stated in Tiruppur that Congress members wouldn't dare keep Udhayanidhi Stalin's effigy, challenging them to find those responsible within a week.\n\n⚠️ He spoke openly about the political situation.\n\nHave you been following this controversy? 👇",
+   "tags": [
+    "RS Bharathi",
+    "Udhayanidhi Stalin",
+    "Tiruppur news",
+    "Tamil Nadu politics",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DhBERkQATIY": {
+   "source": "thanthitv",
+   "createdUtc": 1797439638,
+   "code": "DhBERkQATIY",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-bengaluru",
+   "scene": "cricket",
+   "head": [
+    "India Wins vs Sri Lanka"
+   ],
+   "sub": "Team India secures massive victory",
+   "photo": "cricket stadium packed crowd",
+   "caption": "🏏 Did you catch India's brilliant performance?\n\n🏆 Team India secured a massive win against Sri Lanka in the latest cricket fixture, showcasing stellar batting and bowling.\n\n🌟 Star players like Rohit Sharma and Ishan Kishan delivered standout moments on the field.\n\nDid you watch the match? 👇",
+   "tags": [
+    "India vs Sri Lanka",
+    "Indian cricket team",
+    "Chennai sports",
+    "Tamil Nadu cricket fans",
+    "INDvSL"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhBEN04AWu6": {
+   "source": "thanthitv",
+   "createdUtc": 1797439608,
+   "code": "DhBEN04AWu6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "aadhav-arjuna-dmk-stalin-question"
+  },
+  "DhBC4hAAXR0": {
+   "source": "thanthitv",
+   "createdUtc": 1797438909,
+   "code": "DhBC4hAAXR0",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-sri-lanka-bengaluru",
+   "scene": "cricket",
+   "head": [
+    "India Beats Sri Lanka"
+   ],
+   "sub": "Rohit Sharma scores 179 runs in 96-run victory",
+   "photo": "cricket stadium match",
+   "caption": "🏏 India secured a massive win against Sri Lanka in the second ODI!\n\n🇮🇳 The Indian national cricket team defeated Sri Lanka by 96 runs in the second one-day international match.\n\n💥 Opening batter Rohit Sharma played a stellar knock, smashing 179 runs to power India's total.\n\n🏟️ The match showcased dominant batting performances to seal a comfortable victory for the side.\n\nWhat is your favourite Rohit Sharma innings? 👇",
+   "tags": [
+    "India vs Sri Lanka",
+    "Rohit Sharma",
+    "Chennai cricket fans",
+    "Tamil Nadu sports",
+    "Cricket news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhBCPFZgfyr": {
+   "source": "thanthitv",
+   "createdUtc": 1797438569,
+   "code": "DhBCPFZgfyr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBBleKgfhw": {
+   "source": "thanthitv",
+   "createdUtc": 1797438228,
+   "code": "DhBBleKgfhw",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vandalur-zoo-official-transfer",
+   "scene": "general",
+   "head": [
+    "Vandalur Zoo Official Moved"
+   ],
+   "sub": "Manikanda Prabhu transferred to TANTEA Nilgiris",
+   "photo": "zoo park entrance trees",
+   "caption": "🌳 A key administrative transfer has been announced for the Vandalur Zoo!\n\n🦌 Manikanda Prabhu, who served as the Assistant Conservator of Forests and Additional Director of Vandalur Zoo, has been transferred.\n\n🌿 He has been posted to the Tamil Nadu Tea Plantation Corporation in the Nilgiris.\n\n📝 The transfer order was issued by Forest Department Secretary Kakarla Usha.\n\nHave you visited Vandalur Zoo recently? 👇",
+   "tags": [
+    "Vandalur Zoo",
+    "Chennai news today",
+    "Tamil Nadu forest department",
+    "Nilgiris",
+    "Chennai updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DhBBEhHgRkR": {
+   "source": "thanthitv",
+   "createdUtc": 1797437958,
+   "code": "DhBBEhHgRkR",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBAwZnAeTn": {
+   "source": "thanthitv",
+   "createdUtc": 1797437793,
+   "code": "DhBAwZnAeTn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBAZm4mmww": {
+   "source": "thanthitv",
+   "createdUtc": 1797437636,
+   "code": "DhBAZm4mmww",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Trade Pact Signed"
+   ],
+   "sub": "Historic trade agreement signed between India and EU",
+   "photo": "handshake business meeting",
+   "caption": "🤝 A landmark moment for international commerce and trade relations!\n\n🌍 India and the European Union have officially signed a historic trade agreement.\n\n📈 The pact marks a major milestone in economic cooperation between the two regions.\n\n💼 Further details on the terms and sector impacts are expected soon.\n\nHow will this impact businesses in Tamil Nadu? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "Business news India",
+    "Chennai business",
+    "Tamil Nadu economy",
+    "Global trade"
+   ],
+   "urgent": false,
+   "flags": [
+    "breaking",
+    "major"
+   ]
   }
  },
  "published": [
@@ -23745,5 +23905,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
