@@ -1,183 +1,5 @@
 {
  "posts": {
-  "Dg4Gb4KkikV": {
-   "source": "thanthitv",
-   "createdUtc": 1797138813,
-   "code": "Dg4Gb4KkikV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dg4GENiiqdT": {
-   "source": "thanthitv",
-   "createdUtc": 1797138621,
-   "code": "Dg4GENiiqdT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine travel arrival with appeal below threshold"
-  },
-  "Dg4FKycjNFw": {
-   "source": "thanthitv",
-   "createdUtc": 1797138117,
-   "code": "Dg4FKycjNFw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine community event and political speech"
-  },
-  "Dg4EapqjDmE": {
-   "source": "thanthitv",
-   "createdUtc": 1797137723,
-   "code": "Dg4EapqjDmE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine ministerial inspection"
-  },
-  "Dg4EXWYGzrw": {
-   "source": "thanthitv",
-   "createdUtc": 1797137715,
-   "code": "Dg4EXWYGzrw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine event participation"
-  },
-  "Dg4ERWekdhj": {
-   "source": "thanthitv",
-   "createdUtc": 1797137668,
-   "code": "Dg4ERWekdhj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement, criticism by one political figure of another"
-  },
-  "Dg4D_oYDPLc": {
-   "source": "thanthitv",
-   "createdUtc": 1797137501,
-   "code": "Dg4D_oYDPLc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism and statement"
-  },
-  "Dg4Eo5KzgvB": {
-   "source": "newindianexpress",
-   "createdUtc": 1797137948,
-   "code": "Dg4Eo5KzgvB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg4FlFGCfGR": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797138440,
-   "code": "Dg4FlFGCfGR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clip and debate argument"
-  },
-  "Dg4Fn8ejNGy": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797138376,
-   "code": "Dg4Fn8ejNGy",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Low appeal social media complaint"
-  },
-  "Dg4FXx_xLaS": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797138334,
-   "code": "Dg4FXx_xLaS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Celebrity reaction statement"
-  },
-  "Dg4EVa3jxFm": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797137709,
-   "code": "Dg4EVa3jxFm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Scenic nature visual without news event"
-  },
-  "Dg4EK-OpFke": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797137658,
-   "code": "Dg4EK-OpFke",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Road Opened"
-   ],
-   "sub": "Road near Vandalur zoo opened after tiger capture.",
-   "photo": "zoo road forest",
-   "caption": "🐯 Relief for residents as the road near Vandalur zoo reopens!\n\n🛣️ The route near Vandalur zoo was closed for 5 days due to the tiger presence, causing major traffic difficulties for the public.\n\n🐅 Following the successful capture of tiger T37 by the Forest Department and the installation of a raised compound wall, the road has now been reopened to traffic.\n\n🚶‍♂️ Residents and commuters breathed a sigh of relief as normal movement resumed in the area.\n\nHave you traveled through this route recently? 👇",
-   "tags": [
-    "Vandalur zoo",
-    "Chennai news today",
-    "Tiger T37",
-    "Tamil Nadu news",
-    "Forest Department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg4D6WHiLaS": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797137605,
-   "code": "Dg4D6WHiLaS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political debate and panel discussion"
-  },
-  "Dg4D_HJjIk3": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797137516,
-   "code": "Dg4D_HJjIk3",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4DlEKFGlX": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797137378,
-   "code": "Dg4DlEKFGlX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political discussion and debate"
-  },
-  "Dg4Fla-DE0R": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797138335,
-   "code": "Dg4Fla-DE0R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4FDoADMjF": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797138058,
-   "code": "Dg4FDoADMjF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4DkzWkUCt": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797137306,
-   "code": "Dg4DkzWkUCt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4DhtvgKkN": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797137281,
-   "code": "Dg4DhtvgKkN",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg4H88fMDfg": {
    "source": "news7tamil",
    "createdUtc": 1797139578,
@@ -198,14 +20,6 @@
    "source": "news7tamil",
    "createdUtc": 1797138899,
    "code": "Dg4GqNLs7co",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4EQB_MUab": {
-   "source": "news7tamil",
-   "createdUtc": 1797137636,
-   "code": "Dg4EQB_MUab",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -294,22 +108,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4EPT4hGB6": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797137672,
-   "code": "Dg4EPT4hGB6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4DhCPh7yW": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797137291,
-   "code": "Dg4DhCPh7yW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg4L9ZOSqcj": {
    "source": "indiatoday",
    "createdUtc": 1797141679,
@@ -376,22 +174,6 @@
    "source": "indiatoday",
    "createdUtc": 1797139559,
    "code": "Dg4H2rsoTxn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4GgitIss3": {
-   "source": "indiatoday",
-   "createdUtc": 1797138863,
-   "code": "Dg4GgitIss3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4FIwOCLth": {
-   "source": "indiatoday",
-   "createdUtc": 1797138100,
-   "code": "Dg4FIwOCLth",
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
@@ -487,14 +269,6 @@
    "source": "abpnadu",
    "createdUtc": 1797139407,
    "code": "Dg4HoH1JZ7_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4FyC-IZjr": {
-   "source": "abpnadu",
-   "createdUtc": 1797138461,
-   "code": "Dg4FyC-IZjr",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -635,14 +409,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
   },
-  "Dg4En64ypBM": {
-   "source": "timesofindia",
-   "createdUtc": 1797137877,
-   "code": "Dg4En64ypBM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National/International news without direct impact on daily life in Tamil Nadu."
-  },
   "Dg4PTTRhtjF": {
    "source": "ndtv",
    "createdUtc": 1797143404,
@@ -739,14 +505,6 @@
    "status": "skipped",
    "reason": "Photo gallery/celebrity fashion post"
   },
-  "Dg3vmEhhjwa": {
-   "source": "hindustantimes",
-   "createdUtc": 1797138003,
-   "code": "Dg3vmEhhjwa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece/editorial content"
-  },
   "Dg4NJ5pCXON": {
    "source": "indianexpress",
    "createdUtc": 1797142308,
@@ -754,35 +512,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Podcast promotion without breaking news"
-  },
-  "Dg4GVm8i7Xx": {
-   "source": "indianexpress",
-   "createdUtc": 1797138756,
-   "code": "Dg4GVm8i7Xx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Tiger Caught"
-   ],
-   "sub": "The escaped tiger was safely recaptured alive.",
-   "photo": "zoo enclosure green trees",
-   "caption": "🐅 The tiger that escaped from Tamil Nadu’s Arignar Anna Zoological Park, popularly known as Vandalur Zoo, has been safely recaptured alive, according to Tamil Nadu Forest Minister RV Ranjith Kumar.\n\n🌳 The incident occurred at the prominent zoo in Tamil Nadu, sparking widespread concern before forest department teams successfully tracked and secured the animal.\n\n💬 Were you following this rescue operation? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai news",
-    "Tamil Nadu forest department",
-    "Vandalur Zoo",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
   },
   "Dg4T0coO8pi": {
    "source": "timesnow",
@@ -22454,6 +22183,178 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_0bBYllgP": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797397773,
+   "code": "Dg_0bBYllgP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_yHMoluVQ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797396562,
+   "code": "Dg_yHMoluVQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_xnbkDnPv": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797396302,
+   "code": "Dg_xnbkDnPv",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-lorry-price-hike",
+   "scene": "chennai",
+   "head": [
+    "100 More Water Lorries"
+   ],
+   "sub": "Chennai Metro Water adds 100 more lorries",
+   "photo": "water tanker lorry street Chennai",
+   "caption": "💧 Chennai Metro Water gets permission for 100 extra water supply lorries!\n\n🚰 Authorities have officially permitted the operation of 100 additional water supply lorries across Chennai to meet distribution demands.\n\n📍 Chennai, Tamil Nadu\n\n💬 Have you faced water supply issues in your area? 👇",
+   "tags": [
+    "Chennai water supply",
+    "Chennai Metro Water",
+    "Chennai news",
+    "Tamil Nadu news",
+    "water lorry Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "breaking"
+   ]
+  },
+  "Dg_vIAEFsp7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797394995,
+   "code": "Dg_vIAEFsp7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_u6vLFDHq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797394886,
+   "code": "Dg_u6vLFDHq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg_ukdJzJtT": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797394793,
+   "code": "Dg_ukdJzJtT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_rM2glghr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797392938,
+   "code": "Dg_rM2glghr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_nvVZEdyr": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797391124,
+   "code": "Dg_nvVZEdyr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_ygjMtoSx": {
+   "source": "thenewsminute",
+   "createdUtc": 1797396772,
+   "code": "Dg_ygjMtoSx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_zmG1hAGj": {
+   "source": "news7tamil",
+   "createdUtc": 1797397478,
+   "code": "Dg_zmG1hAGj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_y1d_MUoe": {
+   "source": "news7tamil",
+   "createdUtc": 1797396942,
+   "code": "Dg_y1d_MUoe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_yi4hsL7W": {
+   "source": "news7tamil",
+   "createdUtc": 1797396789,
+   "code": "Dg_yi4hsL7W",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_x0R7lmnV": {
+   "source": "news7tamil",
+   "createdUtc": 1797396502,
+   "code": "Dg_x0R7lmnV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_xtyDMC9w": {
+   "source": "news7tamil",
+   "createdUtc": 1797396355,
+   "code": "Dg_xtyDMC9w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_wFaoMJNg": {
+   "source": "news7tamil",
+   "createdUtc": 1797395499,
+   "code": "Dg_wFaoMJNg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_v0Zks-AM": {
+   "source": "news7tamil",
+   "createdUtc": 1797395360,
+   "code": "Dg_v0Zks-AM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-drop-december",
+   "scene": "business",
+   "head": [
+    "Gold at Rs 93,680"
+   ],
+   "sub": "Sovereign gold sold at Rs 93,680 in the market.",
+   "photo": "gold jewellery",
+   "caption": "📉 Gold price update in the market today!\n\n🪙 A sovereign of gold is being sold at Rs 93,680 in the market, according to recent updates.\n\nHave you checked the latest gold rates in your area? 👇",
+   "tags": [
+    "Chennai gold rate",
+    "Tamil Nadu gold price",
+    "Gold market today",
+    "Gold rate update",
+    "Jewellery price"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg_uUmYMYv4": {
+   "source": "news7tamil",
+   "createdUtc": 1797394575,
+   "code": "Dg_uUmYMYv4",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23670,5 +23571,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
