@@ -22650,7 +22650,7 @@
    "createdUtc": 1797406709,
    "code": "DhAFd3uD8DH",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "tamil-nadu-rain-alert-14-districts",
    "scene": "weather",
@@ -22713,14 +22713,6 @@
   }
  },
  "published": [
-  {
-   "id": "Dg4XV-boTq7",
-   "mediaId": "18112364759254373",
-   "story": "chennai-water-shortage",
-   "source": "sunnews",
-   "scene": "weather",
-   "at": 1797147948
-  },
   {
    "id": "Dg4VwAFxED2",
    "mediaId": "17983862966917000",
@@ -22888,6 +22880,14 @@
    "source": "jayaplusnews",
    "scene": "weather",
    "at": 1797401787
+  },
+  {
+   "id": "DhAFd3uD8DH",
+   "mediaId": "18113743508225987",
+   "story": "tamil-nadu-rain-alert-14-districts",
+   "source": "thanthitv",
+   "scene": "weather",
+   "at": 1797407184
   }
  ],
  "log": [
@@ -23935,6 +23935,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797401769/kj4hl4qrn4senegdxigw.jpg",
    "permalink": "https://www.instagram.com/p/Dg_8DZ2kTCo/",
    "synced": true
+  },
+  {
+   "number": 96,
+   "at": 1797407184,
+   "headline": "Rain Alert For 14 Districts",
+   "caption": "🌧️ Moderate rain is likely in 14 districts across Tamil Nadu today and tomorrow, according to the Meteorological Department.\n\n📍 The districts facing wet weather include Chennai, திருவள்ளூர் (Thiruvallur), Chengalpattu, Villupuram, Cuddalore, Mayiladuthurai, Nagapattinam, Tiruvarur, Thanjavur, Pudukkottai, Ramanathapuram, Kanyakumari, Tirunelveli, and Thoothukudi.\n\n☔ Residents in these areas are advised to stay prepared for wet spells.\n\n👇 Is it raining in your area right now? 🌧️\n\n[Chennai rain, Tamil Nadu weather, Rain alert, Thiruvallur, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "Thanthi TV",
+   "sourceUrl": "https://www.instagram.com/p/DhAFd3uD8DH/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797407169/tjqgnrckcltukq9wochq.jpg",
+   "permalink": "https://www.instagram.com/p/DhAGWk0ICgw/",
+   "synced": false
   }
  ],
  "cursor": 5
