@@ -1,59 +1,5 @@
 {
  "posts": {
-  "Dg4kS8oyJUD": {
-   "source": "indiatoday",
-   "createdUtc": 1797154439,
-   "code": "Dg4kS8oyJUD",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4j9BTSzP0": {
-   "source": "indiatoday",
-   "createdUtc": 1797154297,
-   "code": "Dg4j9BTSzP0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4kUIfJvRH": {
-   "source": "abpnadu",
-   "createdUtc": 1797154446,
-   "code": "Dg4kUIfJvRH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4iYDXMpqz": {
-   "source": "abpnadu",
-   "createdUtc": 1797153431,
-   "code": "Dg4iYDXMpqz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or reaction"
-  },
-  "Dg4kkn7THuY": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797154613,
-   "code": "Dg4kkn7THuY",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4kH-yTN_j": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797154350,
-   "code": "Dg4kH-yTN_j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine statement or reaction"
-  },
-  "Dg4ikaQTcL8": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797153534,
-   "code": "Dg4ikaQTcL8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: crime or violence"
-  },
   "Dg4k9KHg1Bk": {
    "source": "timesofindia",
    "createdUtc": 1797156603,
@@ -62,29 +8,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "Dg4lBP6ElHd": {
-   "source": "timesofindia",
-   "createdUtc": 1797154801,
-   "code": "Dg4lBP6ElHd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4j8FyBgti": {
-   "source": "ndtv",
-   "createdUtc": 1797154204,
-   "code": "Dg4j8FyBgti",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections (including results)"
-  },
-  "Dg4j6qzz_qr": {
-   "source": "hindustantimes",
-   "createdUtc": 1797154206,
-   "code": "Dg4j6qzz_qr",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg4qxvqJ6RA": {
    "source": "indianexpress",
    "createdUtc": 1797157805,
@@ -92,14 +15,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "religion or caste conflict"
-  },
-  "Dg4WJtyi0Qm": {
-   "source": "indianexpress",
-   "createdUtc": 1797154203,
-   "code": "Dg4WJtyi0Qm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine political argument and defamation threat"
   },
   "Dg4rmZFNRIR": {
    "source": "timesnow",
@@ -146,42 +61,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "manipur-crpf-usra-arrests"
   },
-  "Dg4kvxMhFNm": {
-   "source": "timesnow",
-   "createdUtc": 1797154674,
-   "code": "Dg4kvxMhFNm",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Safe"
-   ],
-   "sub": "Recaptured tiger stays in Vandalur rescue centre.",
-   "photo": "Bengal tiger wildlife rescue center",
-   "caption": "🐅 The recaptured 12-year-old male tiger that sparked an eight-day search near Chennai will live out its life at the Arignar Anna Zoological Park's rescue centre.\n\n🌳 Forest officials confirmed that Central Zoo Authority guidelines prevent conflict animals from being shown to the public.\n\n🏥 The animal remains stable and healthy under continuous veterinary care following its escape on December 5.\n\n🔍 Authorities have launched a full inquiry into the security lapse and plan a comprehensive infrastructure upgrade.\n\nHave you been following this wildlife operation? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur zoo tiger",
-    "Tamil Nadu wildlife",
-    "Chennai tiger search",
-    "Arignar Anna Zoological Park"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg4if4BuBNs": {
-   "source": "timesnow",
-   "createdUtc": 1797153493,
-   "code": "Dg4if4BuBNs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine pre-match practice session"
-  },
   "Dg4qP7poL-R": {
    "source": "cnnnews18",
    "createdUtc": 1797157557,
@@ -222,30 +101,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Celebrity concert reactions lack local impact and do not meet the appeal threshold."
-  },
-  "Dg4lOosOm0T": {
-   "source": "cnnnews18",
-   "createdUtc": 1797155003,
-   "code": "Dg4lOosOm0T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Political statements and legislative debates outside Tamil Nadu do not affect local daily life."
-  },
-  "Dg4kSz0FYz1": {
-   "source": "cnnnews18",
-   "createdUtc": 1797154435,
-   "code": "Dg4kSz0FYz1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "social media clip and personal reaction"
-  },
-  "Dg4j6GrFfwQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797154233,
-   "code": "Dg4j6GrFfwQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "video clip without substantive news developments"
   },
   "Dg4u9-MoGva": {
    "source": "polimernews",
@@ -584,14 +439,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine political statement"
-  },
-  "Dg4lCHjT1j2": {
-   "source": "newindianexpress",
-   "createdUtc": 1797154826,
-   "code": "Dg4lCHjT1j2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion column piece rather than a news report"
   },
   "Dg42A84goaT": {
    "source": "newstamil24x7digital",
@@ -21742,7 +21589,7 @@
    "createdUtc": 1797406977,
    "code": "DhAF9-8pLOT",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "tushar-deshpande-csk-ipl",
    "scene": "cricket",
@@ -21751,7 +21598,7 @@
    ],
    "sub": "Pacer bought for Rs 3.20 crore in IPL auction",
    "photo": "cricket player celebration",
-   "caption": "💛 Tushar Deshpande has been secured by Chennai Super Kings for Rs 3.20 crore at the IPL auction.\n\n🎯 The fast bowler returns to the Yellow Army for the upcoming tournament.\n\n🏏 The franchise made the winning bid during the auction event.\n\n👇 Are you happy to see him back in CSK? 💛",
+   "caption": "💛 Tushar Deshpande has been secured by Chennai Super Kings for Rs 3.20 crore at the IPL auction.\n\n🎯 The fast bowler returns to the Yellow Army for the upcoming tournament.\n\n🏏 The franchise made the winning bid during the auction event.\n\n👇 Are you happy to see him back in CSK? 💛\n\n[CSK, Tushar Deshpande, IPL 2027, Chennai news today, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
    "tags": [
     "CSK",
     "Tushar Deshpande",
@@ -21764,7 +21611,11 @@
     "chennai",
     "breaking",
     "major"
-   ]
+   ],
+   "proof": null,
+   "photoPage": "https://www.flickr.com/photos/65193799@N00/104008412",
+   "credit": "Photo: dbking · CC BY 2.0 · Flickr",
+   "publishingAt": 1797414330
   },
   "DhAF3ATpHrG": {
    "source": "puthiyathalaimurai",
@@ -22654,6 +22505,200 @@
     "chennai",
     "major"
    ]
+  },
+  "DhAOm80Enxv": {
+   "source": "timesofindia",
+   "createdUtc": 1797411532,
+   "code": "DhAOm80Enxv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhALreLkjSp": {
+   "source": "timesofindia",
+   "createdUtc": 1797409965,
+   "code": "DhALreLkjSp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DhAH2JCgWjp": {
+   "source": "timesofindia",
+   "createdUtc": 1797408025,
+   "code": "DhAH2JCgWjp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DhADQfmktfL": {
+   "source": "timesofindia",
+   "createdUtc": 1797405550,
+   "code": "DhADQfmktfL",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhACcLED6an": {
+   "source": "timesofindia",
+   "createdUtc": 1797405145,
+   "code": "DhACcLED6an",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DhACWj5HANj": {
+   "source": "timesofindia",
+   "createdUtc": 1797405114,
+   "code": "DhACWj5HANj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus"
+  },
+  "DhASYSNBk_-": {
+   "source": "ndtv",
+   "createdUtc": 1797413531,
+   "code": "DhASYSNBk_-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhALgnEho84": {
+   "source": "ndtv",
+   "createdUtc": 1797412502,
+   "code": "DhALgnEho84",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo content"
+  },
+  "DhAQSP_hcW8": {
+   "source": "ndtv",
+   "createdUtc": 1797412424,
+   "code": "DhAQSP_hcW8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo content"
+  },
+  "DhAO1-lhHYy": {
+   "source": "ndtv",
+   "createdUtc": 1797411181,
+   "code": "DhAO1-lhHYy",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhAMVWaT-TN": {
+   "source": "ndtv",
+   "createdUtc": 1797410897,
+   "code": "DhAMVWaT-TN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhAKu77hCLE": {
+   "source": "ndtv",
+   "createdUtc": 1797409472,
+   "code": "DhAKu77hCLE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DhAIA1pjlYR": {
+   "source": "ndtv",
+   "createdUtc": 1797409218,
+   "code": "DhAIA1pjlYR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic: crime accusations",
+   "story": "sensitive-topic"
+  },
+  "DhAH-ceTorH": {
+   "source": "ndtv",
+   "createdUtc": 1797408121,
+   "code": "DhAH-ceTorH",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
+  },
+  "DhASeDRtXLU": {
+   "source": "hindustantimes",
+   "createdUtc": 1797413529,
+   "code": "DhASeDRtXLU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promo content"
+  },
+  "DhASSdPH5El": {
+   "source": "hindustantimes",
+   "createdUtc": 1797413401,
+   "code": "DhASSdPH5El",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhAFU06td99": {
+   "source": "hindustantimes",
+   "createdUtc": 1797411604,
+   "code": "DhAFU06td99",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu related"
+  },
+  "DhAMltavztj": {
+   "source": "hindustantimes",
+   "createdUtc": 1797410468,
+   "code": "DhAMltavztj",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "politics",
+   "head": [
+    "PM Modi Arrives In Brussels"
+   ],
+   "sub": "For India-EU Free Trade Agreement signing.",
+   "photo": "Brussels city skyline architecture",
+   "caption": "🌍 PM Narendra Modi arrived in Brussels on Tuesday for the signing of the India-EU Free Trade Agreement.\n\n💼 Upon his arrival in the Belgian capital, he was officially received by Belgian Deputy Prime Minister Maxime Prévot.\n\n🤝 The visit centers around formalizing the landmark trade deal between India and the European Union to strengthen bilateral economic ties.\n\nWhat are your thoughts on this trade pact? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "PM Modi Brussels",
+    "Tamil Nadu business news",
+    "Chennai business updates",
+    "Global trade policy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhAJvqgHxEM": {
+   "source": "hindustantimes",
+   "createdUtc": 1797410101,
+   "code": "DhAJvqgHxEM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAKc9pnwSG": {
+   "source": "hindustantimes",
+   "createdUtc": 1797409322,
+   "code": "DhAKc9pnwSG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DhAImMcn2dF": {
+   "source": "hindustantimes",
+   "createdUtc": 1797408349,
+   "code": "DhAImMcn2dF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAH55uBJ3A": {
+   "source": "hindustantimes",
+   "createdUtc": 1797408027,
+   "code": "DhAH55uBJ3A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "routine"
   }
  },
  "published": [
@@ -23892,5 +23937,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
