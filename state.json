@@ -1,194 +1,5 @@
 {
  "posts": {
-  "Dg4XP2sCPbD": {
-   "source": "cnnnews18",
-   "createdUtc": 1797147595,
-   "code": "Dg4XP2sCPbD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu."
-  },
-  "Dg4WbUPjUFD": {
-   "source": "cnnnews18",
-   "createdUtc": 1797147165,
-   "code": "Dg4WbUPjUFD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu."
-  },
-  "Dg4VRatCM_s": {
-   "source": "cnnnews18",
-   "createdUtc": 1797146559,
-   "code": "Dg4VRatCM_s",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4XoyCBRV5": {
-   "source": "polimernews",
-   "createdUtc": 1797147845,
-   "code": "Dg4XoyCBRV5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "ooty-food-festival",
-   "scene": "general",
-   "head": [
-    "Ooty Food Festival"
-   ],
-   "sub": "2-day food festival begins in the Nilgiris district.",
-   "photo": "Ooty food festival stalls",
-   "caption": "🍽️ A two-day food festival has officially begun in Ooty, Nilgiris district.\n\n📍 The event witnessed the participation of Union Minister of State Durgadas Uikey, Tamil Nadu Minister Vanniyarasu, and other dignitaries.\n\n🎉 Various traditional and special dishes are being showcased at the festival.\n\nHave you planned to visit Ooty this weekend? 👇",
-   "tags": [
-    "Ooty food festival",
-    "Nilgiris district",
-    "Tamil Nadu news",
-    "Chennai food events",
-    "Minister Durgadas Uikey"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg4Xc-YGfmn": {
-   "source": "polimernews",
-   "createdUtc": 1797147737,
-   "code": "Dg4Xc-YGfmn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Elections and political debates are skipped."
-  },
-  "Dg4XEolEcKt": {
-   "source": "polimernews",
-   "createdUtc": 1797147541,
-   "code": "Dg4XEolEcKt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4WWauiCaJ": {
-   "source": "polimernews",
-   "createdUtc": 1797147151,
-   "code": "Dg4WWauiCaJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine political figure temple visit."
-  },
-  "Dg4WWOJjG2U": {
-   "source": "polimernews",
-   "createdUtc": 1797147123,
-   "code": "Dg4WWOJjG2U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not related to Chennai or Tamil Nadu."
-  },
-  "Dg4WPdYDEm0": {
-   "source": "polimernews",
-   "createdUtc": 1797147068,
-   "code": "Dg4WPdYDEm0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statements and remarks."
-  },
-  "Dg4VwAFxED2": {
-   "source": "polimernews",
-   "createdUtc": 1797146918,
-   "code": "Dg4VwAFxED2",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "chennai-auto-protest",
-   "scene": "traffic",
-   "head": [
-    "Auto Drivers Protest"
-   ],
-   "sub": "Chennai auto drivers demand a ban on Ola and Uber.",
-   "photo": "auto rickshaw queue Chennai",
-   "caption": "🛺 Auto drivers in Chennai staged a protest demanding a ban on Ola and Uber for violating meter fares.\n\n📍 The demonstrators strongly urged the government to immediately launch and implement an official auto fare mobile application.\n\n📢 The protest highlights ongoing disputes over fair pricing and aggregator regulations in the city.\n\nDo you use app-based autos or regular meters? 👇\n\n[Chennai auto protest, Ola and Uber Chennai, Chennai transport news, Tamil Nadu auto drivers, Chennai traffic updates]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Chennai auto protest",
-    "Ola and Uber Chennai",
-    "Chennai transport news",
-    "Tamil Nadu auto drivers",
-    "Chennai traffic updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4VwAFxED2.jpg",
-   "photoPage": "https://www.rawpixel.com/image/3294220/free-photo-image-accessory-apparel-automobile",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797155218/mw9jbxeivva27auagwf5.jpg",
-   "publishingAt": 1797155171
-  },
-  "Dg4UnR0kTYh": {
-   "source": "polimernews",
-   "createdUtc": 1797146251,
-   "code": "Dg4UnR0kTYh",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4XV-boTq7": {
-   "source": "sunnews",
-   "createdUtc": 1797147731,
-   "code": "Dg4XV-boTq7",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "chennai-water-shortage",
-   "scene": "weather",
-   "head": [
-    "Chennai Water Crisis"
-   ],
-   "sub": "Chennai faces severe threat of drinking water shortage.",
-   "photo": "dry lake bed cracked earth",
-   "caption": "⚠️ Chennai is facing the alarming threat of a severe drinking water shortage as reservoirs dry up.\n\n💧 The city's key water sources are currently gripped by drought-like conditions due to depleted storage levels.\n\n📉 Authorities are monitoring the situation closely as water reserves drop significantly.\n\nHow is the water supply in your area currently? 👇\n\n[Chennai water crisis, Chennai news today, Tamil Nadu drought, Chennai water scarcity, NEMonsoon]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Chennai water crisis",
-    "Chennai news today",
-    "Tamil Nadu drought",
-    "Chennai water scarcity",
-    "NEMonsoon"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4XV-boTq7.jpg",
-   "photoPage": "https://www.flickr.com/photos/66741228@N05/34059075586",
-   "credit": "",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797147935/cuweho4pc4ll5ta99fwb.jpg",
-   "publishingAt": 1797147893
-  },
-  "Dg4VpeXordS": {
-   "source": "sunnews",
-   "createdUtc": 1797146760,
-   "code": "Dg4VpeXordS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4VkY_BfwF": {
-   "source": "sunnews",
-   "createdUtc": 1797146735,
-   "code": "Dg4VkY_BfwF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4XPm7Euo3": {
-   "source": "the_hindu",
-   "createdUtc": 1797147593,
-   "code": "Dg4XPm7Euo3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4Z9bzpyOX": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797149021,
@@ -324,41 +135,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4WrFWz5mN": {
-   "source": "newindianexpress",
-   "createdUtc": 1797147337,
-   "code": "Dg4WrFWz5mN",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
-  },
-  "Dg4VSvaT45R": {
-   "source": "newindianexpress",
-   "createdUtc": 1797146573,
-   "code": "Dg4VSvaT45R",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "delimitation-2029-debate",
-   "scene": "politics",
-   "head": [
-    "Rahul Gandhi Strategy Debate"
-   ],
-   "sub": "Columnist analyzes Congress opposition approach",
-   "photo": "newspaper opinion column",
-   "caption": "📰 Following the INDIA bloc's failure to stop delimitation bills in Parliament, political commentators analyze the party's strategy moving forward.\n\n✍️ Observers note that defeats requiring introspection often lead to shifts in strategy, as discussions continue around national political moves.\n\n💬 How do you view these political developments? 👇",
-   "tags": [
-    "Rahul Gandhi",
-    "Tamil Nadu politics",
-    "Delimitation debate",
-    "Indian politics",
-    "Chennai news updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
   },
   "Dg4cv1oz0li": {
    "source": "newstamil24x7digital",
@@ -623,23 +399,6 @@
    "reason": "sensitive topic: religion or caste conflict",
    "story": "thiruparankundram-urs-festival"
   },
-  "Dg4WE3vhjPd": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797147057,
-   "code": "Dg4WE3vhjPd",
-   "rising": true,
-   "status": "skipped",
-   "reason": "birthday thank you statement"
-  },
-  "Dg4VhzcBdJq": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797146743,
-   "code": "Dg4VhzcBdJq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: elections",
-   "story": "rural-evm-tamil-nadu"
-  },
   "Dg4kS8oyJUD": {
    "source": "indiatoday",
    "createdUtc": 1797154439,
@@ -731,14 +490,6 @@
    "status": "skipped",
    "reason": "sensitive topic: communal riots and crime accusations",
    "story": "delhi-riots-bail-hearing"
-  },
-  "Dg4XWjoyql7": {
-   "source": "indiatoday",
-   "createdUtc": 1797147690,
-   "code": "Dg4XWjoyql7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "routine celebrity reaction below appeal threshold"
   },
   "Dg4kUIfJvRH": {
    "source": "abpnadu",
@@ -906,33 +657,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg4WIqWBx87": {
-   "source": "timesofindia",
-   "createdUtc": 1797147004,
-   "code": "Dg4WIqWBx87",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger's New Home"
-   ],
-   "sub": "Escaped tiger will stay away from public view.",
-   "photo": "tiger in forest wildlife",
-   "caption": "🐅 The 12-year-old tiger that escaped from the Arignar Anna Zoological Park in Vandalur near Chennai will spend the rest of its life away from public view.\n\n🌳 Recaptured alive after an eight-day search involving over 300 personnel, the animal will remain at the zoo's Rescue and Rehabilitation Centre and cannot be shifted to an exhibition enclosure, according to a senior Forest Department official.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu wildlife",
-    "Vandalur zoo",
-    "tiger escape Chennai",
-    "Forest Department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "Dg4j8FyBgti": {
    "source": "ndtv",
    "createdUtc": 1797154204,
@@ -955,14 +679,6 @@
    "code": "Dg4bjdLtMpf",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg4Vsz5TBNY": {
-   "source": "ndtv",
-   "createdUtc": 1797146836,
-   "code": "Dg4Vsz5TBNY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg4j6qzz_qr": {
    "source": "hindustantimes",
@@ -1003,31 +719,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened",
    "story": "chennai-water-shortage"
-  },
-  "Dg4WMV8T7cp": {
-   "source": "hindustantimes",
-   "createdUtc": 1797147007,
-   "code": "Dg4WMV8T7cp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4U1M-ALwD": {
-   "source": "hindustantimes",
-   "createdUtc": 1797146438,
-   "code": "Dg4U1M-ALwD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4UlWAvCO0": {
-   "source": "hindustantimes",
-   "createdUtc": 1797146238,
-   "code": "Dg4UlWAvCO0",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once",
-   "story": "vandalur-tiger-search"
   },
   "Dg4qxvqJ6RA": {
    "source": "indianexpress",
@@ -22604,6 +22295,421 @@
    "code": "Dg__Vz1In9H",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhABbkEktZl": {
+   "source": "the_hindu",
+   "createdUtc": 1797404592,
+   "code": "DhABbkEktZl",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India & US Trade Deal"
+   ],
+   "sub": "India to buy American products worth $500 billion.",
+   "photo": "American and Indian flags",
+   "caption": "🤝 India to spend $500 billion on US products!\n\n📋 U.S. President Donald Trump announced that India has agreed to spend $500 billion to buy American products as part of an interim trade deal.\n\n📄 Both countries issued a joint statement on Tuesday (December 15, 2026) announcing the substantial conclusion of negotiations, though no signing date is set yet.\n\nWhat do you think about this major trade development? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Chennai news today",
+    "Donald Trump",
+    "trade agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhAAL5jCyq9": {
+   "source": "the_hindu",
+   "createdUtc": 1797403989,
+   "code": "DhAAL5jCyq9",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_8gvsEgyh": {
+   "source": "the_hindu",
+   "createdUtc": 1797402013,
+   "code": "Dg_8gvsEgyh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
+  },
+  "Dg_2yUMj-NX": {
+   "source": "the_hindu",
+   "createdUtc": 1797399049,
+   "code": "Dg_2yUMj-NX",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_1-OJCNp6": {
+   "source": "the_hindu",
+   "createdUtc": 1797398624,
+   "code": "Dg_1-OJCNp6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: deaths in an explosion"
+  },
+  "Dg_1Xc3HK0Z": {
+   "source": "the_hindu",
+   "createdUtc": 1797398303,
+   "code": "Dg_1Xc3HK0Z",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-trump-xi-g20",
+   "scene": "national",
+   "head": [
+    "Trump Hosts Xi Jinping"
+   ],
+   "sub": "US and Chinese leaders meet for a private dinner",
+   "photo": "international summit meeting",
+   "caption": "🇺🇸 US President Donald Trump welcomed Chinese President Xi Jinping for a private dinner following the G20 Summit in Doral on December 15.\n\n🤖 Trump indicated plans to discuss potential AI safeguards with Xi, noting Washington's stance on trade restrictions relative to Beijing's policies.\n\n🌐 The high-profile diplomatic meeting drew global attention.\n\n👇 Do you follow international summit news? 🌍",
+   "tags": [
+    "Donald Trump",
+    "Xi Jinping",
+    "G20 Summit",
+    "Chennai global news",
+    "Tamil Nadu updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg_yXTAGbYm": {
+   "source": "the_hindu",
+   "createdUtc": 1797396729,
+   "code": "Dg_yXTAGbYm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "thirumullaivoyal-bike-showroom-fire",
+   "scene": "general",
+   "head": [
+    "Showroom Fire"
+   ],
+   "sub": "Massive fire breaks out at a Chennai service centre.",
+   "photo": "burnt motorcycle showroom",
+   "caption": "🔥 A massive fire erupted at a two-wheeler service centre in Chennai!\n\n📍 The incident occurred in Saraswathi Nagar, Thirumullaivoyal, near Avadi, in the early hours of Wednesday.\n\n🚒 Firefighters from Avadi and Ambattur battled the blaze for several hours before bringing it under control.\n\nHave you seen this in your area? 👇",
+   "tags": [
+    "Thirumullaivoyal fire",
+    "Chennai fire accident",
+    "Avadi news",
+    "Chennai news today",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "Dg_xtJ1lDLM": {
+   "source": "the_hindu",
+   "createdUtc": 1797396402,
+   "code": "Dg_xtJ1lDLM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "trump-dozing-g20-summit"
+  },
+  "DhAGBffpCnT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797407063,
+   "code": "DhAGBffpCnT",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "mettur-leopard-calf-compensation"
+  },
+  "DhAF9-8pLOT": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406977,
+   "code": "DhAF9-8pLOT",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tushar-deshpande-csk-ipl",
+   "scene": "cricket",
+   "head": [
+    "CSK Picks Tushar Deshpande"
+   ],
+   "sub": "Pacer bought for Rs 3.20 crore in IPL auction",
+   "photo": "cricket player celebration",
+   "caption": "💛 Tushar Deshpande has been secured by Chennai Super Kings for Rs 3.20 crore at the IPL auction.\n\n🎯 The fast bowler returns to the Yellow Army for the upcoming tournament.\n\n🏏 The franchise made the winning bid during the auction event.\n\n👇 Are you happy to see him back in CSK? 💛",
+   "tags": [
+    "CSK",
+    "Tushar Deshpande",
+    "IPL 2027",
+    "Chennai news today",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "DhAF3ATpHrG": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406962,
+   "code": "DhAF3ATpHrG",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "highway-hindi-nameboards-controversy",
+   "scene": "general",
+   "head": [
+    "Hindi Nameboard Controversy"
+   ],
+   "sub": "Issue raised over newly renovated national highway",
+   "photo": "highway road sign",
+   "caption": "🛣️ Hindi lettering has been spotted on nameboards along the newly renovated national highway connecting Perambalur, Ariyalur, Thanjavur, and Manamadurai, sparking controversy.\n\n📍 The road stretch covers multiple districts in Tamil Nadu.\n\n⚠️ The presence of Hindi text on the milestone boards has drawn public debate.\n\n👇 Have you noticed these new boards on your travels? 👇",
+   "tags": [
+    "Perambalur news",
+    "Thanjavur highway",
+    "Tamil Nadu language issue",
+    "Chennai seithigal",
+    "Ariyalur"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhAFekmqhww": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406755,
+   "code": "DhAFekmqhww",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "chennai-hc-cm-vijay-election-case",
+   "scene": "politics",
+   "head": [
+    "Stalin Slams CM Vijay"
+   ],
+   "sub": "DMK chief calls it blatant power abuse",
+   "photo": "political meeting podium",
+   "caption": "🗳️ DMK President M.K. Stalin has lashed out, calling it a blatant abuse of power by the Chief Minister.\n\n🏛️ The remark comes amid ongoing political developments involving state administration.\n\n💬 Political leaders have been exchanging sharp words over recent governance issues.\n\n👇 What do you make of these political developments? 👇",
+   "tags": [
+    "MK Stalin",
+    "TVK Government",
+    "DMK news",
+    "Chennai politics",
+    "Tamil Nadu political news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DhAFQrqBnpP": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406635,
+   "code": "DhAFQrqBnpP",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pathirana-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "Pathirana Breaks IPL Record"
+   ],
+   "sub": "Sri Lankan pacer fetches highest ever auction price",
+   "photo": "fast bowler cricket action",
+   "caption": "🔥 Sri Lankan fast bowler Matheesha Pathirana has fetched the highest price in IPL history during the auction.\n\n mumbaiindians secured the pacer in a record-breaking bid.\n\n🏏 The sensational signing became the talk of the town as bidding crossed previous milestones.\n\n👇 Were you surprised by this massive bid? 🏏",
+   "tags": [
+    "Pathirana",
+    "IPL 2027",
+    "Mumbai Indians",
+    "Chennai sports news",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "breaking",
+    "major"
+   ]
+  },
+  "DhAFOZupgsM": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406585,
+   "code": "DhAFOZupgsM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAEzwUpuvC": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406366,
+   "code": "DhAEzwUpuvC",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAEdbJJFZO": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797406233,
+   "code": "DhAEdbJJFZO",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAGL40j4XN": {
+   "source": "thanthitv",
+   "createdUtc": 1797407086,
+   "code": "DhAGL40j4XN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "deepak-chahar-lsg-ipl",
+   "scene": "cricket",
+   "head": [
+    "LSG Buys Deepak Chahar"
+   ],
+   "sub": "Fast bowler sold for Rs 4 crore in IPL auction",
+   "photo": "cricket auction stadium",
+   "caption": "🏏 Fast bowler Deepak Chahar has been bought by Lucknow Super Giants for Rs 4 crore in the IPL auction.\n\n🏟️ The major player acquisition took place during the ongoing IPL auction proceedings.\n\n💰 Lucknow secured the pacer for the upcoming season.\n\n👇 Which team are you supporting this IPL season? 🏏",
+   "tags": [
+    "Deepak Chahar",
+    "IPL 2027",
+    "LSG",
+    "Chennai news today",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhAGA0ND778": {
+   "source": "thanthitv",
+   "createdUtc": 1797406995,
+   "code": "DhAGA0ND778",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "supreme-court-tet-rci-ruling",
+   "scene": "politics",
+   "head": [
+    "No TET For Special Teachers"
+   ],
+   "sub": "Supreme Court rules RCI qualification is enough",
+   "photo": "Supreme Court of India building",
+   "caption": "⚖️ The Supreme Court has ruled that the Teacher Eligibility Test is not mandatory for special educators holding Rehabilitation Council of India qualifications.\n\n🏛️ The apex court stated that RCI qualification is the basic requirement for special teacher appointments and a general TET cannot be made mandatory above it.\n\n📋 The ruling applies to all states and union territories across the country.\n\n👇 What are your thoughts on this court verdict? ⚖️",
+   "tags": [
+    "Supreme Court verdict",
+    "TET exam",
+    "Tamil Nadu teachers",
+    "Chennai education news",
+    "RCI qualification"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "DhAF70lD1d6": {
+   "source": "thanthitv",
+   "createdUtc": 1797406993,
+   "code": "DhAF70lD1d6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-2027-start",
+   "scene": "cricket",
+   "head": [
+    "IPL 2027 Auction Begins"
+   ],
+   "sub": "The highly anticipated player bidding kicks off",
+   "photo": "cricket auction hall",
+   "caption": "🏏 The much-anticipated IPL 2027 player auction has officially begun.\n\n📺 Cricket fans across the nation tuned in as bidding started for top international and domestic players.\n\n💰 Franchises are locking in their squads for the upcoming season.\n\n👇 Which player are you hoping your team signs? 🏏",
+   "tags": [
+    "IPL Auction 2027",
+    "Cricket news",
+    "Chennai Super Kings",
+    "Tamil Nadu sports",
+    "IPL updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhAFd3uD8DH": {
+   "source": "thanthitv",
+   "createdUtc": 1797406709,
+   "code": "DhAFd3uD8DH",
+   "rising": true,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "tamil-nadu-rain-alert-14-districts",
+   "scene": "weather",
+   "head": [
+    "Rain Alert For 14 Districts"
+   ],
+   "sub": "Moderate showers expected today and tomorrow",
+   "photo": "heavy rain street",
+   "caption": "🌧️ Moderate rain is likely in 14 districts across Tamil Nadu today and tomorrow, according to the Meteorological Department.\n\n📍 The districts facing wet weather include Chennai, திருவள்ளூர் (Thiruvallur), Chengalpattu, Villupuram, Cuddalore, Mayiladuthurai, Nagapattinam, Tiruvarur, Thanjavur, Pudukkottai, Ramanathapuram, Kanyakumari, Tirunelveli, and Thoothukudi.\n\n☔ Residents in these areas are advised to stay prepared for wet spells.\n\n👇 Is it raining in your area right now? 🌧️\n\n[Chennai rain, Tamil Nadu weather, Rain alert, Thiruvallur, Chennai seithigal]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Chennai rain",
+    "Tamil Nadu weather",
+    "Rain alert",
+    "Thiruvallur",
+    "Chennai seithigal"
+   ],
+   "urgent": true,
+   "flags": [
+    "chennai",
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DhAFd3uD8DH.jpg",
+   "photoPage": "https://www.rawpixel.com/image/8725964/desert-queen-mine-road-closed-after-heavy-rain",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797407169/tjqgnrckcltukq9wochq.jpg",
+   "publishingAt": 1797407123
+  },
+  "DhAFYzjgM_l": {
+   "source": "thanthitv",
+   "createdUtc": 1797406704,
+   "code": "DhAFYzjgM_l",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-hc-cm-vijay-election-case"
+  },
+  "DhAE6adDxBV": {
+   "source": "thanthitv",
+   "createdUtc": 1797406418,
+   "code": "DhAE6adDxBV",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAEpLsj6nB": {
+   "source": "thanthitv",
+   "createdUtc": 1797406277,
+   "code": "DhAEpLsj6nB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAEa2REzyM": {
+   "source": "thanthitv",
+   "createdUtc": 1797406197,
+   "code": "DhAEa2REzyM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23831,5 +23937,5 @@
    "synced": true
   }
  ],
- "cursor": 2
+ "cursor": 5
 }
