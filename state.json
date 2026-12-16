@@ -1,27 +1,5 @@
 {
  "posts": {
-  "Dg2Uneii5iy": {
-   "source": "indianexpress",
-   "createdUtc": 1797121802,
-   "code": "Dg2Uneii5iy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Consumer commission medical negligence case in Delhi, unrelated to Chennai or Tamil Nadu."
-  },
-  "Dg3neUfhPNz": {
-   "source": "timesnow",
-   "createdUtc": 1797122566,
-   "code": "Dg3neUfhPNz",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg3lcCYlgVc": {
-   "source": "timesnow",
-   "createdUtc": 1797121497,
-   "code": "Dg3lcCYlgVc",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg3pYGpCsnn": {
    "source": "polimernews",
    "createdUtc": 1797123548,
@@ -62,13 +40,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "Dg3luheu8yF": {
-   "source": "polimernews",
-   "createdUtc": 1797122028,
-   "code": "Dg3luheu8yF",
-   "rising": true,
-   "status": "unjudged"
   },
   "Dg3q2aXoLl4": {
    "source": "sunnews",
@@ -122,14 +93,6 @@
    "source": "sunnews",
    "createdUtc": 1797122844,
    "code": "Dg3n9D4IB51",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3nv2BogTp": {
-   "source": "sunnews",
-   "createdUtc": 1797122696,
-   "code": "Dg3nv2BogTp",
    "rising": true,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
@@ -585,35 +548,6 @@
     "major"
    ]
   },
-  "Dg3mvt4lDFY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797122167,
-   "code": "Dg3mvt4lDFY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Tiger Caught After 8 Days"
-   ],
-   "sub": "The elusive tiger in Vandalur has finally been caught.",
-   "photo": "dense forest trees",
-   "caption": "🐅 After 8 days of evading capture, the tiger has finally been caught!\n\n🌲 The animal that gave authorities a hard time for over a week has been successfully secured in the Vandalur area.\n\nDid you expect it to take this long to find the tiger? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tiger Captured",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Wildlife rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dg3xRbtstQb": {
    "source": "news7tamil",
    "createdUtc": 1797127686,
@@ -987,14 +921,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dg3mGfNo_Iz": {
-   "source": "indiatoday",
-   "createdUtc": 1797121802,
-   "code": "Dg3mGfNo_Iz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg34Ml9AMEC": {
    "source": "abpnadu",
@@ -23326,6 +23252,46 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, and does not affect daily life in the state."
+  },
+  "Dg_T8SJArlL": {
+   "source": "polimernews",
+   "createdUtc": 1797380773,
+   "code": "Dg_T8SJArlL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_PzDoBv_q": {
+   "source": "polimernews",
+   "createdUtc": 1797378665,
+   "code": "Dg_PzDoBv_q",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_EC8rBrkY": {
+   "source": "polimernews",
+   "createdUtc": 1797372479,
+   "code": "Dg_EC8rBrkY",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_Cy5USACp": {
+   "source": "polimernews",
+   "createdUtc": 1797371780,
+   "code": "Dg_Cy5USACp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "theni-family-death"
+  },
+  "Dg_VaCHIVhj": {
+   "source": "sunnews",
+   "createdUtc": 1797381515,
+   "code": "Dg_VaCHIVhj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
   }
  },
  "published": [
@@ -24528,5 +24494,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
