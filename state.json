@@ -1,29 +1,5 @@
 {
  "posts": {
-  "Dg4H88fMDfg": {
-   "source": "news7tamil",
-   "createdUtc": 1797139578,
-   "code": "Dg4H88fMDfg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4HJDgsy1Z": {
-   "source": "news7tamil",
-   "createdUtc": 1797139152,
-   "code": "Dg4HJDgsy1Z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4GqNLs7co": {
-   "source": "news7tamil",
-   "createdUtc": 1797138899,
-   "code": "Dg4GqNLs7co",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4NK6CB6Ej": {
    "source": "sathiyamnews",
    "createdUtc": 1797142391,
@@ -93,21 +69,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg4JQG1hGNg": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797140260,
-   "code": "Dg4JQG1hGNg",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4H5qbhet_": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797139603,
-   "code": "Dg4H5qbhet_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4L9ZOSqcj": {
    "source": "indiatoday",
    "createdUtc": 1797141679,
@@ -170,14 +131,6 @@
     "major"
    ]
   },
-  "Dg4H2rsoTxn": {
-   "source": "indiatoday",
-   "createdUtc": 1797139559,
-   "code": "Dg4H2rsoTxn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "Dg4MufiirPH": {
    "source": "abpnadu",
    "createdUtc": 1797142118,
@@ -213,65 +166,6 @@
    "flags": [
     "chennai"
    ]
-  },
-  "Dg4J5clpRkD": {
-   "source": "abpnadu",
-   "createdUtc": 1797140598,
-   "code": "Dg4J5clpRkD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tamil-nadu-powerlifting-medals",
-   "scene": "cricket",
-   "head": [
-    "TN Powerlifter Shines"
-   ],
-   "sub": "Thilagavathy Sivaprakasham bags multiple medals",
-   "photo": "gold medal sports trophy",
-   "caption": "💪 Have you heard of this incredible sporting achievement from Tamil Nadu?\n\n🔥 Tamil Nadu athlete Thilagavathy Sivaprakasham has delivered a stellar performance at the Asian PowerLifting Championship, winning a total of 8 medals including gold and silver.\n\n🏆 Her remarkable feat has brought immense pride to the state and the entire country.\n\nAre you inspired by her dedication? 👇",
-   "tags": [
-    "Tamil Nadu sports",
-    "Asian PowerLifting Championship",
-    "Thilagavathy Sivaprakasham",
-    "Chennai news",
-    "Tamil Nadu achievers"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg4JpB9ARpF": {
-   "source": "abpnadu",
-   "createdUtc": 1797140492,
-   "code": "Dg4JpB9ARpF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4IlcNpb83": {
-   "source": "abpnadu",
-   "createdUtc": 1797139909,
-   "code": "Dg4IlcNpb83",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4IdSViMV3": {
-   "source": "abpnadu",
-   "createdUtc": 1797139879,
-   "code": "Dg4IdSViMV3",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4HoH1JZ7_": {
-   "source": "abpnadu",
-   "createdUtc": 1797139407,
-   "code": "Dg4HoH1JZ7_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg4PhDMToMB": {
    "source": "jayaplusnews",
@@ -401,14 +295,6 @@
     "major"
    ]
   },
-  "Dg4JUb6EvOV": {
-   "source": "timesofindia",
-   "createdUtc": 1797140293,
-   "code": "Dg4JUb6EvOV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks regional appeal."
-  },
   "Dg4PTTRhtjF": {
    "source": "ndtv",
    "createdUtc": 1797143404,
@@ -416,14 +302,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4HqOfjgDw": {
-   "source": "ndtv",
-   "createdUtc": 1797139423,
-   "code": "Dg4HqOfjgDw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu."
   },
   "Dg3whePBn-z": {
    "source": "hindustantimes",
@@ -496,14 +374,6 @@
     "politics",
     "major"
    ]
-  },
-  "Dg4Ib_mH8FS": {
-   "source": "hindustantimes",
-   "createdUtc": 1797139801,
-   "code": "Dg4Ib_mH8FS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo gallery/celebrity fashion post"
   },
   "Dg4NJ5pCXON": {
    "source": "indianexpress",
@@ -627,14 +497,6 @@
    "status": "skipped",
    "reason": "Sensationalized political dispute from another state without local relevance"
   },
-  "Dg4IvToN4bO": {
-   "source": "timesnow",
-   "createdUtc": 1797139988,
-   "code": "Dg4IvToN4bO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Anniversary commemoration without local daily impact or breaking development"
-  },
   "Dg4XP2sCPbD": {
    "source": "cnnnews18",
    "createdUtc": 1797147595,
@@ -681,21 +543,6 @@
    "createdUtc": 1797144131,
    "code": "Dg4Qo_VjJ5E",
    "rising": false,
-   "status": "skipped",
-   "reason": "Out of state news not affecting daily life in Tamil Nadu"
-  },
-  "Dg4JPIkRxCG": {
-   "source": "cnnnews18",
-   "createdUtc": 1797140292,
-   "code": "Dg4JPIkRxCG",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4IdNaBUiI": {
-   "source": "cnnnews18",
-   "createdUtc": 1797139986,
-   "code": "Dg4IdNaBUiI",
-   "rising": true,
    "status": "skipped",
    "reason": "Out of state news not affecting daily life in Tamil Nadu"
   },
@@ -927,14 +774,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4InEwDWxM": {
-   "source": "the_hindu",
-   "createdUtc": 1797139921,
-   "code": "Dg4InEwDWxM",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg4Z9bzpyOX": {
    "source": "puthiyathalaimurai",
@@ -22355,6 +22194,379 @@
    "code": "Dg_uUmYMYv4",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg_3dqtBJp2": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797399394,
+   "code": "Dg_3dqtBJp2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_3HLThoOb": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797399185,
+   "code": "Dg_3HLThoOb",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-mla-cars",
+   "scene": "politics",
+   "head": [
+    "Arul Vignesh Gets Bail"
+   ],
+   "sub": "Madras High Court grants conditional bail to TVK MLA.",
+   "photo": "Madras High Court building Chennai",
+   "caption": "⚖️ Did the Madras High Court grant relief to TVK MLA Arul Vignesh?\n\n🏛️ The Madras High Court has granted conditional bail to Kallakurichi TVK MLA Arul Vignesh in connection with the Kallakurichi Collector issue.\n\n📍 The hearing took place at the High Court in Chennai, involving legal proceedings monitored across Tamil Nadu.\n\n📋 Specific conditions have been attached to the bail order issued by the court.\n\n✍️ Do you think this will change the local political dynamic? 👇",
+   "tags": [
+    "Arul Vignesh",
+    "TVK MLA bail",
+    "Chennai High Court",
+    "Tamil Nadu politics",
+    "Kallakurichi news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg_2JERBFBY": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797398676,
+   "code": "Dg_2JERBFBY",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-mla-cars",
+   "scene": "politics",
+   "head": [
+    "Arul Vignesh Granted Bail"
+   ],
+   "sub": "Madras High Court gives conditional bail to MLA.",
+   "photo": "Madras High Court building Chennai",
+   "caption": "⚖️ What are the conditions for TVK MLA Arul Vignesh's bail?\n\n🏛️ The Madras High Court has issued an order granting conditional bail to Kallakurichi TVK MLA Arul Vignesh regarding the Kallakurichi Collector issue.\n\n📍 The legal decision was delivered by the High Court bench in Chennai.\n\n📋 Further details of the court conditions are expected to be reviewed by local authorities.\n\n✍️ What is your take on this legal development? 👇",
+   "tags": [
+    "Arul Vignesh",
+    "Madras High Court",
+    "TVK news",
+    "Tamil Nadu politics",
+    "Chennai courts"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg_1_EEhs2t": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797398661,
+   "code": "Dg_1_EEhs2t",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pathirana-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "CSK Star Player Withdraws"
+   ],
+   "sub": "Liam Livingstone pulls out before tournament start.",
+   "photo": "cricket stadium packed",
+   "caption": "🚨 Is this a major blow for Chennai Super Kings fans?\n\n🏏 Star player Liam Livingstone has withdrawn from the squad at the last minute, causing a big surprise for the franchise and supporters.\n\n📍 The announcement impacts the team lineup ahead of the upcoming IPL season.\n\n📉 Fans across Tamil Nadu have expressed shock over the sudden exit of the key player.\n\n💛 How will this affect the team's playing XI? 👇",
+   "tags": [
+    "Chennai Super Kings",
+    "IPL 2027",
+    "Liam Livingstone",
+    "CSK news",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "breaking",
+    "major"
+   ]
+  },
+  "Dg_1TyNBdjz": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797398335,
+   "code": "Dg_1TyNBdjz",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "Dg_0_6JB2Pa": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797398116,
+   "code": "Dg_0_6JB2Pa",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "mrk-panneerselvam-tvk-vijay",
+   "scene": "politics",
+   "head": [
+    "MRK Panneerselvam Attacks"
+   ],
+   "sub": "Sharp verbal clash involving political alliances.",
+   "photo": "political meeting podium",
+   "caption": "🗣️ What did Tamil Nadu minister MRK Panneerselvam say about political allies?\n\n🏛️ Senior DMK leader and minister MRK Panneerselvam made strong comments targeting opposition and alliance dynamics in Cuddalore.\n\n📍 The remarks were delivered during a public interaction, criticizing Congress figures including Manickam Tagore.\n\n🤝 The statements highlight ongoing political discussions surrounding party alliances in the state.\n\n💬 What do you think about these remarks? 👇",
+   "tags": [
+    "MRK Panneerselvam",
+    "Manickam Tagore",
+    "Tamil Nadu politics",
+    "DMK news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg_0KXABVxl": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797397638,
+   "code": "Dg_0KXABVxl",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-mla-cars",
+   "scene": "politics",
+   "head": [
+    "TVK MLAs Skip Assembly"
+   ],
+   "sub": "Puducherry Assembly resolution on delimitation",
+   "photo": "Puducherry Legislative Assembly building",
+   "caption": "🏛️ Two TVK MLAs skipped the Puducherry Assembly session after a resolution supporting the delimitation bill was passed.\n\n📍 The development took place in the Puducherry Legislative Assembly.\n\n❓ Did you expect this political move? 👇",
+   "tags": [
+    "Puducherry Assembly",
+    "TVK MLAs",
+    "Tamil Nadu politics",
+    "Delimitation Bill",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg_zlNhBWxE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797397414,
+   "code": "Dg_zlNhBWxE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_wFp-SEHq": {
+   "source": "indiatoday",
+   "createdUtc": 1797395503,
+   "code": "Dg_wFp-SEHq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg_tYj_jbHI": {
+   "source": "indiatoday",
+   "createdUtc": 1797394082,
+   "code": "Dg_tYj_jbHI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_qsHptqcu": {
+   "source": "indiatoday",
+   "createdUtc": 1797392697,
+   "code": "Dg_qsHptqcu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trump-dozing-g20-summit",
+   "scene": "general",
+   "head": [
+    "Trump Jokes At G20"
+   ],
+   "sub": "US President cracks joke about nameplates",
+   "photo": "international conference hall",
+   "caption": "😄 US President Donald Trump shared a light-hearted moment at the G20 Summit by cracking a joke about the event nameplates.\n\n📍 The light moment drew attention during the international gathering.\n\n❓ Did you follow the G20 updates? 👇",
+   "tags": [
+    "Donald Trump G20",
+    "G20 Summit jokes",
+    "Chennai news",
+    "Tamil Nadu updates",
+    "World leaders G20"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg_qKt5StVk": {
+   "source": "indiatoday",
+   "createdUtc": 1797392399,
+   "code": "Dg_qKt5StVk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_pOg9SMzu": {
+   "source": "indiatoday",
+   "createdUtc": 1797391905,
+   "code": "Dg_pOg9SMzu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "Dg_nerkiJoB": {
+   "source": "indiatoday",
+   "createdUtc": 1797390986,
+   "code": "Dg_nerkiJoB",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-shortage-warning",
+   "scene": "politics",
+   "head": [
+    "Water Crisis Warning"
+   ],
+   "sub": "Only one-third of Chennai lakes have water left.",
+   "photo": "dry lake bed",
+   "caption": "💧 Will Chennai face a severe drinking water shortage soon?\n\nDMK leader Udhayanidhi Stalin has raised serious concerns over Chennai's drinking water reserves, stating that only one-third of the lakes supplying the city currently have water.\n\n🏛️ Speaking out on the issue, he took a direct swipe at the Tamil Nadu government, questioning if leadership would take action before the capital faces a drinking water crisis.\n\nHave your water levels dropped in your area? 👇",
+   "tags": [
+    "Chennai water shortage",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "Udhayanidhi Stalin",
+    "Chennai lakes"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg_3gZQpPKx": {
+   "source": "abpnadu",
+   "createdUtc": 1797399390,
+   "code": "Dg_3gZQpPKx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_2fyrJw3i": {
+   "source": "abpnadu",
+   "createdUtc": 1797398861,
+   "code": "Dg_2fyrJw3i",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "droupadi-murmu-rameswaram-visit"
+  },
+  "Dg_2HScpJC1": {
+   "source": "abpnadu",
+   "createdUtc": 1797398660,
+   "code": "Dg_2HScpJC1",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "tvk-mla-cars",
+   "scene": "politics",
+   "head": [
+    "High Court Grants Bail"
+   ],
+   "sub": "Conditional bail given to TVK MLA Arul Vignesh.",
+   "photo": "Madras High Court building Chennai",
+   "caption": "⚖️ Did the Madras High Court grant relief to TVK MLA Arul Vignesh?\n\n🏛️ The Madras High Court has granted conditional bail to Kallakurichi TVK MLA Arul Vignesh in the Kallakurichi Collector case.\n\n📍 The court proceedings took place in Chennai, drawing attention across Tamil Nadu.\n\n📋 The MLA was facing legal scrutiny over the recent collector office incident.\n\n✍️ Do you follow these political updates? 👇",
+   "tags": [
+    "Arul Vignesh",
+    "TVK MLA",
+    "Madras High Court",
+    "Tamil Nadu politics",
+    "Chennai news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg_095xhF9Q": {
+   "source": "abpnadu",
+   "createdUtc": 1797398059,
+   "code": "Dg_095xhF9Q",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_0TR8AGPZ": {
+   "source": "abpnadu",
+   "createdUtc": 1797397737,
+   "code": "Dg_0TR8AGPZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_xvllBef2": {
+   "source": "abpnadu",
+   "createdUtc": 1797396369,
+   "code": "Dg_xvllBef2",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "modi-meloni-miami-g20",
+   "scene": "general",
+   "head": [
+    "Modi & Meloni Selfie"
+   ],
+   "sub": "G20 Summit in Miami",
+   "photo": "Miami skyline view",
+   "caption": "📸 Prime Minister Narendra Modi and Italian PM Giorgia Meloni took a selfie together at the G20 Summit.\n\n📍 The moment happened during the G20 Summit held in Miami.\n\n❓ Have you seen their viral picture? 👇",
+   "tags": [
+    "Modi Meloni selfie",
+    "G20 Summit Miami",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "Narendra Modi"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_w6l2pB73": {
+   "source": "abpnadu",
+   "createdUtc": 1797395934,
+   "code": "Dg_w6l2pB73",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_vSz-B6xM": {
+   "source": "abpnadu",
+   "createdUtc": 1797395085,
+   "code": "Dg_vSz-B6xM",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-drop-december",
+   "scene": "business",
+   "head": [
+    "Gold Price Drops Rs 120"
+   ],
+   "sub": "Decrease recorded per sovereign in the market",
+   "photo": "gold jewellery display",
+   "caption": "📉 Gold prices have seen a decrease of Rs 120 per sovereign in the market.\n\n📍 The price change affects buyers across retail stores.\n\n❓ Are you planning to buy gold now? 👇",
+   "tags": [
+    "Gold price drop",
+    "Chennai gold rate",
+    "Tamil Nadu business",
+    "Gold jewellery today",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
   }
  },
  "published": [
@@ -23571,5 +23783,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
