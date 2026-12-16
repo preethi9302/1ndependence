@@ -22414,7 +22414,7 @@
    "createdUtc": 1797433870,
    "code": "DhA5Ib8yH-U",
    "rising": true,
-   "status": "publishing",
+   "status": "published",
    "appeal": 2,
    "story": "sissu-himachal-freezing-cold",
    "scene": "weather",
@@ -22551,14 +22551,6 @@
   }
  },
  "published": [
-  {
-   "id": "Dg5BY8bowt_",
-   "mediaId": "17978142669193939",
-   "story": "mannargudi-crop-failure",
-   "source": "sunnews",
-   "scene": "general",
-   "at": 1797176763
-  },
   {
    "id": "Dg6AH97vkZ1",
    "mediaId": "17927407707221061",
@@ -22726,6 +22718,14 @@
    "source": "polimernews",
    "scene": "general",
    "at": 1797428801
+  },
+  {
+   "id": "DhA5Ib8yH-U",
+   "mediaId": "18128703745932408",
+   "story": "sissu-himachal-freezing-cold",
+   "source": "timesofindia",
+   "scene": "weather",
+   "at": 1797437797
   }
  ],
  "log": [
@@ -23817,6 +23817,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797428778/swkbq7c5fcft6zm4pbxl.jpg",
    "permalink": "https://www.instagram.com/p/DhAvkecmRia/",
    "synced": true
+  },
+  {
+   "number": 100,
+   "at": 1797437797,
+   "headline": "Water Freezes in Seconds",
+   "caption": "❄️ Watch water turn into solid ice within seconds at a freezing -21°C in Himachal Pradesh!\n\n🏔️ Captured on video on Monday, December 14, 2026, in Sissu, showcasing extreme winter weather conditions.\n\n🎥 The footage highlights the brutal drop in temperatures in the region.\n\nWould you survive in this extreme cold? 👇\n\n[Himachal Pradesh weather, extreme cold, Tamil Nadu weather update, Chennai climate, winter news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "source": "The Times of India",
+   "sourceUrl": "https://www.instagram.com/p/DhA5Ib8yH-U/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797437777/ts8byz9fokz3ounfrtfd.jpg",
+   "permalink": "https://www.instagram.com/p/DhBAvGxlYOL/",
+   "synced": false
   }
  ],
  "cursor": 16
