@@ -1,42 +1,5 @@
 {
  "posts": {
-  "Dg5olu0hV8M": {
-   "source": "indiatoday",
-   "createdUtc": 1797190206,
-   "code": "Dg5olu0hV8M",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: crime accusations, religion or caste conflict, elections (including results) or unrelated national news outside Chennai/Tamil Nadu scope without local daily life impact"
-  },
-  "Dg5onqphwsr": {
-   "source": "ndtv",
-   "createdUtc": 1797190205,
-   "code": "Dg5onqphwsr",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Captured"
-   ],
-   "sub": "Captured alive after a nine-day search at Vandalur.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 A 12-year-old tiger that escaped has finally been captured alive after a nine-day search!\n\n🐾 The animal escaped from the Wildlife Rescue and Rehabilitation Centre at Vandalur Zoo near Chennai on December 5, triggering extensive searches and restrictions around Vandalur and Kelambakkam.\n\n🎯 Tamil Nadu Forest Department teams successfully tranquillised and caged the tiger without firing a shot on December 13.\n\n🛣️ Following the capture, authorities have lifted the area restrictions and reopened the Vandalur-Kelambakkam Road, while the Tamil Nadu government has ordered a probe into the escape.\n\nHave you been following this search in your area? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur zoo tiger",
-    "Tamil Nadu forest department",
-    "Chennai animals",
-    "Vandalur Kelambakkam Road"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dg4yDKlCl3z": {
    "source": "indianexpress",
    "createdUtc": 1797193801,
@@ -44,34 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "crime"
-  },
-  "Dg5ND9pkYh_": {
-   "source": "indianexpress",
-   "createdUtc": 1797190202,
-   "code": "Dg5ND9pkYh_",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-canada-trade-deal",
-   "scene": "business",
-   "head": [
-    "India & Canada Sign CEPA"
-   ],
-   "sub": "Historic trade pact aims for $48B by 2030.",
-   "photo": "Ottawa Canada parliament building",
-   "caption": "🤝 India and Canada have successfully concluded negotiations for a landmark Comprehensive Economic Partnership Agreement!\n\n🇨🇦 The historic pact was announced by Prime Minister Narendra Modi and Canadian PM Mark Carney during their talks in Ottawa, where official MoUs were also exchanged.\n\n📈 The agreement aims to reduce tariffs, expand market access, and significantly boost bilateral trade to 70 billion Canadian dollars by 2030.\n\n🌍 This major economic milestone marks a vibrant new chapter in the friendship between the two nations.\n\nHave you been following these international trade updates? 👇",
-   "tags": [
-    "India Canada trade",
-    "Narendra Modi",
-    "Mark Carney",
-    "Chennai news today",
-    "Tamil Nadu business"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dg5q7DkmfVk": {
    "source": "cnnnews18",
@@ -23920,5 +23855,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
