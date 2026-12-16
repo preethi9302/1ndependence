@@ -1,37 +1,5 @@
 {
  "posts": {
-  "Dg5OpAeTff0": {
-   "source": "news7tamil",
-   "createdUtc": 1797176670,
-   "code": "Dg5OpAeTff0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5OogIBXj5": {
-   "source": "news7tamil",
-   "createdUtc": 1797176634,
-   "code": "Dg5OogIBXj5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5ObWNh1K9": {
-   "source": "news7tamil",
-   "createdUtc": 1797176526,
-   "code": "Dg5ObWNh1K9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5LUHJhm2T": {
-   "source": "news7tamil",
-   "createdUtc": 1797174894,
-   "code": "Dg5LUHJhm2T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5QZXqGAtP": {
    "source": "indiatoday",
    "createdUtc": 1797177557,
@@ -39,22 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Daily life in Delhi, no relation to Chennai or Tamil Nadu"
-  },
-  "Dg5NYWQylHH": {
-   "source": "indiatoday",
-   "createdUtc": 1797176067,
-   "code": "Dg5NYWQylHH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5MnutGJa1": {
-   "source": "indiatoday",
-   "createdUtc": 1797175578,
-   "code": "Dg5MnutGJa1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg5RocHj_y6": {
    "source": "abpnadu",
@@ -116,62 +68,6 @@
    "status": "skipped",
    "reason": "West Bengal reservation news, no relation to Chennai or Tamil Nadu"
   },
-  "Dg5N88ujCIa": {
-   "source": "abpnadu",
-   "createdUtc": 1797176314,
-   "code": "Dg5N88ujCIa",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "alanganallur-dmk-protest",
-   "scene": "politics",
-   "head": [
-    "DMK Protests Statewide"
-   ],
-   "sub": "DMK cadres protest across Tamil Nadu.",
-   "photo": "political protest rally",
-   "caption": "🔥 DMK cadres launch statewide protests!\n\n📍 Protests erupted across Tamil Nadu following the burning of Udhayanidhi Stalin's effigy.\n\nHave you noticed any demonstrations in your area? 👇",
-   "tags": [
-    "DMK protest",
-    "Tamil Nadu news",
-    "Udhayanidhi Stalin",
-    "Chennai seithigal",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dg5NTAChJry": {
-   "source": "abpnadu",
-   "createdUtc": 1797175934,
-   "code": "Dg5NTAChJry",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mettupalayam-elephant-camp",
-   "scene": "general",
-   "head": [
-    "Elephant Camp Starts"
-   ],
-   "sub": "Thekkampatti elephant rejuvenation camp begins.",
-   "photo": "elephant in forest camp",
-   "caption": "🐘 Elephant rejuvenation camp begins tomorrow in Thekkampatti!\n\n📍 The 48-day annual health and wellness camp returns after 5 years, with 24 temple and forest elephants participating in Coimbatore district.\n\nHave you ever visited this elephant camp? 👇",
-   "tags": [
-    "Thekkampatti elephant camp",
-    "Coimbatore news",
-    "Tamil Nadu elephants",
-    "Tamil Nadu news",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dg5VIenzlDN": {
    "source": "jayaplusnews",
    "createdUtc": 1797180093,
@@ -212,29 +108,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg5OKSVTQ0F": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797176389,
-   "code": "Dg5OKSVTQ0F",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promos, show clips, memes"
-  },
-  "Dg5N2Nlzp1Q": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797176224,
-   "code": "Dg5N2Nlzp1Q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5MS-mTkr5": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797175411,
-   "code": "Dg5MS-mTkr5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political announcement without direct impact on Chennai or daily life."
-  },
   "Dg5QoGuEtwH": {
    "source": "timesofindia",
    "createdUtc": 1797179402,
@@ -259,22 +132,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "udaipur-internet-suspension"
   },
-  "Dg5LcBHkqEr": {
-   "source": "timesofindia",
-   "createdUtc": 1797174902,
-   "code": "Dg5LcBHkqEr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5OMWdhTiu": {
-   "source": "ndtv",
-   "createdUtc": 1797176405,
-   "code": "Dg5OMWdhTiu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Anniversary tribute without current local impact"
-  },
   "Dg5XXWLn5Br": {
    "source": "hindustantimes",
    "createdUtc": 1797181202,
@@ -298,14 +155,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu/Chennai scope"
   },
-  "Dg4xmqeTPz-": {
-   "source": "hindustantimes",
-   "createdUtc": 1797175801,
-   "code": "Dg4xmqeTPz-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Ladakh news does not affect Chennai or Tamil Nadu and falls outside our regional focus"
-  },
   "Dg5Y0YgCRx1": {
    "source": "indianexpress",
    "createdUtc": 1797181978,
@@ -321,14 +170,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague caption without specific event details"
-  },
-  "Dg5NJPDJw99": {
-   "source": "indianexpress",
-   "createdUtc": 1797175806,
-   "code": "Dg5NJPDJw99",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Jammu and Kashmir rescue operations do not directly impact Chennai or Tamil Nadu"
   },
   "Dg5WS8ETV8U": {
    "source": "timesnow",
@@ -362,23 +203,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu/Chennai scope"
   },
-  "Dg5Nud1I8bD": {
-   "source": "timesnow",
-   "createdUtc": 1797176157,
-   "code": "Dg5Nud1I8bD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Historical retrospective, not current news"
-  },
-  "Dg5LshrS7mo": {
-   "source": "timesnow",
-   "createdUtc": 1797175097,
-   "code": "Dg5LshrS7mo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udaipur-internet-suspension"
-  },
   "Dg5ZisdDbtH": {
    "source": "cnnnews18",
    "createdUtc": 1797182352,
@@ -409,13 +233,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic"
-  },
-  "Dg5OgpTCHEs": {
-   "source": "cnnnews18",
-   "createdUtc": 1797176568,
-   "code": "Dg5OgpTCHEs",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg5YBcPAfvl": {
    "source": "polimernews",
@@ -529,14 +346,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg5OdW0Ij1j": {
-   "source": "sunnews",
-   "createdUtc": 1797176546,
-   "code": "Dg5OdW0Ij1j",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5d3ZaCbQN": {
    "source": "the_hindu",
    "createdUtc": 1797184666,
@@ -558,22 +367,6 @@
    "code": "Dg5XjrEiljJ",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg5ONYzit-j": {
-   "source": "the_hindu",
-   "createdUtc": 1797176457,
-   "code": "Dg5ONYzit-j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5Li8pibRv": {
-   "source": "the_hindu",
-   "createdUtc": 1797175062,
-   "code": "Dg5Li8pibRv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive or national politics topic outside Chennai and Tamil Nadu daily life impact, does not meet the appeal threshold for local engagement"
   },
   "Dg5YauxICRY": {
    "source": "puthiyathalaimurai",
@@ -22440,6 +22233,174 @@
    "code": "DhAq_pjBIMi",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhA1wSUBa2_": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797432300,
+   "code": "DhA1wSUBa2_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA04tYBKmJ": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797431817,
+   "code": "DhA04tYBKmJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA0a0vh0nN": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797431516,
+   "code": "DhA0a0vh0nN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAz9YMhkMu": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797431273,
+   "code": "DhAz9YMhkMu",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxhCmhks1": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797429953,
+   "code": "DhAxhCmhks1",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAxKrxB9mv": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797429748,
+   "code": "DhAxKrxB9mv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxE9rhSws": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797429716,
+   "code": "DhAxE9rhSws",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAwWdBBHeG": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797429538,
+   "code": "DhAwWdBBHeG",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA8zmRNKCr": {
+   "source": "indiatoday",
+   "createdUtc": 1797435752,
+   "code": "DhA8zmRNKCr",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA72GOyUIS": {
+   "source": "indiatoday",
+   "createdUtc": 1797435248,
+   "code": "DhA72GOyUIS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA6u12SYgd": {
+   "source": "indiatoday",
+   "createdUtc": 1797434637,
+   "code": "DhA6u12SYgd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA5n82NcIg": {
+   "source": "indiatoday",
+   "createdUtc": 1797434083,
+   "code": "DhA5n82NcIg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA2wmUNyUd": {
+   "source": "indiatoday",
+   "createdUtc": 1797432585,
+   "code": "DhA2wmUNyUd",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAzn6cGJtt": {
+   "source": "indiatoday",
+   "createdUtc": 1797430908,
+   "code": "DhAzn6cGJtt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAwp71SBKR": {
+   "source": "indiatoday",
+   "createdUtc": 1797429399,
+   "code": "DhAwp71SBKR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAu-KgSI4v": {
+   "source": "indiatoday",
+   "createdUtc": 1797428510,
+   "code": "DhAu-KgSI4v",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA881vHNs3": {
+   "source": "abpnadu",
+   "createdUtc": 1797435835,
+   "code": "DhA881vHNs3",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA8HbvJd2H": {
+   "source": "abpnadu",
+   "createdUtc": 1797435362,
+   "code": "DhA8HbvJd2H",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA7JgtHjF1": {
+   "source": "abpnadu",
+   "createdUtc": 1797434892,
+   "code": "DhA7JgtHjF1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA7BrdpQAl": {
+   "source": "abpnadu",
+   "createdUtc": 1797434790,
+   "code": "DhA7BrdpQAl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA6hhPgeEF": {
+   "source": "abpnadu",
+   "createdUtc": 1797434658,
+   "code": "DhA6hhPgeEF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA6LcFJmeK": {
+   "source": "abpnadu",
+   "createdUtc": 1797434345,
+   "code": "DhA6LcFJmeK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA2fK1IPgP": {
+   "source": "abpnadu",
+   "createdUtc": 1797432436,
+   "code": "DhA2fK1IPgP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA2CPVupru": {
+   "source": "abpnadu",
+   "createdUtc": 1797432216,
+   "code": "DhA2CPVupru",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23711,5 +23672,5 @@
    "synced": true
   }
  ],
- "cursor": 10
+ "cursor": 13
 }
