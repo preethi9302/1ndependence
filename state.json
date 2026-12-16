@@ -1,53 +1,5 @@
 {
  "posts": {
-  "Dg4hqF3BYE4": {
-   "source": "news7tamil",
-   "createdUtc": 1797153054,
-   "code": "Dg4hqF3BYE4",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4hBrRBT7H": {
-   "source": "news7tamil",
-   "createdUtc": 1797152724,
-   "code": "Dg4hBrRBT7H",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4gN-4htaa": {
-   "source": "news7tamil",
-   "createdUtc": 1797152300,
-   "code": "Dg4gN-4htaa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4eqIUAiz1": {
-   "source": "news7tamil",
-   "createdUtc": 1797151540,
-   "code": "Dg4eqIUAiz1",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4gZM6Bfv8": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797152475,
-   "code": "Dg4gZM6Bfv8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4ernvBQjV": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797151544,
-   "code": "Dg4ernvBQjV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4kS8oyJUD": {
    "source": "indiatoday",
    "createdUtc": 1797154439,
@@ -62,13 +14,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4hXlmjaEG": {
-   "source": "indiatoday",
-   "createdUtc": 1797152901,
-   "code": "Dg4hXlmjaEG",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg4kUIfJvRH": {
    "source": "abpnadu",
@@ -85,54 +30,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Routine statement or reaction"
-  },
-  "Dg4hH4ziQmG": {
-   "source": "abpnadu",
-   "createdUtc": 1797152797,
-   "code": "Dg4hH4ziQmG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4g-AWGiLw": {
-   "source": "abpnadu",
-   "createdUtc": 1797152713,
-   "code": "Dg4g-AWGiLw",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4g3a5J9nf": {
-   "source": "abpnadu",
-   "createdUtc": 1797152639,
-   "code": "Dg4g3a5J9nf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4gz85sLZ5": {
-   "source": "abpnadu",
-   "createdUtc": 1797152611,
-   "code": "Dg4gz85sLZ5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4fJZnjHcX": {
-   "source": "abpnadu",
-   "createdUtc": 1797151775,
-   "code": "Dg4fJZnjHcX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4fLLkJrPG": {
-   "source": "abpnadu",
-   "createdUtc": 1797151753,
-   "code": "Dg4fLLkJrPG",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg4kkn7THuY": {
    "source": "jayaplusnews",
@@ -157,21 +54,6 @@
    "status": "skipped",
    "reason": "Sensitive topic: crime or violence"
   },
-  "Dg4hJrbzzL4": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797152927,
-   "code": "Dg4hJrbzzL4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4fBFczr7j": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797151723,
-   "code": "Dg4fBFczr7j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4k9KHg1Bk": {
    "source": "timesofindia",
    "createdUtc": 1797156603,
@@ -188,14 +70,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg4WYsxAOyL": {
-   "source": "timesofindia",
-   "createdUtc": 1797152401,
-   "code": "Dg4WYsxAOyL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dg4j8FyBgti": {
    "source": "ndtv",
    "createdUtc": 1797154204,
@@ -204,28 +78,12 @@
    "status": "skipped",
    "reason": "Elections (including results)"
   },
-  "Dg4fWuYhhgm": {
-   "source": "ndtv",
-   "createdUtc": 1797151792,
-   "code": "Dg4fWuYhhgm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
   "Dg4j6qzz_qr": {
    "source": "hindustantimes",
    "createdUtc": 1797154206,
    "code": "Dg4j6qzz_qr",
    "rising": true,
    "status": "unjudged"
-  },
-  "Dg4NiYqHzMA": {
-   "source": "hindustantimes",
-   "createdUtc": 1797152402,
-   "code": "Dg4NiYqHzMA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg4qxvqJ6RA": {
    "source": "indianexpress",
@@ -242,14 +100,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "routine political argument and defamation threat"
-  },
-  "Dg4fqV6iXfG": {
-   "source": "indianexpress",
-   "createdUtc": 1797152011,
-   "code": "Dg4fqV6iXfG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "duplicate story already covered from earlier post"
   },
   "Dg4rmZFNRIR": {
    "source": "timesnow",
@@ -331,30 +181,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "routine pre-match practice session"
-  },
-  "Dg4goQbJYsz": {
-   "source": "timesnow",
-   "createdUtc": 1797152528,
-   "code": "Dg4goQbJYsz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine informal political interaction"
-  },
-  "Dg4fzizuzT4": {
-   "source": "timesnow",
-   "createdUtc": 1797152083,
-   "code": "Dg4fzizuzT4",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4fCeAhXiL": {
-   "source": "timesnow",
-   "createdUtc": 1797151681,
-   "code": "Dg4fCeAhXiL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: crime accusations and riot trial",
-   "story": "delhi-riots-bail-hearing"
   },
   "Dg4qP7poL-R": {
    "source": "cnnnews18",
@@ -766,14 +592,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion column piece rather than a news report"
-  },
-  "Dg4fbuHTWOW": {
-   "source": "newindianexpress",
-   "createdUtc": 1797151889,
-   "code": "Dg4fbuHTWOW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg42A84goaT": {
    "source": "newstamil24x7digital",
@@ -22480,6 +22298,362 @@
    "status": "skipped",
    "reason": "Vague traffic post without clear resolution",
    "story": "skip"
+  },
+  "DhAORLeSOeI": {
+   "source": "indiatoday",
+   "createdUtc": 1797411348,
+   "code": "DhAORLeSOeI",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "PM Modi Arrives in Brussels"
+   ],
+   "sub": "Final leg of tour ahead of India-EU FTA signing",
+   "photo": "European Union flag Brussels",
+   "caption": "✈️ Prime Minister Narendra Modi has arrived in Brussels, Belgium, on the final leg of his four-nation tour.\n\n📍 He was received by Belgian Deputy Prime Minister Maxime Prévot upon his arrival.\n\n🌍 The visit precedes the signing of the landmark India-EU Free Trade Agreement, known as the 'Mother of All Deals', expected to unite a market of two billion people.\n\n❓ How will this massive trade deal impact the economy? 👇",
+   "tags": [
+    "India EU Trade Deal",
+    "PM Modi Brussels",
+    "Free Trade Agreement",
+    "Chennai business news",
+    "Tamil Nadu economy"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhALM03SFV_": {
+   "source": "indiatoday",
+   "createdUtc": 1797409922,
+   "code": "DhALM03SFV_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tvk-purushothaman-expulsion"
+  },
+  "DhAKhwYBu99": {
+   "source": "indiatoday",
+   "createdUtc": 1797409361,
+   "code": "DhAKhwYBu99",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National news outside Tamil Nadu focus"
+  },
+  "DhAIJDAyp2w": {
+   "source": "indiatoday",
+   "createdUtc": 1797408136,
+   "code": "DhAIJDAyp2w",
+   "rising": false,
+   "status": "skipped",
+   "reason": "National news outside Tamil Nadu focus"
+  },
+  "DhAF_O5mIkv": {
+   "source": "indiatoday",
+   "createdUtc": 1797406981,
+   "code": "DhAF_O5mIkv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAFlEgyZiD": {
+   "source": "indiatoday",
+   "createdUtc": 1797406795,
+   "code": "DhAFlEgyZiD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhADWb6yVgq": {
+   "source": "indiatoday",
+   "createdUtc": 1797405641,
+   "code": "DhADWb6yVgq",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhADJ9dGEob": {
+   "source": "indiatoday",
+   "createdUtc": 1797405496,
+   "code": "DhADJ9dGEob",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAQHrmoeqP": {
+   "source": "abpnadu",
+   "createdUtc": 1797412332,
+   "code": "DhAQHrmoeqP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAPa_iJAw_": {
+   "source": "abpnadu",
+   "createdUtc": 1797411929,
+   "code": "DhAPa_iJAw_",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "droupadi-murmu-rameswaram-visit",
+   "scene": "general",
+   "head": [
+    "Droupadi Murmu in Rameswaram"
+   ],
+   "sub": "President visits and offers prayers at temple",
+   "photo": "Rameswaram temple tower",
+   "caption": "🏛️ President Droupadi Murmu visited Rameswaram to offer special prayers at the famous temple.\n\n📍 The visit took place in the temple town of Rameswaram, Tamil Nadu.\n\n👥 Dignitaries and local officials welcomed the President during her official tour to the holy site.\n\n❓ Have you visited this historic temple yet? 👇",
+   "tags": [
+    "Droupadi Murmu",
+    "Rameswaram temple",
+    "Tamil Nadu news",
+    "Chennai updates",
+    "President visit"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhAM0TKgWSq": {
+   "source": "abpnadu",
+   "createdUtc": 1797410588,
+   "code": "DhAM0TKgWSq",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "sensitive-topic",
+   "scene": "politics",
+   "head": [
+    "EPS Criticises CM Vijay"
+   ],
+   "sub": "AIADMK leader makes sharp remarks on foreign trip",
+   "photo": "political leader speech microphone",
+   "caption": "🗣️ AIADMK leader Edappadi K. Palaniswami has made critical remarks regarding Chief Minister Vijay.\n\n📍 The political jibe was delivered during a recent political address in Tamil Nadu.\n\n👥 The statement has sparked fresh debates across political circles in the state.\n\n❓ What is your take on these remarks? 👇",
+   "tags": [
+    "Tamil Nadu politics",
+    "Edappadi Palaniswami",
+    "ADMK news",
+    "Chennai political updates",
+    "CM Vijay"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "DhALpsmJ57D": {
+   "source": "abpnadu",
+   "createdUtc": 1797409952,
+   "code": "DhALpsmJ57D",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAKUx9D3Ux": {
+   "source": "abpnadu",
+   "createdUtc": 1797409285,
+   "code": "DhAKUx9D3Ux",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAKGrxjN-c": {
+   "source": "abpnadu",
+   "createdUtc": 1797409176,
+   "code": "DhAKGrxjN-c",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAJyHIpwmb": {
+   "source": "abpnadu",
+   "createdUtc": 1797408972,
+   "code": "DhAJyHIpwmb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAImOmpXWJ": {
+   "source": "abpnadu",
+   "createdUtc": 1797408350,
+   "code": "DhAImOmpXWJ",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhAQVSATyt6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797412408,
+   "code": "DhAQVSATyt6",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "CSK Buys Prashanth Veer"
+   ],
+   "sub": "Bought for base price of Rs 30 lakhs",
+   "photo": "cricket auction bat ball",
+   "caption": "🏏 Prashanth Veer was bought by Chennai Super Kings for his base price of Rs 30 lakhs in the IPL auction.\n\n📍 The player acquisition took place during the ongoing IPL 2027 auction proceedings.\n\n👥 The cricketer was secured by the Chennai-based franchise to strengthen their squad.\n\n❓ Are you happy with this player pick for the team? 👇",
+   "tags": [
+    "Chennai Super Kings",
+    "CSK 2027",
+    "IPL auction 2027",
+    "Tamil Nadu cricket news",
+    "Prashanth Veer"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DhAPr1zzJ5L": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797412069,
+   "code": "DhAPr1zzJ5L",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "KKR Buys Nehal Wadhera"
+   ],
+   "sub": "Bought for a massive Rs 6 crore",
+   "photo": "cricket stadium auction",
+   "caption": "🏏 Nehal Wadhera was acquired by Kolkata Knight Riders for a whopping Rs 6 crore in the auction.\n\n📍 The high-value bid took place during the IPL 2027 player selection event.\n\n👥 The franchise secured the talented batter to bolster their line-up for the upcoming season.\n\n❓ Is this player worth the massive price tag? 👇",
+   "tags": [
+    "KKR IPL 2027",
+    "Nehal Wadhera",
+    "IPL auction",
+    "Chennai sports news",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhAPU_Xzxay": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797411882,
+   "code": "DhAPU_Xzxay",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "LSG Buys Uday Saharan"
+   ],
+   "sub": "Young player bought for Rs 6.4 crore",
+   "photo": "cricket bat and helmet",
+   "caption": "🏏 Young cricketer Uday Saharan was bagged by Lucknow Super Giants for Rs 6.4 crore.\n\n📍 The intense bidding war happened during the IPL 2027 auction.\n\n👥 The promising youngster attracted massive interest from multiple franchises before heading to LSG.\n\n❓ Will he shine in the upcoming IPL season? 👇",
+   "tags": [
+    "Lucknow Super Giants",
+    "Uday Saharan",
+    "IPL 2027 auction",
+    "Chennai sports updates",
+    "Tamil Nadu cricket"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhAO6BPzDKz": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797411660,
+   "code": "DhAO6BPzDKz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "RCB Buys Shahrukh Khan"
+   ],
+   "sub": "Tamil Nadu player sold for Rs 1.6 crore",
+   "photo": "cricket stadium floodlights",
+   "caption": "🏏 Tamil Nadu cricketer Shahrukh Khan was bought by Royal Challengers Bengaluru for Rs 1.6 crore.\n\n📍 The auction deal was finalized during the IPL 2027 player selection process.\n\n👥 The explosive finisher adds immense value to the RCB middle order.\n\n❓ Are you excited to see him play for RCB? 👇",
+   "tags": [
+    "Shah Rukh Khan RCB",
+    "IPL 2027 auction",
+    "Tamil Nadu cricket",
+    "Chennai Super Kings fans",
+    "RCB news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DhAOgDTTo_F": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797411448,
+   "code": "DhAOgDTTo_F",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tushar-deshpande-csk-ipl",
+   "scene": "cricket",
+   "head": [
+    "CSK Buys Nitish Rana"
+   ],
+   "sub": "Bought for Rs 50 lakhs in auction",
+   "photo": "yellow cricket jersey",
+   "caption": "💛 Nitish Rana was secured by Chennai Super Kings for Rs 50 lakhs during the auction.\n\n📍 The announcement was made as part of the ongoing IPL 2027 squad formations.\n\n👥 The experienced player joins the Yellow Army to strengthen their batting lineup.\n\n❓ Will this turn out to be a steal deal for CSK? 👇",
+   "tags": [
+    "Chennai Super Kings",
+    "Nitish Rana",
+    "CSK news today",
+    "IPL auction 2027",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai"
+   ]
+  },
+  "DhAMs5sTfR7": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797410556,
+   "code": "DhAMs5sTfR7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAMT42zfih": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797410347,
+   "code": "DhAMT42zfih",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Chennai and Tamil Nadu"
+  },
+  "DhAL9tPT4mS": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797410118,
+   "code": "DhAL9tPT4mS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "tushar-deshpande-csk-ipl",
+   "scene": "cricket",
+   "head": [
+    "CSK Buys Tushar Deshpande"
+   ],
+   "sub": "Chennai Super Kings picks him for Rs 3.2 crore.",
+   "photo": "cricket auction paddle",
+   "caption": "🏏 Tushar Deshpande joins Chennai Super Kings once again!\n\n💰 The fast bowler has been bought by CSK for Rs 3.2 crore at the auction.\n\n💛 Fans of the Yellow Army are thrilled to see him back in the squad for the upcoming season.\n\nWhat do you think of this signing? 👇",
+   "tags": [
+    "Chennai Super Kings",
+    "CSK team",
+    "IPL auction",
+    "Tushar Deshpande",
+    "Chennai news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
   }
  },
  "published": [
@@ -23718,5 +23892,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
