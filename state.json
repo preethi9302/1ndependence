@@ -8,34 +8,6 @@
    "status": "skipped",
    "reason": "crime"
   },
-  "Dg5q7DkmfVk": {
-   "source": "cnnnews18",
-   "createdUtc": 1797191490,
-   "code": "Dg5q7DkmfVk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "politics",
-   "head": [
-    "Modi Arrives In Miami"
-   ],
-   "sub": "PM Modi attends G20 Leaders Summit in the US.",
-   "photo": "Miami Florida cityscape skyline",
-   "caption": "🌍 PM Modi has arrived in Miami, United States, to attend the 21st G20 Leaders Summit!\n\n🤝 The visit includes key discussions on global economic growth, energy security, and emerging technologies, alongside a bilateral meeting with US President Donald Trump.\n\n💼 The long-pending India-US trade agreement is a major focus during these high-level diplomatic engagements.\n\n🌟 Prime Minister Modi is set to highlight India's priorities, including inclusive growth, technology-led development, and the concerns of the Global South.\n\nWhat are your thoughts on these global trade talks? 👇",
-   "tags": [
-    "Narendra Modi",
-    "G20 Summit",
-    "India US relations",
-    "Chennai news today",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "Dg59KKlGIab": {
    "source": "indiatoday",
    "createdUtc": 1797201002,
@@ -22573,6 +22545,94 @@
    "rising": false,
    "status": "skipped",
    "reason": "show clip"
+  },
+  "DhBZ9tMSN1Y": {
+   "source": "indiatoday",
+   "createdUtc": 1797451065,
+   "code": "DhBZ9tMSN1Y",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhBW5SbDT0d": {
+   "source": "indiatoday",
+   "createdUtc": 1797449401,
+   "code": "DhBW5SbDT0d",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Trade Pact Signed"
+   ],
+   "sub": "Prime Minister Modi and EU leaders seal agreement.",
+   "photo": "EU flag and Indian flag",
+   "caption": "🤝 Prime Minister Narendra Modi and top European Union leaders have formally sealed the landmark India-EU Free Trade Agreement in Brussels, Belgium.\n\n📈 The pact marks a major milestone in India-EU economic ties, aiming to expand trade and investment, improve market access, and strengthen economic cooperation between the two sides.\n\nHave you been following this trade deal? 👇",
+   "tags": [
+    "India EU trade deal",
+    "Narendra Modi Brussels",
+    "Tamil Nadu business news",
+    "Chennai global trade",
+    "India EU Free Trade Agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhBO35YS0zU": {
+   "source": "indiatoday",
+   "createdUtc": 1797445236,
+   "code": "DhBO35YS0zU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhBNnWNjVcF": {
+   "source": "indiatoday",
+   "createdUtc": 1797444535,
+   "code": "DhBNnWNjVcF",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "Modi Hails India-EU Pact"
+   ],
+   "sub": "PM says partnership opens new avenues for technology",
+   "photo": "Global trade meeting flags",
+   "caption": "🌍 'Cooperation over barriers' is the message coming out of Brussels!\n\n🇮🇳 Prime Minister Narendra Modi stated that India and the European Union chose partnership amid global conflicts, economic uncertainty, and supply chain disruptions.\n\n🔬 Speaking after the signing of the trade agreement, Modi highlighted India's participation in the EU's Horizon Europe research programme to boost collaboration among startups and scientists.\n\nHow will this impact local research and startups? 👇",
+   "tags": [
+    "PM Modi India EU deal",
+    "Horizon Europe research",
+    "Global trade agreement",
+    "Chennai news today",
+    "Tamil Nadu business news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhBIqehyLow": {
+   "source": "indiatoday",
+   "createdUtc": 1797441979,
+   "code": "DhBIqehyLow",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhBHQeHiD6G": {
+   "source": "abpnadu",
+   "createdUtc": 1797441349,
+   "code": "DhBHQeHiD6G",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23855,5 +23915,5 @@
    "synced": true
   }
  ],
- "cursor": 11
+ "cursor": 14
 }
