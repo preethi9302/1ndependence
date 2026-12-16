@@ -1,72 +1,5 @@
 {
  "posts": {
-  "Dg4BtAZIpSZ": {
-   "source": "sunnews",
-   "createdUtc": 1797136304,
-   "code": "Dg4BtAZIpSZ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: injury to a forest ranger caused by an animal, involving injury details."
-  },
-  "Dg4BZgpIVMC": {
-   "source": "sunnews",
-   "createdUtc": 1797136275,
-   "code": "Dg4BZgpIVMC",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "traffic",
-   "head": [
-    "Vandalur Road Open"
-   ],
-   "sub": "Vandalur-Kelambakkam road reopens after tiger captured.",
-   "photo": "empty highway road Chennai",
-   "caption": "🛣️ The Vandalur-Kelambakkam main road has been reopened for public transport after remaining closed for six days following the tiger escape.\n\n📍 Traffic movement has now resumed normally in the area after the captured tiger T37 operation concluded.\n\nDid this road closure affect your daily commute? 👇",
-   "tags": [
-    "Vandalur Kelambakkam road",
-    "Chennai traffic",
-    "Vandalur tiger",
-    "Chennai news today",
-    "Tamil Nadu transport"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg4AKaZoS7b": {
-   "source": "sunnews",
-   "createdUtc": 1797135537,
-   "code": "Dg4AKaZoS7b",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4CXJYJ3ap": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797136686,
-   "code": "Dg4CXJYJ3ap",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4BhaHJNpQ": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797136247,
-   "code": "Dg4BhaHJNpQ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Dull or procedural"
-  },
-  "Dg4BWdgpbxg": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797136118,
-   "code": "Dg4BWdgpbxg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4Gb4KkikV": {
    "source": "thanthitv",
    "createdUtc": 1797138813,
@@ -124,14 +57,6 @@
    "status": "skipped",
    "reason": "Routine political criticism and statement"
   },
-  "Dg4CjEajHm9": {
-   "source": "thanthitv",
-   "createdUtc": 1797136743,
-   "code": "Dg4CjEajHm9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political meeting preparation"
-  },
   "Dg4Eo5KzgvB": {
    "source": "newindianexpress",
    "createdUtc": 1797137948,
@@ -139,42 +64,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Same story from several channels is posted once"
-  },
-  "Dg4CcKkzBDM": {
-   "source": "newindianexpress",
-   "createdUtc": 1797136689,
-   "code": "Dg4CcKkzBDM",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "national",
-   "head": [
-    "Modi Trump G20 Meet Set"
-   ],
-   "sub": "PM Modi and US President Trump to meet at G20.",
-   "photo": "G20 summit flag",
-   "caption": "🤝 Prime Minister Narendra Modi and US President Donald Trump are set to meet!\n\n🇺🇸 Donald Trump confirmed on Saturday that he will hold a bilateral meeting with PM Modi on the sidelines of the G20 Leaders' Summit in Miami next week.\n\n📈 Both countries are currently pushing to finalize a long-pending trade agreement.\n\nAre you following the G20 summit developments? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Donald Trump",
-    "India US trade",
-    "Chennai national news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg4BsXKzto8": {
-   "source": "newindianexpress",
-   "createdUtc": 1797136297,
-   "code": "Dg4BsXKzto8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Opinion column and general analysis piece"
   },
   "Dg4FlFGCfGR": {
    "source": "newstamil24x7digital",
@@ -289,22 +178,6 @@
    "rising": true,
    "status": "unjudged"
   },
-  "Dg4BommEeHw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797136302,
-   "code": "Dg4BommEeHw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4Bg47FEIY": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797136226,
-   "code": "Dg4Bg47FEIY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4H88fMDfg": {
    "source": "news7tamil",
    "createdUtc": 1797139578,
@@ -333,14 +206,6 @@
    "source": "news7tamil",
    "createdUtc": 1797137636,
    "code": "Dg4EQB_MUab",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3_95chV4k": {
-   "source": "news7tamil",
-   "createdUtc": 1797135441,
-   "code": "Dg3_95chV4k",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -527,14 +392,6 @@
    "source": "indiatoday",
    "createdUtc": 1797138100,
    "code": "Dg4FIwOCLth",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4CpynGAAB": {
-   "source": "indiatoday",
-   "createdUtc": 1797136798,
-   "code": "Dg4CpynGAAB",
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
@@ -786,14 +643,6 @@
    "status": "skipped",
    "reason": "National/International news without direct impact on daily life in Tamil Nadu."
   },
-  "Dg33TFqElXm": {
-   "source": "timesofindia",
-   "createdUtc": 1797136202,
-   "code": "Dg33TFqElXm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Happened in Odisha; no direct connection to Tamil Nadu."
-  },
   "Dg4PTTRhtjF": {
    "source": "ndtv",
    "createdUtc": 1797143404,
@@ -809,14 +658,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu."
-  },
-  "Dg4ATCRP90c": {
-   "source": "ndtv",
-   "createdUtc": 1797135602,
-   "code": "Dg4ATCRP90c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate topic and lacks local relevance to Tamil Nadu."
   },
   "Dg3whePBn-z": {
    "source": "hindustantimes",
@@ -905,22 +746,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Opinion piece/editorial content"
-  },
-  "Dg4BonUFkvR": {
-   "source": "hindustantimes",
-   "createdUtc": 1797136304,
-   "code": "Dg4BonUFkvR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Tech promo/feature without local news hook"
-  },
-  "Dg38aVaH9mb": {
-   "source": "hindustantimes",
-   "createdUtc": 1797135302,
-   "code": "Dg38aVaH9mb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Delhi traffic accident statistics report"
   },
   "Dg4NJ5pCXON": {
    "source": "indianexpress",
@@ -22358,6 +22183,277 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "thirumullaivoyal-bike-showroom-fire"
+  },
+  "Dg_xBIeFsxK": {
+   "source": "thanthitv",
+   "createdUtc": 1797395988,
+   "code": "Dg_xBIeFsxK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_wiOMlnD2": {
+   "source": "thanthitv",
+   "createdUtc": 1797395734,
+   "code": "Dg_wiOMlnD2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_wbvzgiBh": {
+   "source": "thanthitv",
+   "createdUtc": 1797395708,
+   "code": "Dg_wbvzgiBh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_wbnFlp86": {
+   "source": "thanthitv",
+   "createdUtc": 1797395680,
+   "code": "Dg_wbnFlp86",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-drop-december",
+   "scene": "business",
+   "head": [
+    "Gold Rate Drops Rs 120"
+   ],
+   "sub": "Gold price drops to Rs 93,680 per sovereign",
+   "photo": "gold jewellery",
+   "caption": "📉 Gold price drops!\n\n🟨 Gold price has decreased by Rs 120 per sovereign.\n\n🪙 One gram of gold is sold at Rs 11,710 and one sovereign at Rs 93,680.\n\n⚪ Silver price remains unchanged, sold at Rs 1,75,000 per kilogram.\n\nHave you noticed changes in gold prices recently? 👇",
+   "tags": [
+    "gold price today",
+    "Chennai gold rate",
+    "Tamil Nadu business",
+    "gold rate drop",
+    "silver price today"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg_wG8PHInD": {
+   "source": "thanthitv",
+   "createdUtc": 1797395538,
+   "code": "Dg_wG8PHInD",
+   "rising": false,
+   "status": "skipped",
+   "reason": "chattisgarh-tribal-protest"
+  },
+  "Dg_wHbVlRwQ": {
+   "source": "thanthitv",
+   "createdUtc": 1797395535,
+   "code": "Dg_wHbVlRwQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_upJVjzYp": {
+   "source": "thanthitv",
+   "createdUtc": 1797394743,
+   "code": "Dg_upJVjzYp",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "BCCI Changes IPL 2027 List"
+   ],
+   "sub": "18 new players added and 4 removed for mini auction",
+   "photo": "cricket stadium match",
+   "caption": "🏏 Major changes in IPL 2027 mini auction!\n\n📋 BCCI has made sudden changes to the IPL 2027 mini auction list in Goa.\n\n➕ A total of 18 new players have been freshly added to the auction pool.\n\n❌ Meanwhile, 4 players have been removed from the list.\n\nAre you excited for the upcoming IPL auction? 👇",
+   "tags": [
+    "IPL auction 2027",
+    "BCCI updates",
+    "Cricket news",
+    "Chennai Super Kings",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_ugzvD8cP": {
+   "source": "thanthitv",
+   "createdUtc": 1797394675,
+   "code": "Dg_ugzvD8cP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "BCCI Changes IPL 2027 List"
+   ],
+   "sub": "18 new players added and 4 removed for mini auction",
+   "photo": "cricket stadium match",
+   "caption": "🏏 Major changes in IPL 2027 mini auction!\n\n📋 BCCI has made sudden changes to the IPL 2027 mini auction list in Goa.\n\n➕ A total of 18 new players have been freshly added to the auction pool.\n\n❌ Meanwhile, 4 players have been removed from the list.\n\nAre you excited for the upcoming IPL auction? 👇",
+   "tags": [
+    "IPL auction 2027",
+    "BCCI updates",
+    "Cricket news",
+    "Chennai Super Kings",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_ivvJqZx8": {
+   "source": "newindianexpress",
+   "createdUtc": 1797388507,
+   "code": "Dg_ivvJqZx8",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-us-trade-deal",
+   "scene": "business",
+   "head": [
+    "India-US Trade Deal"
+   ],
+   "sub": "Talks concluded for an Interim Bilateral Agreement",
+   "photo": "international flags meeting",
+   "caption": "🤝 India and the US have reached a major trade milestone!\n\n🇺🇸 Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement on December 14, 2026, marking the substantial conclusion of talks on an Interim Bilateral Trade Agreement.\n\n📍 The signing took place in Doral, Florida, on the sidelines of the G20 Leaders Summit, in the presence of Prime Minister Narendra Modi and US President Donald Trump.\n\n📈 Negotiations for the pact originally began on February 13, 2025.\n\nWhat does this mean for global trade? 👇",
+   "tags": [
+    "India US trade deal",
+    "Tamil Nadu business",
+    "Narendra Modi",
+    "Donald Trump",
+    "Chennai business news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg_lf9bAF4O": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797389978,
+   "code": "Dg_lf9bAF4O",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_kofWCE3e": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797389570,
+   "code": "Dg_kofWCE3e",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_j2KQjgWJ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797389134,
+   "code": "Dg_j2KQjgWJ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "viluppuram-amman-idol",
+   "scene": "general",
+   "head": [
+    "Amman Idol Opens Eyes"
+   ],
+   "sub": "Devotees throng a temple in Viluppuram district",
+   "photo": "Hindu temple statue",
+   "caption": "👁️ Did an Amman idol open its eyes in Viluppuram?\n\n🙏 Devotees gathered in large numbers to witness the Vishnu Durga Amman statue at the Gnanavinayagar Temple in the Maharajapuram area of Viluppuram district after reports spread that the idol appeared to open its eyes.\n\n📍 Hundreds of believers visited the temple to offer prayers and catch a glimpse of the deity.\n\n✨ Have you visited this temple yet? 👇",
+   "tags": [
+    "Viluppuram news",
+    "Tamil Nadu temple",
+    "Amman idol",
+    "Viluppuram temple",
+    "Tamil Nadu news"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg_jVADlaDx": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797388847,
+   "code": "Dg_jVADlaDx",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Same story from several channels is posted once"
+  },
+  "Dg_i-SWkyyK": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797388624,
+   "code": "Dg_i-SWkyyK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_ifr_BEdj": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797388377,
+   "code": "Dg_ifr_BEdj",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "chennai-water-shortage-warning",
+   "scene": "general",
+   "head": [
+    "Chennai Water Warning"
+   ],
+   "sub": "Only one-third water left in city reservoirs",
+   "photo": "dry lake reservoir",
+   "caption": "💧 Will the Chief Minister wake up before a severe water crisis hits Chennai?\n\n⚠️ Leader of the Opposition Udhayanidhi Stalin has warned that Chennai's key drinking water reservoirs currently hold only one-third of their total capacity.\n\n📍 The warning comes amid rising concerns over future drinking water supply in the capital city of Tamil Nadu.\n\n❓ Are you worried about water storage levels in your area? 👇",
+   "tags": [
+    "Chennai water crisis",
+    "Tamil Nadu news",
+    "Udhayanidhi Stalin",
+    "Chennai reservoirs",
+    "Chennai water supply"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "politics"
+   ]
+  },
+  "Dg_hbPZySQu": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797387816,
+   "code": "Dg_hbPZySQu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "general-autonomy-military-robots",
+   "scene": "general",
+   "head": [
+    "Armed Robots for Army"
+   ],
+   "sub": "Bengaluru firm unveils 'Tara' military robots",
+   "photo": "advanced humanoid robot",
+   "caption": "🤖 Armed humanoid robots designed for Indian soldiers!\n\n🛡️ Bengaluru-based firm General Autonomy showcased its armed humanoid robots named 'Tara' at an Indian Army event held in Delhi.\n\n📍 The robots are built to assist military personnel with surveillance, patrolling, and high-risk operations to prevent danger to human lives.\n\nHave you seen advanced tech like this before? 👇",
+   "tags": [
+    "Indian Army",
+    "Military robots",
+    "Tamil Nadu technology",
+    "Chennai tech",
+    "Defence technology"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_hIbbFRko": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797387764,
+   "code": "Dg_hIbbFRko",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23574,5 +23670,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
