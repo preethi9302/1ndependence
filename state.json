@@ -21431,7 +21431,7 @@
    "createdUtc": 1797411348,
    "code": "DhAORLeSOeI",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "india-eu-trade-agreement",
    "scene": "business",
@@ -22587,14 +22587,6 @@
  },
  "published": [
   {
-   "id": "Dg4VwAFxED2",
-   "mediaId": "17983862966917000",
-   "story": "chennai-auto-protest",
-   "source": "polimernews",
-   "scene": "traffic",
-   "at": 1797155232
-  },
-  {
    "id": "Dg4oTimFM6O",
    "mediaId": "18040242215906322",
    "story": "mettupalayam-elephant-camp",
@@ -22769,6 +22761,14 @@
    "source": "puthiyathalaimurai",
    "scene": "cricket",
    "at": 1797414411
+  },
+  {
+   "id": "DhAORLeSOeI",
+   "mediaId": "18114937865234898",
+   "story": "india-eu-trade-agreement",
+   "source": "indiatoday",
+   "scene": "business",
+   "at": 1797421553
   }
  ],
  "log": [
@@ -23838,6 +23838,17 @@
    "proofUrl": "",
    "permalink": "https://www.instagram.com/p/DhAUI6JjRU4/",
    "synced": true
+  },
+  {
+   "number": 98,
+   "at": 1797421553,
+   "headline": "PM Modi Arrives in Brussels",
+   "caption": "✈️ Prime Minister Narendra Modi has arrived in Brussels, Belgium, on the final leg of his four-nation tour.\n\n📍 He was received by Belgian Deputy Prime Minister Maxime Prévot upon his arrival.\n\n🌍 The visit precedes the signing of the landmark India-EU Free Trade Agreement, known as the 'Mother of All Deals', expected to unite a market of two billion people.\n\n❓ How will this massive trade deal impact the economy? 👇\n\n[India EU Trade Deal, PM Modi Brussels, Free Trade Agreement, Chennai business news, Tamil Nadu economy]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
+   "source": "India Today",
+   "sourceUrl": "https://www.instagram.com/p/DhAORLeSOeI/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797421541/rrih3yztmlnaguejxpu5.jpg",
+   "permalink": "https://www.instagram.com/p/DhAhw6voPha/",
+   "synced": false
   }
  ],
  "cursor": 9
