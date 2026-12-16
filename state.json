@@ -1,56 +1,5 @@
 {
  "posts": {
-  "Dg3whePBn-z": {
-   "source": "hindustantimes",
-   "createdUtc": 1797145204,
-   "code": "Dg3whePBn-z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Opinion piece/show clip about James Bond and Cambridge Union"
-  },
-  "Dg4RangvY3l": {
-   "source": "hindustantimes",
-   "createdUtc": 1797144540,
-   "code": "Dg4RangvY3l",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo/roundup post for real estate stories"
-  },
-  "Dg4T0coO8pi": {
-   "source": "timesnow",
-   "createdUtc": 1797145799,
-   "code": "Dg4T0coO8pi",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensory topic involving security and infiltration threats outside Tamil Nadu"
-  },
-  "Dg4RklHHyZb": {
-   "source": "timesnow",
-   "createdUtc": 1797144653,
-   "code": "Dg4RklHHyZb",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India & Canada Conclude CEPA"
-   ],
-   "sub": "Piyush Goyal calls the agreement balanced and robust.",
-   "photo": "trade agreement handshake documents",
-   "caption": "🤝 India and Canada have successfully concluded the Comprehensive Economic Partnership Agreement (CEPA)!\n\n💼 Union Minister Piyush Goyal stated that both countries crossed the hump well in time to deliver a robust, fair, and balanced agreement.\n\n🌐 The minister added that the deal respects the sensitivities of both economies and highlights their economic complementarity.\n\n📈 How do you think this trade agreement will impact businesses? 👇",
-   "tags": [
-    "India Canada trade",
-    "Piyush Goyal",
-    "CEPA agreement",
-    "Tamil Nadu business",
-    "Chennai economy"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg4XP2sCPbD": {
    "source": "cnnnews18",
    "createdUtc": 1797147595,
@@ -74,23 +23,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4S-U1hLXs": {
-   "source": "cnnnews18",
-   "createdUtc": 1797145433,
-   "code": "Dg4S-U1hLXs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4SZ6xuyzT": {
-   "source": "cnnnews18",
-   "createdUtc": 1797145060,
-   "code": "Dg4SZ6xuyzT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "bengaluru-airport-ganja-bust"
   },
   "Dg4XoyCBRV5": {
    "source": "polimernews",
@@ -249,46 +181,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg4TaOeIg4t": {
-   "source": "sunnews",
-   "createdUtc": 1797145659,
-   "code": "Dg4TaOeIg4t",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg4TTpMCcrf": {
-   "source": "sunnews",
-   "createdUtc": 1797145531,
-   "code": "Dg4TTpMCcrf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Crime accusations"
-  },
-  "Dg4Sop4oaJe": {
-   "source": "sunnews",
-   "createdUtc": 1797145182,
-   "code": "Dg4Sop4oaJe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4SXsYo2BV": {
-   "source": "sunnews",
-   "createdUtc": 1797145042,
-   "code": "Dg4SXsYo2BV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4RhdvIW82": {
-   "source": "sunnews",
-   "createdUtc": 1797144675,
-   "code": "Dg4RhdvIW82",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive-topics-or-politics-skip"
-  },
   "Dg4XPm7Euo3": {
    "source": "the_hindu",
    "createdUtc": 1797147593,
@@ -296,14 +188,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4Rb_OCXfg": {
-   "source": "the_hindu",
-   "createdUtc": 1797144625,
-   "code": "Dg4Rb_OCXfg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
   },
   "Dg4Z9bzpyOX": {
    "source": "puthiyathalaimurai",
@@ -476,34 +360,6 @@
     "politics"
    ]
   },
-  "Dg4TLa2Tygg": {
-   "source": "newindianexpress",
-   "createdUtc": 1797145509,
-   "code": "Dg4TLa2Tygg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Rescued"
-   ],
-   "sub": "Minister shares first video after capture",
-   "photo": "tiger in enclosure zoo",
-   "caption": "🐅 Tamil Nadu Minister R.V. Ranjithkumar shares the first video of the rescued Vandalur tiger following its successful capture.\n\n📹 The footage provides a first look at the animal after the intense search and rescue operation conducted by forest department officials near Vandalur.\n\n🐾 Were you following this major rescue operation? 👇",
-   "tags": [
-    "Vandalur zoo tiger",
-    "Chennai wildlife rescue",
-    "Tamil Nadu Minister",
-    "Tiger rescue Chennai",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "Dg4cv1oz0li": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797150693,
@@ -653,22 +509,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4UGFeh4K6": {
-   "source": "thenewsminute",
-   "createdUtc": 1797145944,
-   "code": "Dg4UGFeh4K6",
-   "rising": true,
-   "status": "skipped",
-   "reason": "low appeal film festival feature"
-  },
-  "Dg4SGDmtuWb": {
-   "source": "thenewsminute",
-   "createdUtc": 1797144981,
-   "code": "Dg4SGDmtuWb",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo for show episode"
   },
   "Dg4hqF3BYE4": {
    "source": "news7tamil",
@@ -22486,6 +22326,284 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine"
+  },
+  "DhABylSvCQu": {
+   "source": "cnnnews18",
+   "createdUtc": 1797404785,
+   "code": "DhABylSvCQu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhABY4iBpU1": {
+   "source": "cnnnews18",
+   "createdUtc": 1797404575,
+   "code": "DhABY4iBpU1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAAQaziO9a": {
+   "source": "cnnnews18",
+   "createdUtc": 1797403977,
+   "code": "DhAAQaziO9a",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_9sj4viyJ": {
+   "source": "cnnnews18",
+   "createdUtc": 1797402637,
+   "code": "Dg_9sj4viyJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "Dg_9MEPiJk9": {
+   "source": "cnnnews18",
+   "createdUtc": 1797402368,
+   "code": "Dg_9MEPiJk9",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_2qb5CBji": {
+   "source": "cnnnews18",
+   "createdUtc": 1797398947,
+   "code": "Dg_2qb5CBji",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime news involves sensitive topics"
+  },
+  "Dg_1wc9pZB7": {
+   "source": "cnnnews18",
+   "createdUtc": 1797398476,
+   "code": "Dg_1wc9pZB7",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg_0ytqtUYv": {
+   "source": "cnnnews18",
+   "createdUtc": 1797397970,
+   "code": "Dg_0ytqtUYv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhACsnUGL8K": {
+   "source": "polimernews",
+   "createdUtc": 1797405257,
+   "code": "DhACsnUGL8K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhACOU0GCNQ": {
+   "source": "polimernews",
+   "createdUtc": 1797405009,
+   "code": "DhACOU0GCNQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhACJ56JUy5": {
+   "source": "polimernews",
+   "createdUtc": 1797404976,
+   "code": "DhACJ56JUy5",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhAA-UnFETU": {
+   "source": "polimernews",
+   "createdUtc": 1797404375,
+   "code": "DhAA-UnFETU",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "yelagiri-natural-christmas-tree",
+   "scene": "general",
+   "head": [
+    "25-ft Eco Christmas Tree"
+   ],
+   "sub": "Built with 500 pots and green sprouts in Tirupattur.",
+   "photo": "Christmas tree decorated",
+   "caption": "🎄 A unique 25-foot natural Christmas tree has been created using 500 pots and lakhs of green grain sprouts to beat artificial decorations!\n\n📍 The eco-friendly display has been set up at A.R. Thanga Kottai in Yelagiri Hills, Tirupattur district.\n\n🌿 The structure features lush green sprouts replacing standard plastic ornaments and decorations.\n\nHave you seen this unique tree in your area? 👇",
+   "tags": [
+    "Tirupattur",
+    "Yelagiri Hills",
+    "Christmas tree",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhAAkatGMmz": {
+   "source": "polimernews",
+   "createdUtc": 1797404141,
+   "code": "DhAAkatGMmz",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "liam-livingstone-ipl-retirement",
+   "scene": "cricket",
+   "head": [
+    "Liam Livingstone Retires"
+   ],
+   "sub": "Announces retirement from the Indian Premier League.",
+   "photo": "cricket player smiling",
+   "caption": "🏏 Cricketer Liam Livingstone has announced his retirement from the Indian Premier League (IPL).\n\n🏟️ The decision marks an end to his career in the cash-rich T20 league.\n\nWhat are your thoughts on this sudden exit? 👇",
+   "tags": [
+    "Liam Livingstone",
+    "IPL",
+    "IPL auction",
+    "Chennai Super Kings",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg__xpqGDoQ": {
+   "source": "polimernews",
+   "createdUtc": 1797403725,
+   "code": "Dg__xpqGDoQ",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "Avesh Khan Joins CSK"
+   ],
+   "sub": "Fast bowler signed during the IPL mini auction.",
+   "photo": "cricket stadium lights",
+   "caption": "⚡ Fast bowler Avesh Khan has been acquired by Chennai Super Kings (CSK) for the upcoming season.\n\n🏟️ The selection took place during the ongoing IPL mini-auction.\n\nHow will this addition strengthen the team? 👇",
+   "tags": [
+    "Avesh Khan",
+    "CSK",
+    "IPL auction",
+    "Chennai Super Kings",
+    "Tamil Nadu sports"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg__JW5kzPe": {
+   "source": "polimernews",
+   "createdUtc": 1797403442,
+   "code": "Dg__JW5kzPe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_-a5uFblL": {
+   "source": "polimernews",
+   "createdUtc": 1797403042,
+   "code": "Dg_-a5uFblL",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "droupadi-murmu-rameswaram-visit",
+   "scene": "general",
+   "head": [
+    "President Murmu in Madurai"
+   ],
+   "sub": "Takes helicopter to Rameswaram temple darshan.",
+   "photo": "helicopter on helipad",
+   "caption": "🚁 President Droupadi Murmu arrived in Madurai and took a helicopter to reach Rameswaram.\n\n🛕 She is set to have a special darshan at the Ramanathaswamy Temple.\n\nWhat do you think of her itinerary? 👇",
+   "tags": [
+    "Droupadi Murmu",
+    "Madurai",
+    "Rameswaram",
+    "Tamil Nadu news",
+    "Chennai seithigal"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhACl-hIiJH": {
+   "source": "sunnews",
+   "createdUtc": 1797405205,
+   "code": "DhACl-hIiJH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhACP8BIn3o": {
+   "source": "sunnews",
+   "createdUtc": 1797405026,
+   "code": "DhACP8BIn3o",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhABog7o1Gh": {
+   "source": "sunnews",
+   "createdUtc": 1797404702,
+   "code": "DhABog7o1Gh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhABfe2o1-o": {
+   "source": "sunnews",
+   "createdUtc": 1797404629,
+   "code": "DhABfe2o1-o",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhABSjsolD9": {
+   "source": "sunnews",
+   "createdUtc": 1797404563,
+   "code": "DhABSjsolD9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAAZbxoTpo": {
+   "source": "sunnews",
+   "createdUtc": 1797404054,
+   "code": "DhAAZbxoTpo",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vck-ravikumar-delimitation",
+   "scene": "politics",
+   "head": [
+    "Puducherry Passes Bill"
+   ],
+   "sub": "Assembly approves the delimitation bill.",
+   "photo": "government assembly hall",
+   "caption": "📜 The Puducherry Legislative Assembly has officially granted approval to the delimitation bill.\n\n🏛️ The decision was passed during the recent assembly session in the Union Territory.\n\nWhat do you think about this new move? 👇",
+   "tags": [
+    "Puducherry",
+    "Delimitation Bill",
+    "Tamil Nadu politics",
+    "Chennai news today",
+    "legislative assembly"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "breaking"
+   ]
+  },
+  "Dg__U6Fh-tX": {
+   "source": "sunnews",
+   "createdUtc": 1797403508,
+   "code": "Dg__U6Fh-tX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg__Vz1In9H": {
+   "source": "sunnews",
+   "createdUtc": 1797403500,
+   "code": "Dg__Vz1In9H",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23713,5 +23831,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
