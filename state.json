@@ -1,101 +1,5 @@
 {
  "posts": {
-  "Dg42A84goaT": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797163766,
-   "code": "Dg42A84goaT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg42DaJDLWP": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797163766,
-   "code": "Dg42DaJDLWP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tesla-elon-musk-vision",
-   "scene": "business",
-   "head": [
-    "Tesla's New Vision Feature"
-   ],
-   "sub": "Elon Musk praises the new car vision capability.",
-   "photo": "Tesla electric car driving",
-   "caption": "🚗 An advanced new feature has been introduced in Tesla cars!\n\n🤖 Elon Musk stated that Tesla cars now feature vision beyond human capability, capable of precisely detecting road lines and preceding vehicles even in dense fog.\n\n✨ The announcement has caught global attention for its technological advancement.\n\nHave you tested advanced driver assistance features? 👇",
-   "tags": [
-    "Tesla car tech",
-    "Elon Musk news",
-    "Tamil Nadu tech updates",
-    "Chennai gadget news",
-    "global auto news"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg40PW4jOG8": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797162799,
-   "code": "Dg40PW4jOG8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)",
-   "story": "gaza-miracle-baby"
-  },
-  "Dg40Imijks5": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797162772,
-   "code": "Dg40Imijks5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "uthangarai-building-collapse"
-  },
-  "Dg40BnwiQq3": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797162684,
-   "code": "Dg40BnwiQq3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
-   "story": "udhayanidhi-effigy-chennai"
-  },
-  "Dg4zwUCiUVG": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797162542,
-   "code": "Dg4zwUCiUVG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
-   "story": "udhayanidhi-effigy-chennai"
-  },
-  "Dg4zd3Sk5aw": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797162423,
-   "code": "Dg4zd3Sk5aw",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "mettupalayam-elephant-camp",
-   "scene": "general",
-   "head": [
-    "Temple Elephant Camp Starts"
-   ],
-   "sub": "Rejuvenation camp for temple elephants begins tomorrow.",
-   "photo": "elephant in forest camp",
-   "caption": "🐘 The rejuvenation camp for temple elephants is set to begin tomorrow, December 14, in Mettupalayam!\n\n❤️ Devotees emotionally bid farewell to Kalyani, the temple elephant of Perur Pateeswarar Temple in Coimbatore, as she left for the camp.\n\n✨ The annual camp aims to provide rest and specialized care for temple pachyderms from across the state.\n\nHave you ever visited a temple elephant camp? 👇",
-   "tags": [
-    "Mettupalayam elephant camp",
-    "Coimbatore temple elephants",
-    "Tamil Nadu wildlife news",
-    "Chennai animal welfare",
-    "Tamil Nadu tourism"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg45k4wBogK": {
    "source": "news7tamil",
    "createdUtc": 1797165594,
@@ -173,22 +77,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg42H8UBu1U": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797163868,
-   "code": "Dg42H8UBu1U",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg41Y1yBZmF": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797163489,
-   "code": "Dg41Y1yBZmF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg43N52DXHG": {
    "source": "indiatoday",
    "createdUtc": 1797164356,
@@ -196,93 +84,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg41igtmPNc": {
-   "source": "indiatoday",
-   "createdUtc": 1797163477,
-   "code": "Dg41igtmPNc",
-   "rising": true,
-   "status": "published",
-   "appeal": 3,
-   "story": "virat-kohli-century-anushka",
-   "scene": "cricket",
-   "head": [
-    "Kohli's Century Praised"
-   ],
-   "sub": "Anushka Sharma praised Virat Kohli's ODI century.",
-   "photo": "cricket bat stadium",
-   "caption": "🏏 Did you see this special social media reaction after the match? \n\n❤️ Bollywood actor Anushka Sharma reacted to Virat Kohli's brilliant century by praising him on her Instagram Story with the message 'Class is permanent'. \n\n🏏 She applauded her husband's impressive batting performance and consistency during the first ODI match against Sri Lanka.\n\nWhat is your favourite Virat Kohli innings? 👇\n\n[Virat Kohli century, Anushka Sharma, IND vs SL ODI, Chennai cricket news, Tamil Nadu sports]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
-   "tags": [
-    "Virat Kohli century",
-    "Anushka Sharma",
-    "IND vs SL ODI",
-    "Chennai cricket news",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg41igtmPNc.jpg",
-   "photoPage": "https://www.flickr.com/photos/40837632@N05/5756500202",
-   "credit": "Photo: Gareth1953 All Right Now · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797169543/hghg2vky8yzxlnsgfzqj.jpg",
-   "publishingAt": 1797169476
-  },
-  "Dg4z_Weyr3y": {
-   "source": "indiatoday",
-   "createdUtc": 1797162711,
-   "code": "Dg4z_Weyr3y",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "virat-kohli-century-anushka",
-   "scene": "cricket",
-   "head": [
-    "Kohli Hits 56th Century"
-   ],
-   "sub": "Virat Kohli smashed his 56th ODI century in 83 balls.",
-   "photo": "cricket bat stadium",
-   "caption": "🏏 Did you witness this record-breaking knock on the field? \n\n💪 Virat Kohli smashed his 56th ODI century in just 83 balls during the first ODI against Sri Lanka.\n\n🤝 His brilliant partnership with Rohit Sharma strengthened India's innings as Kohli continued his impressive run in international cricket.\n\nDid you watch this innings live? 👇",
-   "tags": [
-    "Virat Kohli century",
-    "IND vs SL ODI",
-    "Team India cricket",
-    "Chennai cricket fans",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg4zl6gSkuS": {
-   "source": "indiatoday",
-   "createdUtc": 1797162493,
-   "code": "Dg4zl6gSkuS",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "modi-canada-visit",
-   "scene": "national",
-   "head": [
-    "Modi's Drink Choice"
-   ],
-   "sub": "PM Modi raised a toast with yellow juice in Ottawa.",
-   "photo": "banquet dinner glass",
-   "caption": "🌍 Did this international state dinner moment catch your eye? \n\n🥤 Prime Minister Narendra Modi's decision to raise a toast with 'yellow juice' instead of alcohol at a state dinner in Ottawa has caught internet attention.\n\n🇨🇦 The viral clip shows Modi clinking glasses with Canadian Prime Minister Mark Carney and other dignitaries during the December 12 banquet, with social media users praising his choice.\n\nWhat do you think of this viral moment? 👇",
-   "tags": [
-    "Narendra Modi Canada",
-    "PM Modi visit",
-    "India Canada news",
-    "Chennai national news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
   },
   "Dg49ZgPGZ1j": {
    "source": "abpnadu",
@@ -332,22 +133,6 @@
    "status": "skipped",
    "reason": "Caption too vague to tell what happened"
   },
-  "Dg41_qMD4Bx": {
-   "source": "abpnadu",
-   "createdUtc": 1797163742,
-   "code": "Dg41_qMD4Bx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dg41i61p09X": {
-   "source": "abpnadu",
-   "createdUtc": 1797163481,
-   "code": "Dg41i61p09X",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dg47ibHTkdg": {
    "source": "jayaplusnews",
    "createdUtc": 1797166625,
@@ -396,23 +181,6 @@
    "status": "skipped",
    "reason": "Caption too vague to tell what happened"
   },
-  "Dg42fA9zhCa": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797164062,
-   "code": "Dg42fA9zhCa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "alanganallur-dmk-protest"
-  },
-  "Dg41p0cTwcn": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797163566,
-   "code": "Dg41p0cTwcn",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg476L1EppS": {
    "source": "timesofindia",
    "createdUtc": 1797166802,
@@ -453,14 +221,6 @@
    "status": "skipped",
    "reason": "Cultural video report without local Chennai or Tamil Nadu significance"
   },
-  "Dg41Axjh11e": {
-   "source": "ndtv",
-   "createdUtc": 1797163205,
-   "code": "Dg41Axjh11e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "News from Jammu and Kashmir, not relevant to Chennai or Tamil Nadu"
-  },
   "Dg4sd7En89a": {
    "source": "hindustantimes",
    "createdUtc": 1797167702,
@@ -476,14 +236,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Viral video clip / social media buzz"
-  },
-  "Dg4qtw-H8Jl": {
-   "source": "hindustantimes",
-   "createdUtc": 1797162302,
-   "code": "Dg4qtw-H8Jl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "National memorial event in New Delhi without Chennai or Tamil Nadu local impact"
   },
   "Dg44dxRJ6fZ": {
    "source": "indianexpress",
@@ -516,23 +268,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg4zVnKSYKN": {
-   "source": "timesnow",
-   "createdUtc": 1797162758,
-   "code": "Dg4zVnKSYKN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "No local Chennai or Tamil Nadu relevance, routine national political party meeting in Bihar."
-  },
-  "Dg4zbOyyD7h": {
-   "source": "timesnow",
-   "createdUtc": 1797162371,
-   "code": "Dg4zbOyyD7h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-telangana-fir"
-  },
   "Dg49XGeIEM9": {
    "source": "cnnnews18",
    "createdUtc": 1797167577,
@@ -555,29 +290,6 @@
    "code": "Dg45PKqiP2x",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg42YcQCCTK": {
-   "source": "cnnnews18",
-   "createdUtc": 1797163918,
-   "code": "Dg42YcQCCTK",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg42DMGgNEV": {
-   "source": "cnnnews18",
-   "createdUtc": 1797163747,
-   "code": "Dg42DMGgNEV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4034toLgE": {
-   "source": "cnnnews18",
-   "createdUtc": 1797163127,
-   "code": "Dg4034toLgE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)"
   },
   "Dg5C4ksDkIB": {
    "source": "polimernews",
@@ -746,14 +458,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "chrompet-christmas-rally"
-  },
-  "Dg41ahCiGk9": {
-   "source": "the_hindu",
-   "createdUtc": 1797163500,
-   "code": "Dg41ahCiGk9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "This post contains political criticism and allegations, which do not meet the criteria for urgent alerts or high-impact daily life effects under current guidelines."
   },
   "Dg5GJhcp4fX": {
    "source": "puthiyathalaimurai",
@@ -22583,6 +22287,189 @@
    "code": "DhAPG2MN6jV",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhAkz3ahBRS": {
+   "source": "news7tamil",
+   "createdUtc": 1797423143,
+   "code": "DhAkz3ahBRS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAkYjdvb8r": {
+   "source": "news7tamil",
+   "createdUtc": 1797422951,
+   "code": "DhAkYjdvb8r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAjukniWcE": {
+   "source": "news7tamil",
+   "createdUtc": 1797422608,
+   "code": "DhAjukniWcE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAi5wXhrJ3": {
+   "source": "news7tamil",
+   "createdUtc": 1797422141,
+   "code": "DhAi5wXhrJ3",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAg9r2hRs_": {
+   "source": "news7tamil",
+   "createdUtc": 1797421126,
+   "code": "DhAg9r2hRs_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAgKC5S24B": {
+   "source": "news7tamil",
+   "createdUtc": 1797420730,
+   "code": "DhAgKC5S24B",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAgD4qhN9M": {
+   "source": "news7tamil",
+   "createdUtc": 1797420652,
+   "code": "DhAgD4qhN9M",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAfxqKhx42": {
+   "source": "news7tamil",
+   "createdUtc": 1797420503,
+   "code": "DhAfxqKhx42",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAk5UKBn3h": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797423188,
+   "code": "DhAk5UKBn3h",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAkAhwhRFE": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797422724,
+   "code": "DhAkAhwhRFE",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAjk-WhmFh": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797422528,
+   "code": "DhAjk-WhmFh",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAiKGLBYaz": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797421753,
+   "code": "DhAiKGLBYaz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAgu5IhcpS": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797421694,
+   "code": "DhAgu5IhcpS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAhZPchU1k": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797421387,
+   "code": "DhAhZPchU1k",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tvk-mla-cars"
+  },
+  "DhAgmmYBlAg": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797420938,
+   "code": "DhAgmmYBlAg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAf-_khmvR": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797420678,
+   "code": "DhAf-_khmvR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAk4NkyQ9w": {
+   "source": "indiatoday",
+   "createdUtc": 1797423180,
+   "code": "DhAk4NkyQ9w",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAi3WfSNJk": {
+   "source": "indiatoday",
+   "createdUtc": 1797422337,
+   "code": "DhAi3WfSNJk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Promos, show clips, memes"
+  },
+  "DhAfxlLNxTM": {
+   "source": "indiatoday",
+   "createdUtc": 1797420540,
+   "code": "DhAfxlLNxTM",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "DhAdejoyZji": {
+   "source": "indiatoday",
+   "createdUtc": 1797419341,
+   "code": "DhAdejoyZji",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAcbn6yqUA": {
+   "source": "indiatoday",
+   "createdUtc": 1797418752,
+   "code": "DhAcbn6yqUA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime accusations / shooting"
+  },
+  "DhAcGpeGNu-": {
+   "source": "indiatoday",
+   "createdUtc": 1797418577,
+   "code": "DhAcGpeGNu-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations / fraud"
+  },
+  "DhAaugfNU9S": {
+   "source": "indiatoday",
+   "createdUtc": 1797417883,
+   "code": "DhAaugfNU9S",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhAW45lSHen": {
+   "source": "indiatoday",
+   "createdUtc": 1797415906,
+   "code": "DhAW45lSHen",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: crime / shooting incident"
   }
  },
  "published": [
@@ -23851,5 +23738,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
