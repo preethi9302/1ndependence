@@ -16,39 +16,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg6AH97vkZ1": {
-   "source": "timesnow",
-   "createdUtc": 1797202607,
-   "code": "Dg6AH97vkZ1",
-   "rising": false,
-   "status": "published",
-   "appeal": 2,
-   "story": "tim-cook-modi-g20",
-   "scene": "business",
-   "head": [
-    "Tim Cook Meets PM"
-   ],
-   "sub": "Apple CEO calls on Modi in Miami.",
-   "photo": "smartphone technology store",
-   "caption": "⚡ Apple CEO Tim Cook met with Prime Minister Narendra Modi in Miami.\n\n📍 The meeting took place on the sidelines of the ongoing G20 events.\n\n🤝 Both leaders discussed ongoing engagement between India and Apple.\n\nDid you expect this meeting? 👇\n\n[Tim Cook, Narendra Modi, Apple CEO, Chennai tech updates, Tamil Nadu news]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
-   "tags": [
-    "Tim Cook",
-    "Narendra Modi",
-    "Apple CEO",
-    "Chennai tech updates",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "breaking",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg6AH97vkZ1.jpg",
-   "photoPage": "https://www.flickr.com/photos/83542829@N00/2830319467",
-   "credit": "Photo: William Hook · CC BY-SA 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797209155/ykaji8osksy5zbflnsas.jpg",
-   "publishingAt": 1797209091
-  },
   "Dg6MgEXDsFu": {
    "source": "cnnnews18",
    "createdUtc": 1797209070,
@@ -137,34 +104,6 @@
    ],
    "urgent": false,
    "flags": [
-    "major"
-   ]
-  },
-  "Dg6AFRpjfGx": {
-   "source": "cnnnews18",
-   "createdUtc": 1797202581,
-   "code": "Dg6AFRpjfGx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-merz-g20",
-   "scene": "politics",
-   "head": [
-    "Modi Meets Friedrich"
-   ],
-   "sub": "Bilateral talks held in Miami during G20.",
-   "photo": "German and Indian flags",
-   "caption": "🇩🇪 Prime Minister Narendra Modi held a bilateral meeting with German Chancellor Friedrich Merz.\n\n📍 The discussion took place on the sidelines of the G20 Summit in Miami.\n\n🤝 Chancellor Merz described the interaction as great, underlining close cooperation between New Delhi and Berlin.\n\nWhat do you think about these global partnerships? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Friedrich Merz",
-    "India Germany relations",
-    "Chennai global news",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
     "major"
    ]
   },
@@ -24029,5 +23968,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
