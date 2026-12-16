@@ -1,73 +1,5 @@
 {
  "posts": {
-  "Dg5QZXqGAtP": {
-   "source": "indiatoday",
-   "createdUtc": 1797177557,
-   "code": "Dg5QZXqGAtP",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Daily life in Delhi, no relation to Chennai or Tamil Nadu"
-  },
-  "Dg5RocHj_y6": {
-   "source": "abpnadu",
-   "createdUtc": 1797178242,
-   "code": "Dg5RocHj_y6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5Q8a1ExG6": {
-   "source": "abpnadu",
-   "createdUtc": 1797177869,
-   "code": "Dg5Q8a1ExG6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5Qcm5BtRF": {
-   "source": "abpnadu",
-   "createdUtc": 1797177586,
-   "code": "Dg5Qcm5BtRF",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "udhayanidhi-effigy-chennai",
-   "scene": "politics",
-   "head": [
-    "Kanimozhi Condemns"
-   ],
-   "sub": "Kanimozhi condemns Udhayanidhi effigy burning.",
-   "photo": "political protest banner",
-   "caption": "📢 Kanimozhi condemns Udhayanidhi effigy burning!\n\n⚖️ DMK MP Kanimozhi has strongly condemned the desecration and burning of Udhayanidhi Stalin's effigy.\n\nWhat are your thoughts on this political development? 👇",
-   "tags": [
-    "Kanimozhi",
-    "Udhayanidhi Stalin",
-    "Tamil Nadu politics",
-    "Chennai news today",
-    "DMK news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dg5PubUlTUS": {
-   "source": "abpnadu",
-   "createdUtc": 1797177232,
-   "code": "Dg5PubUlTUS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5Oufhh__e": {
-   "source": "abpnadu",
-   "createdUtc": 1797176684,
-   "code": "Dg5Oufhh__e",
-   "rising": false,
-   "status": "skipped",
-   "reason": "West Bengal reservation news, no relation to Chennai or Tamil Nadu"
-  },
   "Dg5VIenzlDN": {
    "source": "jayaplusnews",
    "createdUtc": 1797180093,
@@ -115,22 +47,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old or routine anniversary post"
-  },
-  "Dg5P9ZTkk8Q": {
-   "source": "timesofindia",
-   "createdUtc": 1797177328,
-   "code": "Dg5P9ZTkk8Q",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5PVnuAGBK": {
-   "source": "timesofindia",
-   "createdUtc": 1797177005,
-   "code": "Dg5PVnuAGBK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udaipur-internet-suspension"
   },
   "Dg5XXWLn5Br": {
    "source": "hindustantimes",
@@ -226,14 +142,6 @@
    "status": "skipped",
    "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
-  "Dg5RLyvsivj": {
-   "source": "cnnnews18",
-   "createdUtc": 1797177998,
-   "code": "Dg5RLyvsivj",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic"
-  },
   "Dg5YBcPAfvl": {
    "source": "polimernews",
    "createdUtc": 1797181557,
@@ -318,30 +226,6 @@
    "source": "sunnews",
    "createdUtc": 1797178864,
    "code": "Dg5SyxgoI1c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5RkrRoXmV": {
-   "source": "sunnews",
-   "createdUtc": 1797178178,
-   "code": "Dg5RkrRoXmV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
-  "Dg5RLSPIjSF": {
-   "source": "sunnews",
-   "createdUtc": 1797178048,
-   "code": "Dg5RLSPIjSF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5P_fQIzCq": {
-   "source": "sunnews",
-   "createdUtc": 1797177350,
-   "code": "Dg5P_fQIzCq",
    "rising": false,
    "status": "skipped",
    "reason": "Routine"
@@ -483,15 +367,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg5QszkgJ-K": {
-   "source": "thanthitv",
-   "createdUtc": 1797177755,
-   "code": "Dg5QszkgJ-K",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mary-wilson-dmk-allegation"
-  },
   "Dg5T0kwk7n4": {
    "source": "newindianexpress",
    "createdUtc": 1797179353,
@@ -519,22 +394,6 @@
     "chennai",
     "major"
    ]
-  },
-  "Dg5RnV7h0nQ": {
-   "source": "newindianexpress",
-   "createdUtc": 1797178296,
-   "code": "Dg5RnV7h0nQ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5QMQOhMUT": {
-   "source": "newindianexpress",
-   "createdUtc": 1797177493,
-   "code": "Dg5QMQOhMUT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg5VMTAFeUy": {
    "source": "newstamil24x7digital",
@@ -650,33 +509,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "punch-monkey-passes-away"
-  },
-  "Dg5RlO1DPlf": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797178184,
-   "code": "Dg5RlO1DPlf",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bcci-team-india-advisory",
-   "scene": "cricket",
-   "head": [
-    "BCCI Imposes Strict Rule"
-   ],
-   "sub": "Players need nod before meeting the press.",
-   "photo": "cricket stadium pitch",
-   "caption": "🏏 BCCI has announced strict new controls for Indian cricket team players and management!\n\n📋 Team members and officials are now barred from meeting journalists without explicit approval from the cricket board secretary, according to a recent sports update.\n\nWhat do you think of this media restriction? 👇",
-   "tags": [
-    "BCCI",
-    "Team India",
-    "Cricket news",
-    "Chennai sports",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dg5XuTUCL2W": {
    "source": "news18tamilnadu",
@@ -22401,6 +22233,321 @@
    "code": "DhA2CPVupru",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhBAbdrzJK0": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797437625,
+   "code": "DhBAbdrzJK0",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-vs-south-africa-womens-cricket",
+   "scene": "cricket",
+   "head": [
+    "India Women Beat SA"
+   ],
+   "sub": "Harmanpreet Kaur hits a century in a brilliant win.",
+   "photo": "women cricket match stadium",
+   "caption": "🏏 India Women secured a brilliant victory against South Africa in an exciting match!\n\n✨ Captain Harmanpreet Kaur led the team from the front by scoring a magnificent century to seal the win.\n\n🏆 The stellar performance has won hearts across the country as the team delivered a memorable display of skill.\n\nHave you been following this exciting series? 👇",
+   "tags": [
+    "India women cricket",
+    "Harmanpreet Kaur",
+    "Chennai sports news",
+    "Tamil Nadu cricket fans",
+    "INDW vs SAW"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhA-g68zTYu": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797436621,
+   "code": "DhA-g68zTYu",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU FTA Signed"
+   ],
+   "sub": "Landmark trade agreement signed between India and EU.",
+   "photo": "European Union flag Brussels",
+   "caption": "🤝 India and the European Union have officially signed a landmark Free Trade Agreement!\n\n🌍 The major trade pact was sealed in the presence of Prime Minister Narendra Modi and top European leaders, marking a historic moment for global trade.\n\n📈 The agreement is set to boost economic cooperation and strengthen ties between India and European nations.\n\nWhat do you think about this new trade pact? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "Narendra Modi",
+    "Chennai business news",
+    "Tamil Nadu economy",
+    "Free Trade Agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA70u0TjOZ": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797435211,
+   "code": "DhA70u0TjOZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos"
+  },
+  "DhA7g-HzTPK": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797435007,
+   "code": "DhA7g-HzTPK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DhA6x2GTZNm": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797434663,
+   "code": "DhA6x2GTZNm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "irandu-vaanam-trailer",
+   "scene": "cinema",
+   "head": [
+    "Irandu Vaanam Trailer"
+   ],
+   "sub": "Trailer of the Tamil film releases tomorrow.",
+   "photo": "film clapperboard cinema",
+   "caption": "🎬 The official trailer for the Tamil film 'Irandu Vaanam' is set to release tomorrow!\n\n⭐ The movie stars Vishnu Vishal and Mamitha Baiju in the lead roles, generating massive excitement among Kollywood fans.\n\n🎟️ Fans and moviegoers across Tamil Nadu are eagerly awaiting the preview to catch a glimpse of the upcoming drama.\n\nAre you excited to watch this film? 👇",
+   "tags": [
+    "Irandu Vaanam trailer",
+    "Vishnu Vishal",
+    "Chennai cinema news",
+    "Tamil Nadu movies",
+    "Mamitha Baiju"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhA6bcaTZp6": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797434479,
+   "code": "DhA6bcaTZp6",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "vettuvam-first-single",
+   "scene": "cinema",
+   "head": [
+    "Vettuvam First Single"
+   ],
+   "sub": "First single from Pa Ranjith's film out Dec 18.",
+   "photo": "musical notes studio microphone",
+   "caption": "🎵 The first single from director Pa Ranjith's upcoming film 'Vettuvam' will be released on December 18!\n\n🎶 The musical update has created huge buzz among Kollywood music lovers and fans of the director.\n\n🎧 Audiences across Tamil Nadu are eagerly looking forward to the track's release.\n\nAre you waiting for this song? 👇",
+   "tags": [
+    "Vettuvam first single",
+    "Pa Ranjith",
+    "Chennai cinema news",
+    "Tamil Nadu music",
+    "Kollywood updates"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhA6OJ9zd1l": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797434370,
+   "code": "DhA6OJ9zd1l",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "mumbai-nagma-shaikh-drug-arrest"
+  },
+  "DhA50UfThwf": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797434158,
+   "code": "DhA50UfThwf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "salem-edappadi-farmer-murder"
+  },
+  "DhA-6JbBl8i": {
+   "source": "timesofindia",
+   "createdUtc": 1797436805,
+   "code": "DhA-6JbBl8i",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU FTA Signed"
+   ],
+   "sub": "Historic trade agreement signed in Brussels.",
+   "photo": "European Union flag Brussels",
+   "caption": "🤝 India and the European Union have signed a landmark Free Trade Agreement in Brussels, Belgium!\n\n🌍 The historic pact was signed in the presence of Prime Minister Narendra Modi, European Council President Antonio Costa, and European Commission President Ursula von der Leyen.\n\n📈 The major milestone aims to significantly strengthen trade and economic cooperation between India and European nations.\n\nWhat are your thoughts on this trade deal? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "Narendra Modi",
+    "Chennai business news",
+    "Tamil Nadu economy",
+    "Free Trade Agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA9GruhQrm": {
+   "source": "timesofindia",
+   "createdUtc": 1797435875,
+   "code": "DhA9GruhQrm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DhA5Ib8yH-U": {
+   "source": "timesofindia",
+   "createdUtc": 1797433870,
+   "code": "DhA5Ib8yH-U",
+   "rising": true,
+   "status": "publishing",
+   "appeal": 2,
+   "story": "sissu-himachal-freezing-cold",
+   "scene": "weather",
+   "head": [
+    "Water Freezes in Seconds"
+   ],
+   "sub": "Sissu hits -21°C in Himachal Pradesh",
+   "photo": "icicles frozen water",
+   "caption": "❄️ Watch water turn into solid ice within seconds at a freezing -21°C in Himachal Pradesh!\n\n🏔️ Captured on video on Monday, December 14, 2026, in Sissu, showcasing extreme winter weather conditions.\n\n🎥 The footage highlights the brutal drop in temperatures in the region.\n\nWould you survive in this extreme cold? 👇\n\n[Himachal Pradesh weather, extreme cold, Tamil Nadu weather update, Chennai climate, winter news]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
+   "tags": [
+    "Himachal Pradesh weather",
+    "extreme cold",
+    "Tamil Nadu weather update",
+    "Chennai climate",
+    "winter news"
+   ],
+   "urgent": false,
+   "flags": [],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DhA5Ib8yH-U.jpg",
+   "photoPage": "https://stocksnap.io/photo/ice-lake-CPEWLJSB3C",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797437777/ts8byz9fokz3ounfrtfd.jpg",
+   "publishingAt": 1797437703
+  },
+  "DhAzJJTg9hu": {
+   "source": "timesofindia",
+   "createdUtc": 1797430725,
+   "code": "DhAzJJTg9hu",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "DhAyrg-kZ9r": {
+   "source": "timesofindia",
+   "createdUtc": 1797430418,
+   "code": "DhAyrg-kZ9r",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "DhAsCUQAkBs": {
+   "source": "timesofindia",
+   "createdUtc": 1797426969,
+   "code": "DhAsCUQAkBs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chattisgarh-tribal-protest"
+  },
+  "DhA_nM5TACq": {
+   "source": "ndtv",
+   "createdUtc": 1797437267,
+   "code": "DhA_nM5TACq",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DhA-qFaBk_B": {
+   "source": "ndtv",
+   "createdUtc": 1797436906,
+   "code": "DhA-qFaBk_B",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhA9K7pza9T": {
+   "source": "ndtv",
+   "createdUtc": 1797436024,
+   "code": "DhA9K7pza9T",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Trade Pact"
+   ],
+   "sub": "Historic FTA hailed as the 'Mother of All Deals'.",
+   "photo": "European Union flag Brussels",
+   "caption": "🚀 India and the European Union have sealed a historic Free Trade Agreement, hailed as the 'Mother of All Deals'.\n\n💼 The landmark economic pact marks a major milestone in bilateral relations and aims to deeply strengthen trade cooperation between the two sides.\n\n🌐 The agreement opens up extensive new avenues for economic growth and global trade partnerships.\n\nWill this deal impact your industry? 👇",
+   "tags": [
+    "India EU trade agreement",
+    "Narendra Modi",
+    "Chennai business news",
+    "Tamil Nadu economy",
+    "Free Trade Agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA8RiHBwp6": {
+   "source": "ndtv",
+   "createdUtc": 1797435514,
+   "code": "DhA8RiHBwp6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine"
+  },
+  "DhA41VivTDM": {
+   "source": "ndtv",
+   "createdUtc": 1797433904,
+   "code": "DhA41VivTDM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhA2-PqBOpd": {
+   "source": "ndtv",
+   "createdUtc": 1797432851,
+   "code": "DhA2-PqBOpd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhAzmKmhp3a": {
+   "source": "ndtv",
+   "createdUtc": 1797430933,
+   "code": "DhAzmKmhp3a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhAxNGnByU2": {
+   "source": "ndtv",
+   "createdUtc": 1797429605,
+   "code": "DhAxNGnByU2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not engaging enough"
   }
  },
  "published": [
@@ -23672,5 +23819,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
