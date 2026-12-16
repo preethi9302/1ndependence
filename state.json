@@ -8,14 +8,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg52SR8hA6a": {
-   "source": "indiatoday",
-   "createdUtc": 1797197405,
-   "code": "Dg52SR8hA6a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg6D-wkBePO": {
    "source": "ndtv",
    "createdUtc": 1797204604,
@@ -36,14 +28,6 @@
    "source": "indianexpress",
    "createdUtc": 1797201001,
    "code": "Dg4xBwLie2d",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg52RoHJP34": {
-   "source": "indianexpress",
-   "createdUtc": 1797197405,
-   "code": "Dg52RoHJP34",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -22724,6 +22708,38 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg8bHw5JTHs": {
+   "source": "indianexpress",
+   "createdUtc": 1797456601,
+   "code": "Dg8bHw5JTHs",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAK5-KCyPR": {
+   "source": "indianexpress",
+   "createdUtc": 1797453004,
+   "code": "DhAK5-KCyPR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAav8Liy35": {
+   "source": "indianexpress",
+   "createdUtc": 1797449403,
+   "code": "DhAav8Liy35",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime accusations"
+  },
+  "DhA0kJgJSV1": {
+   "source": "indianexpress",
+   "createdUtc": 1797447601,
+   "code": "DhA0kJgJSV1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -24006,5 +24022,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
