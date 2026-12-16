@@ -1,75 +1,5 @@
 {
  "posts": {
-  "Dg4qxvqJ6RA": {
-   "source": "indianexpress",
-   "createdUtc": 1797157805,
-   "code": "Dg4qxvqJ6RA",
-   "rising": true,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "Dg4rmZFNRIR": {
-   "source": "timesnow",
-   "createdUtc": 1797158286,
-   "code": "Dg4rmZFNRIR",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "BJP Lauds Modi on CEPA Deal"
-   ],
-   "sub": "BJP praises PM Modi after CEPA trade breakthrough.",
-   "photo": "Indian flag currency trade",
-   "caption": "📈 BJP has lauded Prime Minister Narendra Modi's leadership following a major CEPA trade breakthrough for India.\n\n🏛️ Party leaders stated that India has successfully concluded free trade agreements with 39 countries while safeguarding domestic sectors.\n\n🌍 The developments are being hailed globally as proof of India's growing economic strength and strategic trade acumen.\n\nWhat are your thoughts on this trade milestone? 👇",
-   "tags": [
-    "India trade deal",
-    "PM Modi news",
-    "Tamil Nadu business",
-    "Chennai economy",
-    "BJP news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg4qxksnKMB": {
-   "source": "timesnow",
-   "createdUtc": 1797157855,
-   "code": "Dg4qxksnKMB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions and political opinions without local impact do not meet the appeal threshold."
-  },
-  "Dg4pAYAynA8": {
-   "source": "timesnow",
-   "createdUtc": 1797156908,
-   "code": "Dg4pAYAynA8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "manipur-crpf-usra-arrests"
-  },
-  "Dg4qP7poL-R": {
-   "source": "cnnnews18",
-   "createdUtc": 1797157557,
-   "code": "Dg4qP7poL-R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-telangana-fir"
-  },
-  "Dg4pJFzCLAE": {
-   "source": "cnnnews18",
-   "createdUtc": 1797156977,
-   "code": "Dg4pJFzCLAE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Concert events outside Chennai do not directly affect daily life or meet the local relevance threshold."
-  },
   "Dg4u9-MoGva": {
    "source": "polimernews",
    "createdUtc": 1797160033,
@@ -82,29 +12,6 @@
    "source": "polimernews",
    "createdUtc": 1797159091,
    "code": "Dg4tGX_jkPT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4rm_dE0ub": {
-   "source": "polimernews",
-   "createdUtc": 1797158303,
-   "code": "Dg4rm_dE0ub",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4rV1SCd25": {
-   "source": "polimernews",
-   "createdUtc": 1797158164,
-   "code": "Dg4rV1SCd25",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4qXw5GVJv": {
-   "source": "polimernews",
-   "createdUtc": 1797157690,
-   "code": "Dg4qXw5GVJv",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -175,42 +82,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4rHu6IzKA": {
-   "source": "sunnews",
-   "createdUtc": 1797158090,
-   "code": "Dg4rHu6IzKA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "chennai-water-shortage",
-   "scene": "weather",
-   "head": [
-    "Chennai Water Level at 30%"
-   ],
-   "sub": "Low northeast monsoon leaves city lakes at 30% storage.",
-   "photo": "empty water reservoir lake",
-   "caption": "⚠️ Chennai's water storage drops down to just 30% in major lakes due to a northeast monsoon deficit.\n\n💧 The reservoirs supplying drinking water to Chennai are currently holding only 30 percent of their total water capacity.\n\n🌧️ The shortage comes in the wake of deficient rainfall during the recent northeast monsoon season.\n\nHave you noticed any changes in your water supply recently? 👇",
-   "tags": [
-    "Chennai water shortage",
-    "Chennai news today",
-    "Tamil Nadu weather",
-    "Chennai reservoirs",
-    "Northeast monsoon"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg4qZQaI6zv": {
-   "source": "sunnews",
-   "createdUtc": 1797157638,
-   "code": "Dg4qZQaI6zv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Tamil Nadu or Chennai focused"
   },
   "Dg4zIySB0DH": {
    "source": "puthiyathalaimurai",
@@ -528,14 +399,6 @@
    "status": "skipped",
    "reason": "Routine sports report without sufficient local Chennai impact."
   },
-  "Dg4pPY0idTx": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797157049,
-   "code": "Dg4pPY0idTx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Accident in Kerala does not affect Chennai or Tamil Nadu daily life."
-  },
   "Dg45k4wBogK": {
    "source": "news7tamil",
    "createdUtc": 1797165594,
@@ -644,22 +507,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4rehYBU7b": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797158297,
-   "code": "Dg4rehYBU7b",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4q5HEMQI6": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797157896,
-   "code": "Dg4q5HEMQI6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg43N52DXHG": {
    "source": "indiatoday",
@@ -809,22 +656,6 @@
    "flags": [
     "major"
    ]
-  },
-  "Dg4rEhejU5K": {
-   "source": "indiatoday",
-   "createdUtc": 1797157988,
-   "code": "Dg4rEhejU5K",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4qBfHyYtf": {
-   "source": "indiatoday",
-   "createdUtc": 1797157442,
-   "code": "Dg4qBfHyYtf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu and Chennai regional focus"
   },
   "Dg49ZgPGZ1j": {
    "source": "abpnadu",
@@ -986,14 +817,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
-  },
-  "Dg4sNznCEWy": {
-   "source": "timesofindia",
-   "createdUtc": 1797158632,
-   "code": "Dg4sNznCEWy",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
   },
   "Dg4_V_ehH_C": {
    "source": "ndtv",
@@ -22754,6 +22577,186 @@
    "rising": false,
    "status": "skipped",
    "reason": "Crime news outside Tamil Nadu"
+  },
+  "DhAZs6IGkrJ": {
+   "source": "polimernews",
+   "createdUtc": 1797417318,
+   "code": "DhAZs6IGkrJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "insufficient context",
+   "story": "skip"
+  },
+  "DhAZGLQmCtm": {
+   "source": "polimernews",
+   "createdUtc": 1797417029,
+   "code": "DhAZGLQmCtm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations",
+   "story": "skip"
+  },
+  "DhAZDd7HR-p": {
+   "source": "polimernews",
+   "createdUtc": 1797417006,
+   "code": "DhAZDd7HR-p",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-hc-cm-vijay-election-case"
+  },
+  "DhAY7h3E0o1": {
+   "source": "polimernews",
+   "createdUtc": 1797416978,
+   "code": "DhAY7h3E0o1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAYzocGkdo": {
+   "source": "polimernews",
+   "createdUtc": 1797416848,
+   "code": "DhAYzocGkdo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAYPOuDIVl": {
+   "source": "polimernews",
+   "createdUtc": 1797416610,
+   "code": "DhAYPOuDIVl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAXrFbO6mN": {
+   "source": "polimernews",
+   "createdUtc": 1797416257,
+   "code": "DhAXrFbO6mN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAXQkFkrN_": {
+   "source": "polimernews",
+   "createdUtc": 1797416072,
+   "code": "DhAXQkFkrN_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAaSWooIRF": {
+   "source": "sunnews",
+   "createdUtc": 1797417628,
+   "code": "DhAaSWooIRF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAaGhdodL8": {
+   "source": "sunnews",
+   "createdUtc": 1797417531,
+   "code": "DhAaGhdodL8",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations",
+   "story": "skip"
+  },
+  "DhAaCmcoBrO": {
+   "source": "sunnews",
+   "createdUtc": 1797417499,
+   "code": "DhAaCmcoBrO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAZilloQxs": {
+   "source": "sunnews",
+   "createdUtc": 1797417237,
+   "code": "DhAZilloQxs",
+   "rising": true,
+   "status": "skipped",
+   "reason": "religion or caste conflict",
+   "story": "skip"
+  },
+  "DhAZeElIvCN": {
+   "source": "sunnews",
+   "createdUtc": 1797417199,
+   "code": "DhAZeElIvCN",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu",
+   "story": "skip"
+  },
+  "DhAZO5Eoud9": {
+   "source": "sunnews",
+   "createdUtc": 1797417075,
+   "code": "DhAZO5Eoud9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAY5NzIXB8": {
+   "source": "sunnews",
+   "createdUtc": 1797416898,
+   "code": "DhAY5NzIXB8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAYFuclL9T": {
+   "source": "sunnews",
+   "createdUtc": 1797416472,
+   "code": "DhAYFuclL9T",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAZ6LCFZd-": {
+   "source": "the_hindu",
+   "createdUtc": 1797417486,
+   "code": "DhAZ6LCFZd-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu",
+   "story": "skip"
+  },
+  "DhAYwwTjLWw": {
+   "source": "the_hindu",
+   "createdUtc": 1797416892,
+   "code": "DhAYwwTjLWw",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAXhvpEReZ": {
+   "source": "the_hindu",
+   "createdUtc": 1797416278,
+   "code": "DhAXhvpEReZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine price inflation data without direct local disruption or urgent alert"
+  },
+  "DhARH4zja3c": {
+   "source": "the_hindu",
+   "createdUtc": 1797412820,
+   "code": "DhARH4zja3c",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Ministerial statement and policy comment without immediate local disruption"
+  },
+  "DhANXKujTgB": {
+   "source": "the_hindu",
+   "createdUtc": 1797410848,
+   "code": "DhANXKujTgB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu focus and does not affect daily life in Chennai"
+  },
+  "DhAKJRGjW-o": {
+   "source": "the_hindu",
+   "createdUtc": 1797409214,
+   "code": "DhAKJRGjW-o",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political analysis discussion with no direct impact on Chennai"
+  },
+  "DhAJBe9C_p-": {
+   "source": "the_hindu",
+   "createdUtc": 1797408631,
+   "code": "DhAJBe9C_p-",
+   "rising": false,
+   "status": "skipped",
+   "reason": "West Bengal incident with no direct relation or impact on Tamil Nadu"
   }
  },
  "published": [
@@ -24011,5 +24014,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
