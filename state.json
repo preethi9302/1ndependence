@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg4yDKlCl3z": {
-   "source": "indianexpress",
-   "createdUtc": 1797193801,
-   "code": "Dg4yDKlCl3z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "crime"
-  },
   "Dg59KKlGIab": {
    "source": "indiatoday",
    "createdUtc": 1797201002,
@@ -20,14 +12,6 @@
    "source": "indiatoday",
    "createdUtc": 1797197405,
    "code": "Dg52SR8hA6a",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5oh1NmMII": {
-   "source": "indiatoday",
-   "createdUtc": 1797193801,
-   "code": "Dg5oh1NmMII",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -22633,6 +22617,113 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DhBK7Sdh8JL": {
+   "source": "timesofindia",
+   "createdUtc": 1797444001,
+   "code": "DhBK7Sdh8JL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "DhA-pkYA55T": {
+   "source": "timesofindia",
+   "createdUtc": 1797443101,
+   "code": "DhA-pkYA55T",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DhBRTeIk4SV": {
+   "source": "ndtv",
+   "createdUtc": 1797449401,
+   "code": "DhBRTeIk4SV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBUWVwTMaA": {
+   "source": "ndtv",
+   "createdUtc": 1797448116,
+   "code": "DhBUWVwTMaA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBRCKwk6N0": {
+   "source": "ndtv",
+   "createdUtc": 1797446327,
+   "code": "DhBRCKwk6N0",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhBOKnbzljv": {
+   "source": "ndtv",
+   "createdUtc": 1797444979,
+   "code": "DhBOKnbzljv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensational or minor incident not meeting high appeal threshold."
+  },
+  "DhBMOlChnHS": {
+   "source": "ndtv",
+   "createdUtc": 1797443965,
+   "code": "DhBMOlChnHS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBLlfrzGRE": {
+   "source": "ndtv",
+   "createdUtc": 1797443549,
+   "code": "DhBLlfrzGRE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DhBKjvrg321": {
+   "source": "ndtv",
+   "createdUtc": 1797443109,
+   "code": "DhBKjvrg321",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "DhBRwfkz_Ii": {
+   "source": "hindustantimes",
+   "createdUtc": 1797446705,
+   "code": "DhBRwfkz_Ii",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBPaNrn4IM": {
+   "source": "hindustantimes",
+   "createdUtc": 1797445476,
+   "code": "DhBPaNrn4IM",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBN5CEn2Ry": {
+   "source": "hindustantimes",
+   "createdUtc": 1797444679,
+   "code": "DhBN5CEn2Ry",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBNid4N7LG": {
+   "source": "hindustantimes",
+   "createdUtc": 1797444517,
+   "code": "DhBNid4N7LG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Routine political meeting without major impact announcement."
+  },
+  "DhBK8UuH7M4": {
+   "source": "hindustantimes",
+   "createdUtc": 1797443101,
+   "code": "DhBK8UuH7M4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
   }
  },
  "published": [
@@ -23915,5 +24006,5 @@
    "synced": true
   }
  ],
- "cursor": 14
+ "cursor": 17
 }
