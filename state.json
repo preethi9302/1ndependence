@@ -1,52 +1,5 @@
 {
  "posts": {
-  "Dg5LE-rmgSV": {
-   "source": "thanthitv",
-   "createdUtc": 1797174770,
-   "code": "Dg5LE-rmgSV",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5KMEUmmCq": {
-   "source": "thanthitv",
-   "createdUtc": 1797174303,
-   "code": "Dg5KMEUmmCq",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5JqCBE5sD": {
-   "source": "thanthitv",
-   "createdUtc": 1797174054,
-   "code": "Dg5JqCBE5sD",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos or memes"
-  },
-  "Dg5KF7xjFmo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797174295,
-   "code": "Dg5KF7xjFmo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5I-_vlGki": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797173694,
-   "code": "Dg5I-_vlGki",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Too vague caption"
-  },
-  "Dg5JPCYDm5U": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797173841,
-   "code": "Dg5JPCYDm5U",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5OpAeTff0": {
    "source": "news7tamil",
    "createdUtc": 1797176670,
@@ -79,38 +32,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg5LCfYh2wL": {
-   "source": "news7tamil",
-   "createdUtc": 1797174750,
-   "code": "Dg5LCfYh2wL",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5KwXMB5AB": {
-   "source": "news7tamil",
-   "createdUtc": 1797174602,
-   "code": "Dg5KwXMB5AB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5Ka0ihcDx": {
-   "source": "news7tamil",
-   "createdUtc": 1797174425,
-   "code": "Dg5Ka0ihcDx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5JQIOBhqv": {
-   "source": "news7tamil",
-   "createdUtc": 1797173813,
-   "code": "Dg5JQIOBhqv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5QZXqGAtP": {
    "source": "indiatoday",
    "createdUtc": 1797177557,
@@ -134,40 +55,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5LSkRDeRg": {
-   "source": "indiatoday",
-   "createdUtc": 1797174880,
-   "code": "Dg5LSkRDeRg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "prakash-raj-telangana-fir"
-  },
-  "Dg5J-waywpU": {
-   "source": "indiatoday",
-   "createdUtc": 1797174217,
-   "code": "Dg5J-waywpU",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "ashwini-vaishnaw-kulfi",
-   "scene": "general",
-   "head": [
-    "Rail Minister Serves Kulfi"
-   ],
-   "sub": "Ashwini Vaishnaw shares a wholesome dinner moment.",
-   "photo": "indian railway train",
-   "caption": "🚂 Rail Minister Ashwini Vaishnaw surprised everyone with a heartwarming dinner gesture! \n\n🍽️ Setting protocol aside, he personally served kulfi to a little guest during a wholesome and sweet interaction captured on camera.\n\nHave you ever met a minister while travelling? 👇",
-   "tags": [
-    "Ashwini Vaishnaw",
-    "Indian Railways",
-    "Rail Minister",
-    "Chennai news today",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": []
   },
   "Dg5RocHj_y6": {
    "source": "abpnadu",
@@ -285,34 +172,6 @@
     "major"
    ]
   },
-  "Dg5K039GbeY": {
-   "source": "abpnadu",
-   "createdUtc": 1797174665,
-   "code": "Dg5K039GbeY",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "udhayanidhi-effigy-chennai",
-   "scene": "politics",
-   "head": [
-    "Udhayanidhi Effigy Hung"
-   ],
-   "sub": "Effigy near Arivalayam sparks DMK protest.",
-   "photo": "city protest street",
-   "caption": "🔥 Tension in Chennai as an effigy of Udhayanidhi Stalin was found hanging near Arivalayam! \n\n📍 The incident took place near Arivalayam in Chennai, drawing sharp reactions from party members. \n\n😡 The development led to anger among DMK workers, sparking protests in the area.\n\nWhat do you think about this protest? 👇",
-   "tags": [
-    "Udhayanidhi Stalin",
-    "Arivalayam Chennai",
-    "DMK protest",
-    "Chennai news today",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
   "Dg5VIenzlDN": {
    "source": "jayaplusnews",
    "createdUtc": 1797180093,
@@ -416,14 +275,6 @@
    "status": "skipped",
    "reason": "Anniversary tribute without current local impact"
   },
-  "Dg4xno_Ba44": {
-   "source": "ndtv",
-   "createdUtc": 1797174601,
-   "code": "Dg4xno_Ba44",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg5XXWLn5Br": {
    "source": "hindustantimes",
    "createdUtc": 1797181202,
@@ -455,41 +306,6 @@
    "status": "skipped",
    "reason": "Ladakh news does not affect Chennai or Tamil Nadu and falls outside our regional focus"
   },
-  "Dg5LG4LH1d_": {
-   "source": "hindustantimes",
-   "createdUtc": 1797174785,
-   "code": "Dg5LG4LH1d_",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Foreign helicopter crash does not affect daily life or interest in Chennai"
-  },
-  "Dg5C0l5n7jg": {
-   "source": "hindustantimes",
-   "createdUtc": 1797173102,
-   "code": "Dg5C0l5n7jg",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vinesh-phogat-delhi-high-court",
-   "scene": "general",
-   "head": [
-    "Court Relief For Vinesh"
-   ],
-   "sub": "Delhi HC permits wrestler to join Haryana trials",
-   "photo": "Wrestling mat indoor stadium",
-   "caption": "🤼 Delhi High Court permits wrestler Vinesh Phogat to join selection trials!\n\n⚖️ In a special sitting on Sunday, the court allowed Vinesh Phogat to participate in the weigh-in for the Haryana state selection trials scheduled for Monday, as reported by The Indian Express.\n\n🏟️ The trials will select wrestlers to represent Haryana at the 2026 Senior National Wrestling Championship.\n\n🏆 The championship is scheduled to take place at Banaras Hindu University, Uttar Pradesh, from December 21 to 23.\n\nAre you following these wrestling trials? 👇",
-   "tags": [
-    "Vinesh Phogat",
-    "Delhi High Court",
-    "Wrestling trials",
-    "Chennai sports",
-    "Tamil Nadu updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg5Y0YgCRx1": {
    "source": "indianexpress",
    "createdUtc": 1797181978,
@@ -513,14 +329,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Jammu and Kashmir rescue operations do not directly impact Chennai or Tamil Nadu"
-  },
-  "Dg5JsBZpm4R": {
-   "source": "indianexpress",
-   "createdUtc": 1797174007,
-   "code": "Dg5JsBZpm4R",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague joke about PM Modi in Canada without direct local relevance"
   },
   "Dg5WS8ETV8U": {
    "source": "timesnow",
@@ -571,21 +379,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "udaipur-internet-suspension"
   },
-  "Dg5LTguyMij": {
-   "source": "timesnow",
-   "createdUtc": 1797174891,
-   "code": "Dg5LTguyMij",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5K6JeI21j": {
-   "source": "timesnow",
-   "createdUtc": 1797174680,
-   "code": "Dg5K6JeI21j",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Rajasthan crime and local violence do not affect Tamil Nadu readers"
-  },
   "Dg5ZisdDbtH": {
    "source": "cnnnews18",
    "createdUtc": 1797182352,
@@ -623,22 +416,6 @@
    "code": "Dg5OgpTCHEs",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg5JlYnjehJ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797173987,
-   "code": "Dg5JlYnjehJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5JCeiCPT5": {
-   "source": "cnnnews18",
-   "createdUtc": 1797173700,
-   "code": "Dg5JCeiCPT5",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg5YBcPAfvl": {
    "source": "polimernews",
@@ -22537,6 +22314,132 @@
    "rising": false,
    "status": "skipped",
    "reason": "Outside Tamil Nadu / Sensitive topic"
+  },
+  "DhA4m-rnSRJ": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797433550,
+   "code": "DhA4m-rnSRJ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA2yL8CXhp": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797432565,
+   "code": "DhA2yL8CXhp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1idqkake": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797431971,
+   "code": "DhA1idqkake",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA0FBYklQq": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797431185,
+   "code": "DhA0FBYklQq",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAzkSnCbmN": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797430911,
+   "code": "DhAzkSnCbmN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAyXOaigSD": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797430272,
+   "code": "DhAyXOaigSD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAx3l0lA9z": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797430050,
+   "code": "DhAx3l0lA9z",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxhKtAcGS": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797429842,
+   "code": "DhAxhKtAcGS",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAx9xFtm4u": {
+   "source": "thenewsminute",
+   "createdUtc": 1797430041,
+   "code": "DhAx9xFtm4u",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAsNaoNhUT": {
+   "source": "thenewsminute",
+   "createdUtc": 1797427164,
+   "code": "DhAsNaoNhUT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA5jAQBTTh": {
+   "source": "news7tamil",
+   "createdUtc": 1797434030,
+   "code": "DhA5jAQBTTh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA5TzTKzS-": {
+   "source": "news7tamil",
+   "createdUtc": 1797433964,
+   "code": "DhA5TzTKzS-",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA4XZ2B9a-": {
+   "source": "news7tamil",
+   "createdUtc": 1797433394,
+   "code": "DhA4XZ2B9a-",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA4BdAh_0a": {
+   "source": "news7tamil",
+   "createdUtc": 1797433216,
+   "code": "DhA4BdAh_0a",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1BWqhJ8k": {
+   "source": "news7tamil",
+   "createdUtc": 1797431641,
+   "code": "DhA1BWqhJ8k",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAtte5h8uv": {
+   "source": "news7tamil",
+   "createdUtc": 1797427809,
+   "code": "DhAtte5h8uv",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAsj8lR2RD": {
+   "source": "news7tamil",
+   "createdUtc": 1797427229,
+   "code": "DhAsj8lR2RD",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAq_pjBIMi": {
+   "source": "news7tamil",
+   "createdUtc": 1797426406,
+   "code": "DhAq_pjBIMi",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23808,5 +23711,5 @@
    "synced": true
   }
  ],
- "cursor": 7
+ "cursor": 10
 }
