@@ -1,88 +1,5 @@
 {
  "posts": {
-  "Dg4u9-MoGva": {
-   "source": "polimernews",
-   "createdUtc": 1797160033,
-   "code": "Dg4u9-MoGva",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4tGX_jkPT": {
-   "source": "polimernews",
-   "createdUtc": 1797159091,
-   "code": "Dg4tGX_jkPT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4vvfhorZd": {
-   "source": "sunnews",
-   "createdUtc": 1797160442,
-   "code": "Dg4vvfhorZd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4uzUmidVK": {
-   "source": "sunnews",
-   "createdUtc": 1797159945,
-   "code": "Dg4uzUmidVK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
-  },
-  "Dg4ubtMIN_7": {
-   "source": "sunnews",
-   "createdUtc": 1797159755,
-   "code": "Dg4ubtMIN_7",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4uUz9oOk5": {
-   "source": "sunnews",
-   "createdUtc": 1797159698,
-   "code": "Dg4uUz9oOk5",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sun-pharma-organon-acquisition",
-   "scene": "business",
-   "head": [
-    "Sun Pharma Acquires Organon"
-   ],
-   "sub": "Sun Pharma has acquired the Organon company.",
-   "photo": "pharmaceutical company building",
-   "caption": "💊 Sun Pharma acquires Organon!\n\n🏢 Sun Pharma has announced the acquisition of Organon in a major business development.\n\n📈 The acquisition marks a significant move by the company in the pharmaceutical sector.\n\nWhat are your thoughts on this business move? 👇",
-   "tags": [
-    "Sun Pharma",
-    "Organon acquisition",
-    "Tamil Nadu business",
-    "Chennai business news",
-    "pharma news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg4st1FIS8L": {
-   "source": "sunnews",
-   "createdUtc": 1797158855,
-   "code": "Dg4st1FIS8L",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4sk8ftKs2": {
-   "source": "sunnews",
-   "createdUtc": 1797158794,
-   "code": "Dg4sk8ftKs2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4zIySB0DH": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797162236,
@@ -200,14 +117,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Routine cinema update without major local impact"
-  },
-  "Dg4vp3FiKNF": {
-   "source": "thanthitv",
-   "createdUtc": 1797160423,
-   "code": "Dg4vp3FiKNF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political reaction statement"
   },
   "Dg4x4rZBECH": {
    "source": "newindianexpress",
@@ -382,23 +291,6 @@
    "reason": "Old, pinned or already handled posts",
    "story": "udhayanidhi-effigy-chennai"
   },
-  "Dg4uKjyAgXA": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797159651,
-   "code": "Dg4uKjyAgXA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "uthangarai-building-collapse"
-  },
-  "Dg4skJxCdDd": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797158772,
-   "code": "Dg4skJxCdDd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine sports report without sufficient local Chennai impact."
-  },
   "Dg45k4wBogK": {
    "source": "news7tamil",
    "createdUtc": 1797165594,
@@ -489,22 +381,6 @@
    "createdUtc": 1797163489,
    "code": "Dg41Y1yBZmF",
    "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4tQGDBAzJ": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797159466,
-   "code": "Dg4tQGDBAzJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4swvghYw9": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797158945,
-   "code": "Dg4swvghYw9",
-   "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -810,14 +686,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "Dg4wi4CBtTi": {
-   "source": "timesofindia",
-   "createdUtc": 1797159002,
-   "code": "Dg4wi4CBtTi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dg4_V_ehH_C": {
    "source": "ndtv",
    "createdUtc": 1797168604,
@@ -866,15 +734,6 @@
    "status": "skipped",
    "reason": "Book discussion / health interview feature"
   },
-  "Dg4sdmaE-mS": {
-   "source": "ndtv",
-   "createdUtc": 1797159302,
-   "code": "Dg4sdmaE-mS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "manipur-crpf-usra-arrests"
-  },
   "Dg4sd7En89a": {
    "source": "hindustantimes",
    "createdUtc": 1797167702,
@@ -898,13 +757,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "National memorial event in New Delhi without Chennai or Tamil Nadu local impact"
-  },
-  "Dg4uVrIH9UF": {
-   "source": "hindustantimes",
-   "createdUtc": 1797159701,
-   "code": "Dg4uVrIH9UF",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg44dxRJ6fZ": {
    "source": "indianexpress",
@@ -22757,6 +22609,185 @@
    "rising": false,
    "status": "skipped",
    "reason": "West Bengal incident with no direct relation or impact on Tamil Nadu"
+  },
+  "DhAeF2oB8Vc": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797419620,
+   "code": "DhAeF2oB8Vc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAd7c9pzZ5": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797419538,
+   "code": "DhAd7c9pzZ5",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAdjOchWRF": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797419337,
+   "code": "DhAdjOchWRF",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAdHRmJg8K": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797419109,
+   "code": "DhAdHRmJg8K",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAc-oepMbj": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797419084,
+   "code": "DhAc-oepMbj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "perambalur-drug-seizure"
+  },
+  "DhAcGv-JfHh": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797418697,
+   "code": "DhAcGv-JfHh",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAa8VBhaxr": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797417969,
+   "code": "DhAa8VBhaxr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAaxKEJyHa": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797417879,
+   "code": "DhAaxKEJyHa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAeKD9j_O9": {
+   "source": "thanthitv",
+   "createdUtc": 1797419654,
+   "code": "DhAeKD9j_O9",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAeFEzjyB_": {
+   "source": "thanthitv",
+   "createdUtc": 1797419613,
+   "code": "DhAeFEzjyB_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAd_PjD0bR": {
+   "source": "thanthitv",
+   "createdUtc": 1797419565,
+   "code": "DhAd_PjD0bR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAd6DJjOPO": {
+   "source": "thanthitv",
+   "createdUtc": 1797419548,
+   "code": "DhAd6DJjOPO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAd3FpD7B7": {
+   "source": "thanthitv",
+   "createdUtc": 1797419498,
+   "code": "DhAd3FpD7B7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAdqQ2D3oB": {
+   "source": "thanthitv",
+   "createdUtc": 1797419393,
+   "code": "DhAdqQ2D3oB",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAdgkLDxce": {
+   "source": "thanthitv",
+   "createdUtc": 1797419314,
+   "code": "DhAdgkLDxce",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAdcXaD8yf": {
+   "source": "thanthitv",
+   "createdUtc": 1797419280,
+   "code": "DhAdcXaD8yf",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAdHAehRda": {
+   "source": "newindianexpress",
+   "createdUtc": 1797419236,
+   "code": "DhAdHAehRda",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAalWWhAkv": {
+   "source": "newindianexpress",
+   "createdUtc": 1797417782,
+   "code": "DhAalWWhAkv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAZjAMhifI": {
+   "source": "newindianexpress",
+   "createdUtc": 1797417545,
+   "code": "DhAZjAMhifI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAY5mWhpip": {
+   "source": "newindianexpress",
+   "createdUtc": 1797416921,
+   "code": "DhAY5mWhpip",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAW6o_BhjU": {
+   "source": "newindianexpress",
+   "createdUtc": 1797415859,
+   "code": "DhAW6o_BhjU",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "DhAU815B1JG": {
+   "source": "newindianexpress",
+   "createdUtc": 1797414839,
+   "code": "DhAU815B1JG",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAUARShXQ1": {
+   "source": "newindianexpress",
+   "createdUtc": 1797414332,
+   "code": "DhAUARShXQ1",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAKWCohTCa": {
+   "source": "newindianexpress",
+   "createdUtc": 1797409289,
+   "code": "DhAKWCohTCa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Dull or procedural"
   }
  },
  "published": [
@@ -24014,5 +24045,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
