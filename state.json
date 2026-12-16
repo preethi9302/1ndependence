@@ -1,189 +1,5 @@
 {
  "posts": {
-  "Dg34Ml9AMEC": {
-   "source": "abpnadu",
-   "createdUtc": 1797131411,
-   "code": "Dg34Ml9AMEC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg31uukpQy2": {
-   "source": "abpnadu",
-   "createdUtc": 1797130024,
-   "code": "Dg31uukpQy2",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "villupuram-mla-election-case",
-   "scene": "politics",
-   "head": [
-    "Villupuram Missing Case"
-   ],
-   "sub": "CBCID inquiry continues on day 63",
-   "photo": "police investigation station",
-   "caption": "🔍 The investigation into the Gingee missing child case reaches its 63rd day.\n\n📋 CBCID officials are continuing their inquiry into the disappearance of Hemalatha in Villupuram district.\n\nDo you think there will be a breakthrough soon? 👇",
-   "tags": [
-    "Villupuram news",
-    "Tamil Nadu news",
-    "Chennai news",
-    "CBCID",
-    "Gingee missing"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg34Xg-TSHv": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797131643,
-   "code": "Dg34Xg-TSHv",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Safe"
-   ],
-   "sub": "Minister Ranjith Kumar confirms tiger is safe",
-   "photo": "Vandalur zoo Tamil Nadu",
-   "caption": "🐅 Vandalur tiger is safe and healthy, confirms Minister Ranjith Kumar.\n\n🌳 The update comes as forest department officials successfully manage the situation at the Arignar Anna Zoological Park.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Tiger rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg34ej4T3Qk": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797131466,
-   "code": "Dg34ej4T3Qk",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Captured"
-   ],
-   "sub": "Captured tiger moves around cage after sedation",
-   "photo": "zoo cage wildlife",
-   "caption": "🐅 Captured Vandalur tiger seen pacing around its cage after waking up from sedation.\n\n📹 A video of the animal inside the enclosure has gone viral following the intense rescue operation.\n\nDid you see the viral video? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Tiger capture"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg33KVuzhmd": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797130874,
-   "code": "Dg33KVuzhmd",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Caught"
-   ],
-   "sub": "Escaped tiger caught after 8 days of search",
-   "photo": "forest department rescue",
-   "caption": "🐅 The tiger that escaped from the Vandalur zoo has been caught after 8 days.\n\n🌲 Forest department officials used a tranquilizer dart for the second time to capture the animal from the wildlife rescue and rehabilitation center.\n\n🐾 The tiger has now been safely brought back to the same rehabilitation center.\n\nAre you relieved the search has ended? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Forest department"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg32a39zMpd": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797130433,
-   "code": "Dg32a39zMpd",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Capture"
-   ],
-   "sub": "Video released of tranquilized tiger rescue",
-   "photo": "wildlife rescue operation",
-   "caption": "📹 Official video of the tranquilized tiger rescue has been released by authorities.\n\n🐅 The animal had previously escaped from the wildlife rescue and rehabilitation center at the Arignar Anna Zoological Park.\n\n🌲 Forest department teams successfully carried out the capture operation.\n\nHave you watched the rescue footage? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai news",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Tiger rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg32ce7zZlo": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797130400,
-   "code": "Dg32ce7zZlo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "thoothukudi-student-deaths"
-  },
-  "Dg33Vz6Ei37": {
-   "source": "timesofindia",
-   "createdUtc": 1797130861,
-   "code": "Dg33Vz6Ei37",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "politics",
-   "head": [
-    "Modi in Canada Visit"
-   ],
-   "sub": "PM Modi welcomed at Parliament Hill in Ottawa",
-   "photo": "Parliament Hill Ottawa",
-   "caption": "🇮🇳 Prime Minister Narendra Modi received a grand ceremonial welcome at Parliament Hill in Ottawa.\n\n🤝 He also attended a reception hosted by members of the Indian diaspora during his ongoing Canada visit.\n\n💬 Modi stated that important discussions on India-Canada friendship are on the agenda.\n\nWhat are your thoughts on this visit? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Canada visit",
-    "Tamil Nadu news",
-    "Chennai news",
-    "India Canada"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "Dg36szIha2j": {
    "source": "ndtv",
    "createdUtc": 1797132604,
@@ -191,33 +7,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Show clips, promos, and interviews are not posted"
-  },
-  "Dg34egHn7Ge": {
-   "source": "hindustantimes",
-   "createdUtc": 1797131462,
-   "code": "Dg34egHn7Ge",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India & Canada Trade Pact"
-   ],
-   "sub": "New agreements cover trade, energy, and defence",
-   "photo": "Toronto skyline buildings",
-   "caption": "🤝 India and Canada have announced sweeping agreements covering trade, energy, defence, security, and technology.\n\n🌐 Speaking to the Indian diaspora in Toronto on Saturday, PM Narendra Modi highlighted that both nations aim to reach 70 billion Canadian dollars in bilateral trade by 2030.\n\n💼 The newly finalised Comprehensive Economic Partnership Agreement will open new markets in critical minerals, artificial intelligence, and clean energy.\n\nWould you like to see more trade deals like this? 👇",
-   "tags": [
-    "India Canada relations",
-    "Tamil Nadu business",
-    "Chennai news today",
-    "Narendra Modi",
-    "CEPA"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dg33MS0C5MF": {
    "source": "indianexpress",
@@ -337,14 +126,6 @@
     "major"
    ]
   },
-  "Dg34RqXT5lf": {
-   "source": "timesnow",
-   "createdUtc": 1797131382,
-   "code": "Dg34RqXT5lf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "Dg3-c5ZAF9I": {
    "source": "cnnnews18",
    "createdUtc": 1797134706,
@@ -454,69 +235,6 @@
     "Tamil Nadu business",
     "Chennai economy",
     "Make in India"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg341a4Ej0c": {
-   "source": "cnnnews18",
-   "createdUtc": 1797131650,
-   "code": "Dg341a4Ej0c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg34JQ8s0GU": {
-   "source": "cnnnews18",
-   "createdUtc": 1797131362,
-   "code": "Dg34JQ8s0GU",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Safe"
-   ],
-   "sub": "Zoo to reopen after 9-day tiger search",
-   "photo": "veterinary medical clinic",
-   "caption": "Is the Vandalur zoo finally reopening to visitors? 🐅\n\n🏥 Following its successful capture after a nine-day search, Wildlife Veterinary Surgeon Dr Sridhar Kanniappan confirmed that the tiger is healthy, conscious, and receiving IV fluids.\n\n📋 Chengalpattu DM M Veerappan stated that the animal will remain under observation for a day before Arignar Anna Zoological Park reopens to the public tomorrow.\n\nWill you be visiting the zoo once it reopens? 👇",
-   "tags": [
-    "Vandalur tiger rescue",
-    "Chennai zoo reopening",
-    "Chengalpattu news",
-    "Tamil Nadu wildlife",
-    "Chennai local news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg334YVCEZ3": {
-   "source": "cnnnews18",
-   "createdUtc": 1797131150,
-   "code": "Dg334YVCEZ3",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-Canada Trade Deal"
-   ],
-   "sub": "Tariffs slashed on textiles and auto parts",
-   "photo": "global trade shipping ports",
-   "caption": "What tariff cuts does the new India-Canada trade pact bring? 📦\n\n📉 India and Canada have concluded negotiations on the Comprehensive Economic Partnership Agreement, with Canada agreeing to eliminate tariffs on 97.77% of its tariff lines, granting duty-free access to Indian textiles, gems, leather, and auto parts.\n\n🌾 In return, India offers preferential access on roughly 84% of its tariff lines, keeping sensitive sectors like dairy and poultry protected.\n\n👥 The pact also introduces an annual quota for Indian chefs, musicians, and yoga instructors alongside annual bilateral summits.\n\nAre you looking forward to these new international agreements? 👇",
-   "tags": [
-    "India Canada trade deal",
-    "CEPA agreement",
-    "Tamil Nadu exporters",
-    "Chennai business news",
-    "Indian economy"
    ],
    "urgent": false,
    "flags": [
@@ -22551,6 +22269,99 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_l0-UDk2Q": {
+   "source": "ndtv",
+   "createdUtc": 1797390120,
+   "code": "Dg_l0-UDk2Q",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_iLlLhofy": {
+   "source": "ndtv",
+   "createdUtc": 1797388204,
+   "code": "Dg_iLlLhofy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_eyciBXQd": {
+   "source": "ndtv",
+   "createdUtc": 1797386454,
+   "code": "Dg_eyciBXQd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg-yKMkhmnm": {
+   "source": "ndtv",
+   "createdUtc": 1797384602,
+   "code": "Dg-yKMkhmnm",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "Dg_kgzwzIFQ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797389406,
+   "code": "Dg_kgzwzIFQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_ggDtH0Ae": {
+   "source": "hindustantimes",
+   "createdUtc": 1797387302,
+   "code": "Dg_ggDtH0Ae",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg-raoBH2wP": {
+   "source": "hindustantimes",
+   "createdUtc": 1797385502,
+   "code": "Dg-raoBH2wP",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_avF2uoWe": {
+   "source": "hindustantimes",
+   "createdUtc": 1797384384,
+   "code": "Dg_avF2uoWe",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_X0IxBzaI": {
+   "source": "hindustantimes",
+   "createdUtc": 1797382777,
+   "code": "Dg_X0IxBzaI",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_iNqdEbys": {
+   "source": "indianexpress",
+   "createdUtc": 1797388202,
+   "code": "Dg_iNqdEbys",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg82gzXEdvo": {
+   "source": "indianexpress",
+   "createdUtc": 1797384602,
+   "code": "Dg82gzXEdvo",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg_UiDKEZW4": {
+   "source": "indianexpress",
+   "createdUtc": 1797381002,
+   "code": "Dg_UiDKEZW4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Delhi construction ban and financial assistance do not affect Chennai or Tamil Nadu daily life or local interest"
   }
  },
  "published": [
@@ -23756,5 +23567,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
