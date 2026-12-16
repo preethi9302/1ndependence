@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg4k9KHg1Bk": {
-   "source": "timesofindia",
-   "createdUtc": 1797156603,
-   "code": "Dg4k9KHg1Bk",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dg4qxvqJ6RA": {
    "source": "indianexpress",
    "createdUtc": 1797157805,
@@ -78,30 +70,6 @@
    "status": "skipped",
    "reason": "Concert events outside Chennai do not directly affect daily life or meet the local relevance threshold."
   },
-  "Dg4naV5CLuE": {
-   "source": "cnnnews18",
-   "createdUtc": 1797156070,
-   "code": "Dg4naV5CLuE",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Cultural events outside Chennai do not meet the local news or appeal threshold."
-  },
-  "Dg4nX6gIEFb": {
-   "source": "cnnnews18",
-   "createdUtc": 1797156050,
-   "code": "Dg4nX6gIEFb",
-   "rising": true,
-   "status": "skipped",
-   "reason": "religion or caste conflict"
-  },
-  "Dg4mORJldV3": {
-   "source": "cnnnews18",
-   "createdUtc": 1797155446,
-   "code": "Dg4mORJldV3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Celebrity concert reactions lack local impact and do not meet the appeal threshold."
-  },
   "Dg4u9-MoGva": {
    "source": "polimernews",
    "createdUtc": 1797160033,
@@ -137,52 +105,6 @@
    "source": "polimernews",
    "createdUtc": 1797157690,
    "code": "Dg4qXw5GVJv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4olXnEsVG": {
-   "source": "polimernews",
-   "createdUtc": 1797156710,
-   "code": "Dg4olXnEsVG",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Tamil Nadu or Chennai focused"
-  },
-  "Dg4oTimFM6O": {
-   "source": "polimernews",
-   "createdUtc": 1797156573,
-   "code": "Dg4oTimFM6O",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "mettupalayam-elephant-camp",
-   "scene": "general",
-   "head": [
-    "Temple Elephants Head Out"
-   ],
-   "sub": "Mettupalayam rejuvenation camp starts tomorrow.",
-   "photo": "elephant walking forest path",
-   "caption": "🐘 Temple elephants from across Tamil Nadu are on the move to Mettupalayam!\n\n🛕 The much-awaited special rejuvenation camp for temple elephants is set to begin tomorrow in Mettupalayam, Coimbatore district.\n\n🌴 Cute elephants from various major temples in the state have started their journey to the camp site.\n\nAre you excited to see updates from the elephant camp? 👇\n\n[Mettupalayam elephant camp, Tamil Nadu temple elephants, Coimbatore news, Tamil Nadu tourism, Elephant rejuvenation camp]\n\n💜 Your city, your news. Follow @around.chennai 🌆🔔",
-   "tags": [
-    "Mettupalayam elephant camp",
-    "Tamil Nadu temple elephants",
-    "Coimbatore news",
-    "Tamil Nadu tourism",
-    "Elephant rejuvenation camp"
-   ],
-   "urgent": false,
-   "flags": [],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg4oTimFM6O.jpg",
-   "photoPage": "https://www.flickr.com/photos/77742560@N06/49695780048",
-   "credit": "Photo: shankar s. · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797162346/xbmd6dfxoplb3iunzgnu.jpg",
-   "publishingAt": 1797162280
-  },
-  "Dg4n60oIPEw": {
-   "source": "polimernews",
-   "createdUtc": 1797156337,
-   "code": "Dg4n60oIPEw",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -423,22 +345,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks high appeal for local readers"
-  },
-  "Dg4ozSJzUqF": {
-   "source": "newindianexpress",
-   "createdUtc": 1797156824,
-   "code": "Dg4ozSJzUqF",
-   "rising": true,
-   "status": "skipped",
-   "reason": "National/international news without direct Chennai or Tamil Nadu daily life impact"
-  },
-  "Dg4nfZwTsP9": {
-   "source": "newindianexpress",
-   "createdUtc": 1797156170,
-   "code": "Dg4nfZwTsP9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
   },
   "Dg42A84goaT": {
    "source": "newstamil24x7digital",
@@ -22699,6 +22605,155 @@
    "rising": false,
    "status": "skipped",
    "reason": "routine"
+  },
+  "DhALbe-JXPc": {
+   "source": "indianexpress",
+   "createdUtc": 1797413401,
+   "code": "DhALbe-JXPc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAL2E_pf4e": {
+   "source": "indianexpress",
+   "createdUtc": 1797410010,
+   "code": "DhAL2E_pf4e",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime news outside Chennai"
+  },
+  "DhAHklOCUyy": {
+   "source": "indianexpress",
+   "createdUtc": 1797407817,
+   "code": "DhAHklOCUyy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic, international conflict and casualties"
+  },
+  "DhAD-e4CLlf": {
+   "source": "indianexpress",
+   "createdUtc": 1797405979,
+   "code": "DhAD-e4CLlf",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Protest outside Tamil Nadu"
+  },
+  "DhAXNC2sS1S": {
+   "source": "timesnow",
+   "createdUtc": 1797416009,
+   "code": "DhAXNC2sS1S",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAWT9VMgtZ": {
+   "source": "timesnow",
+   "createdUtc": 1797415540,
+   "code": "DhAWT9VMgtZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhATr1ahcl8": {
+   "source": "timesnow",
+   "createdUtc": 1797414163,
+   "code": "DhATr1ahcl8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAQh6JCLEt": {
+   "source": "timesnow",
+   "createdUtc": 1797412508,
+   "code": "DhAQh6JCLEt",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAOYZrsXJZ": {
+   "source": "timesnow",
+   "createdUtc": 1797411383,
+   "code": "DhAOYZrsXJZ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAN9LdHbBX": {
+   "source": "timesnow",
+   "createdUtc": 1797411179,
+   "code": "DhAN9LdHbBX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhANb12u2Rw": {
+   "source": "timesnow",
+   "createdUtc": 1797410886,
+   "code": "DhANb12u2Rw",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu relevant, international school robotics win"
+  },
+  "DhAMzq5QBQ6": {
+   "source": "timesnow",
+   "createdUtc": 1797410615,
+   "code": "DhAMzq5QBQ6",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story, handled by another post in the batch"
+  },
+  "DhAUpITPPbO": {
+   "source": "cnnnews18",
+   "createdUtc": 1797414759,
+   "code": "DhAUpITPPbO",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhASqkpAE4i": {
+   "source": "cnnnews18",
+   "createdUtc": 1797413705,
+   "code": "DhASqkpAE4i",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAPm0JhV_9": {
+   "source": "cnnnews18",
+   "createdUtc": 1797412050,
+   "code": "DhAPm0JhV_9",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhANny7vPkV": {
+   "source": "cnnnews18",
+   "createdUtc": 1797410987,
+   "code": "DhANny7vPkV",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu relevant, sports loss outside state"
+  },
+  "DhAMtmiCAga": {
+   "source": "cnnnews18",
+   "createdUtc": 1797410507,
+   "code": "DhAMtmiCAga",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu relevant, IPL auction outside state"
+  },
+  "DhALtnQiM37": {
+   "source": "cnnnews18",
+   "createdUtc": 1797409983,
+   "code": "DhALtnQiM37",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAKZE9NtGl": {
+   "source": "cnnnews18",
+   "createdUtc": 1797409396,
+   "code": "DhAKZE9NtGl",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Crime and accident outside Tamil Nadu"
+  },
+  "DhAJ3CtkY1a": {
+   "source": "cnnnews18",
+   "createdUtc": 1797409012,
+   "code": "DhAJ3CtkY1a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Crime news outside Tamil Nadu"
   }
  },
  "published": [
@@ -23956,5 +24011,5 @@
    "synced": true
   }
  ],
- "cursor": 17
+ "cursor": 0
 }
