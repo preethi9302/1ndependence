@@ -1,36 +1,5 @@
 {
  "posts": {
-  "Dg5XXWLn5Br": {
-   "source": "hindustantimes",
-   "createdUtc": 1797181202,
-   "code": "Dg5XXWLn5Br",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5WY5pH2DS": {
-   "source": "hindustantimes",
-   "createdUtc": 1797180699,
-   "code": "Dg5WY5pH2DS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic: casualties and mine disaster"
-  },
-  "Dg5Y0YgCRx1": {
-   "source": "indianexpress",
-   "createdUtc": 1797181978,
-   "code": "Dg5Y0YgCRx1",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensitive topic: casualties and mine disaster"
-  },
-  "Dg5WS8ETV8U": {
-   "source": "timesnow",
-   "createdUtc": 1797180697,
-   "code": "Dg5WS8ETV8U",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope and routine political statement"
-  },
   "Dg5ZisdDbtH": {
    "source": "cnnnews18",
    "createdUtc": 1797182352,
@@ -38,41 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Karnataka news does not affect daily life in Tamil Nadu"
-  },
-  "Dg5YBcPAfvl": {
-   "source": "polimernews",
-   "createdUtc": 1797181557,
-   "code": "Dg5YBcPAfvl",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5X0Y5AO4f": {
-   "source": "polimernews",
-   "createdUtc": 1797181548,
-   "code": "Dg5X0Y5AO4f",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5WSMsDn0F": {
-   "source": "polimernews",
-   "createdUtc": 1797180674,
-   "code": "Dg5WSMsDn0F",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5WNvNkQY-": {
-   "source": "polimernews",
-   "createdUtc": 1797180668,
-   "code": "Dg5WNvNkQY-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5V5bMiJbh": {
-   "source": "polimernews",
-   "createdUtc": 1797180501,
-   "code": "Dg5V5bMiJbh",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg5cRJyP8G8": {
    "source": "sunnews",
@@ -95,83 +29,6 @@
    "code": "Dg5coNIiwnZ",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg5XjrEiljJ": {
-   "source": "the_hindu",
-   "createdUtc": 1797181557,
-   "code": "Dg5XjrEiljJ",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5YauxICRY": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181795,
-   "code": "Dg5YauxICRY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5YNfGR0xO": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181679,
-   "code": "Dg5YNfGR0xO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5YG1MR2dI": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181639,
-   "code": "Dg5YG1MR2dI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5X83ghG3e": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181555,
-   "code": "Dg5X83ghG3e",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5XzH8BmWg": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181475,
-   "code": "Dg5XzH8BmWg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5XoPWFMOF": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797181441,
-   "code": "Dg5XoPWFMOF",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5WIkuBsf-": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797180586,
-   "code": "Dg5WIkuBsf-",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5VyW4JdjR": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797180387,
-   "code": "Dg5VyW4JdjR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5XuTUCL2W": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797181439,
-   "code": "Dg5XuTUCL2W",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sensationalized human interest feature with low everyday impact"
   },
   "Dg5olu0hV8M": {
    "source": "indiatoday",
@@ -236,65 +93,12 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg5XuOSDytK": {
-   "source": "abpnadu",
-   "createdUtc": 1797181435,
-   "code": "Dg5XuOSDytK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5XQBUkx9x": {
-   "source": "abpnadu",
-   "createdUtc": 1797181181,
-   "code": "Dg5XQBUkx9x",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5Wc7-Bcvm": {
-   "source": "abpnadu",
-   "createdUtc": 1797180734,
-   "code": "Dg5Wc7-Bcvm",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5WS1flTb1": {
-   "source": "abpnadu",
-   "createdUtc": 1797180685,
-   "code": "Dg5WS1flTb1",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5V8GQjsHJ": {
-   "source": "abpnadu",
-   "createdUtc": 1797180499,
-   "code": "Dg5V8GQjsHJ",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg5WHplTk5Q": {
    "source": "jayaplusnews",
    "createdUtc": 1797182688,
    "code": "Dg5WHplTk5Q",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg5V0RqT_l6": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797180422,
-   "code": "Dg5V0RqT_l6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg5VkmszNeO": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797180328,
-   "code": "Dg5VkmszNeO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kanimozhi-chennai-speech-dmk"
   },
   "Dg5ghTAB52C": {
    "source": "timesofindia",
@@ -22385,6 +22189,280 @@
     "politics",
     "major"
    ]
+  },
+  "DhBFmkEGeou": {
+   "source": "cnnnews18",
+   "createdUtc": 1797440334,
+   "code": "DhBFmkEGeou",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBCb6wFGbP": {
+   "source": "cnnnews18",
+   "createdUtc": 1797438765,
+   "code": "DhBCb6wFGbP",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-2027-start",
+   "scene": "cricket",
+   "head": [
+    "IPL 2027 Mini-Auction"
+   ],
+   "sub": "Pathirana, Baker and Siddharth fetch huge bids.",
+   "photo": "cricket stadium bat ball",
+   "caption": "🏏 The IPL 2027 Mini-Auction has shattered previous records with massive bidding wars!\n\n💰 Mumbai Indians secured Matheesha Pathirana, while Sonny Baker went for ₹24 Crore and uncapped player Siddharth Joon fetched ₹19.75 Crore.\n\n⚠️ A scheduling clash with the PSL has sparked tension, with the BCCI warning of potential lifetime bans for players jumping leagues.\n\nHow do you think these squads will perform this season? 👇",
+   "tags": [
+    "IPL auction 2027",
+    "Chennai Super Kings",
+    "Cricket news India",
+    "IPL players Tamil Nadu",
+    "BCCI updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhBCMKQgsjg": {
+   "source": "cnnnews18",
+   "createdUtc": 1797438620,
+   "code": "DhBCMKQgsjg",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBBv4EDAPr": {
+   "source": "cnnnews18",
+   "createdUtc": 1797438314,
+   "code": "DhBBv4EDAPr",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "junk-food-school-ban",
+   "scene": "general",
+   "head": [
+    "Junk Food School Ban Push"
+   ],
+   "sub": "FSSAI considers 50-metre restriction near schools.",
+   "photo": "junk food snacks packets",
+   "caption": "🍔 Major food and beverage brands have pushed back against proposed restrictions on selling junk food near schools.\n\n🏫 The government is considering a 50-metre ban on high-fat, sugar, and salt products around educational institutions to combat childhood obesity.\n\n⚖️ Industry groups argue the rule will hurt businesses and be difficult to enforce, while health advocates demand stronger safeguards for children.\n\nShould snacks be banned near schools? 👇",
+   "tags": [
+    "FSSAI food policy",
+    "Chennai school news",
+    "Tamil Nadu health",
+    "Childhood obesity India",
+    "Junk food ban"
+   ],
+   "urgent": false,
+   "flags": [
+    "dailyLife"
+   ]
+  },
+  "DhBBDflO4If": {
+   "source": "cnnnews18",
+   "createdUtc": 1797437973,
+   "code": "DhBBDflO4If",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "father-saves-child-cctv",
+   "scene": "general",
+   "head": [
+    "Father Catches Falling Boy"
+   ],
+   "sub": "Quick reflexes save child from balcony fall.",
+   "photo": "balcony railing safety",
+   "caption": "👶 A father's lightning-fast reflexes averted a tragedy when his young boy fell from a second-floor balcony.\n\n📍 The incident was captured on CCTV in Santpur, Chandrapur Municipality of Nepal's Rautahat district.\n\n🏃‍♂️ The father rushed forward and caught the child just before hitting the ground, with the boy escaping unhurt.\n\nHave you seen safety measures installed in high-rise buildings near you? 👇",
+   "tags": [
+    "Viral video safety",
+    "Child safety Nepal",
+    "Chennai viral news",
+    "Tamil Nadu updates",
+    "Father saves son"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhA8800iQbi": {
+   "source": "cnnnews18",
+   "createdUtc": 1797435871,
+   "code": "DhA8800iQbi",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-meloni-miami-g20",
+   "scene": "general",
+   "head": [
+    "Giorgia Meloni at G20"
+   ],
+   "sub": "Italian PM's viral phone moment at Miami G20 summit.",
+   "photo": "G20 summit conference hall",
+   "caption": "📱 What happened when Italian PM Giorgia Meloni checked her phone during the G20 summit in Miami?\n\n🇮🇹 During the 21st G20 Leaders' Summit in Miami, clips from the second plenary session showed Italian Prime Minister Giorgia Meloni glancing at her phone, smiling faintly, and typing a reply while Canadian Prime Minister Mark Carney spoke on energy.\n\n📸 The moments quickly went viral on social media and drew massive attention from netizens online.\n\n🔍 Neither the sender of the message nor the content of what she read has been confirmed by officials.\n\nHave you seen these viral clips online? 👇",
+   "tags": [
+    "Giorgia Meloni",
+    "G20 Summit",
+    "Chennai news today",
+    "Tamil Nadu news",
+    "Viral moments"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhA6jtXgVNR": {
+   "source": "cnnnews18",
+   "createdUtc": 1797434567,
+   "code": "DhA6jtXgVNR",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Trade Pact"
+   ],
+   "sub": "India and EU sign landmark Free Trade Agreement.",
+   "photo": "European Union flags Brussels",
+   "caption": "🤝 India and the European Union have officially signed a landmark Free Trade Agreement!\n\n🇧🇪 The signing ceremony took place in Brussels, Belgium, marking a major milestone in bilateral economic ties between the regions.\n\n🇮🇳 Prime Minister Narendra Modi was present at the event alongside European Council President Antonio Costa and European Commission President Ursula von der Leyen.\n\n📈 The newly signed agreement is expected to significantly deepen trade and investment ties, expand market access, and strengthen economic cooperation.\n\nWhat are your thoughts on this trade deal? 👇",
+   "tags": [
+    "India EU FTA",
+    "PM Modi",
+    "Chennai news today",
+    "Tamil Nadu business",
+    "Free Trade Agreement"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA5mAgB__d": {
+   "source": "cnnnews18",
+   "createdUtc": 1797434041,
+   "code": "DhA5mAgB__d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "DhBGmDRlOEQ": {
+   "source": "polimernews",
+   "createdUtc": 1797440884,
+   "code": "DhBGmDRlOEQ",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBGWlzDjqQ": {
+   "source": "polimernews",
+   "createdUtc": 1797440836,
+   "code": "DhBGWlzDjqQ",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBGTS1k7Hb": {
+   "source": "polimernews",
+   "createdUtc": 1797440700,
+   "code": "DhBGTS1k7Hb",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBGMkZjcdB": {
+   "source": "polimernews",
+   "createdUtc": 1797440684,
+   "code": "DhBGMkZjcdB",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBF9dcD_Pw": {
+   "source": "polimernews",
+   "createdUtc": 1797440561,
+   "code": "DhBF9dcD_Pw",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBFVexuSlR": {
+   "source": "polimernews",
+   "createdUtc": 1797440276,
+   "code": "DhBFVexuSlR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBFHi4ibdh": {
+   "source": "polimernews",
+   "createdUtc": 1797440180,
+   "code": "DhBFHi4ibdh",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBFLRkgQxA": {
+   "source": "polimernews",
+   "createdUtc": 1797440172,
+   "code": "DhBFLRkgQxA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhBD9hWo9z_": {
+   "source": "sunnews",
+   "createdUtc": 1797439478,
+   "code": "DhBD9hWo9z_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBC0HgIOO6": {
+   "source": "sunnews",
+   "createdUtc": 1797438876,
+   "code": "DhBC0HgIOO6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBCLoBI45F": {
+   "source": "sunnews",
+   "createdUtc": 1797438591,
+   "code": "DhBCLoBI45F",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhBCIwJoahk": {
+   "source": "sunnews",
+   "createdUtc": 1797438522,
+   "code": "DhBCIwJoahk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhBBYzeIM_u": {
+   "source": "sunnews",
+   "createdUtc": 1797438173,
+   "code": "DhBBYzeIM_u",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhBA9EYo13W": {
+   "source": "sunnews",
+   "createdUtc": 1797438093,
+   "code": "DhBA9EYo13W",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhBAqInIxQ1": {
+   "source": "sunnews",
+   "createdUtc": 1797437790,
+   "code": "DhBAqInIxQ1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhA_NVuIOL2": {
+   "source": "sunnews",
+   "createdUtc": 1797436986,
+   "code": "DhA_NVuIOL2",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
   }
  },
  "published": [
@@ -23667,5 +23745,5 @@
    "synced": true
   }
  ],
- "cursor": 19
+ "cursor": 2
 }
