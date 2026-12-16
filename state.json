@@ -1,115 +1,5 @@
 {
  "posts": {
-  "Dg4c0qtzqn7": {
-   "source": "newindianexpress",
-   "createdUtc": 1797150521,
-   "code": "Dg4c0qtzqn7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4cv1oz0li": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150693,
-   "code": "Dg4cv1oz0li",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4c66lgu4l": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150646,
-   "code": "Dg4c66lgu4l",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "madurai-cop-scam"
-  },
-  "Dg4cn9qjOUe": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150434,
-   "code": "Dg4cn9qjOUe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rig-workers-hostel-tiruchengode"
-  },
-  "Dg4cXWgPW0A": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150336,
-   "code": "Dg4cXWgPW0A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4cZJZDBzI": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150313,
-   "code": "Dg4cZJZDBzI",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4b3_QDIMj": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797150041,
-   "code": "Dg4b3_QDIMj",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4bjejBYxD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797149915,
-   "code": "Dg4bjejBYxD",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4bpBxDC3k": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797149909,
-   "code": "Dg4bpBxDC3k",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rural-evm-tamil-nadu"
-  },
-  "Dg4ek-bCUHh": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797151439,
-   "code": "Dg4ek-bCUHh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4doAuzDAV": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797151078,
-   "code": "Dg4doAuzDAV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4cdpYTTOh": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797150435,
-   "code": "Dg4cdpYTTOh",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4cafvCboH": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797150305,
-   "code": "Dg4cafvCboH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4dn6KN-ox": {
-   "source": "thenewsminute",
-   "createdUtc": 1797151169,
-   "code": "Dg4dn6KN-ox",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg4hqF3BYE4": {
    "source": "news7tamil",
    "createdUtc": 1797153054,
@@ -142,38 +32,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4eWPtO1P-": {
-   "source": "news7tamil",
-   "createdUtc": 1797151389,
-   "code": "Dg4eWPtO1P-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4deVGBto2": {
-   "source": "news7tamil",
-   "createdUtc": 1797150860,
-   "code": "Dg4deVGBto2",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4dEucsjNi": {
-   "source": "news7tamil",
-   "createdUtc": 1797150666,
-   "code": "Dg4dEucsjNi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "routine alumni meet"
-  },
-  "Dg4chh4TLfa": {
-   "source": "news7tamil",
-   "createdUtc": 1797150414,
-   "code": "Dg4chh4TLfa",
-   "rising": false,
-   "status": "skipped",
-   "reason": "caption too vague to tell where it happened"
-  },
   "Dg4gZM6Bfv8": {
    "source": "sathiyamnews",
    "createdUtc": 1797152475,
@@ -187,14 +45,6 @@
    "createdUtc": 1797151544,
    "code": "Dg4ernvBQjV",
    "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4eAJjhWbO": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797151199,
-   "code": "Dg4eAJjhWbO",
-   "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -219,39 +69,6 @@
    "code": "Dg4hXlmjaEG",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg4ehvxjYHx": {
-   "source": "indiatoday",
-   "createdUtc": 1797151412,
-   "code": "Dg4ehvxjYHx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vinesh-phogat-delhi-high-court",
-   "scene": "general",
-   "head": [
-    "Vinesh Phogat Court Relief"
-   ],
-   "sub": "Delhi HC allows wrestler to join Haryana trials.",
-   "photo": "wrestling mat arena",
-   "caption": "🤼‍♀️ Delhi High Court has permitted wrestler Vinesh Phogat to participate in the weigh-in process for the Haryana state wrestling trials! \n\n🏛️ The decision comes despite her six-month suspension by the Wrestling Federation of India (WFI), as announced in recent legal proceedings.\n\n📍 These trials serve as qualifiers for the Senior National Wrestling Championships, which are scheduled to be held in Varanasi from December 21 to 23.\n\n📅 The court order was issued ahead of the upcoming trials, allowing the athlete to take part in the preliminary procedures.\n\nWhat are your thoughts on this court ruling? 👇",
-   "tags": [
-    "Vinesh Phogat",
-    "Delhi High Court",
-    "Haryana wrestling trials",
-    "Tamil Nadu news",
-    "Chennai sports"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg4cuAlyBpg": {
-   "source": "indiatoday",
-   "createdUtc": 1797150766,
-   "code": "Dg4cuAlyBpg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg4kUIfJvRH": {
    "source": "abpnadu",
@@ -355,14 +172,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4bTwSz6hD": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797149789,
-   "code": "Dg4bTwSz6hD",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4k9KHg1Bk": {
    "source": "timesofindia",
    "createdUtc": 1797156603,
@@ -387,14 +196,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "Dg4eHT6Er5g": {
-   "source": "timesofindia",
-   "createdUtc": 1797151195,
-   "code": "Dg4eHT6Er5g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg4j8FyBgti": {
    "source": "ndtv",
    "createdUtc": 1797154204,
@@ -411,13 +212,6 @@
    "status": "skipped",
    "reason": "Routine"
   },
-  "Dg4bjdLtMpf": {
-   "source": "ndtv",
-   "createdUtc": 1797149893,
-   "code": "Dg4bjdLtMpf",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg4j6qzz_qr": {
    "source": "hindustantimes",
    "createdUtc": 1797154206,
@@ -429,14 +223,6 @@
    "source": "hindustantimes",
    "createdUtc": 1797152402,
    "code": "Dg4NiYqHzMA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4X4wen-FK": {
-   "source": "hindustantimes",
-   "createdUtc": 1797150600,
-   "code": "Dg4X4wen-FK",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -464,15 +250,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "duplicate story already covered from earlier post"
-  },
-  "Dg4VYstirl3": {
-   "source": "indianexpress",
-   "createdUtc": 1797150603,
-   "code": "Dg4VYstirl3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic: corporate crime and irregularity accusations",
-   "story": "adani-green-tarali-inquiry"
   },
   "Dg4rmZFNRIR": {
    "source": "timesnow",
@@ -831,14 +608,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Not Tamil Nadu or Chennai focused"
-  },
-  "Dg4dc0Ci3Pz": {
-   "source": "the_hindu",
-   "createdUtc": 1797151088,
-   "code": "Dg4dc0Ci3Pz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg4zIySB0DH": {
    "source": "puthiyathalaimurai",
@@ -22566,6 +22335,151 @@
    "code": "DhAFpN2DIzi",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhABXIzoHLb": {
+   "source": "thenewsminute",
+   "createdUtc": 1797404556,
+   "code": "DhABXIzoHLb",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Civil family business succession dispute",
+   "story": "skip"
+  },
+  "Dg_4nT6samv": {
+   "source": "thenewsminute",
+   "createdUtc": 1797400001,
+   "code": "Dg_4nT6samv",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive religious topic / Heritage dispute"
+  },
+  "DhAMR7ahRJe": {
+   "source": "news7tamil",
+   "createdUtc": 1797410282,
+   "code": "DhAMR7ahRJe",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhALXOwBveP": {
+   "source": "news7tamil",
+   "createdUtc": 1797409801,
+   "code": "DhALXOwBveP",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhALEBLBcYK": {
+   "source": "news7tamil",
+   "createdUtc": 1797409644,
+   "code": "DhALEBLBcYK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAKmsDBDTg": {
+   "source": "news7tamil",
+   "createdUtc": 1797409403,
+   "code": "DhAKmsDBDTg",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhAKV0fuzhB": {
+   "source": "news7tamil",
+   "createdUtc": 1797409318,
+   "code": "DhAKV0fuzhB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Vague location and details",
+   "story": "skip"
+  },
+  "DhAKRtVB__X": {
+   "source": "news7tamil",
+   "createdUtc": 1797409287,
+   "code": "DhAKRtVB__X",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "koyambedu-market-theft-cctv"
+  },
+  "DhAKQL6hdIH": {
+   "source": "news7tamil",
+   "createdUtc": 1797409219,
+   "code": "DhAKQL6hdIH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAJubMwOGf": {
+   "source": "news7tamil",
+   "createdUtc": 1797408960,
+   "code": "DhAJubMwOGf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Children involved in fight",
+   "story": "skip"
+  },
+  "DhAMU1_BrvI": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797410371,
+   "code": "DhAMU1_BrvI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhALw_RhF3u": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797410080,
+   "code": "DhALw_RhF3u",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhALVinBXBj": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797409788,
+   "code": "DhALVinBXBj",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhALHP6hJhC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797409715,
+   "code": "DhALHP6hJhC",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Puducherry news",
+   "story": "skip"
+  },
+  "DhAKRclBaUC": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797409297,
+   "code": "DhAKRclBaUC",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAJM7Nh-sX": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797408770,
+   "code": "DhAJM7Nh-sX",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAIdPjB4MA": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797408390,
+   "code": "DhAIdPjB4MA",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAHzvhhuSB": {
+   "source": "sathiyamnews",
+   "createdUtc": 1797408017,
+   "code": "DhAHzvhhuSB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Vague traffic post without clear resolution",
+   "story": "skip"
   }
  },
  "published": [
@@ -23804,5 +23718,5 @@
    "synced": true
   }
  ],
- "cursor": 8
+ "cursor": 11
 }
