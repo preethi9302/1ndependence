@@ -1,13 +1,5 @@
 {
  "posts": {
-  "Dg59KKlGIab": {
-   "source": "indiatoday",
-   "createdUtc": 1797201002,
-   "code": "Dg59KKlGIab",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg6D-wkBePO": {
    "source": "ndtv",
    "createdUtc": 1797204604,
@@ -20,14 +12,6 @@
    "source": "indianexpress",
    "createdUtc": 1797204603,
    "code": "Dg4w4zwCzKs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4xBwLie2d": {
-   "source": "indianexpress",
-   "createdUtc": 1797201001,
-   "code": "Dg4xBwLie2d",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -24045,5 +24029,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
