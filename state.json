@@ -1,21 +1,5 @@
 {
  "posts": {
-  "Dg6D-wkBePO": {
-   "source": "ndtv",
-   "createdUtc": 1797204604,
-   "code": "Dg6D-wkBePO",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4w4zwCzKs": {
-   "source": "indianexpress",
-   "createdUtc": 1797204603,
-   "code": "Dg4w4zwCzKs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg6MgEXDsFu": {
    "source": "cnnnews18",
    "createdUtc": 1797209070,
@@ -77,33 +61,6 @@
    "urgent": false,
    "flags": [
     "politics",
-    "major"
-   ]
-  },
-  "Dg6EoOzDwcQ": {
-   "source": "cnnnews18",
-   "createdUtc": 1797204942,
-   "code": "Dg6EoOzDwcQ",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "tim-cook-modi-g20",
-   "scene": "business",
-   "head": [
-    "Tim Cook Meets Modi"
-   ],
-   "sub": "Apple executive chair looks forward to visiting India.",
-   "photo": "Apple logo on building",
-   "caption": "🍎 Apple board executive chair Tim Cook described his meeting with Prime Minister Narendra Modi as fantastic.\n\n📍 The interaction happened on the sidelines of the G20 Summit in Miami.\n\n🇮🇳 Cook stated he is looking forward to visiting India, as technology, innovation, and investment remain key areas of interest.\n\nAre you using Apple products? 👇",
-   "tags": [
-    "Tim Cook",
-    "Narendra Modi",
-    "Apple India",
-    "Chennai technology news",
-    "Tamil Nadu business"
-   ],
-   "urgent": false,
-   "flags": [
     "major"
    ]
   },
@@ -22686,6 +22643,32 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "aadhav-arjuna-dmk-stalin-question"
+  },
+  "DhByXCeGM6J": {
+   "source": "indiatoday",
+   "createdUtc": 1797463802,
+   "code": "DhByXCeGM6J",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "DhBrgDZBM6d": {
+   "source": "indiatoday",
+   "createdUtc": 1797460206,
+   "code": "DhBrgDZBM6d",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic",
+   "story": "sensitive-topic"
+  },
+  "DhBkodOhpMW": {
+   "source": "indiatoday",
+   "createdUtc": 1797456605,
+   "code": "DhBkodOhpMW",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -23968,5 +23951,5 @@
    "synced": true
   }
  ],
- "cursor": 9
+ "cursor": 12
 }
