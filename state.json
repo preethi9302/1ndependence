@@ -1,21 +1,5 @@
 {
  "posts": {
-  "Dg5C1KJI3Za": {
-   "source": "timesnow",
-   "createdUtc": 1797170445,
-   "code": "Dg5C1KJI3Za",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
-  },
-  "Dg5C4ksDkIB": {
-   "source": "polimernews",
-   "createdUtc": 1797170612,
-   "code": "Dg5C4ksDkIB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg5HFWBotGA": {
    "source": "sunnews",
    "createdUtc": 1797172679,
@@ -31,62 +15,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Caption too vague to tell what happened"
-  },
-  "Dg5ETR8CX9S": {
-   "source": "sunnews",
-   "createdUtc": 1797171217,
-   "code": "Dg5ETR8CX9S",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5DCvfIyod": {
-   "source": "sunnews",
-   "createdUtc": 1797170614,
-   "code": "Dg5DCvfIyod",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5CiwZI1yw": {
-   "source": "sunnews",
-   "createdUtc": 1797170299,
-   "code": "Dg5CiwZI1yw",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5BY8bowt_": {
-   "source": "sunnews",
-   "createdUtc": 1797169766,
-   "code": "Dg5BY8bowt_",
-   "rising": false,
-   "status": "published",
-   "appeal": 3,
-   "story": "mannargudi-crop-failure",
-   "scene": "general",
-   "head": [
-    "Samba Crops Wither"
-   ],
-   "sub": "Mannargudi farmers demand ₹40,000 per acre relief.",
-   "photo": "withered paddy crops field",
-   "caption": "🌾 Crops turn to dust without water in Mannargudi!\n\n📉 In the Baingattur area near Mannargudi, Samba crops have completely withered due to a lack of water, leaving farmers in deep distress.\n\n💧 Heartbreaking visuals showed farmers lying down in their parched fields and weeping over their lost livelihood.\n\n📝 The affected farmers have appealed to the Tamil Nadu government to provide a relief of ₹40,000 per acre for their losses.\n\nHave you heard about similar crop issues in your region? 👇\n\n[Mannargudi news, Tamil Nadu farmers, Samba crops withered, crop relief demand, Chennai news today]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
-   "tags": [
-    "Mannargudi news",
-    "Tamil Nadu farmers",
-    "Samba crops withered",
-    "crop relief demand",
-    "Chennai news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ],
-   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg5BY8bowt_.jpg",
-   "photoPage": "https://www.flickr.com/photos/148158860@N03/36329973690",
-   "credit": "Photo: JIRCAS · CC BY 2.0 · Flickr",
-   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797176751/jhtseh1nhn6lndpedhut.jpg",
-   "publishingAt": 1797176700
   },
   "Dg5GJhcp4fX": {
    "source": "puthiyathalaimurai",
@@ -197,14 +125,6 @@
    "status": "skipped",
    "reason": "Show clips, promos, or interviews without a concrete news event"
   },
-  "Dg5D731FGTC": {
-   "source": "thanthitv",
-   "createdUtc": 1797171062,
-   "code": "Dg5D731FGTC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg5HS90B8i3": {
    "source": "newindianexpress",
    "createdUtc": 1797172789,
@@ -294,22 +214,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5DK0SHyJ8": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797170623,
-   "code": "Dg5DK0SHyJ8",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5BRH1km5T": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797169664,
-   "code": "Dg5BRH1km5T",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udhayanidhi-effigy-chennai"
   },
   "Dg5OpAeTff0": {
    "source": "news7tamil",
@@ -432,58 +336,6 @@
    ],
    "urgent": false,
    "flags": []
-  },
-  "Dg5Co17SpNx": {
-   "source": "indiatoday",
-   "createdUtc": 1797170432,
-   "code": "Dg5Co17SpNx",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "shashi-tharoor-ramayana",
-   "scene": "general",
-   "head": [
-    "Tharoor on Ramayana"
-   ],
-   "sub": "Congress MP discusses diverse retellings of Sita.",
-   "photo": "books library shelf",
-   "caption": "📚 Congress MP Shashi Tharoor has shared his thoughts on alternative retellings of the Ramayana! \n\n💬 In an exclusive interview, he discussed how different cultures have interpreted Sita's story. Reflecting on Sita's Agni Pariksha, Tharoor said he always felt it was wrong to put a blameless Sita through the ordeal, while highlighting alternative versions from Southeast Asia.\n\nWhat are your thoughts on these different cultural interpretations? 👇",
-   "tags": [
-    "Shashi Tharoor",
-    "Ramayana retellings",
-    "Sita Agni Pariksha",
-    "Chennai news today",
-    "Tamil Nadu discussions"
-   ],
-   "urgent": false,
-   "flags": []
-  },
-  "Dg5BnpsmI6D": {
-   "source": "indiatoday",
-   "createdUtc": 1797169810,
-   "code": "Dg5BnpsmI6D",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "bcci-team-india-advisory",
-   "scene": "cricket",
-   "head": [
-    "BCCI Issues Media Rules"
-   ],
-   "sub": "Strict 15-point advisory given to Team India.",
-   "photo": "cricket stadium pitch",
-   "caption": "🏏 The BCCI has issued a strict new advisory to Team India! \n\n📝 Following head coach Gautam Gambhir's fiery press conference in Christchurch, BCCI secretary Devajit Saikia sent an email directing players and support staff to restrict media interactions strictly to cricket-related matters.\n\n🚫 The new guidelines instruct team members to avoid personal remarks, make prior approval mandatory for press conferences, and respond with \"No Comments\" to non-cricket questions.\n\nWill these new rules help the team focus? 👇",
-   "tags": [
-    "BCCI advisory",
-    "Team India",
-    "Gautam Gambhir",
-    "Chennai cricket fans",
-    "Tamil Nadu sports"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dg5RocHj_y6": {
    "source": "abpnadu",
@@ -732,15 +584,6 @@
    "status": "skipped",
    "reason": "News from Uttar Pradesh with no direct connection to Chennai or Tamil Nadu daily life."
   },
-  "Dg5BGivheSv": {
-   "source": "timesofindia",
-   "createdUtc": 1797169504,
-   "code": "Dg5BGivheSv",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mallepally-lift-accident"
-  },
   "Dg5OMWdhTiu": {
    "source": "ndtv",
    "createdUtc": 1797176405,
@@ -761,14 +604,6 @@
    "source": "ndtv",
    "createdUtc": 1797172802,
    "code": "Dg5GPpKB89Y",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5EAahE8cr": {
-   "source": "ndtv",
-   "createdUtc": 1797171062,
-   "code": "Dg5EAahE8cr",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -22646,6 +22481,160 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAxvl8IQXM": {
+   "source": "sunnews",
+   "createdUtc": 1797429926,
+   "code": "DhAxvl8IQXM",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAvQa0oDDr": {
+   "source": "sunnews",
+   "createdUtc": 1797428623,
+   "code": "DhAvQa0oDDr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAu4VloCts": {
+   "source": "sunnews",
+   "createdUtc": 1797428425,
+   "code": "DhAu4VloCts",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAuoRdBfHP": {
+   "source": "sunnews",
+   "createdUtc": 1797428393,
+   "code": "DhAuoRdBfHP",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAtA_FoTvT": {
+   "source": "sunnews",
+   "createdUtc": 1797427485,
+   "code": "DhAtA_FoTvT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAsmkJohge": {
+   "source": "sunnews",
+   "createdUtc": 1797427230,
+   "code": "DhAsmkJohge",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAp7DZI1DV": {
+   "source": "sunnews",
+   "createdUtc": 1797425903,
+   "code": "DhAp7DZI1DV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAqBrYoImc": {
+   "source": "sunnews",
+   "createdUtc": 1797425880,
+   "code": "DhAqBrYoImc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAvQ84kuwH": {
+   "source": "the_hindu",
+   "createdUtc": 1797428622,
+   "code": "DhAvQ84kuwH",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAu4BCidla": {
+   "source": "the_hindu",
+   "createdUtc": 1797428476,
+   "code": "DhAu4BCidla",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAqHo-iXtU": {
+   "source": "the_hindu",
+   "createdUtc": 1797425990,
+   "code": "DhAqHo-iXtU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAnKTZC1Gp": {
+   "source": "the_hindu",
+   "createdUtc": 1797424447,
+   "code": "DhAnKTZC1Gp",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAmOTwkttA": {
+   "source": "the_hindu",
+   "createdUtc": 1797423882,
+   "code": "DhAmOTwkttA",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAhtOei_4O": {
+   "source": "the_hindu",
+   "createdUtc": 1797422066,
+   "code": "DhAhtOei_4O",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxvw2pxMN": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797429968,
+   "code": "DhAxvw2pxMN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxTuRB3zx": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797429695,
+   "code": "DhAxTuRB3zx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAxNCBBYky": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797429641,
+   "code": "DhAxNCBBYky",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAwiNwJC-f": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797429336,
+   "code": "DhAwiNwJC-f",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAvTudBW5H": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797428684,
+   "code": "DhAvTudBW5H",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAuPKxhlu6": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797428140,
+   "code": "DhAuPKxhlu6",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAt_A-Jhfo": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797428134,
+   "code": "DhAt_A-Jhfo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAs2EBJMZv": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797427399,
+   "code": "DhAs2EBJMZv",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -23917,5 +23906,5 @@
    "synced": true
   }
  ],
- "cursor": 1
+ "cursor": 4
 }
