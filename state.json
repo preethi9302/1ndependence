@@ -1,136 +1,5 @@
 {
  "posts": {
-  "Dg3t6X0qxmd": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797125998,
-   "code": "Dg3t6X0qxmd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg3trwZp9sl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797125807,
-   "code": "Dg3trwZp9sl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3sx20hcGD": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797125369,
-   "code": "Dg3sx20hcGD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Zoo Tiger Caught"
-   ],
-   "sub": "The escaped tiger has been successfully captured.",
-   "photo": "Bengal tiger forest",
-   "caption": "🐅 The tiger that escaped in Vandalur has finally been caught!\n\n🐅 An update has been reported regarding the tiger that went missing from the Vandalur Zoo area, with officials confirming its capture.\n\n🐅 Further details on how the animal was secured are awaited from the authorities.\n\nHave you been following this rescue operation? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tamil Nadu news",
-    "Tiger escape Chennai",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg3sDHWAbKl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797124980,
-   "code": "Dg3sDHWAbKl",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Captured"
-   ],
-   "sub": "The tiger that escaped in Vandalur is now caught.",
-   "photo": "zoo enclosure cage",
-   "caption": "🐅 The escaped tiger from Vandalur has been safely secured!\n\n🐅 The animal, which caused concern after escaping its enclosure, was caught by authorities following search efforts.\n\n🐅 More information about the rescue operation will be released soon.\n\nDid you expect it to be found this quickly? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tamil Nadu wildlife",
-    "Tiger escape Chennai",
-    "Chennai breaking news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg3r9J8CYSv": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797124921,
-   "code": "Dg3r9J8CYSv",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Escaped Tiger Caught"
-   ],
-   "sub": "The tiger that escaped in Vandalur has been caught.",
-   "photo": "wildlife rescue operation",
-   "caption": "🐅 Relief in Vandalur as the escaped tiger is finally caught!\n\n🐅 The big cat, which had gone missing, was tracked down and secured by the rescue teams.\n\n🐅 Official statements regarding the health of the animal and safety measures are expected shortly.\n\nWere you worried about the tiger roaming around? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tamil Nadu updates",
-    "Tiger rescue Chennai",
-    "Chennai seithigal"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg3rOzJJ_pr": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797124561,
-   "code": "Dg3rOzJJ_pr",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "tiger-escape-chennai",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Rescue"
-   ],
-   "sub": "Visuals of the rescued tiger from Vandalur released.",
-   "photo": "wild tiger in forest",
-   "caption": "🐅 Visuals of the rescued tiger from Vandalur Zoo have been released!\n\n🐅 The animal, which had previously escaped from the facility, was successfully caught by the authorities.\n\n🐅 Rescue footage shows the operation that led to the safe capture of the big cat.\n\nHave you seen the rescue visuals yet? 👇",
-   "tags": [
-    "Chennai news today",
-    "Vandalur Zoo",
-    "Tamil Nadu news",
-    "Tiger escape Chennai",
-    "Chennai updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
   "Dg3x7wzma_g": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797128066,
@@ -294,63 +163,6 @@
     "major"
    ]
   },
-  "Dg3tnxhTZav": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797125976,
-   "code": "Dg3tnxhTZav",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Tiger Captured"
-   ],
-   "sub": "The tiger that escaped from Vandalur has been caught.",
-   "photo": "zoo tiger rescue cage",
-   "caption": "🐅 The escaped tiger has finally been safely captured!\n\n🐾 The tiger that escaped from the Vandalur rehabilitation center has been successfully caught after days of search operations in the area, according to reports.\n\n🌳 Restrictions put in place for residents in Vandalur have now been fully lifted following the successful rescue operation.\n\nHave you been following this search in your area? 👇",
-   "tags": [
-    "Vandalur Tiger",
-    "Chennai news today",
-    "Tiger rescue",
-    "Tamil Nadu news",
-    "Vandalur Zoo"
-   ],
-   "urgent": true,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
-  },
-  "Dg3tf9ekhPB": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797125767,
-   "code": "Dg3tf9ekhPB",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 1,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Tiger Captured Interview"
-   ],
-   "sub": "Wildlife activist Kalidas speaks about the capture.",
-   "photo": "wildlife sanctuary forest",
-   "caption": "🌿 What led to the successful capture of the escaped tiger?\n\n🎙️ Wildlife activist Osai Kalidas has shared insights in an exclusive interview regarding the rescue operation of the tiger that escaped from the Vandalur area.\n\nDid you catch this interview on television? 👇",
-   "tags": [
-    "Tiger Captured",
-    "Vandalur Zoo",
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Wildlife activist"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "Dg3xRbtstQb": {
    "source": "news7tamil",
    "createdUtc": 1797127686,
@@ -366,30 +178,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg3ufMIsk6Z": {
-   "source": "news7tamil",
-   "createdUtc": 1797126226,
-   "code": "Dg3ufMIsk6Z",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3tU1usP3s": {
-   "source": "news7tamil",
-   "createdUtc": 1797125617,
-   "code": "Dg3tU1usP3s",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3sSVWsVeB": {
-   "source": "news7tamil",
-   "createdUtc": 1797125072,
-   "code": "Dg3sSVWsVeB",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
   },
   "Dg31BDlh6KU": {
    "source": "sathiyamnews",
@@ -684,31 +472,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
   },
-  "Dg3t5kCSYgi": {
-   "source": "indiatoday",
-   "createdUtc": 1797125955,
-   "code": "Dg3t5kCSYgi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg3tFqxI1ZO": {
-   "source": "indiatoday",
-   "createdUtc": 1797125492,
-   "code": "Dg3tFqxI1ZO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dg3rO23S5q3": {
-   "source": "indiatoday",
-   "createdUtc": 1797124521,
-   "code": "Dg3rO23S5q3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
   "Dg34Ml9AMEC": {
    "source": "abpnadu",
    "createdUtc": 1797131411,
@@ -795,22 +558,6 @@
     "chennai",
     "major"
    ]
-  },
-  "Dg3uRXpkV1H": {
-   "source": "abpnadu",
-   "createdUtc": 1797126150,
-   "code": "Dg3uRXpkV1H",
-   "rising": true,
-   "status": "skipped",
-   "reason": "caption too vague to tell what happened"
-  },
-  "Dg3tfKfJ9Hs": {
-   "source": "abpnadu",
-   "createdUtc": 1797125702,
-   "code": "Dg3tfKfJ9Hs",
-   "rising": false,
-   "status": "skipped",
-   "reason": "duplicate story already covered"
   },
   "Dg34Xg-TSHv": {
    "source": "jayaplusnews",
@@ -1045,14 +792,6 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg3r7Vak8jm": {
-   "source": "ndtv",
-   "createdUtc": 1797124883,
-   "code": "Dg3r7Vak8jm",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "Dg34egHn7Ge": {
    "source": "hindustantimes",
    "createdUtc": 1797131462,
@@ -1115,42 +854,6 @@
     "major"
    ]
   },
-  "Dg3s2DunzXB": {
-   "source": "hindustantimes",
-   "createdUtc": 1797125364,
-   "code": "Dg3s2DunzXB",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-Canada Trade Target"
-   ],
-   "sub": "CEPA aims to remove tariffs on 95% of trade",
-   "photo": "handshake business agreement",
-   "caption": "📦 India and Canada have successfully concluded negotiations on the Comprehensive Economic Partnership Agreement.\n\n🎯 The trade pact aims to reduce or remove tariffs on more than 95% of bilateral trade, setting a target of 70 billion Canadian dollars by 2030.\n\n📈 The agreement marks a major step forward in strengthening economic and commercial ties between the two nations.\n\nWhat sectors do you think will grow the most from this? 👇",
-   "tags": [
-    "CEPA agreement",
-    "Tamil Nadu trade",
-    "Chennai commerce",
-    "India Canada relations",
-    "trade agreement"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg3r_PXH9Vp": {
-   "source": "hindustantimes",
-   "createdUtc": 1797124915,
-   "code": "Dg3r_PXH9Vp",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
   "Dg33MS0C5MF": {
    "source": "indianexpress",
    "createdUtc": 1797132602,
@@ -1204,14 +907,6 @@
    "flags": [
     "politics"
    ]
-  },
-  "Dg22DBqpaEt": {
-   "source": "indianexpress",
-   "createdUtc": 1797125402,
-   "code": "Dg22DBqpaEt",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Crime accusations and sensitive criminal incidents are skipped"
   },
   "Dg3-enCuFvN": {
    "source": "timesnow",
@@ -23125,6 +22820,98 @@
    "code": "Dg_WsKuCuBd",
    "rising": true,
    "status": "unjudged"
+  },
+  "Dg_cUSEBKso": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797385232,
+   "code": "Dg_cUSEBKso",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg_cRPeOrTL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797385113,
+   "code": "Dg_cRPeOrTL",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_b686j4b3": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797385003,
+   "code": "Dg_b686j4b3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_b0rjCChL": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797384915,
+   "code": "Dg_b0rjCChL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_be69Sgpv": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797384748,
+   "code": "Dg_be69Sgpv",
+   "rising": true,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "Dg_bW6WCeq0": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797384740,
+   "code": "Dg_bW6WCeq0",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_aweivyOZ": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797384548,
+   "code": "Dg_aweivyOZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_a6wSBSxI": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797384489,
+   "code": "Dg_a6wSBSxI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg_a4goDJu_": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797384383,
+   "code": "Dg_a4goDJu_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_aGWijFO7": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797383972,
+   "code": "Dg_aGWijFO7",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_ZWGZDMV6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797383577,
+   "code": "Dg_ZWGZDMV6",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "Dg_X1SHDpqs": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797382783,
+   "code": "Dg_X1SHDpqs",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24327,5 +24114,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
