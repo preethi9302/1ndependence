@@ -1,131 +1,5 @@
 {
  "posts": {
-  "Dg4zIySB0DH": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797162236,
-   "code": "Dg4zIySB0DH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg4yvC-RD3c": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797162029,
-   "code": "Dg4yvC-RD3c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4yniBpJjt": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161971,
-   "code": "Dg4yniBpJjt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4yfEjnq-F": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161891,
-   "code": "Dg4yfEjnq-F",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Appeal rating too low"
-  },
-  "Dg4ydg-pBWl": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161866,
-   "code": "Dg4ydg-pBWl",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4yAkswU5h": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161637,
-   "code": "Dg4yAkswU5h",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Appeal rating too low"
-  },
-  "Dg4x65Qv_NE": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161599,
-   "code": "Dg4x65Qv_NE",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4xShhvNlo": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797161275,
-   "code": "Dg4xShhvNlo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "General historical fact post without direct Chennai or Tamil Nadu news connection"
-  },
-  "Dg4zORdGmto": {
-   "source": "thanthitv",
-   "createdUtc": 1797162263,
-   "code": "Dg4zORdGmto",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udhayanidhi-effigy-chennai"
-  },
-  "Dg4ydkdmq2n": {
-   "source": "thanthitv",
-   "createdUtc": 1797161864,
-   "code": "Dg4ydkdmq2n",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4xxj9DfWT": {
-   "source": "thanthitv",
-   "createdUtc": 1797161612,
-   "code": "Dg4xxj9DfWT",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg4xs36iLhu": {
-   "source": "thanthitv",
-   "createdUtc": 1797161505,
-   "code": "Dg4xs36iLhu",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo/video link post without sufficient descriptive details"
-  },
-  "Dg4ximumtZR": {
-   "source": "thanthitv",
-   "createdUtc": 1797161419,
-   "code": "Dg4ximumtZR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Promo/video link post with vague caption"
-  },
-  "Dg4wM_EGqkJ": {
-   "source": "thanthitv",
-   "createdUtc": 1797160679,
-   "code": "Dg4wM_EGqkJ",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Simple sports mention without detailed local news context or sufficient caption body"
-  },
-  "Dg4wFdsmrka": {
-   "source": "thanthitv",
-   "createdUtc": 1797160618,
-   "code": "Dg4wFdsmrka",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Routine cinema update without major local impact"
-  },
-  "Dg4x4rZBECH": {
-   "source": "newindianexpress",
-   "createdUtc": 1797161571,
-   "code": "Dg4x4rZBECH",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu daily life, and lacks high appeal for local readers"
-  },
   "Dg42A84goaT": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797163766,
@@ -177,57 +51,6 @@
    "reason": "sensitive topic (keyword check)",
    "story": "uthangarai-building-collapse"
   },
-  "Dg4ynjtHC86": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797161984,
-   "code": "Dg4ynjtHC86",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "theni-truck-racing",
-   "scene": "general",
-   "head": [
-    "Truck Racing on National Hwy"
-   ],
-   "sub": "CCTV captures shocking truck racing in Theni district.",
-   "photo": "highway truck driving fast",
-   "caption": "🚛 Shocking CCTV footage has emerged showing illegal truck racing on a national highway in Andipatti, Theni district!\n\n🛣️ The dangerous stunts by heavy vehicles have raised serious concerns about road safety and traffic violations on major routes.\n\n✨ Authorities are reviewing the footage to take strict action against the drivers involved.\n\nHave you seen reckless driving on highways recently? 👇",
-   "tags": [
-    "Theni truck racing",
-    "Tamil Nadu highway safety",
-    "Chennai traffic news",
-    "Andipatti updates",
-    "Tamil Nadu road safety"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife"
-   ]
-  },
-  "Dg4ybdqHRZ5": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797161883,
-   "code": "Dg4ybdqHRZ5",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Coimbatore event does not affect Chennai or Tamil Nadu daily life significantly and lacks high appeal."
-  },
-  "Dg4yW47jWpx": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797161836,
-   "code": "Dg4yW47jWpx",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Fictional or unverified Chief Minister reference in the source caption."
-  },
-  "Dg4yKZvDGnx": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797161725,
-   "code": "Dg4yKZvDGnx",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine sports report without sufficient local Chennai impact."
-  },
   "Dg40BnwiQq3": {
    "source": "news18tamilnadu",
    "createdUtc": 1797162684,
@@ -272,24 +95,6 @@
    "flags": [
     "major"
    ]
-  },
-  "Dg4y2j2En0D": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797162093,
-   "code": "Dg4y2j2En0D",
-   "rising": true,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "udhayanidhi-effigy-chennai"
-  },
-  "Dg4yy6qCvpg": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797162065,
-   "code": "Dg4yy6qCvpg",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts",
-   "story": "udhayanidhi-effigy-chennai"
   },
   "Dg45k4wBogK": {
    "source": "news7tamil",
@@ -479,60 +284,6 @@
     "major"
    ]
   },
-  "Dg4xastjSBM": {
-   "source": "indiatoday",
-   "createdUtc": 1797161315,
-   "code": "Dg4xastjSBM",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "virat-kohli-century-anushka",
-   "scene": "cricket",
-   "head": [
-    "Rohit Sharma's Century"
-   ],
-   "sub": "Rohit Sharma slammed his 36th ODI century in 98 balls.",
-   "photo": "cricket stadium match",
-   "caption": "🏏 Did you catch this explosive batting display on the field? \n\n🔥 Rohit Sharma slammed his 36th ODI century against Sri Lanka, reaching the milestone in 98 balls.\n\n⚡ After playing second fiddle to Virat Kohli during their big partnership, Rohit shifted gears following Kohli's dismissal with a flurry of boundaries and aggressive strokeplay.\n\nWho was your star player of the match? 👇",
-   "tags": [
-    "Rohit Sharma century",
-    "IND vs SL ODI",
-    "Team India",
-    "Chennai sports news",
-    "Tamil Nadu cricket"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg4wXtNDUDC": {
-   "source": "indiatoday",
-   "createdUtc": 1797160767,
-   "code": "Dg4wXtNDUDC",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "virat-kohli-century-anushka",
-   "scene": "cricket",
-   "head": [
-    "Kohli's 136 Run Knock"
-   ],
-   "sub": "Virat Kohli scored 136 runs and broke a major record.",
-   "photo": "cricket bat stadium",
-   "caption": "🏏 Did you witness this record-breaking masterclass on the pitch? \n\n🔥 Virat Kohli smashed a brilliant 136 off 96 balls, including 14 fours and six sixes, in the first ODI against Sri Lanka.\n\n📈 He completed his 56th ODI century in just 80 balls after India lost captain Shubman Gill early, breaking a major record held by Sachin Tendulkar.\n\nAre you following this series? 👇",
-   "tags": [
-    "Virat Kohli records",
-    "IND vs SL ODI",
-    "Sachin Tendulkar record",
-    "Chennai sports",
-    "Tamil Nadu cricket fans"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg49ZgPGZ1j": {
    "source": "abpnadu",
    "createdUtc": 1797167636,
@@ -678,14 +429,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu news"
   },
-  "Dg4xsLmEn2-": {
-   "source": "timesofindia",
-   "createdUtc": 1797161401,
-   "code": "Dg4xsLmEn2-",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu news"
-  },
   "Dg4_V_ehH_C": {
    "source": "ndtv",
    "createdUtc": 1797168604,
@@ -718,22 +461,6 @@
    "status": "skipped",
    "reason": "News from Jammu and Kashmir, not relevant to Chennai or Tamil Nadu"
   },
-  "Dg4ysT1E7G3": {
-   "source": "ndtv",
-   "createdUtc": 1797161984,
-   "code": "Dg4ysT1E7G3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Bihar political leadership change, outside Tamil Nadu scope"
-  },
-  "Dg4xoBuh-3g": {
-   "source": "ndtv",
-   "createdUtc": 1797161405,
-   "code": "Dg4xoBuh-3g",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Book discussion / health interview feature"
-  },
   "Dg4sd7En89a": {
    "source": "hindustantimes",
    "createdUtc": 1797167702,
@@ -765,14 +492,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Diplomatic photo caption without sufficient local context"
-  },
-  "Dg5GLoFkUj7": {
-   "source": "indianexpress",
-   "createdUtc": 1797161400,
-   "code": "Dg5GLoFkUj7",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg5C1KJI3Za": {
    "source": "timesnow",
@@ -813,14 +532,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "prakash-raj-telangana-fir"
-  },
-  "Dg4wG21SDqM": {
-   "source": "timesnow",
-   "createdUtc": 1797160631,
-   "code": "Dg4wG21SDqM",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Chennai region"
   },
   "Dg49XGeIEM9": {
    "source": "cnnnews18",
@@ -867,22 +578,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "sensitive topic (keyword check)"
-  },
-  "Dg4zFitoAyp": {
-   "source": "cnnnews18",
-   "createdUtc": 1797162191,
-   "code": "Dg4zFitoAyp",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4x-9TiPvY": {
-   "source": "cnnnews18",
-   "createdUtc": 1797161612,
-   "code": "Dg4x-9TiPvY",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu / Chennai region"
   },
   "Dg5C4ksDkIB": {
    "source": "polimernews",
@@ -21736,7 +21431,7 @@
    "createdUtc": 1797411348,
    "code": "DhAORLeSOeI",
    "rising": false,
-   "status": "waiting",
+   "status": "publishing",
    "appeal": 3,
    "story": "india-eu-trade-agreement",
    "scene": "business",
@@ -21745,7 +21440,7 @@
    ],
    "sub": "Final leg of tour ahead of India-EU FTA signing",
    "photo": "European Union flag Brussels",
-   "caption": "✈️ Prime Minister Narendra Modi has arrived in Brussels, Belgium, on the final leg of his four-nation tour.\n\n📍 He was received by Belgian Deputy Prime Minister Maxime Prévot upon his arrival.\n\n🌍 The visit precedes the signing of the landmark India-EU Free Trade Agreement, known as the 'Mother of All Deals', expected to unite a market of two billion people.\n\n❓ How will this massive trade deal impact the economy? 👇",
+   "caption": "✈️ Prime Minister Narendra Modi has arrived in Brussels, Belgium, on the final leg of his four-nation tour.\n\n📍 He was received by Belgian Deputy Prime Minister Maxime Prévot upon his arrival.\n\n🌍 The visit precedes the signing of the landmark India-EU Free Trade Agreement, known as the 'Mother of All Deals', expected to unite a market of two billion people.\n\n❓ How will this massive trade deal impact the economy? 👇\n\n[India EU Trade Deal, PM Modi Brussels, Free Trade Agreement, Chennai business news, Tamil Nadu economy]\n\n📲 Stay in the loop: follow @around.chennai 🚀🔔",
    "tags": [
     "India EU Trade Deal",
     "PM Modi Brussels",
@@ -21757,7 +21452,12 @@
    "flags": [
     "politics",
     "major"
-   ]
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/DhAORLeSOeI.jpg",
+   "photoPage": "https://www.flickr.com/photos/11742539@N03/5230669605",
+   "credit": "Photo: Eoghan OLionnain · CC BY-SA 2.0 · Flickr",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797421541/rrih3yztmlnaguejxpu5.jpg",
+   "publishingAt": 1797421493
   },
   "DhALM03SFV_": {
    "source": "indiatoday",
@@ -22788,6 +22488,101 @@
    "rising": false,
    "status": "skipped",
    "reason": "Dull or procedural"
+  },
+  "DhAgL-AjvKB": {
+   "source": "newstamil24x7digital",
+   "createdUtc": 1797420737,
+   "code": "DhAgL-AjvKB",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "droupadi-murmu-rameswaram-visit"
+  },
+  "DhAgbysD9yF": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797420880,
+   "code": "DhAgbysD9yF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAgZ4nk63b": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797420858,
+   "code": "DhAgZ4nk63b",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAgFSbifgA": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797420663,
+   "code": "DhAgFSbifgA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAf-VxHDSc": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797420640,
+   "code": "DhAf-VxHDSc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAeS9MCQWx": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797419727,
+   "code": "DhAeS9MCQWx",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Duplicate story already handled in previous turns or covered by similar high court reservation updates.",
+   "story": "skip"
+  },
+  "DhAeDgqiWpT": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797419600,
+   "code": "DhAeDgqiWpT",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAdyfYDKZ6": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797419495,
+   "code": "DhAdyfYDKZ6",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAdMjuEXB4": {
+   "source": "news18tamilnadu",
+   "createdUtc": 1797419172,
+   "code": "DhAdMjuEXB4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts",
+   "story": "droupadi-murmu-rameswaram-visit"
+  },
+  "DhAYj3WhvxM": {
+   "source": "thenewsminute",
+   "createdUtc": 1797416720,
+   "code": "DhAYj3WhvxM",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhASHeptnSF": {
+   "source": "thenewsminute",
+   "createdUtc": 1797413343,
+   "code": "DhASHeptnSF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAPG2MN6jV": {
+   "source": "thenewsminute",
+   "createdUtc": 1797411766,
+   "code": "DhAPG2MN6jV",
+   "rising": false,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24045,5 +23840,5 @@
    "synced": true
   }
  ],
- "cursor": 6
+ "cursor": 9
 }
