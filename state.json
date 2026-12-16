@@ -184,31 +184,6 @@
     "major"
    ]
   },
-  "Dg54OaXgOw1": {
-   "source": "cnnnews18",
-   "createdUtc": 1797198472,
-   "code": "Dg54OaXgOw1",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-miami-exhibition",
-   "scene": "general",
-   "head": [
-    "Modi Visits Exhibit"
-   ],
-   "sub": "PM explores Sacred Vedic Arts exhibition in Miami.",
-   "photo": "art gallery painting exhibition",
-   "caption": "🎨 Prime Minister Narendra Modi visited the Sacred Vedic Arts exhibition in Miami.\n\n🖌️ The showcase featured oil paintings inspired by the Bhagavad Gita.\n\n👤 Artist Srimati Syamarani Dasi described the meeting as thrilling, noting that the Prime Minister remembered their previous interaction in Delhi in 2021.\n\nHave you ever visited an art exhibition? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Bhagavad Gita",
-    "Miami exhibition",
-    "Chennai cultural news",
-    "Tamil Nadu art"
-   ],
-   "urgent": false,
-   "flags": []
-  },
   "Dg6O4LkIt2_": {
    "source": "sunnews",
    "createdUtc": 1797210390,
@@ -22740,6 +22715,54 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
+  },
+  "DhBnHTGJdXJ": {
+   "source": "polimernews",
+   "createdUtc": 1797457943,
+   "code": "DhBnHTGJdXJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statements, reactions, meetings, one leader criticising another"
+  },
+  "DhBljR1vok2": {
+   "source": "polimernews",
+   "createdUtc": 1797457265,
+   "code": "DhBljR1vok2",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBi8e_BXmk": {
+   "source": "polimernews",
+   "createdUtc": 1797455796,
+   "code": "DhBi8e_BXmk",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "DhBhTEFDY1J": {
+   "source": "polimernews",
+   "createdUtc": 1797454893,
+   "code": "DhBhTEFDY1J",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Notices, minor events"
+  },
+  "DhBhLsYh7P5": {
+   "source": "polimernews",
+   "createdUtc": 1797454874,
+   "code": "DhBhLsYh7P5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu/Chennai"
+  },
+  "DhBWPu-ke36": {
+   "source": "polimernews",
+   "createdUtc": 1797449124,
+   "code": "DhBWPu-ke36",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "aadhav-arjuna-dmk-stalin-question"
   }
  },
  "published": [
@@ -24022,5 +24045,5 @@
    "synced": true
   }
  ],
- "cursor": 0
+ "cursor": 3
 }
