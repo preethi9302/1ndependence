@@ -1,53 +1,5 @@
 {
  "posts": {
-  "Dg5VIenzlDN": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797180093,
-   "code": "Dg5VIenzlDN",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism"
-  },
-  "Dg5VH3VTVey": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797180039,
-   "code": "Dg5VH3VTVey",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism"
-  },
-  "Dg5U4bJTLRt": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797179965,
-   "code": "Dg5U4bJTLRt",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political statement"
-  },
-  "Dg5Ux16Tx5A": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797179858,
-   "code": "Dg5Ux16Tx5A",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine political criticism"
-  },
-  "Dg5UbF7Trju": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797179672,
-   "code": "Dg5UbF7Trju",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5QoGuEtwH": {
-   "source": "timesofindia",
-   "createdUtc": 1797179402,
-   "code": "Dg5QoGuEtwH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Old or routine anniversary post"
-  },
   "Dg5XXWLn5Br": {
    "source": "hindustantimes",
    "createdUtc": 1797181202,
@@ -63,14 +15,6 @@
    "status": "skipped",
    "reason": "Sensitive topic: casualties and mine disaster"
   },
-  "Dg41EZ_H_j-": {
-   "source": "hindustantimes",
-   "createdUtc": 1797178502,
-   "code": "Dg41EZ_H_j-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope"
-  },
   "Dg5Y0YgCRx1": {
    "source": "indianexpress",
    "createdUtc": 1797181978,
@@ -78,14 +22,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensitive topic: casualties and mine disaster"
-  },
-  "Dg4_YTzkTlA": {
-   "source": "indianexpress",
-   "createdUtc": 1797179408,
-   "code": "Dg4_YTzkTlA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Vague caption without specific event details"
   },
   "Dg5WS8ETV8U": {
    "source": "timesnow",
@@ -95,30 +31,6 @@
    "status": "skipped",
    "reason": "Outside Tamil Nadu/Chennai scope and routine political statement"
   },
-  "Dg5U0u8SCJf": {
-   "source": "timesnow",
-   "createdUtc": 1797179882,
-   "code": "Dg5U0u8SCJf",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope"
-  },
-  "Dg5UnwES_JC": {
-   "source": "timesnow",
-   "createdUtc": 1797179776,
-   "code": "Dg5UnwES_JC",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic: casualties and mine disaster"
-  },
-  "Dg5T9YiBoy8": {
-   "source": "timesnow",
-   "createdUtc": 1797179425,
-   "code": "Dg5T9YiBoy8",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Outside Tamil Nadu/Chennai scope"
-  },
   "Dg5ZisdDbtH": {
    "source": "cnnnews18",
    "createdUtc": 1797182352,
@@ -126,21 +38,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Karnataka news does not affect daily life in Tamil Nadu"
-  },
-  "Dg5VY3Jkfoq": {
-   "source": "cnnnews18",
-   "createdUtc": 1797180175,
-   "code": "Dg5VY3Jkfoq",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5TSAUBoKr": {
-   "source": "cnnnews18",
-   "createdUtc": 1797179228,
-   "code": "Dg5TSAUBoKr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections (including results)"
   },
   "Dg5YBcPAfvl": {
    "source": "polimernews",
@@ -177,58 +74,12 @@
    "rising": false,
    "status": "unjudged"
   },
-  "Dg5VA7gPj53": {
-   "source": "polimernews",
-   "createdUtc": 1797180128,
-   "code": "Dg5VA7gPj53",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5UngPs426": {
-   "source": "polimernews",
-   "createdUtc": 1797179865,
-   "code": "Dg5UngPs426",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5UiCWjQKU": {
-   "source": "polimernews",
-   "createdUtc": 1797179764,
-   "code": "Dg5UiCWjQKU",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: religion or caste conflict, elections (including results)"
-  },
   "Dg5cRJyP8G8": {
    "source": "sunnews",
    "createdUtc": 1797183805,
    "code": "Dg5cRJyP8G8",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg5ULduIWpf": {
-   "source": "sunnews",
-   "createdUtc": 1797179544,
-   "code": "Dg5ULduIWpf",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5T6G2IiZd": {
-   "source": "sunnews",
-   "createdUtc": 1797179403,
-   "code": "Dg5T6G2IiZd",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5SyxgoI1c": {
-   "source": "sunnews",
-   "createdUtc": 1797178864,
-   "code": "Dg5SyxgoI1c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
   },
   "Dg5d3ZaCbQN": {
    "source": "the_hindu",
@@ -314,202 +165,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg5UfKigThh": {
-   "source": "thanthitv",
-   "createdUtc": 1797179703,
-   "code": "Dg5UfKigThh",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5UT9kAfqc": {
-   "source": "thanthitv",
-   "createdUtc": 1797179611,
-   "code": "Dg5UT9kAfqc",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5UIOZjZin": {
-   "source": "thanthitv",
-   "createdUtc": 1797179553,
-   "code": "Dg5UIOZjZin",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5T-VDAcvY": {
-   "source": "thanthitv",
-   "createdUtc": 1797179434,
-   "code": "Dg5T-VDAcvY",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5Turxkoo6": {
-   "source": "thanthitv",
-   "createdUtc": 1797179378,
-   "code": "Dg5Turxkoo6",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5SxIIgX8M": {
-   "source": "thanthitv",
-   "createdUtc": 1797178801,
-   "code": "Dg5SxIIgX8M",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5SQhvgcdi": {
-   "source": "thanthitv",
-   "createdUtc": 1797178534,
-   "code": "Dg5SQhvgcdi",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5T0kwk7n4": {
-   "source": "newindianexpress",
-   "createdUtc": 1797179353,
-   "code": "Dg5T0kwk7n4",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Escaped Tiger Captured"
-   ],
-   "sub": "Gudalur conflict tiger caught after massive hunt.",
-   "photo": "forest wildlife tracking",
-   "caption": "🐅 The tense wildlife hunt finally comes to an end!\n\n🌲 The escaped Gudalur conflict tiger (GFD-22/T37) was successfully captured early in the morning.\n\n🐘 The operation marked the culmination of one of Tamil Nadu's most massive search operations lasting over a week, deploying forest officials, elephants, and modern tracking gear since its escape on December 5.\n\nDid you follow this intense wildlife operation? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Tamil Nadu forest department",
-    "Gudalur tiger rescue",
-    "Chennai wildlife",
-    "TN news today"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg5VMTAFeUy": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797180097,
-   "code": "Dg5VMTAFeUy",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "stalin-vanagaram-wedding-benjamin",
-   "scene": "politics",
-   "head": [
-    "Stalin Attends Wedding"
-   ],
-   "sub": "TN CM attends DMK function in Vanagaram, Chennai.",
-   "photo": "wedding reception hall stage",
-   "caption": "🤝 Chief Minister MK Stalin graced a wedding ceremony in Chennai!\n\n🏛️ DMK President and Chief Minister MK Stalin attended a party functionary's family wedding in Vanagaram, Chennai.\n\n🎁 Former Minister Benjamin presented a silver sceptre to the Chief Minister during the event.\n\nDid you spot any heavy traffic near Vanagaram today? 👇",
-   "tags": [
-    "Chennai news",
-    "MK Stalin",
-    "DMK Vanagaram",
-    "Tamil Nadu politics",
-    "Chennai local"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "politics"
-   ]
-  },
-  "Dg5UkpGjENo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797179752,
-   "code": "Dg5UkpGjENo",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Generic international sports result without direct local impact on Chennai"
-  },
-  "Dg5UTQMDFVO": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797179611,
-   "code": "Dg5UTQMDFVO",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Vandalur Tiger Update"
-   ],
-   "sub": "Updates follow ongoing rescue operations in Chennai.",
-   "photo": "dense forest wildlife",
-   "caption": "🐅 Wildlife operations grip the city outskirts!\n\n🌲 Ongoing updates emerge surrounding the tiger search and rescue efforts linked to the Vandalur Zoo area in Chennai.\n\n🐾 Authorities continue monitoring safety protocols following recent wildlife incidents.\n\nHave you been following this massive rescue operation? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai tiger search",
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Vandalur rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg5UFZ-kTow": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797179519,
-   "code": "Dg5UFZ-kTow",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5Tq1TnJyH": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797179326,
-   "code": "Dg5Tq1TnJyH",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Leaders Thank Officials"
-   ],
-   "sub": "Anbumani Ramadoss thanks teams after tiger capture.",
-   "photo": "wildlife sanctuary forest",
-   "caption": "🙏 Appreciation pours in following a successful wildlife rescue!\n\n🐅 Leader Anbumani Ramadoss expressed gratitude to the forest department and all officials involved in safely capturing the tiger, confirming that no animals were harmed during the operation.\n\n📍 The operation drew wide attention across Tamil Nadu.\n\nWere you relieved to hear the animal was safely rescued? 👇",
-   "tags": [
-    "Anbumani Ramadoss",
-    "Vandalur Zoo",
-    "Tamil Nadu news",
-    "Wildlife rescue TN",
-    "Chennai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg5S_sIk3Ej": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797178945,
-   "code": "Dg5S_sIk3Ej",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5SvY2DdmJ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797178824,
-   "code": "Dg5SvY2DdmJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "punch-monkey-passes-away"
-  },
   "Dg5XuTUCL2W": {
    "source": "news18tamilnadu",
    "createdUtc": 1797181439,
@@ -517,107 +172,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Sensationalized human interest feature with low everyday impact"
-  },
-  "Dg5VaXDza-T": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797180234,
-   "code": "Dg5VaXDza-T",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "sivakarthikeyan-xb-mall-velachery",
-   "scene": "cinema",
-   "head": [
-    "SK Opens New Velachery Mall"
-   ],
-   "sub": "Actor Sivakarthikeyan inaugurated XB Mall in Chennai.",
-   "photo": "modern shopping mall exterior",
-   "caption": "🛍️ Velachery has a brand new shopping destination!\n\n🏢 Actor Sivakarthikeyan officially inaugurated the newly constructed XB Mall located in Velachery, Chennai.\n\n✨ Fans gathered in numbers to catch a glimpse of the actor at the opening event.\n\nHave you visited this new mall yet? 👇",
-   "tags": [
-    "Chennai news",
-    "Sivakarthikeyan",
-    "Velachery mall",
-    "Chennai shopping",
-    "Tamil cinema news"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "major"
-   ]
-  },
-  "Dg5VOPoEbat": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797180146,
-   "code": "Dg5VOPoEbat",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "kanimozhi-chennai-speech-dmk"
-  },
-  "Dg5VEnOiR_Z": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797180037,
-   "code": "Dg5VEnOiR_Z",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Old, pinned or already handled posts"
-  },
-  "Dg5Sdllk4gr": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797178669,
-   "code": "Dg5Sdllk4gr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg5VJd-BuLV": {
-   "source": "news7tamil",
-   "createdUtc": 1797180050,
-   "code": "Dg5VJd-BuLV",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg5U7RZB-p-": {
-   "source": "news7tamil",
-   "createdUtc": 1797179934,
-   "code": "Dg5U7RZB-p-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg5UYRvB9lz": {
-   "source": "news7tamil",
-   "createdUtc": 1797179647,
-   "code": "Dg5UYRvB9lz",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg5UCBHhD1S": {
-   "source": "news7tamil",
-   "createdUtc": 1797179465,
-   "code": "Dg5UCBHhD1S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg5TsGghvDB": {
-   "source": "news7tamil",
-   "createdUtc": 1797179285,
-   "code": "Dg5TsGghvDB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "vague"
-  },
-  "Dg5SrHahDnI": {
-   "source": "news7tamil",
-   "createdUtc": 1797178753,
-   "code": "Dg5SrHahDnI",
-   "rising": true,
-   "status": "skipped",
-   "reason": "vague"
   },
   "Dg5olu0hV8M": {
    "source": "indiatoday",
@@ -741,15 +295,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "kanimozhi-chennai-speech-dmk"
-  },
-  "Dg5VnOozLhF": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797180296,
-   "code": "Dg5VnOozLhF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "supreme-court-direct-election-plea"
   },
   "Dg5ghTAB52C": {
    "source": "timesofindia",
@@ -22548,6 +22093,298 @@
    "rising": false,
    "status": "skipped",
    "reason": "not engaging enough"
+  },
+  "DhAfhFsuXbl": {
+   "source": "hindustantimes",
+   "createdUtc": 1797437702,
+   "code": "DhAfhFsuXbl",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA-BA2veTV": {
+   "source": "hindustantimes",
+   "createdUtc": 1797436442,
+   "code": "DhA-BA2veTV",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA88Q3H7Oz": {
+   "source": "hindustantimes",
+   "createdUtc": 1797435793,
+   "code": "DhA88Q3H7Oz",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA7dbazJ0A": {
+   "source": "hindustantimes",
+   "createdUtc": 1797435007,
+   "code": "DhA7dbazJ0A",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhA6mCMR6dz": {
+   "source": "hindustantimes",
+   "createdUtc": 1797434604,
+   "code": "DhA6mCMR6dz",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAaLkMh2Fm": {
+   "source": "hindustantimes",
+   "createdUtc": 1797432301,
+   "code": "DhAaLkMh2Fm",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-canada-cyber-threat",
+   "scene": "politics",
+   "head": [
+    "Canada Drops India From List"
+   ],
+   "sub": "Canada removes India from its cyber threat assessment.",
+   "photo": "cyber security digital code screen",
+   "caption": "🇨🇦 Canada has removed India from its list of state adversaries in its latest national cyber threat assessment released on Tuesday.\n\n🔄 Two years ago, the Canadian government named India alongside China, Russia, Iran, and North Korea in its 2025-26 cyber threat report published by the Cyber Centre.\n\n🛡️ While Russia and China remain cited as active threats in the new 2027-28 assessment, India has now been omitted from the adversaries list.\n\nWhat are your thoughts on this diplomatic update? 👇",
+   "tags": [
+    "India Canada relations",
+    "Tamil Nadu politics",
+    "Chennai diplomatic news",
+    "Cyber Security",
+    "Canada news"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA1L2FBZxn": {
+   "source": "hindustantimes",
+   "createdUtc": 1797431751,
+   "code": "DhA1L2FBZxn",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-bart-de-wever-brussels",
+   "scene": "politics",
+   "head": [
+    "PM Modi Meets Belgian PM"
+   ],
+   "sub": "Narendra Modi meets Bart De Wever in Brussels.",
+   "photo": "Brussels meeting room handshake",
+   "caption": "🤝 Prime Minister Narendra Modi met with Belgian Prime Minister Bart De Wever in Brussels on Wednesday.\n\n💬 The two leaders held a bilateral meeting to discuss key topics during Modi's official visit to the country.\n\n🇪🇺 The discussions coincide with high-level engagements between India and European Union officials in Belgium.\n\nDid you catch the highlights of this visit? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Tamil Nadu news",
+    "Chennai international news",
+    "Belgium Brussels",
+    "India Belgium"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "DhAxLTdz_3L": {
+   "source": "hindustantimes",
+   "createdUtc": 1797429607,
+   "code": "DhAxLTdz_3L",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "DhBCcXPCNx_": {
+   "source": "indianexpress",
+   "createdUtc": 1797438740,
+   "code": "DhBCcXPCNx_",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA_MHtiABK": {
+   "source": "indianexpress",
+   "createdUtc": 1797436977,
+   "code": "DhA_MHtiABK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA7hY4i_Ra": {
+   "source": "indianexpress",
+   "createdUtc": 1797435100,
+   "code": "DhA7hY4i_Ra",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India & EU Sign Trade Deal"
+   ],
+   "sub": "India and the EU sign a mega trade deal in Brussels.",
+   "photo": "European Union flag Brussels",
+   "caption": "🌍 India and the European Union have officially signed a landmark Free Trade Agreement in Brussels, hailed as the mother of all deals!\n\n🤝 Prime Minister Narendra Modi, European Council President Antonio Costa, and European Commission President Ursula von der Leyen were present for the historic signing in Belgium.\n\n📈 Experts note that the agreement has significant potential to diversify India's trade relationships and strengthen economic ties with global partners.\n\nWhat sectors do you think will benefit the most from this partnership? 👇",
+   "tags": [
+    "India EU trade deal",
+    "Tamil Nadu business news",
+    "Chennai business updates",
+    "European Union FTA",
+    "Narendra Modi Brussels"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "DhA4V9TETj3": {
+   "source": "indianexpress",
+   "createdUtc": 1797433423,
+   "code": "DhA4V9TETj3",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhA0rSIEWK_": {
+   "source": "indianexpress",
+   "createdUtc": 1797431460,
+   "code": "DhA0rSIEWK_",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "asansol-coal-mine-blast",
+   "scene": "general",
+   "head": [
+    "Asansol Mine Blasts Alleged"
+   ],
+   "sub": "Workers claim dynamite blasts exceeded safety norms.",
+   "photo": "underground coal mine tunnel",
+   "caption": "⚠️ Workers at the Asansol mine have alleged that the private operator carried out 10 to 15 dynamite blasts per shift, exceeding the 2 to 5 permitted under ECL norms.\n\n🔍 These serious allegations have brought the mine's safety practices under intense scrutiny following a blast that left 57 miners trapped.\n\n📋 The report was authored by journalists Ravik Bhattacharya and Sweety Kumari.\n\nWhat actions should be taken against safety violations? 👇",
+   "tags": [
+    "Asansol mine blast",
+    "Tamil Nadu safety news",
+    "Chennai current affairs",
+    "Coal mine safety",
+    "Mining accident"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhBBZepTmjr": {
+   "source": "timesnow",
+   "createdUtc": 1797438172,
+   "code": "DhBBZepTmjr",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBAANEB096": {
+   "source": "timesnow",
+   "createdUtc": 1797437398,
+   "code": "DhBAANEB096",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA_fq7BDXN": {
+   "source": "timesnow",
+   "createdUtc": 1797437235,
+   "code": "DhA_fq7BDXN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA_HVyJQau": {
+   "source": "timesnow",
+   "createdUtc": 1797436932,
+   "code": "DhA_HVyJQau",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA9vJ2OHWR": {
+   "source": "timesnow",
+   "createdUtc": 1797436210,
+   "code": "DhA9vJ2OHWR",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA7e4To7t7": {
+   "source": "timesnow",
+   "createdUtc": 1797435002,
+   "code": "DhA7e4To7t7",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "yelagiri-natural-christmas-tree",
+   "scene": "general",
+   "head": [
+    "Phone-Powered Christmas Tree"
+   ],
+   "sub": "Yerevan lights a Christmas tree using mobile stars.",
+   "photo": "Christmas tree lights",
+   "caption": "✨ People in Yerevan switched on Christmas tree lights using stars sent straight from their mobile phones for the very first time!\n\n📱 Residents scanned QR codes, sent digital stars, and watched them become part of an interactive light display at Republic Square during the capital's New Year festivities.\n\n🎆 The unique ceremony on December 12 also featured an animated musical on a giant screen, followed by spectacular fireworks.\n\nWould you want to try this interactive light display? 👇",
+   "tags": [
+    "Chennai lifestyle",
+    "Tamil Nadu news",
+    "Christmas celebration",
+    "Yerevan Christmas",
+    "New Year celebrations"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "DhA64VmysVO": {
+   "source": "timesnow",
+   "createdUtc": 1797434742,
+   "code": "DhA64VmysVO",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Deal Boosts Trade"
+   ],
+   "sub": "Experts say the FTA diversifies India's trade ties.",
+   "photo": "global trade shipping container",
+   "caption": "🌐 The newly signed India-EU trade deal holds significant potential to diversify India's trade relationships and strengthen economic ties worldwide.\n\n💬 Dr Axel Berger highlighted that the landmark agreement is expected to foster deeper connections with major global partners.\n\n📈 The pact was signed in Brussels in the presence of top Indian and European leaders.\n\nHow will this agreement impact local businesses? 👇",
+   "tags": [
+    "India EU FTA",
+    "Tamil Nadu economy",
+    "Chennai market news",
+    "Global Trade",
+    "Axel Berger"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "DhA6VESQsFN": {
+   "source": "timesnow",
+   "createdUtc": 1797434484,
+   "code": "DhA6VESQsFN",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "Landmark India-EU FTA Signed"
+   ],
+   "sub": "India and the EU sign their Free Trade Agreement.",
+   "photo": "Brussels city street",
+   "caption": "📜 India and the European Union have officially signed the landmark Free Trade Agreement during a high-level meeting in Brussels, Belgium.\n\n🌍 The major bilateral trade pact was finalized with top leaders from both sides in attendance to boost economic cooperation.\n\n💼 The agreement is set to open new avenues for commerce and international partnerships.\n\nHave you been keeping up with this trade news? 👇",
+   "tags": [
+    "India EU FTA",
+    "Tamil Nadu headlines",
+    "Chennai business news",
+    "Brussels trade",
+    "European Union"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
   }
  },
  "published": [
@@ -23830,5 +23667,5 @@
    "synced": true
   }
  ],
- "cursor": 16
+ "cursor": 19
 }
