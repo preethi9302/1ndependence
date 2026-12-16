@@ -1,172 +1,5 @@
 {
  "posts": {
-  "Dg4NK6CB6Ej": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797142391,
-   "code": "Dg4NK6CB6Ej",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "jasmine-price-hike-thoothukudi",
-   "scene": "business",
-   "head": [
-    "Malligai Poo Price Hike"
-   ],
-   "sub": "Jasmine flower price shoots up to Rs 6,000",
-   "photo": "jasmine flowers market",
-   "caption": "🌸 Have you noticed the sudden spike in flower prices at the market?\n\n📈 Jasmine flower prices have shot up significantly, reaching Rs 6,000 in Thoothukudi.\n\n🌿 The steep price hike has caught local buyers and flower vendors off guard, impacting daily market trends in the region.\n\nHave you had to pay more for flowers recently? 👇",
-   "tags": [
-    "Thoothukudi news",
-    "Tamil Nadu market",
-    "Malligai Poo",
-    "flower price hike",
-    "Tamil Nadu news"
-   ],
-   "urgent": false,
-   "flags": [
-    "dailyLife",
-    "major"
-   ]
-  },
-  "Dg4M5GRhD_Y": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797142246,
-   "code": "Dg4M5GRhD_Y",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vanniyarasu-nainar-nagendran-defamation",
-   "scene": "politics",
-   "head": [
-    "Vanniyarasu Defamation Case"
-   ],
-   "sub": "Minister Vanniyarasu seeks Rs 1 crore damages",
-   "photo": "court legal notice document",
-   "caption": "⚖️ Are political defamation battles heating up in Tamil Nadu?\n\n📝 Minister Vanniyarasu has served a legal notice demanding Rs 1 crore as defamation damages from Nainar Nagendran, alongside a public apology.\n\n🏛️ The development has drawn intense attention across political circles in the state.\n\nWhat do you think about this legal move? 👇",
-   "tags": [
-    "Tamil Nadu politics",
-    "VCK news",
-    "Nainar Nagendran",
-    "Minister Vanniyarasu",
-    "Chennai politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg4Lz8Ch55F": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797141671,
-   "code": "Dg4Lz8Ch55F",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg4KsMIBkzH": {
-   "source": "sathiyamnews",
-   "createdUtc": 1797141200,
-   "code": "Dg4KsMIBkzH",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4L9ZOSqcj": {
-   "source": "indiatoday",
-   "createdUtc": 1797141679,
-   "code": "Dg4L9ZOSqcj",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "sri-lankan-president-republic-day",
-   "scene": "national",
-   "head": [
-    "Sri Lankan President Visit"
-   ],
-   "sub": "Anura Kumara Dissanayake is Republic Day guest",
-   "photo": "Rashtrapati Bhavan New Delhi",
-   "caption": "🇮🇳 Who will be the esteemed chief guest at India's upcoming Republic Day celebrations?\n\n🇱🇰 Sri Lankan President Anura Kumara Dissanayake will attend India's 78th Republic Day celebrations on January 26, 2027, as the chief guest.\n\n🤝 Reports indicate he has accepted the invitation, making him the third Sri Lankan leader to receive the honour following Sirimavo Bandaranaike in 1974 and JR Jayewardene in 1988.\n\nWhat are your thoughts on this diplomatic visit? 👇",
-   "tags": [
-    "Republic Day 2027",
-    "Sri Lanka news",
-    "India Sri Lanka relations",
-    "Tamil Nadu news",
-    "Chennai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
-  "Dg4LE_YyzIO": {
-   "source": "indiatoday",
-   "createdUtc": 1797141218,
-   "code": "Dg4LE_YyzIO",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4KsWFtxFd": {
-   "source": "indiatoday",
-   "createdUtc": 1797141046,
-   "code": "Dg4KsWFtxFd",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "national",
-   "head": [
-    "PM Modi Canada Visit"
-   ],
-   "sub": "Canadian PM welcomes Modi with Namaste",
-   "photo": "Parliament Hill Ottawa Canada",
-   "caption": "🇨🇦 How was Prime Minister Narendra Modi received during his international visit?\n\n🤝 Canadian Prime Minister Mark Carney welcomed PM Narendra Modi to Parliament Hill with a warm 'Namaste' and folded hands.\n\n🏛️ The two leaders exchanged greetings ahead of their scheduled official engagements in Ottawa.\n\nWhat are your thoughts on international diplomatic meetings? 👇",
-   "tags": [
-    "PM Modi Canada visit",
-    "Mark Carney",
-    "India Canada relations",
-    "Tamil Nadu news",
-    "Chennai news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg4MufiirPH": {
-   "source": "abpnadu",
-   "createdUtc": 1797142118,
-   "code": "Dg4MufiirPH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "delimitation-2029-debate"
-  },
-  "Dg4LOFzJeuv": {
-   "source": "abpnadu",
-   "createdUtc": 1797141291,
-   "code": "Dg4LOFzJeuv",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-zoo-reopen",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Zoo Reopening"
-   ],
-   "sub": "Arignar Anna Zoological Park reopens tomorrow",
-   "photo": "zoo entrance gate park",
-   "caption": "🐅 Are you planning a weekend trip to the zoo?\n\n park Vandalur Zoo is officially reopening tomorrow for visitors following recent safety operations.\n\n🌳 Families and wildlife enthusiasts can once again visit the popular park located near Chennai.\n\nWill you be visiting the zoo this week? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Chennai news",
-    "Tamil Nadu wildlife",
-    "Vandalur park reopen",
-    "Chennai local"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
   "Dg4PhDMToMB": {
    "source": "jayaplusnews",
    "createdUtc": 1797144248,
@@ -245,56 +78,6 @@
    "status": "skipped",
    "reason": "wishes"
   },
-  "Dg4NJ5zTxYg": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797142383,
-   "code": "Dg4NJ5zTxYg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg4M3URzQng": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797142323,
-   "code": "Dg4M3URzQng",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg4K3gSTks6": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797141107,
-   "code": "Dg4K3gSTks6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg4NW7dS7UH": {
-   "source": "timesofindia",
-   "createdUtc": 1797142458,
-   "code": "Dg4NW7dS7UH",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "indian-army-snow-rescue",
-   "scene": "general",
-   "head": [
-    "Army Rescues Pregnant Woman"
-   ],
-   "sub": "Braving deep snow in J&K",
-   "photo": "snow covered mountain village",
-   "caption": "🏔️ Indian Army troops carried a pregnant woman on foot through deep snow to save her life!\n\n❄️ The dramatic rescue took place in the remote village of Gagarhill in Baramulla, Jammu and Kashmir, amidst harsh weather.\n\n🚶 Soldiers carried her through heavy snow to the roadhead for an emergency evacuation.\n\n🏥 She was safely rushed to PHC Boniyar for urgent medical care, and her family expressed deep gratitude to the troops.\n\nWhat do you think of this brave rescue? 👇",
-   "tags": [
-    "Indian Army",
-    "Baramulla snow rescue",
-    "Jammu and Kashmir news",
-    "Tamil Nadu updates",
-    "Chennai headlines"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg4PTTRhtjF": {
    "source": "ndtv",
    "createdUtc": 1797143404,
@@ -346,42 +129,6 @@
     "politics",
     "major"
    ]
-  },
-  "Dg4L6TiH6NA": {
-   "source": "hindustantimes",
-   "createdUtc": 1797141601,
-   "code": "Dg4L6TiH6NA",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "modi-canada-visit",
-   "scene": "politics",
-   "head": [
-    "Modi's Ottawa Dinner Joke"
-   ],
-   "sub": "PM Modi joked about bank interest rates in Canada.",
-   "photo": "formal dinner table",
-   "caption": "🎭 Prime Minister Narendra Modi brought humour to a formal dinner hosted in his honour by Canadian Governor General Louise Arbour at Rideau Hall in Ottawa on Saturday evening, making a light-hearted remark about Canadian Prime Minister Mark Carney's background in banking.\n\n🏦 Referring to Carney's experience in the banking sector, Modi joked that he would steer clear of discussing interest rates during the dinner. The remark came after the two leaders held talks and announced the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA), besides agreeing to strengthen cooperation in several areas.\n\n💬 Did you expect this light moment during the visit? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Canada visit",
-    "Mark Carney",
-    "Chennai news today",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg4NJ5pCXON": {
-   "source": "indianexpress",
-   "createdUtc": 1797142308,
-   "code": "Dg4NJ5pCXON",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Podcast promotion without breaking news"
   },
   "Dg4T0coO8pi": {
    "source": "timesnow",
@@ -480,22 +227,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Interview snippet/career reflection without major news impact"
-  },
-  "Dg4MwKUH1ID": {
-   "source": "timesnow",
-   "createdUtc": 1797142093,
-   "code": "Dg4MwKUH1ID",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Concert banter and commentary from outside Tamil Nadu"
-  },
-  "Dg4L0GyN-dv": {
-   "source": "timesnow",
-   "createdUtc": 1797141602,
-   "code": "Dg4L0GyN-dv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensationalized political dispute from another state without local relevance"
   },
   "Dg4XP2sCPbD": {
    "source": "cnnnews18",
@@ -767,14 +498,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg4LMl7CBRq": {
-   "source": "the_hindu",
-   "createdUtc": 1797141393,
-   "code": "Dg4LMl7CBRq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
   "Dg4Z9bzpyOX": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797149021,
@@ -971,34 +694,6 @@
    "urgent": false,
    "flags": [
     "chennai",
-    "major"
-   ]
-  },
-  "Dg4MrNuTsHD": {
-   "source": "newindianexpress",
-   "createdUtc": 1797142054,
-   "code": "Dg4MrNuTsHD",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-canada-trade-deal",
-   "scene": "business",
-   "head": [
-    "India & Canada Sign Deal"
-   ],
-   "sub": "PM Modi and Mark Carney seal landmark trade pact.",
-   "photo": "handshake trade agreement flags",
-   "caption": "🤝 India and Canada have signed a landmark trade pact!\n\n🌍 On Saturday, Prime Minister Narendra Modi and Canadian counterpart Mark Carney sealed the agreement to expand market access and lower tariffs on key products.\n\n🛡️ The leaders also unveiled a series of initiatives to strengthen strategic autonomy and deepen long-term cooperation in defence, security, energy, and critical technologies.\n\nWhat do you think this trade pact means for the economy? 👇",
-   "tags": [
-    "India Canada trade",
-    "Tamil Nadu business",
-    "Chennai news today",
-    "global trade pact",
-    "Narendra Modi news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
     "major"
    ]
   },
@@ -22567,6 +22262,278 @@
     "dailyLife",
     "major"
    ]
+  },
+  "Dg_70_Zz1hp": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401686,
+   "code": "Dg_70_Zz1hp",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "tvk-purushothaman-expulsion"
+  },
+  "Dg_7gTOzlz1": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401547,
+   "code": "Dg_7gTOzlz1",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_7a2WzSmG": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401499,
+   "code": "Dg_7a2WzSmG",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_7VaOz31L": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401399,
+   "code": "Dg_7VaOz31L",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "ipl-auction-new-players-2027",
+   "scene": "cricket",
+   "head": [
+    "IPL 2027 Auction Begins"
+   ],
+   "sub": "The mini-auction for the tournament gets underway.",
+   "photo": "cricket stadium pitch bat",
+   "caption": "🏏 The Indian Premier League (IPL) auction has officially commenced today.\n\n💰 Franchises are set to bid for players to strengthen their squads in this mini-auction event.\n\n🏆 Excitement builds among cricket fans as teams look to secure key players for the upcoming season.\n\nAre you following the auction updates today? 👇",
+   "tags": [
+    "IPL auction 2027",
+    "Cricket news Tamil Nadu",
+    "IPL mini auction",
+    "Chennai Super Kings",
+    "Indian Premier League"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_69MATkjc": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401284,
+   "code": "Dg_69MATkjc",
+   "rising": false,
+   "status": "publishing",
+   "appeal": 3,
+   "story": "manimuthar-falls-tourists-ban",
+   "scene": "weather",
+   "head": [
+    "Manimutharu Falls Closed"
+   ],
+   "sub": "Flooding leads to a total ban on tourists bathing.",
+   "photo": "waterfall flowing heavy stream",
+   "caption": "⚠️ Tourists planning a visit to Manimutharu Falls need to take note of a sudden closure.\n\n🌊 Heavy water flow and flooding have been reported at the falls, prompting authorities to issue a ban on tourists bathing in the area.\n\n🚫 The restriction has been put in place to ensure safety due to high water levels.\n\nHave you ever visited this waterfall? 👇\n\n[Manimutharu falls, Tamil Nadu tourism, Waterfall flooding, Chennai weather news, Tourist safety alert]\n\n👀 Don't miss the next update. Follow @around.chennai 🔥📰",
+   "tags": [
+    "Manimutharu falls",
+    "Tamil Nadu tourism",
+    "Waterfall flooding",
+    "Chennai weather news",
+    "Tourist safety alert"
+   ],
+   "urgent": true,
+   "flags": [
+    "dailyLife"
+   ],
+   "proof": "/home/runner/work/1ndependence/1ndependence/proof/Dg_69MATkjc.jpg",
+   "photoPage": "https://www.flickr.com/photos/66741228@N05/46416548215",
+   "credit": "",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797401769/kj4hl4qrn4senegdxigw.jpg",
+   "publishingAt": 1797401715
+  },
+  "Dg_6sq8zBEA": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797401108,
+   "code": "Dg_6sq8zBEA",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "gold-price-drop-december",
+   "scene": "business",
+   "head": [
+    "Gold Price Drops Today"
+   ],
+   "sub": "Latest market rates update for Chennai buyers.",
+   "photo": "gold jewellery market shop",
+   "caption": "📉 Gold prices have recorded a drop in the market today, bringing relief to buyers.\n\n🪙 Jewelers and market watchers are closely tracking the latest rates across Chennai and other cities.\n\n💰 Consumers looking to purchase gold are checking current market fluctuations.\n\nAre you planning to buy gold at these rates? 👇",
+   "tags": [
+    "Chennai gold rate",
+    "Gold price today",
+    "Gold market drop",
+    "Tamil Nadu business",
+    "Gold rate Chennai"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "dailyLife",
+    "major"
+   ]
+  },
+  "Dg_524_T1ON": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797400625,
+   "code": "Dg_524_T1ON",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "droupadi-murmu-rameswaram-visit",
+   "scene": "politics",
+   "head": [
+    "President Murmu Arrives"
+   ],
+   "sub": "The President reaches Madurai on an official visit.",
+   "photo": "airport tarmac red carpet",
+   "caption": "✈️ President of India Droupadi Murmu has arrived in Tamil Nadu.\n\n📍 The President touched down at Madurai Airport where dignitaries welcomed her.\n\n🤝 Governor R.N. Arlekar and local officials received the President upon her arrival for her official itinerary.\n\nDid you spot any security arrangements in the area? 👇",
+   "tags": [
+    "Droupadi Murmu Madurai",
+    "President of India visit",
+    "Tamil Nadu Governor",
+    "Madurai airport news",
+    "President Murmu Tamil Nadu"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg_35voTu3g": {
+   "source": "jayaplusnews",
+   "createdUtc": 1797399600,
+   "code": "Dg_35voTu3g",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_ySgWgL_z": {
+   "source": "timesofindia",
+   "createdUtc": 1797399003,
+   "code": "Dg_ySgWgL_z",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_1SoFgRCK": {
+   "source": "timesofindia",
+   "createdUtc": 1797398230,
+   "code": "Dg_1SoFgRCK",
+   "rising": true,
+   "status": "skipped",
+   "reason": "old, pinned or already handled"
+  },
+  "Dg_xrSXBu22": {
+   "source": "timesofindia",
+   "createdUtc": 1797396304,
+   "code": "Dg_xrSXBu22",
+   "rising": false,
+   "status": "skipped",
+   "reason": "old, pinned or already handled"
+  },
+  "Dg_ttpSEtbS": {
+   "source": "timesofindia",
+   "createdUtc": 1797394201,
+   "code": "Dg_ttpSEtbS",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "modi-meloni-miami-g20",
+   "scene": "politics",
+   "head": [
+    "Modi And Meloni In Miami"
+   ],
+   "sub": "PM Modi hailed India-Italy ties following a G20 selfie.",
+   "photo": "world leaders summit meeting",
+   "caption": "🤝 Prime Minister Narendra Modi praised India-Italy relations during the G20 Summit.\n\n📍 The interaction took place in Miami, where PM Modi responded to Italian Prime Minister Giorgia Meloni's selfie post.\n\n💬 PM Modi stated they had a fruitful conversation and expressed hope that the friendship between India and Italy will continue to grow stronger for the benefit of both peoples.\n\nWhat do you think of this global diplomatic meeting? 👇",
+   "tags": [
+    "Narendra Modi",
+    "Giorgia Meloni",
+    "G20 Miami",
+    "Chennai news updates",
+    "Tamil Nadu politics"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics",
+    "major"
+   ]
+  },
+  "Dg_pIYYEj3n": {
+   "source": "timesofindia",
+   "createdUtc": 1797391802,
+   "code": "Dg_pIYYEj3n",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths"
+  },
+  "Dg_7X1KhzuF": {
+   "source": "ndtv",
+   "createdUtc": 1797401406,
+   "code": "Dg_7X1KhzuF",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "Dg_63IlR1re": {
+   "source": "ndtv",
+   "createdUtc": 1797401197,
+   "code": "Dg_63IlR1re",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_4jWpB2-8": {
+   "source": "ndtv",
+   "createdUtc": 1797399904,
+   "code": "Dg_4jWpB2-8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_1Yo5gMmy": {
+   "source": "ndtv",
+   "createdUtc": 1797398280,
+   "code": "Dg_1Yo5gMmy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "asansol-coal-mine-blast"
+  },
+  "Dg_xtrjBUdq": {
+   "source": "ndtv",
+   "createdUtc": 1797396302,
+   "code": "Dg_xtrjBUdq",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "Dg_v5mEhqVh": {
+   "source": "ndtv",
+   "createdUtc": 1797395405,
+   "code": "Dg_v5mEhqVh",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos, show clips, memes"
+  },
+  "Dg_uPQ8BFDJ": {
+   "source": "ndtv",
+   "createdUtc": 1797394504,
+   "code": "Dg_uPQ8BFDJ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promos, show clips, memes"
+  },
+  "Dg_qyOiBfwI": {
+   "source": "ndtv",
+   "createdUtc": 1797392705,
+   "code": "Dg_qyOiBfwI",
+   "rising": false,
+   "status": "skipped",
+   "reason": "vague caption"
   }
  },
  "published": [
@@ -23783,5 +23750,5 @@
    "synced": true
   }
  ],
- "cursor": 13
+ "cursor": 16
 }
