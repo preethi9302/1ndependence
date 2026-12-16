@@ -1,40 +1,5 @@
 {
  "posts": {
-  "Dg36szIha2j": {
-   "source": "ndtv",
-   "createdUtc": 1797132604,
-   "code": "Dg36szIha2j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, and interviews are not posted"
-  },
-  "Dg33MS0C5MF": {
-   "source": "indianexpress",
-   "createdUtc": 1797132602,
-   "code": "Dg33MS0C5MF",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India & Canada Sign CEPA"
-   ],
-   "sub": "PM Modi and Mark Carney announce trade pact target",
-   "photo": "cargo ship ocean container",
-   "caption": "🤝 India and Canada have concluded negotiations for a landmark Comprehensive Economic Partnership Agreement.\n\n💼 Prime Minister Narendra Modi described the pact as a historic milestone aimed at reducing tariffs, expanding market access, and deepening economic relations between the two countries.\n\n📈 The agreement targets boosting bilateral trade to 70 billion Canadian dollars by 2030, opening new markets across energy, critical minerals, AI, and agriculture.\n\nWhat are your thoughts on this trade partnership? 👇",
-   "tags": [
-    "India Canada trade",
-    "Tamil Nadu business",
-    "Chennai business news",
-    "Narendra Modi",
-    "CEPA agreement"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
-  },
   "Dg3-enCuFvN": {
    "source": "timesnow",
    "createdUtc": 1797134625,
@@ -87,42 +52,6 @@
    ],
    "urgent": false,
    "flags": [
-    "major"
-   ]
-  },
-  "Dg377a3MfqO": {
-   "source": "timesnow",
-   "createdUtc": 1797133272,
-   "code": "Dg377a3MfqO",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
-  "Dg36xvPM2hZ": {
-   "source": "timesnow",
-   "createdUtc": 1797132682,
-   "code": "Dg36xvPM2hZ",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "general",
-   "head": [
-    "Escaped Tiger Captured"
-   ],
-   "sub": "Vandalur zoo tiger caught after 9 days",
-   "photo": "zoo entrance park trees",
-   "caption": "Can you believe the massive Vandalur tiger search has finally ended? 🐅\n\n🌳 The tiger that escaped from the Wildlife Rescue and Rehabilitation Centre at Vandalur, near Chennai, has been successfully captured alive after an intensive nine-day search operation.\n\n📍 The safe capture brings immense relief to local authorities and residents living near the fringes of the rescue centre following days of tracking.\n\nHave you been following this rescue operation near Chennai? 👇",
-   "tags": [
-    "Vandalur tiger",
-    "Chennai wildlife rescue",
-    "Tamil Nadu news",
-    "Vandalur zoo",
-    "Chennai local updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
     "major"
    ]
   },
@@ -186,60 +115,6 @@
    "credit": "",
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797139003/yrudhwhqclt9ocgwpri0.jpg",
    "publishingAt": 1797138929
-  },
-  "Dg37jq1CD9n": {
-   "source": "cnnnews18",
-   "createdUtc": 1797133077,
-   "code": "Dg37jq1CD9n",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "niagara-falls-modi-canada",
-   "scene": "politics",
-   "head": [
-    "Modi & Carney Talk Trade"
-   ],
-   "sub": "New partnership in energy and defence",
-   "photo": "Canadian flag and parliament",
-   "caption": "How are India and Canada strengthening their strategic ties? 🤝\n\n🇨🇦 Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney held discussions focused on building strategic capabilities and expanding cooperation across multiple sectors.\n\n⚡ The leaders agreed to deepen energy partnerships in oil, gas, clean energy, and nuclear power, alongside joint initiatives in space, technology, and defence.\n\n🌐 PM Modi emphasized that a free and open Indo-Pacific remains a shared interest for both nations, with India supporting Canada's regional engagement.\n\nWhat are your thoughts on these diplomatic developments? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Mark Carney",
-    "India Canada relations",
-    "Tamil Nadu politics",
-    "Chennai global news"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics"
-   ]
-  },
-  "Dg356O4iJFd": {
-   "source": "cnnnews18",
-   "createdUtc": 1797132214,
-   "code": "Dg356O4iJFd",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-Canada Trade Pact"
-   ],
-   "sub": "CEPA targets CAD 70 billion trade by 2030",
-   "photo": "handshake business meeting",
-   "caption": "What will the new CEPA trade deal unlock for industries? 📈\n\n🤝 Prime Minister Narendra Modi announced that the finalisation of the India-Canada Comprehensive Economic Partnership Agreement (CEPA) will drive bilateral trade toward the CAD 70 billion target by 2030.\n\n🚀 The agreement aims to create new opportunities for MSMEs and startups, boost high-skilled talent mobility, and encourage Canadian firms to manufacture under 'Make in India'.\n\nWill this trade milestone create new jobs in your field? 👇",
-   "tags": [
-    "India Canada CEPA",
-    "Narendra Modi",
-    "Tamil Nadu business",
-    "Chennai economy",
-    "Make in India"
-   ],
-   "urgent": false,
-   "flags": [
-    "major"
-   ]
   },
   "Dg3_K-ylWcq": {
    "source": "polimernews",
@@ -474,15 +349,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg365PjIitX": {
-   "source": "sunnews",
-   "createdUtc": 1797132814,
-   "code": "Dg365PjIitX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "rural-evm-tamil-nadu"
-  },
   "Dg38COXil1K": {
    "source": "the_hindu",
    "createdUtc": 1797133527,
@@ -713,21 +579,6 @@
    "status": "skipped",
    "reason": "Routine international diplomatic statements"
   },
-  "Dg37kBRz9_e": {
-   "source": "newindianexpress",
-   "createdUtc": 1797133098,
-   "code": "Dg37kBRz9_e",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg37JIYTnxg": {
-   "source": "newindianexpress",
-   "createdUtc": 1797132863,
-   "code": "Dg37JIYTnxg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg4FlFGCfGR": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797138440,
@@ -953,14 +804,6 @@
    "source": "news7tamil",
    "createdUtc": 1797133600,
    "code": "Dg38jZzMI1G",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg376UAMheC": {
-   "source": "news7tamil",
-   "createdUtc": 1797133264,
-   "code": "Dg376UAMheC",
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
@@ -22362,6 +22205,350 @@
    "rising": false,
    "status": "skipped",
    "reason": "Delhi construction ban and financial assistance do not affect Chennai or Tamil Nadu daily life or local interest"
+  },
+  "Dg_psuGOrpQ": {
+   "source": "timesnow",
+   "createdUtc": 1797392151,
+   "code": "Dg_psuGOrpQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg_pW7xSKSy": {
+   "source": "timesnow",
+   "createdUtc": 1797391994,
+   "code": "Dg_pW7xSKSy",
+   "rising": false,
+   "status": "skipped",
+   "reason": "promo"
+  },
+  "Dg_onJ0z6oB": {
+   "source": "timesnow",
+   "createdUtc": 1797391580,
+   "code": "Dg_onJ0z6oB",
+   "rising": true,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg_nXqRsDJ1": {
+   "source": "timesnow",
+   "createdUtc": 1797390930,
+   "code": "Dg_nXqRsDJ1",
+   "rising": true,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg_lbeThrYa": {
+   "source": "timesnow",
+   "createdUtc": 1797389928,
+   "code": "Dg_lbeThrYa",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg_kDr2MHi3": {
+   "source": "timesnow",
+   "createdUtc": 1797389193,
+   "code": "Dg_kDr2MHi3",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "bcci-ipl-psl-ban",
+   "scene": "cricket",
+   "head": [
+    "BCCI Eyes IPL Ban"
+   ],
+   "sub": "Lifetime bans planned for league switchers",
+   "photo": "cricket stadium bat and ball",
+   "caption": "🏏 The BCCI is reportedly weighing lifetime bans for players who pull out of the IPL at the last minute to join rival tournaments like the Pakistan Super League.\n\n🚫 Under the proposed rules, affected cricketers could also face bans from post-retirement coaching and commentary roles following recent overseas withdrawals.\n\nWhat do you think of this rule? 👇",
+   "tags": [
+    "BCCI IPL news",
+    "Tamil Nadu cricket",
+    "Chennai sports",
+    "IPL Pakistan Super League",
+    "Cricket regulations"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_jJm4BPyQ": {
+   "source": "timesnow",
+   "createdUtc": 1797388716,
+   "code": "Dg_jJm4BPyQ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg_hk1nBXC4": {
+   "source": "timesnow",
+   "createdUtc": 1797387892,
+   "code": "Dg_hk1nBXC4",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg_orb2sNZc": {
+   "source": "cnnnews18",
+   "createdUtc": 1797391687,
+   "code": "Dg_orb2sNZc",
+   "rising": true,
+   "status": "skipped",
+   "reason": "not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg_nwv1iDbK": {
+   "source": "cnnnews18",
+   "createdUtc": 1797391134,
+   "code": "Dg_nwv1iDbK",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_nGRcuvTf": {
+   "source": "cnnnews18",
+   "createdUtc": 1797390790,
+   "code": "Dg_nGRcuvTf",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg_mhBkiMFS": {
+   "source": "cnnnews18",
+   "createdUtc": 1797390481,
+   "code": "Dg_mhBkiMFS",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu daily life"
+  },
+  "Dg_luYjiHXd": {
+   "source": "cnnnews18",
+   "createdUtc": 1797390066,
+   "code": "Dg_luYjiHXd",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg_k1L2CEfL": {
+   "source": "cnnnews18",
+   "createdUtc": 1797389598,
+   "code": "Dg_k1L2CEfL",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "trump-dozing-g20-summit",
+   "scene": "general",
+   "head": [
+    "Erdogan Dozes at G20"
+   ],
+   "sub": "Turkish President caught sleeping near Trump",
+   "photo": "G20 summit meeting hall",
+   "caption": "😴 Turkish President Recep Tayyip Erdogan appeared to briefly fall asleep during the G20 Summit.\n\n🌐 The unexpected moment occurred while he was seated right beside US President Donald Trump, quickly drawing viral reactions online.\n\n📱 Did you spot this viral moment? 👇",
+   "tags": [
+    "G20 Summit viral",
+    "Chennai international news",
+    "Tamil Nadu updates",
+    "Erdogan Trump",
+    "World news today"
+   ],
+   "urgent": false,
+   "flags": []
+  },
+  "Dg_kOKGCAME": {
+   "source": "cnnnews18",
+   "createdUtc": 1797389278,
+   "code": "Dg_kOKGCAME",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not relevant to Chennai or Tamil Nadu"
+  },
+  "Dg_iDDWCG8a": {
+   "source": "cnnnews18",
+   "createdUtc": 1797388138,
+   "code": "Dg_iDDWCG8a",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Not Chennai or Tamil Nadu news"
+  },
+  "Dg_qpMol6Ve": {
+   "source": "polimernews",
+   "createdUtc": 1797392646,
+   "code": "Dg_qpMol6Ve",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "rcb-goa-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "IPL Mini Auction Begins"
+   ],
+   "sub": "2027 IPL mini auction starts in Goa.",
+   "photo": "cricket auction room",
+   "caption": "🏏 The 2027 IPL mini auction is underway!\n\n📍 The auction for the 2027 IPL season has officially begun this morning at 10 AM in Goa, drawing attention from cricket fans across the country as teams look to finalize their squads.\n\n🤔 Which player do you think will fetch the highest bid today? 👇",
+   "tags": [
+    "IPL auction Chennai",
+    "Tamil Nadu cricket fans",
+    "IPL 2027",
+    "Mini Auction Goa",
+    "Cricket news Tamil"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_qHhFlV7V": {
+   "source": "polimernews",
+   "createdUtc": 1797392404,
+   "code": "Dg_qHhFlV7V",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "skip"
+  },
+  "Dg_puhjshaZ": {
+   "source": "polimernews",
+   "createdUtc": 1797392168,
+   "code": "Dg_puhjshaZ",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "pathirana-ipl-auction",
+   "scene": "cricket",
+   "head": [
+    "Livingston May Miss IPL"
+   ],
+   "sub": "CSK fans face potential disappointment.",
+   "photo": "cricket stadium lights",
+   "caption": "⚠️ Is Liam Livingstone going to miss out on playing for CSK?\n\n📍 A major update has emerged regarding the upcoming IPL season, raising concerns among Chennai Super Kings fans about the player's availability.\n\n💬 Are you hoping to see him in the yellow jersey this season? 👇",
+   "tags": [
+    "CSK news Chennai",
+    "Tamil Nadu cricket updates",
+    "Liam Livingstone IPL",
+    "Chennai Super Kings",
+    "IPL Tamil news"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "major"
+   ]
+  },
+  "Dg_pIK4FbD4": {
+   "source": "polimernews",
+   "createdUtc": 1797391959,
+   "code": "Dg_pIK4FbD4",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "anand-tvk-minister-speech",
+   "scene": "politics",
+   "head": [
+    "CPM Leader Warns CM Vijay"
+   ],
+   "sub": "MA Baby urges caution for the Tamil Nadu CM.",
+   "photo": "politician speaking at podium",
+   "caption": "🚨 \"You must be a bit careful and cautious, TVK government and Tamil Nadu Chief Minister!\"\n\n📍 This statement was made by CPM All India General Secretary MA Baby, calling for alertness from the state leadership.\n\n💬 What are your thoughts on this political warning? 👇",
+   "tags": [
+    "Chennai politics",
+    "Tamil Nadu political news",
+    "MA Baby CPM",
+    "CM Vijay TVK",
+    "TN police updates"
+   ],
+   "urgent": false,
+   "flags": [
+    "chennai",
+    "politics"
+   ]
+  },
+  "Dg_nXi8DtYC": {
+   "source": "polimernews",
+   "createdUtc": 1797390955,
+   "code": "Dg_nXi8DtYC",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 3,
+   "story": "india-eu-trade-agreement",
+   "scene": "business",
+   "head": [
+    "India-EU Trade Pact"
+   ],
+   "sub": "Free trade agreement signed today",
+   "photo": "European Union flag India flag",
+   "caption": "🤝 India and the European Union signed their free trade agreement today.\n\n📄 The long-discussed trade pact between India and the EU was officially finalized and signed today.\n\n🌍 Did you follow these trade talks? 👇",
+   "tags": [
+    "India EU trade",
+    "Tamil Nadu business news",
+    "Chennai business",
+    "EU agreement",
+    "India trade news"
+   ],
+   "urgent": false,
+   "flags": [
+    "major"
+   ]
+  },
+  "Dg_mAOuFwrI": {
+   "source": "polimernews",
+   "createdUtc": 1797390213,
+   "code": "Dg_mAOuFwrI",
+   "rising": true,
+   "status": "waiting",
+   "appeal": 2,
+   "story": "madurai-pongal-festival",
+   "scene": "general",
+   "head": [
+    "Pongal Festival in Madurai"
+   ],
+   "sub": "TN Govt organises Vetri Tamil Nadu festival",
+   "photo": "Pongal festival celebration Tamil Nadu",
+   "caption": "🌾 The Tamil Nadu government has organised the 'Vetri Tamil Nadu Pongal Festival' in Madurai.\n\n🏛️ The grand cultural event is being held in Madurai district under the auspices of the state government.\n\n✨ Are you ready for the Pongal celebrations? 👇",
+   "tags": [
+    "Madurai Pongal",
+    "Tamil Nadu government",
+    "Chennai news",
+    "Tamil Nadu festivals",
+    "Pongal festival 2026"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg_lQKgjcfe": {
+   "source": "polimernews",
+   "createdUtc": 1797389874,
+   "code": "Dg_lQKgjcfe",
+   "rising": false,
+   "status": "waiting",
+   "appeal": 1,
+   "story": "moorthy-speech-editing-complaint",
+   "scene": "politics",
+   "head": [
+    "Moorthy Hits Out at Media"
+   ],
+   "sub": "Former minister claims speech was edited",
+   "photo": "microphone press meet Tamil Nadu",
+   "caption": "🎤 Former minister Moorthy has claimed that his speeches are being edited and broadcast out of context.\n\n🗣️ Speaking in Madurai, the DMK leader stated that his remarks are deliberately cut to portray a different meaning from what he originally intended.\n\n💬 Have you noticed edited clips on social media? 👇",
+   "tags": [
+    "DMK Moorthy Madurai",
+    "Tamil Nadu politics",
+    "Chennai politics",
+    "Moorthy speech",
+    "TN news today"
+   ],
+   "urgent": false,
+   "flags": [
+    "politics"
+   ]
+  },
+  "Dg_iyYXlO9I": {
+   "source": "polimernews",
+   "createdUtc": 1797388559,
+   "code": "Dg_iyYXlO9I",
+   "rising": true,
+   "status": "skipped",
+   "reason": "cmvijay is a fictional/false political reference in source caption"
   }
  },
  "published": [
@@ -23567,5 +23754,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
