@@ -1,102 +1,5 @@
 {
  "posts": {
-  "Dg3pYGpCsnn": {
-   "source": "polimernews",
-   "createdUtc": 1797123548,
-   "code": "Dg3pYGpCsnn",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3pPZ7Df4a": {
-   "source": "polimernews",
-   "createdUtc": 1797123498,
-   "code": "Dg3pPZ7Df4a",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3pHV0Iwm3": {
-   "source": "polimernews",
-   "createdUtc": 1797123432,
-   "code": "Dg3pHV0Iwm3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg3ot02kVK-": {
-   "source": "polimernews",
-   "createdUtc": 1797123231,
-   "code": "Dg3ot02kVK-",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3oZmkP7YS": {
-   "source": "polimernews",
-   "createdUtc": 1797123141,
-   "code": "Dg3oZmkP7YS",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "vandalur-tiger-search"
-  },
-  "Dg3q2aXoLl4": {
-   "source": "sunnews",
-   "createdUtc": 1797124400,
-   "code": "Dg3q2aXoLl4",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3q2JnIDFq": {
-   "source": "sunnews",
-   "createdUtc": 1797124360,
-   "code": "Dg3q2JnIDFq",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3q3SYoUfR": {
-   "source": "sunnews",
-   "createdUtc": 1797124330,
-   "code": "Dg3q3SYoUfR",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg3pLzEoU58": {
-   "source": "sunnews",
-   "createdUtc": 1797123701,
-   "code": "Dg3pLzEoU58",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3pHklIDCd": {
-   "source": "sunnews",
-   "createdUtc": 1797123415,
-   "code": "Dg3pHklIDCd",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg3omNMICHn": {
-   "source": "sunnews",
-   "createdUtc": 1797123271,
-   "code": "Dg3omNMICHn",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg3n9D4IB51": {
-   "source": "sunnews",
-   "createdUtc": 1797122844,
-   "code": "Dg3n9D4IB51",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
   "Dg3t6X0qxmd": {
    "source": "puthiyathalaimurai",
    "createdUtc": 1797125998,
@@ -227,22 +130,6 @@
     "chennai",
     "major"
    ]
-  },
-  "Dg3qjnGJA80": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797124167,
-   "code": "Dg3qjnGJA80",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Routine"
-  },
-  "Dg3qLzNJSkm": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797123971,
-   "code": "Dg3qLzNJSkm",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg3x7wzma_g": {
    "source": "newstamil24x7digital",
@@ -464,90 +351,6 @@
     "chennai"
    ]
   },
-  "Dg3qrHDjBmE": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797124226,
-   "code": "Dg3qrHDjBmE",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Minister On Tiger Hunt"
-   ],
-   "sub": "Catching the tiger took 8 challenging days.",
-   "photo": "forest department jeep",
-   "caption": "🐅 How difficult was it to track down the escaped animal?\n\n🌲 Forest Minister Ranjithkumar stated in an interview that capturing the tiger was a major challenge that lasted for 8 days.\n\nWhat are your thoughts on the rescue team's efforts? 👇",
-   "tags": [
-    "Tiger Captured",
-    "Vandalur Zoo",
-    "RanjithKumar",
-    "Chennai news",
-    "Tamil Nadu forest"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai"
-   ]
-  },
-  "Dg3pfLvjG6C": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797123604,
-   "code": "Dg3pfLvjG6C",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Vandalur Restrictions Off"
-   ],
-   "sub": "All public restrictions in Vandalur are now lifted.",
-   "photo": "park entrance gate",
-   "caption": "🚶‍♂️ Are public restrictions in Vandalur finally lifted?\n\n🚧 All restrictions placed on the public in Vandalur have now been lifted following the recent developments in the area.\n\nWill you be visiting Vandalur soon? 👇",
-   "tags": [
-    "Vandalur",
-    "Chennai news today",
-    "Tamil Nadu updates",
-    "Vandalur Zoo",
-    "Chennai local"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife"
-   ]
-  },
-  "Dg3o5ObmXcf": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797123322,
-   "code": "Dg3o5ObmXcf",
-   "rising": true,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "vandalur-tiger-search",
-   "scene": "chennai",
-   "head": [
-    "Escaped Tiger Caught"
-   ],
-   "sub": "Tiger from Vandalur rehabilitation centre captured.",
-   "photo": "zoo enclosure fence",
-   "caption": "🐅 The tiger that escaped from the Vandalur rehabilitation center has been caught!\n\n📍 The animal, which had gone missing from the Vandalur facility, has been successfully secured by authorities in Chennai.\n\nWere you worried about the tiger roaming around? 👇",
-   "tags": [
-    "Vandalur Zoo",
-    "Tiger Captured",
-    "Chennai news",
-    "Tamil Nadu seithigal",
-    "Tiger rescue"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
-  },
   "Dg3xRbtstQb": {
    "source": "news7tamil",
    "createdUtc": 1797127686,
@@ -587,22 +390,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3rI-vMtDf": {
-   "source": "news7tamil",
-   "createdUtc": 1797124471,
-   "code": "Dg3rI-vMtDf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg3qiHPsIpB": {
-   "source": "news7tamil",
-   "createdUtc": 1797124153,
-   "code": "Dg3qiHPsIpB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg31BDlh6KU": {
    "source": "sathiyamnews",
@@ -1363,22 +1150,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "vandalur-tiger-search"
-  },
-  "Dg3q7RRH9_S": {
-   "source": "hindustantimes",
-   "createdUtc": 1797124358,
-   "code": "Dg3q7RRH9_S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dg3pev1z5Yv": {
-   "source": "hindustantimes",
-   "createdUtc": 1797123610,
-   "code": "Dg3pev1z5Yv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
   },
   "Dg33MS0C5MF": {
    "source": "indianexpress",
@@ -23292,6 +23063,68 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_Yd_KpUki": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797383363,
+   "code": "Dg_Yd_KpUki",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_YBlapMVK": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797382887,
+   "code": "Dg_YBlapMVK",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_WgqapsWU": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797382092,
+   "code": "Dg_WgqapsWU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "Dg_VlAypxpn": {
+   "source": "puthiyathalaimurai",
+   "createdUtc": 1797381604,
+   "code": "Dg_VlAypxpn",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Captions too vague to tell what happened"
+  },
+  "Dg_YopliqOU": {
+   "source": "thanthitv",
+   "createdUtc": 1797383204,
+   "code": "Dg_YopliqOU",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "anand-tvk-minister-speech"
+  },
+  "Dg_YKGbiptt": {
+   "source": "thanthitv",
+   "createdUtc": 1797382955,
+   "code": "Dg_YKGbiptt",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_XEdQioVc": {
+   "source": "thanthitv",
+   "createdUtc": 1797382385,
+   "code": "Dg_XEdQioVc",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "Dg_WsKuCuBd": {
+   "source": "thanthitv",
+   "createdUtc": 1797382186,
+   "code": "Dg_WsKuCuBd",
+   "rising": true,
+   "status": "unjudged"
   }
  },
  "published": [
@@ -24494,5 +24327,5 @@
    "synced": true
   }
  ],
- "cursor": 3
+ "cursor": 6
 }
