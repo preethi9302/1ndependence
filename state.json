@@ -1,45 +1,5 @@
 {
  "posts": {
-  "Dg49ZgPGZ1j": {
-   "source": "abpnadu",
-   "createdUtc": 1797167636,
-   "code": "Dg49ZgPGZ1j",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promos"
-  },
-  "Dg47qmOsFZl": {
-   "source": "abpnadu",
-   "createdUtc": 1797166690,
-   "code": "Dg47qmOsFZl",
-   "rising": false,
-   "status": "skipped",
-   "reason": "children"
-  },
-  "Dg47ibHTkdg": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797166625,
-   "code": "Dg47ibHTkdg",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg46pOBToZ8": {
-   "source": "jayaplusnews",
-   "createdUtc": 1797166156,
-   "code": "Dg46pOBToZ8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips"
-  },
-  "Dg476L1EppS": {
-   "source": "timesofindia",
-   "createdUtc": 1797166802,
-   "code": "Dg476L1EppS",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg4_V_ehH_C": {
    "source": "ndtv",
    "createdUtc": 1797168604,
@@ -47,14 +7,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Not related to Chennai or Tamil Nadu daily life, regional entertainment news outside target scope"
-  },
-  "Dg47x5XgD1M": {
-   "source": "ndtv",
-   "createdUtc": 1797166748,
-   "code": "Dg47x5XgD1M",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Sports match stats, no direct Chennai or Tamil Nadu angle"
   },
   "Dg4sd7En89a": {
    "source": "hindustantimes",
@@ -72,22 +24,6 @@
    "status": "skipped",
    "reason": "Not Chennai or Tamil Nadu related, low local appeal"
   },
-  "Dg4670USf0S": {
-   "source": "timesnow",
-   "createdUtc": 1797166448,
-   "code": "Dg4670USf0S",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
-  },
-  "Dg49XGeIEM9": {
-   "source": "cnnnews18",
-   "createdUtc": 1797167577,
-   "code": "Dg49XGeIEM9",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Not Chennai or Tamil Nadu related, low local appeal"
-  },
   "Dg5C4ksDkIB": {
    "source": "polimernews",
    "createdUtc": 1797170612,
@@ -95,58 +31,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg49HVQuHab": {
-   "source": "polimernews",
-   "createdUtc": 1797167534,
-   "code": "Dg49HVQuHab",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg48q9UFWVf": {
-   "source": "polimernews",
-   "createdUtc": 1797167254,
-   "code": "Dg48q9UFWVf",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "erode-lorry-accident-borkur"
-  },
-  "Dg48nAane2B": {
-   "source": "polimernews",
-   "createdUtc": 1797167184,
-   "code": "Dg48nAane2B",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg47unUHaIh": {
-   "source": "polimernews",
-   "createdUtc": 1797166722,
-   "code": "Dg47unUHaIh",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg47h9ugWP0": {
-   "source": "polimernews",
-   "createdUtc": 1797166675,
-   "code": "Dg47h9ugWP0",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg46tX6gLjc": {
-   "source": "polimernews",
-   "createdUtc": 1797166251,
-   "code": "Dg46tX6gLjc",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg46VxWndLe": {
-   "source": "polimernews",
-   "createdUtc": 1797165994,
-   "code": "Dg46VxWndLe",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict, elections"
   },
   "Dg5HFWBotGA": {
    "source": "sunnews",
@@ -505,20 +389,6 @@
    "status": "skipped",
    "reason": "sensitive topic (keyword check)",
    "story": "udhayanidhi-effigy-chennai"
-  },
-  "Dg473LoiSj2": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797166793,
-   "code": "Dg473LoiSj2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg47FQ3iV35": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797166383,
-   "code": "Dg47FQ3iV35",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg5OpAeTff0": {
    "source": "news7tamil",
@@ -22471,6 +22341,158 @@
    "rising": true,
    "status": "skipped",
    "reason": "Crime accusations"
+  },
+  "DhAq8M3zP13": {
+   "source": "ndtv",
+   "createdUtc": 1797426452,
+   "code": "DhAq8M3zP13",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAoaEMTVVR": {
+   "source": "ndtv",
+   "createdUtc": 1797425121,
+   "code": "DhAoaEMTVVR",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhAhe8AtAJt": {
+   "source": "ndtv",
+   "createdUtc": 1797421446,
+   "code": "DhAhe8AtAJt",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statement, reactions, meetings, one leader criticising another"
+  },
+  "DhAf_dAtIO5": {
+   "source": "ndtv",
+   "createdUtc": 1797420719,
+   "code": "DhAf_dAtIO5",
+   "rising": false,
+   "status": "skipped",
+   "reason": "meta-france-antitrust-fine"
+  },
+  "DhAcMkShBio": {
+   "source": "ndtv",
+   "createdUtc": 1797418628,
+   "code": "DhAcMkShBio",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "DhAatNuTHrE": {
+   "source": "ndtv",
+   "createdUtc": 1797417991,
+   "code": "DhAatNuTHrE",
+   "rising": false,
+   "status": "skipped",
+   "reason": "crime accusations"
+  },
+  "DhAZXCEBTS_": {
+   "source": "ndtv",
+   "createdUtc": 1797417098,
+   "code": "DhAZXCEBTS_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAX-POkzlN": {
+   "source": "ndtv",
+   "createdUtc": 1797416411,
+   "code": "DhAX-POkzlN",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAnBbPnzzo": {
+   "source": "hindustantimes",
+   "createdUtc": 1797424301,
+   "code": "DhAnBbPnzzo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "chattisgarh-tribal-protest"
+  },
+  "DhAlsnCTFL_": {
+   "source": "hindustantimes",
+   "createdUtc": 1797424201,
+   "code": "DhAlsnCTFL_",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Statement, reactions, meetings, one leader criticising another"
+  },
+  "DhAiv_an17F": {
+   "source": "hindustantimes",
+   "createdUtc": 1797422061,
+   "code": "DhAiv_an17F",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topics: deaths, suicide, crime accusations, children, religion or caste conflict"
+  },
+  "DhAhyX6HyCL": {
+   "source": "hindustantimes",
+   "createdUtc": 1797421501,
+   "code": "DhAhyX6HyCL",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "chennai-passport-discrepancy"
+  },
+  "DhAgfSQMWyZ": {
+   "source": "hindustantimes",
+   "createdUtc": 1797420879,
+   "code": "DhAgfSQMWyZ",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAcmLQzEuA": {
+   "source": "hindustantimes",
+   "createdUtc": 1797418808,
+   "code": "DhAcmLQzEuA",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Photo galleries, wishes, promos, show clips, memes"
+  },
+  "DhAb2JmJBwU": {
+   "source": "hindustantimes",
+   "createdUtc": 1797418488,
+   "code": "DhAb2JmJBwU",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAY3RvNbGl": {
+   "source": "hindustantimes",
+   "createdUtc": 1797416881,
+   "code": "DhAY3RvNbGl",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAm4MjJ4z-": {
+   "source": "indianexpress",
+   "createdUtc": 1797424208,
+   "code": "DhAm4MjJ4z-",
+   "rising": true,
+   "status": "skipped",
+   "reason": "sensitive-topic"
+  },
+  "DhAf_5VkXAr": {
+   "source": "indianexpress",
+   "createdUtc": 1797420618,
+   "code": "DhAf_5VkXAr",
+   "rising": false,
+   "status": "skipped",
+   "reason": "sensitive topic (keyword check)",
+   "story": "sensitive-topic"
+  },
+  "DhALaoLEb3b": {
+   "source": "indianexpress",
+   "createdUtc": 1797417001,
+   "code": "DhALaoLEb3b",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -23739,5 +23761,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
