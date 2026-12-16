@@ -22567,7 +22567,7 @@
    "createdUtc": 1797385049,
    "code": "Dg_cJ3gsKEx",
    "rising": false,
-   "status": "publishing",
+   "status": "published",
    "appeal": 3,
    "story": "india-vs-sri-lanka-bengaluru",
    "scene": "cricket",
@@ -22767,22 +22767,6 @@
  },
  "published": [
   {
-   "id": "Dg2UsCJuuor",
-   "mediaId": "18150073285587715",
-   "story": "kanimozhi-rajinikanth-birthday",
-   "source": "abpnadu",
-   "scene": "cinema",
-   "at": 1797088558
-  },
-  {
-   "id": "Dg2jg93I7eg",
-   "mediaId": "18112121675360962",
-   "story": "bbl-tickets-chennai",
-   "source": "sunnews",
-   "scene": "cricket",
-   "at": 1797095757
-  },
-  {
    "id": "Dg30a7JBVUd",
    "mediaId": "18252535510315075",
    "story": "chengalpattu-school-food-market",
@@ -22949,6 +22933,14 @@
    "source": "abpnadu",
    "scene": "business",
    "at": 1797345977
+  },
+  {
+   "id": "Dg_cJ3gsKEx",
+   "mediaId": "17944819941398765",
+   "story": "india-vs-sri-lanka-bengaluru",
+   "source": "news7tamil",
+   "scene": "cricket",
+   "at": 1797387348
   }
  ],
  "log": [
@@ -23963,6 +23955,17 @@
    "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797345960/tradnbqgtmy07z3uwcgh.jpg",
    "permalink": "https://www.instagram.com/p/Dg-Rm77IImI/",
    "synced": true
+  },
+  {
+   "number": 93,
+   "at": 1797387348,
+   "headline": "India Faces Sri Lanka",
+   "caption": "🏏 Can Team India secure a victory today?\n\n📍 The match is taking place as part of the ongoing ODI series against Sri Lanka.\n\n🏆 This is the 2nd ODI fixture of the series.\n\n💬 Who is your star player to watch out for today? 👇\n\n[INDvsSL, India vs Sri Lanka, Chennai cricket fans, Tamil Nadu sports, ODI match]\n\n👉 Follow @around.chennai for more Chennai updates 🔔📍✨",
+   "source": "News7 Tamil",
+   "sourceUrl": "https://www.instagram.com/p/Dg_cJ3gsKEx/",
+   "proofUrl": "https://res.cloudinary.com/bvbs8uqh/image/upload/v1797387333/hgl23jak4nqurysqce7o.jpg",
+   "permalink": "https://www.instagram.com/p/Dg_ghRcGqoi/",
+   "synced": false
   }
  ],
  "cursor": 12
