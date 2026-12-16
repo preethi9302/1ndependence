@@ -1,76 +1,5 @@
 {
  "posts": {
-  "Dg5HFWBotGA": {
-   "source": "sunnews",
-   "createdUtc": 1797172679,
-   "code": "Dg5HFWBotGA",
-   "rising": false,
-   "status": "skipped",
-   "reason": "promo"
-  },
-  "Dg5FKnYIRn9": {
-   "source": "sunnews",
-   "createdUtc": 1797171674,
-   "code": "Dg5FKnYIRn9",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Caption too vague to tell what happened"
-  },
-  "Dg5GJhcp4fX": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797172188,
-   "code": "Dg5GJhcp4fX",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Duplicate story"
-  },
-  "Dg5FXGkAWP2": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171786,
-   "code": "Dg5FXGkAWP2",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5FN_jwsEW": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171714,
-   "code": "Dg5FN_jwsEW",
-   "rising": false,
-   "status": "skipped",
-   "reason": "show clips, wishes, promos"
-  },
-  "Dg5FMJVs7CH": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171697,
-   "code": "Dg5FMJVs7CH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "sensitive topic (keyword check)",
-   "story": "mimisal-heroin-seizure"
-  },
-  "Dg5E83dQBnM": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171572,
-   "code": "Dg5E83dQBnM",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5E4Q7yJfC": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171534,
-   "code": "Dg5E4Q7yJfC",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5Ev7zAViz": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797171474,
-   "code": "Dg5Ev7zAViz",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Sensitive topic"
-  },
   "Dg5LE-rmgSV": {
    "source": "thanthitv",
    "createdUtc": 1797174770,
@@ -94,51 +23,6 @@
    "status": "skipped",
    "reason": "Show clips, promos or memes"
   },
-  "Dg5HczKFLBB": {
-   "source": "thanthitv",
-   "createdUtc": 1797172921,
-   "code": "Dg5HczKFLBB",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos or memes"
-  },
-  "Dg5GSkkGakH": {
-   "source": "thanthitv",
-   "createdUtc": 1797172299,
-   "code": "Dg5GSkkGakH",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or interviews without a concrete news event"
-  },
-  "Dg5FnOcmg0X": {
-   "source": "thanthitv",
-   "createdUtc": 1797171904,
-   "code": "Dg5FnOcmg0X",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5FKdmjXIj": {
-   "source": "thanthitv",
-   "createdUtc": 1797171698,
-   "code": "Dg5FKdmjXIj",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Show clips, promos, or interviews without a concrete news event"
-  },
-  "Dg5HS90B8i3": {
-   "source": "newindianexpress",
-   "createdUtc": 1797172789,
-   "code": "Dg5HS90B8i3",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5GXaxh3EA": {
-   "source": "newindianexpress",
-   "createdUtc": 1797172322,
-   "code": "Dg5GXaxh3EA",
-   "rising": false,
-   "status": "unjudged"
-  },
   "Dg5KF7xjFmo": {
    "source": "newstamil24x7digital",
    "createdUtc": 1797174295,
@@ -155,63 +39,11 @@
    "status": "skipped",
    "reason": "Too vague caption"
   },
-  "Dg5HmCWjBqD": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172947,
-   "code": "Dg5HmCWjBqD",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5HiTQjHlJ": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172918,
-   "code": "Dg5HiTQjHlJ",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Same story from several channels is posted once"
-  },
-  "Dg5G9geIX1T": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172650,
-   "code": "Dg5G9geIX1T",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg5GUxtgaWW": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172316,
-   "code": "Dg5GUxtgaWW",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg5GEVODHAK": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172163,
-   "code": "Dg5GEVODHAK",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5Fyj1iOFo": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797172021,
-   "code": "Dg5Fyj1iOFo",
-   "rising": true,
-   "status": "unjudged"
-  },
   "Dg5JPCYDm5U": {
    "source": "news18tamilnadu",
    "createdUtc": 1797173841,
    "code": "Dg5JPCYDm5U",
    "rising": true,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg5ESsbzLEs": {
-   "source": "news18tamilnadu",
-   "createdUtc": 1797171286,
-   "code": "Dg5ESsbzLEs",
-   "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
@@ -576,14 +408,6 @@
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
-  "Dg5GSYzhB-h": {
-   "source": "timesofindia",
-   "createdUtc": 1797172204,
-   "code": "Dg5GSYzhB-h",
-   "rising": false,
-   "status": "skipped",
-   "reason": "News from Uttar Pradesh with no direct connection to Chennai or Tamil Nadu daily life."
-  },
   "Dg5OMWdhTiu": {
    "source": "ndtv",
    "createdUtc": 1797176405,
@@ -596,14 +420,6 @@
    "source": "ndtv",
    "createdUtc": 1797174601,
    "code": "Dg4xno_Ba44",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg5GPpKB89Y": {
-   "source": "ndtv",
-   "createdUtc": 1797172802,
-   "code": "Dg5GPpKB89Y",
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
@@ -705,14 +521,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Vague joke about PM Modi in Canada without direct local relevance"
-  },
-  "Dg474ymkRBI": {
-   "source": "indianexpress",
-   "createdUtc": 1797172141,
-   "code": "Dg474ymkRBI",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Roundup posts and photo galleries are skipped"
   },
   "Dg5WS8ETV8U": {
    "source": "timesnow",
@@ -22635,6 +22443,100 @@
    "code": "DhAs2EBJMZv",
    "rising": false,
    "status": "unjudged"
+  },
+  "DhA2EgRApBx": {
+   "source": "thanthitv",
+   "createdUtc": 1797432231,
+   "code": "DhA2EgRApBx",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1zChD3wR": {
+   "source": "thanthitv",
+   "createdUtc": 1797432048,
+   "code": "DhA1zChD3wR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1vqqDztP": {
+   "source": "thanthitv",
+   "createdUtc": 1797432021,
+   "code": "DhA1vqqDztP",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1hokhELE": {
+   "source": "thanthitv",
+   "createdUtc": 1797431908,
+   "code": "DhA1hokhELE",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA1WR0meGo": {
+   "source": "thanthitv",
+   "createdUtc": 1797431839,
+   "code": "DhA1WR0meGo",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhA0MclD32F": {
+   "source": "thanthitv",
+   "createdUtc": 1797431208,
+   "code": "DhA0MclD32F",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA0AYPkc_A": {
+   "source": "thanthitv",
+   "createdUtc": 1797431142,
+   "code": "DhA0AYPkc_A",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAzhAonOU8": {
+   "source": "thanthitv",
+   "createdUtc": 1797430875,
+   "code": "DhAzhAonOU8",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhA1tgdhpXe": {
+   "source": "newindianexpress",
+   "createdUtc": 1797432005,
+   "code": "DhA1tgdhpXe",
+   "rising": true,
+   "status": "unjudged"
+  },
+  "DhAzT4cACYR": {
+   "source": "newindianexpress",
+   "createdUtc": 1797430801,
+   "code": "DhAzT4cACYR",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhAtfM6EoYk": {
+   "source": "newindianexpress",
+   "createdUtc": 1797427726,
+   "code": "DhAtfM6EoYk",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Sensitive topic"
+  },
+  "DhAqjEIjxf8": {
+   "source": "newindianexpress",
+   "createdUtc": 1797426207,
+   "code": "DhAqjEIjxf8",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Sensitive topic: religion or caste conflict"
+  },
+  "DhAiztLhF3h": {
+   "source": "newindianexpress",
+   "createdUtc": 1797422094,
+   "code": "DhAiztLhF3h",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Outside Tamil Nadu / Sensitive topic"
   }
  },
  "published": [
@@ -23906,5 +23808,5 @@
    "synced": true
   }
  ],
- "cursor": 4
+ "cursor": 7
 }
