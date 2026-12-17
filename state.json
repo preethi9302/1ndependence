@@ -1,41 +1,5 @@
 {
  "posts": {
-  "Dg6MgEXDsFu": {
-   "source": "cnnnews18",
-   "createdUtc": 1797209070,
-   "code": "Dg6MgEXDsFu",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "india-us-trade-deal",
-   "scene": "business",
-   "head": [
-    "India-US Trade Deal"
-   ],
-   "sub": "Trump says negotiations are nearing a breakthrough.",
-   "photo": "American and Indian flags",
-   "caption": "🇺🇸 US President Donald Trump stated that negotiations with India over a proposed bilateral trade agreement are nearing a breakthrough.\n\n📈 Washington is getting very close to reaching a deal with New Delhi, according to remarks made on Monday.\n\n🤝 The development comes as Prime Minister Narendra Modi attends the G20 Leaders' Summit in Miami, where the two leaders are expected to meet.\n\nHave you been following these trade talks? 👇",
-   "tags": [
-    "India US trade deal",
-    "Donald Trump",
-    "Narendra Modi",
-    "Chennai business news",
-    "Tamil Nadu trade updates"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
-  "Dg6JUAHCGad": {
-   "source": "cnnnews18",
-   "createdUtc": 1797207398,
-   "code": "Dg6JUAHCGad",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Not relevant to Chennai or Tamil Nadu"
-  },
   "Dg6O4LkIt2_": {
    "source": "sunnews",
    "createdUtc": 1797210390,
@@ -74,35 +38,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6LKQNIVqP": {
-   "source": "sunnews",
-   "createdUtc": 1797208371,
-   "code": "Dg6LKQNIVqP",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "petrol-diesel-cng-price",
-   "scene": "business",
-   "head": [
-    "Today Fuel & CNG Prices"
-   ],
-   "sub": "Latest rates for petrol, diesel, and CNG.",
-   "photo": "fuel pump nozzle",
-   "caption": "⛽ Today's fuel and CNG rates are out!\n\n💰 Petrol, diesel, and CNG prices have been updated for consumers across the region.\n\n🚗 Drivers are advised to check the revised rates at their nearest fuel stations.\n\nDid your daily commute cost more today? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu fuel price",
-    "CNG price Chennai",
-    "Petrol diesel rate",
-    "Chennai business"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "major"
-   ]
   },
   "Dg6PupZhZD0": {
    "source": "puthiyathalaimurai",
@@ -150,36 +85,6 @@
    "rising": true,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6L2X3pCYM": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797208731,
-   "code": "Dg6L2X3pCYM",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 3,
-   "story": "petrol-diesel-price-update",
-   "scene": "business",
-   "head": [
-    "Petrol & Diesel Price Update"
-   ],
-   "sub": "Check today's fuel rates across Tamil Nadu.",
-   "photo": "petrol pump fuel station",
-   "caption": "📉 Fuel rates update for today!\n\n⛽ The daily prices for petrol and diesel have been announced across Tamil Nadu.\n\n🚗 Commuters can check the latest rates at local fuel stations before heading out.\n\nHave you noticed any change in fuel prices near you? 👇",
-   "tags": [
-    "Chennai news today",
-    "Tamil Nadu petrol price",
-    "Diesel price today",
-    "Fuel price TN",
-    "Chennai petrol rate"
-   ],
-   "urgent": false,
-   "flags": [
-    "chennai",
-    "dailyLife",
-    "breaking",
-    "major"
-   ]
   },
   "Dg6TGlQiN3z": {
    "source": "thanthitv",
@@ -435,14 +340,6 @@
    "code": "Dg6NPC7IyMD",
    "rising": false,
    "status": "unjudged"
-  },
-  "Dg6MJh-IFjF": {
-   "source": "news7tamil",
-   "createdUtc": 1797208887,
-   "code": "Dg6MJh-IFjF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
   },
   "Dg6dkYkhJue": {
    "source": "sathiyamnews",
@@ -22641,6 +22538,37 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "DhByb6BBd7q": {
+   "source": "ndtv",
+   "createdUtc": 1797463805,
+   "code": "DhByb6BBd7q",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBCZf1kUQ7": {
+   "source": "indianexpress",
+   "createdUtc": 1797467401,
+   "code": "DhBCZf1kUQ7",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhBybdnJ6So": {
+   "source": "indianexpress",
+   "createdUtc": 1797463806,
+   "code": "DhBybdnJ6So",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
+  },
+  "DhAZ-Ytiqtc": {
+   "source": "indianexpress",
+   "createdUtc": 1797460202,
+   "code": "DhAZ-Ytiqtc",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Old, pinned or already handled posts"
   }
  },
  "published": [
@@ -23923,5 +23851,5 @@
    "synced": true
   }
  ],
- "cursor": 15
+ "cursor": 18
 }
