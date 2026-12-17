@@ -36,34 +36,6 @@
    "status": "skipped",
    "reason": "Not relevant to Chennai or Tamil Nadu"
   },
-  "Dg6HSC7kxzc": {
-   "source": "cnnnews18",
-   "createdUtc": 1797206355,
-   "code": "Dg6HSC7kxzc",
-   "rising": false,
-   "status": "waiting",
-   "appeal": 2,
-   "story": "india-uk-trade-deal",
-   "scene": "politics",
-   "head": [
-    "Modi Meets UK PM"
-   ],
-   "sub": "Bilateral meeting held on G20 sidelines in Miami.",
-   "photo": "UK and Indian flags",
-   "caption": "🇮🇳 Prime Minister Narendra Modi held a bilateral meeting with UK Prime Minister Andy Burnham on Sunday.\n\n📍 The meeting took place on the sidelines of the 21st G20 Leaders' Summit in Miami, Florida.\n\n🤝 Both leaders discussed strengthening cooperation across trade, defence, and clean energy under their shared Vision 2035.\n\nWhat are your thoughts on these global summits? 👇",
-   "tags": [
-    "Narendra Modi",
-    "Andy Burnham",
-    "India UK relations",
-    "Chennai news today",
-    "Tamil Nadu politics"
-   ],
-   "urgent": false,
-   "flags": [
-    "politics",
-    "major"
-   ]
-  },
   "Dg6O4LkIt2_": {
    "source": "sunnews",
    "createdUtc": 1797210390,
@@ -23951,5 +23923,5 @@
    "synced": true
   }
  ],
- "cursor": 12
+ "cursor": 15
 }
