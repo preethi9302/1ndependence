@@ -1,91 +1,5 @@
 {
  "posts": {
-  "Dg6O4LkIt2_": {
-   "source": "sunnews",
-   "createdUtc": 1797210390,
-   "code": "Dg6O4LkIt2_",
-   "rising": false,
-   "status": "unjudged"
-  },
-  "Dg6O6oOjyc2": {
-   "source": "sunnews",
-   "createdUtc": 1797210336,
-   "code": "Dg6O6oOjyc2",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6OloAI0-c": {
-   "source": "sunnews",
-   "createdUtc": 1797210270,
-   "code": "Dg6OloAI0-c",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6NjN8In2t": {
-   "source": "sunnews",
-   "createdUtc": 1797209692,
-   "code": "Dg6NjN8In2t",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Statements, reactions, meetings, one leader criticising another"
-  },
-  "Dg6M-yOoIWv": {
-   "source": "sunnews",
-   "createdUtc": 1797209326,
-   "code": "Dg6M-yOoIWv",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6PupZhZD0": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797210805,
-   "code": "Dg6PupZhZD0",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6PfMJpli8": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797210639,
-   "code": "Dg6PfMJpli8",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6PblvpVv3": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797210609,
-   "code": "Dg6PblvpVv3",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6PI-4JF6m": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797210457,
-   "code": "Dg6PI-4JF6m",
-   "rising": true,
-   "status": "unjudged"
-  },
-  "Dg6OwkzJxp6": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797210256,
-   "code": "Dg6OwkzJxp6",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Captions too vague to tell what happened"
-  },
-  "Dg6NBWHpsLa": {
-   "source": "puthiyathalaimurai",
-   "createdUtc": 1797209345,
-   "code": "Dg6NBWHpsLa",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg6TGlQiN3z": {
    "source": "thanthitv",
    "createdUtc": 1797212533,
@@ -234,30 +148,6 @@
    "status": "skipped",
    "reason": "Captions too vague to tell what happened"
   },
-  "Dg6PzeLCEAF": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797210835,
-   "code": "Dg6PzeLCEAF",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6PtnZlSsr": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797210787,
-   "code": "Dg6PtnZlSsr",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6PnnJE7Am": {
-   "source": "newstamil24x7digital",
-   "createdUtc": 1797210737,
-   "code": "Dg6PnnJE7Am",
-   "rising": false,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
   "Dg6VbSeDhIG": {
    "source": "news18tamilnadu",
    "createdUtc": 1797213786,
@@ -325,21 +215,6 @@
    "rising": false,
    "status": "skipped",
    "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6Ob-vo6nc": {
-   "source": "news7tamil",
-   "createdUtc": 1797210086,
-   "code": "Dg6Ob-vo6nc",
-   "rising": true,
-   "status": "skipped",
-   "reason": "Photo galleries, wishes, promos, show clips, memes"
-  },
-  "Dg6NPC7IyMD": {
-   "source": "news7tamil",
-   "createdUtc": 1797209456,
-   "code": "Dg6NPC7IyMD",
-   "rising": false,
-   "status": "unjudged"
   },
   "Dg6dkYkhJue": {
    "source": "sathiyamnews",
@@ -22569,6 +22444,37 @@
    "rising": false,
    "status": "skipped",
    "reason": "Old, pinned or already handled posts"
+  },
+  "DhB1a8zCff2": {
+   "source": "polimernews",
+   "createdUtc": 1797465428,
+   "code": "DhB1a8zCff2",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic: agricultural distress and crop failure involving farmer livelihoods."
+  },
+  "DhByuN2HBE0": {
+   "source": "polimernews",
+   "createdUtc": 1797464015,
+   "code": "DhByuN2HBE0",
+   "rising": false,
+   "status": "unjudged"
+  },
+  "DhBuKcYiayp": {
+   "source": "polimernews",
+   "createdUtc": 1797461620,
+   "code": "DhBuKcYiayp",
+   "rising": true,
+   "status": "skipped",
+   "reason": "Routine animal rescue without broader local impact or urgent emergency alert status."
+  },
+  "DhBrEqWuPIo": {
+   "source": "polimernews",
+   "createdUtc": 1797460091,
+   "code": "DhBrEqWuPIo",
+   "rising": false,
+   "status": "skipped",
+   "reason": "Sensitive topic involving human remains and burial grounds."
   }
  },
  "published": [
@@ -23851,5 +23757,5 @@
    "synced": true
   }
  ],
- "cursor": 18
+ "cursor": 1
 }
